@@ -1,0 +1,1681 @@
+{
+  "metadata": {
+    "timestamp": "20260128_063626",
+    "project": "DS",
+    "sprint": "50292",
+    "user": "Parisa Absavaran",
+    "total_issues": 10,
+    "issues_with_problems": 1
+  },
+  "user_reports": [
+    {
+      "username": "Parisa Absavaran",
+      "email": null,
+      "total_issues": 10,
+      "issues_with_problems": 1,
+      "quality_issues": [
+        {
+          "issue_key": "DS-1144",
+          "issue_summary": "One on One meeting with PM - Absavaran",
+          "assignee": "Parisa Absavaran",
+          "reporter": "Parisa Absavaran",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": false,
+          "has_acceptance_criteria": true,
+          "missing_fields": [
+            "Reviewer"
+          ],
+          "quality_score": 80.0,
+          "issues_found": [
+            "Reviewer is not assigned"
+          ],
+          "created": "2025-12-01 08:01:57.357000+00:00",
+          "updated": "2025-12-10 12:43:58.473000+00:00",
+          "worklogs": [
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-10 08:35:00+00:00",
+              "comment": "<p dir=\"auto\">جلسه با دکتر بزاز از ساعت 8 تا 10</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-12-10 12:42:00+00:00",
+              "comment": "<p dir=\"auto\">ادامه ی جلسه با دکتر بزاز</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">جلسه با دکتر بزاز از ساعت 8 تا 10</p>\r\n",
+              "created": "2025-12-10 08:35:43.207000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">ادامه ی جلسه با دکتر بزاز</p>\r\n",
+              "created": "2025-12-10 12:43:11.147000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Parisa Absavaran",
+              "body": "<p dir=\"auto\">ممنون از جلسه.<br>\r\nجلسه با دکتر بزاز برگزار شد.</p>\r\n",
+              "created": "2025-12-10 12:43:58.473000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 18000,
+          "total_time_spent_formatted": "5h"
+        }
+      ],
+      "all_issues": [
+        {
+          "issue_key": "DS-1249",
+          "issue_summary": "evaluate DiariZen on specific data to verify the results of its paper",
+          "assignee": "Parisa Absavaran",
+          "reporter": "Parisa Absavaran",
+          "status": "In Progress",
+          "priority": "Highest",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": true,
+          "missing_fields": [],
+          "quality_score": 100.0,
+          "issues_found": [],
+          "created": "2026-01-26T08:17:28.650000+00:00",
+          "updated": "2026-01-27T13:04:46.630000+00:00",
+          "worklogs": [
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2026-01-26T12:35:00+00:00",
+              "comment": "<p dir=\"auto\">در ابتدا در تلاش برای نصب env های لازم برای DiariZenبودم که با ارورو های زیادی مواجه شدم هم بخاطر torch و numpy و هم بخاطر وضعیت اینترنت و پراکسی.&nbsp;</p>\r\n\r\n<p dir=\"auto\">بعد از اون کدی برای inference این مدل نوشتم و در ادامه نیز با توجه به نیازمندی های لازم برای مقایسه مدل ها، کد مربوط به محاسبه متریک ها رو نوشتم و برای دیتاست مورد نظر اجرا گذاشتم.</p>\r\n\r\n<p dir=\"auto\">در این بین در حد 2 ساعت سیستمم به مشکل os خورد و بلاک شده بود (لازم به ذکر است که این 2 ساعت در تایم نوشته شده (یعنی 3 ساعت) لحاظ نشده است.)&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "15m",
+              "time_spent_seconds": 900,
+              "started": "2026-01-26T12:49:00+00:00",
+              "comment": "<p dir=\"auto\">اصلاح path خروجی برای write کردن فایل های خروجی مدل دیاریزاسیون</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "2h 25m",
+              "time_spent_seconds": 8700,
+              "started": "2026-01-27T12:00:00+00:00",
+              "comment": "<p dir=\"auto\">ساخت دیتاست بیشتر از 5 گوینده (5و 6و 7) و همچنین یک گوینده و اجرای کد مدل DiariZen برروی این دیتاها<br>\r\nنتایج یک گوینده بدست اومد.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2026-01-27T12:01:00+00:00",
+              "comment": "<p dir=\"auto\">محاسبه accuracy تعداد گویندگان و همچنین راه اندازی نمو برای ارزیابی مدل sortformer برروی دیتاهای تک گوینده و بیشتر از 5 گوینده</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2026-01-27T13:03:00+00:00",
+              "comment": "<p dir=\"auto\">محاسبه میانگین overlap ها و non overlap ها و مقایسه با جدول و تلاش برای اینکه بفهمم کدوم درسته</p>\r\n\r\n<p dir=\"auto\">در نهایت در kb اپدیت شد.</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Parisa Absavaran",
+              "body": "<p dir=\"auto\">این تسک در وسط اسپرینت بنا به درخواست خانم خالقی، در دیلی روز دوشنبه 6 بهمن اضافه شده است. با توجه به صحبت دکتر و خانم خالقی در دیلی، اولویت انجام این تسک بالا می باشد.</p>\r\n",
+              "created": "2026-01-26T08:19:58.137000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">در ابتدا در تلاش برای نصب env های لازم برای DiariZenبودم که با ارورو های زیادی مواجه شدم هم بخاطر torch و numpy و هم بخاطر وضعیت اینترنت و پراکسی.&nbsp;</p>\r\n\r\n<p dir=\"auto\">بعد از اون کدی برای inference این مدل نوشتم و در ادامه نیز با توجه به نیازمندی های لازم برای مقایسه مدل ها، کد مربوط به محاسبه متریک ها رو نوشتم و برای دیتاست مورد نظر اجرا گذاشتم.</p>\r\n\r\n<p dir=\"auto\">در این بین در حد 2 ساعت سیستمم به مشکل os خورد و بلاک شده بود (لازم به ذکر است که این 2 ساعت در تایم نوشته شده (یعنی 3 ساعت) لحاظ نشده است.)&nbsp;</p>\r\n",
+              "created": "2026-01-26T12:38:18.297000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">اصلاح path خروجی برای write کردن فایل های خروجی مدل دیاریزاسیون</p>\r\n",
+              "created": "2026-01-26T12:50:04.647000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">ساخت دیتاست بیشتر از 5 گوینده (5و 6و 7) و همچنین یک گوینده و اجرای کد مدل DiariZen برروی این دیتاها<br>\r\nنتایج یک گوینده بدست اومد.</p>\r\n",
+              "created": "2026-01-27T12:01:28.177000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">محاسبه accuracy تعداد گویندگان و همچنین راه اندازی نمو برای ارزیابی مدل sortformer برروی دیتاهای تک گوینده و بیشتر از 5 گوینده</p>\r\n",
+              "created": "2026-01-27T12:02:31.043000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">محاسبه میانگین overlap ها و non overlap ها و مقایسه با جدول و تلاش برای اینکه بفهمم کدوم درسته</p>\r\n\r\n<p dir=\"auto\">در نهایت در kb اپدیت شد.</p>\r\n",
+              "created": "2026-01-27T13:04:46.630000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 27600,
+          "total_time_spent_formatted": "7h 40m"
+        },
+        {
+          "issue_key": "DS-1243",
+          "issue_summary": "meetings & others",
+          "assignee": "Parisa Absavaran",
+          "reporter": "Parisa Absavaran",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": true,
+          "missing_fields": [],
+          "quality_score": 100.0,
+          "issues_found": [],
+          "created": "2026-01-20T13:00:22.237000+00:00",
+          "updated": "2026-01-20T13:01:28.077000+00:00",
+          "worklogs": [
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2026-01-20T13:00:00+00:00",
+              "comment": "<p dir=\"auto\">جلسه با اقای فتحی و اصلاح ریز هزینه های پاورپوینت امکان سنجی اسناد در ادامه</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">جلسه با اقای فتحی و اصلاح ریز هزینه های پاورپوینت امکان سنجی اسناد در ادامه</p>\r\n",
+              "created": "2026-01-20T13:01:28.077000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 3600,
+          "total_time_spent_formatted": "1h"
+        },
+        {
+          "issue_key": "DS-1238",
+          "issue_summary": "Meeting with Ms Khaleghi",
+          "assignee": "Parisa Absavaran",
+          "reporter": "Parisa Absavaran",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": true,
+          "missing_fields": [],
+          "quality_score": 100.0,
+          "issues_found": [],
+          "created": "2026-01-19T09:09:48.073000+00:00",
+          "updated": "2026-01-25T10:18:49.397000+00:00",
+          "worklogs": [
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "15m",
+              "time_spent_seconds": 900,
+              "started": "2026-01-24T09:58:00+00:00",
+              "comment": "<p dir=\"auto\">روز شنبه 4 بهمن، جلسه کوتاهی به صورت حضوری با خانم خالقی برگزار شد.&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">روز شنبه 4 بهمن، جلسه کوتاهی به صورت حضوری با خانم خالقی برگزار شد.&nbsp;</p>\r\n",
+              "created": "2026-01-25T09:59:45.717000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 900,
+          "total_time_spent_formatted": "15m"
+        },
+        {
+          "issue_key": "DS-1231",
+          "issue_summary": "research about speaker count models",
+          "assignee": "Parisa Absavaran",
+          "reporter": "Parisa Absavaran",
+          "status": "In Progress",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": true,
+          "missing_fields": [],
+          "quality_score": 100.0,
+          "issues_found": [],
+          "created": "2026-01-18T10:33:15.950000+00:00",
+          "updated": "2026-01-27T12:00:04.503000+00:00",
+          "worklogs": [
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2026-01-20T12:53:00+00:00",
+              "comment": "<p dir=\"auto\">چند لینک و مقاله بدست آمد تا مطالعه شود. یک مدل دیاریزاسیون جدید به نام DiariZen پیدا شده که بعد از pyannoteAI بهترین نتایج رو در دیاریزاسیون داره. هنوز مدل خوبی برای speaker count یافت نشده ولی اسامی دیتاست هایی برای این تسک پیدا شده.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2026-01-21T10:33:00+00:00",
+              "comment": "<p dir=\"auto\">برای دقایقی گوگل اسکولار وصل شد و چند تا مقاله دیگر یافت شد. همچنین چند تا پروژه از گیت هاب پیدا کردم ولی خودم اینترنتم وصل نبود برای آقای محمدزاده فرستادم تا ببینم ایشون میتونن دانلود کنن یا نه.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "45m",
+              "time_spent_seconds": 2700,
+              "started": "2026-01-24T12:55:00+00:00",
+              "comment": "<p dir=\"auto\">تلاش برای دانلود کردن چند مقاله و همچنین کلون کردن چند پروژه (کلون انجام نشد بخاطر مشکلات اینترنت)</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "1h 10m",
+              "time_spent_seconds": 4200,
+              "started": "2026-01-25T05:21:00+00:00",
+              "comment": "<p dir=\"auto\">دانلود مقالات و پروژه های مرتبط با speaker count</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "3h 50m",
+              "time_spent_seconds": 13800,
+              "started": "2026-01-25T10:11:00+00:00",
+              "comment": "<p dir=\"auto\">4 مقاله مطالعه شد و مطالبی که نیاز بود سرچ و نوت برداری شدند.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2026-01-26T12:33:00+00:00",
+              "comment": "<p dir=\"auto\">در حال خوندن مقاله دیگری بود که تسک ذکر شده (<a href=\"https://jira.bz91.ir/browse/DS-1249\">DS-1249</a>) اضافه شد؛ در نتیجه فعلا این تسک رو انجام نمیدهم تا اون تسک انجام شود چون اولویتش بالاتر است.</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "15m",
+              "time_spent_seconds": 900,
+              "started": "2026-01-26T13:14:00+00:00",
+              "comment": "<p dir=\"auto\">مطالعه باقی مقاله (هنوز تموم نشده) در حین اینکه منتظر نتایج دیاریزاسیون بودم.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "2h 30m",
+              "time_spent_seconds": 9000,
+              "started": "2026-01-27T11:59:00+00:00",
+              "comment": "<p dir=\"auto\">مطالعه یک مقاله دیگر CountNet و یادداشت برداری نکات این مقاله</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">چند لینک و مقاله بدست آمد تا مطالعه شود. یک مدل دیاریزاسیون جدید به نام DiariZen پیدا شده که بعد از pyannoteAI بهترین نتایج رو در دیاریزاسیون داره. هنوز مدل خوبی برای speaker count یافت نشده ولی اسامی دیتاست هایی برای این تسک پیدا شده.</p>\r\n",
+              "created": "2026-01-20T12:54:51.913000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">برای دقایقی گوگل اسکولار وصل شد و چند تا مقاله دیگر یافت شد. همچنین چند تا پروژه از گیت هاب پیدا کردم ولی خودم اینترنتم وصل نبود برای آقای محمدزاده فرستادم تا ببینم ایشون میتونن دانلود کنن یا نه.</p>\r\n",
+              "created": "2026-01-21T10:35:12.770000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">تلاش برای دانلود کردن چند مقاله و همچنین کلون کردن چند پروژه (کلون انجام نشد بخاطر مشکلات اینترنت)</p>\r\n",
+              "created": "2026-01-24T12:55:47.213000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">دانلود مقالات و پروژه های مرتبط با speaker count</p>\r\n",
+              "created": "2026-01-25T05:21:51.813000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">4 مقاله مطالعه شد و مطالبی که نیاز بود سرچ و نوت برداری شدند.</p>\r\n",
+              "created": "2026-01-25T10:12:29.683000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Parisa Absavaran",
+              "body": "<p dir=\"auto\">در جلسه دیلی دوشنبه 6 بهمن، با توجه به یافتن DiariZen نیاز است تا این مدل بررسی و ارزیابی شود تا در اسپرینت بعدی مدل دیاریزاسیون با این مدل یا مدل sortformer اپدیت شود. در نتیجه اولویت تسک&nbsp;<a href=\"https://jira.bz91.ir/browse/DS-1249\">DS-1249</a>&nbsp;بالاتر است.&nbsp;</p>\r\n",
+              "created": "2026-01-26T10:05:26.847000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">در حال خوندن مقاله دیگری بود که تسک ذکر شده (<a href=\"https://jira.bz91.ir/browse/DS-1249\">DS-1249</a>) اضافه شد؛ در نتیجه فعلا این تسک رو انجام نمیدهم تا اون تسک انجام شود چون اولویتش بالاتر است.</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2026-01-26T12:35:00.800000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">مطالعه باقی مقاله (هنوز تموم نشده) در حین اینکه منتظر نتایج دیاریزاسیون بودم.</p>\r\n",
+              "created": "2026-01-26T13:15:25.340000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">مطالعه یک مقاله دیگر CountNet و یادداشت برداری نکات این مقاله</p>\r\n",
+              "created": "2026-01-27T12:00:04.503000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 37800,
+          "total_time_spent_formatted": "10h 30m"
+        },
+        {
+          "issue_key": "DS-1229",
+          "issue_summary": "بررسی تناقض مطرح شده در گزارش",
+          "assignee": "Parisa Absavaran",
+          "reporter": "Parisa Absavaran",
+          "status": "Done",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": true,
+          "missing_fields": [],
+          "quality_score": 100.0,
+          "issues_found": [],
+          "created": "2026-01-07T09:52:01.133000+00:00",
+          "updated": "2026-01-19T11:48:15.167000+00:00",
+          "worklogs": [
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "25m",
+              "time_spent_seconds": 1500,
+              "started": "2026-01-07T10:17:00+00:00",
+              "comment": "<p dir=\"auto\">تناقض بررسی شد:</p>\r\n\r\n<p dir=\"auto\">علت تناقض در تفاوت زمان گفتار در دو پوشه deepmine و deepmine telephony بوده است.</p>\r\n\r\n<p dir=\"auto\">فرمول محاسبه نرخ گفتار (fast, normal, slow) از تقسیم تعداد کاراکترهای هر فایل بر میانگین تعداد کاراکتر در هر ثانیه هر فایل بدست می آید. میانگین تعداد کاراکتر در هر ثانیه (avg_chars_per_second) از تقسیم تعداد کل کاراکترها بر زمان گفتار (total_speech_duration) بدست می آید. و این مقدار&nbsp;total_speech_duration از مجموع duration های لیبل های&nbsp;male و female خروجی مدل inaSpeechSegmenter بدست می آید.</p>\r\n\r\n<p dir=\"auto\">با بررسی های انجام شده، این مقدار در دو پوشه متفاوت بوده که منجر به تفاوت&nbsp;avg_chars_per_second در دو پوشه شده (<a href=\"https://kb.bz91.ir/link/315#bkmrk-%D9%85%DB%8C%D8%A7%D9%86%DA%AF%DB%8C%D9%86-%D8%B3%D8%B1%D8%B9%D8%AA-%DA%AF%D9%81%D8%AA%D8%A7%D8%B1-%D9%85\">11 </a>و <a href=\"https://kb.bz91.ir/link/315#bkmrk-%D8%B3%D8%B1%D8%B9%D8%AA-%D9%85%D8%AA%D9%88%D8%B3%D8%B7-%DA%AF%D9%81%D8%AA%D8%A7%D8%B1-%D8%AF%D8%B1-\">15</a>) شده است. در نتیجه این تفاوت در سرعت گفتار نرمال رخ داده است.</p>\r\n\r\n<p dir=\"auto\">برای جلوگیری از ایجاد تناقض در گزارش های ناظر بهتر است از خطای شکل گرفته بخاطر مدل inaSpeechSegmenter صرف نظر کرده و هردو یکسان (83.21 % دارای سرعت نرمال) نوشته شوند.&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">تناقض بررسی شد:</p>\r\n\r\n<p dir=\"auto\">علت تناقض در تفاوت زمان گفتار در دو پوشه deepmine و deepmine telephony بوده است.</p>\r\n\r\n<p dir=\"auto\">فرمول محاسبه نرخ گفتار (fast, normal, slow) از تقسیم تعداد کاراکترهای هر فایل بر میانگین تعداد کاراکتر در هر ثانیه هر فایل بدست می آید. میانگین تعداد کاراکتر در هر ثانیه (avg_chars_per_second) از تقسیم تعداد کل کاراکترها بر زمان گفتار (total_speech_duration) بدست می آید. و این مقدار&nbsp;total_speech_duration از مجموع duration های لیبل های&nbsp;male و female خروجی مدل inaSpeechSegmenter بدست می آید.</p>\r\n\r\n<p dir=\"auto\">با بررسی های انجام شده، این مقدار در دو پوشه متفاوت بوده که منجر به تفاوت&nbsp;avg_chars_per_second در دو پوشه شده (<a href=\"https://kb.bz91.ir/link/315#bkmrk-%D9%85%DB%8C%D8%A7%D9%86%DA%AF%DB%8C%D9%86-%D8%B3%D8%B1%D8%B9%D8%AA-%DA%AF%D9%81%D8%AA%D8%A7%D8%B1-%D9%85\">11 </a>و <a href=\"https://kb.bz91.ir/link/315#bkmrk-%D8%B3%D8%B1%D8%B9%D8%AA-%D9%85%D8%AA%D9%88%D8%B3%D8%B7-%DA%AF%D9%81%D8%AA%D8%A7%D8%B1-%D8%AF%D8%B1-\">15</a>) شده است. در نتیجه این تفاوت در سرعت گفتار نرمال رخ داده است.</p>\r\n\r\n<p dir=\"auto\">برای جلوگیری از ایجاد تناقض در گزارش های ناظر بهتر است از خطای شکل گرفته بخاطر مدل inaSpeechSegmenter صرف نظر کرده و هردو یکسان (83.21 % دارای سرعت نرمال) نوشته شوند.&nbsp;</p>\r\n",
+              "created": "2026-01-07T10:27:18.777000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Arefeh Khaleghi",
+              "body": "<p dir=\"auto\">مورد تایید است</p>\r\n",
+              "created": "2026-01-14T06:42:57.587000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 1500,
+          "total_time_spent_formatted": "25m"
+        },
+        {
+          "issue_key": "DS-1144",
+          "issue_summary": "One on One meeting with PM - Absavaran",
+          "assignee": "Parisa Absavaran",
+          "reporter": "Parisa Absavaran",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": false,
+          "has_acceptance_criteria": true,
+          "missing_fields": [
+            "Reviewer"
+          ],
+          "quality_score": 80.0,
+          "issues_found": [
+            "Reviewer is not assigned"
+          ],
+          "created": "2025-12-01T08:01:57.357000+00:00",
+          "updated": "2025-12-10T12:43:58.473000+00:00",
+          "worklogs": [
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-10T08:35:00+00:00",
+              "comment": "<p dir=\"auto\">جلسه با دکتر بزاز از ساعت 8 تا 10</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-12-10T12:42:00+00:00",
+              "comment": "<p dir=\"auto\">ادامه ی جلسه با دکتر بزاز</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">جلسه با دکتر بزاز از ساعت 8 تا 10</p>\r\n",
+              "created": "2025-12-10T08:35:43.207000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">ادامه ی جلسه با دکتر بزاز</p>\r\n",
+              "created": "2025-12-10T12:43:11.147000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Parisa Absavaran",
+              "body": "<p dir=\"auto\">ممنون از جلسه.<br>\r\nجلسه با دکتر بزاز برگزار شد.</p>\r\n",
+              "created": "2025-12-10T12:43:58.473000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 18000,
+          "total_time_spent_formatted": "5h"
+        },
+        {
+          "issue_key": "DS-1066",
+          "issue_summary": "Generating SCT Dataset",
+          "assignee": "Parisa Absavaran",
+          "reporter": "Parisa Absavaran",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": true,
+          "missing_fields": [],
+          "quality_score": 100.0,
+          "issues_found": [],
+          "created": "2025-11-17T12:57:01.917000+00:00",
+          "updated": "2026-01-06T07:19:08.553000+00:00",
+          "worklogs": [
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-11-18T03:47:00+00:00",
+              "comment": "<p dir=\"auto\">بررسی و استخراج اطلاعات دیتاست deepmine با استفاده از اطلاعات کل این دیتاست و استخراج یک جیسون بر این مبنا</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-03T06:56:00+00:00",
+              "comment": "<p dir=\"auto\">بررسی کد اولیه تولید دیتاست و تهیه یک دیتاست کوچک برای تطابق دیتاست با کد فعلی انالیز مدل sct</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-12-03T13:14:00+00:00",
+              "comment": "<p dir=\"auto\">تطبیق کد با نیاز مدل sct و اجرای کد برروی دیتاست deepmine و deepmine تلفنی و ایجاد فایل های تلفنی-تلفنی و غیر تلفنی-غیرتلفنی در سه گروه جنسیتی زن-زن، مرد-مرد و مرد-زن و در همپوشانی های مختلف.<br>\r\nدر حین اجرای کد برای تولید دیتاست سیستمم به صورت خودسرانه خاموش شد و با کمک اقای بایبوردی روشن شد.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-12-06T04:59:00+00:00",
+              "comment": "<p dir=\"auto\">بدست اوردن فایل های جیسون مخصوص هر پوشه.<br>\r\nبه نظر میاید که دیتاست غیر تلفنی - غیر تلفنی و تلفنی - تلفنی به طور کامل با سوئیچ های مختلف و همپوشانی های مختلف بدست امد. یکبار دیگر بررسی می شود تا مطمئن شویم قبل از قراردادن تسک در in review.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-12-08T07:55:00+00:00",
+              "comment": "<p dir=\"auto\">بررسی تعداد فایل های توولید شده هر پوشه&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-22T09:28:00+00:00",
+              "comment": "<p dir=\"auto\">با توجه به اینکه تایم سگمنت ها در فایل جیسون نهایی دارای خطا بود. خطا بررسی شد و فایل جیسون نهایی مجدد تولید شد.<br>\r\nخود دیتا نیازی به تغییر نداشت و کد generator درست بود.&nbsp; کد ساخت جیسون نهایی نیاز بود تغییر جزئی ای داشته باشه.&nbsp;</p>\r\n\r\n<p dir=\"auto\">فقط فایل های جیسون دیتاست ها مجددا باید برای اقای فراهانی ارسال شود.(امروز به علت تسک با اولویت بالاتر این کار انجام نمی شود ولی در اسرع وقت میفرستم)</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "10m",
+              "time_spent_seconds": 600,
+              "started": "2025-12-24T03:39:00+00:00",
+              "comment": "<p dir=\"auto\">فایل های جیسون به تسک پیوست شد و برای اقای فراهانی مجدد فرستاده شد.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-12-30T06:23:00+00:00",
+              "comment": "<p dir=\"auto\">ارسال سمپل هایی برای اقای معصوم برای ریویو.</p>\r\n\r\n<p dir=\"auto\">خودم هم اون سمپل هارو بررسی کردم و مشکلی نداشتن</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">بررسی و استخراج اطلاعات دیتاست deepmine با استفاده از اطلاعات کل این دیتاست و استخراج یک جیسون بر این مبنا</p>\r\n",
+              "created": "2025-11-19T03:48:40.073000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Parisa Absavaran",
+              "body": "<p dir=\"auto\">منتظر کد از سمت خانم خالقی هستم.</p>\r\n",
+              "created": "2025-11-26T05:53:04.863000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">بررسی کد اولیه تولید دیتاست و تهیه یک دیتاست کوچک برای تطابق دیتاست با کد فعلی انالیز مدل sct</p>\r\n",
+              "created": "2025-12-03T06:57:13.647000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">تطبیق کد با نیاز مدل sct و اجرای کد برروی دیتاست deepmine و deepmine تلفنی و ایجاد فایل های تلفنی-تلفنی و غیر تلفنی-غیرتلفنی در سه گروه جنسیتی زن-زن، مرد-مرد و مرد-زن و در همپوشانی های مختلف.</p>\r\n",
+              "created": "2025-12-03T13:15:01.070000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">تطبیق کد با نیاز مدل sct و اجرای کد برروی دیتاست deepmine و deepmine تلفنی و ایجاد فایل های تلفنی-تلفنی و غیر تلفنی-غیرتلفنی در سه گروه جنسیتی زن-زن، مرد-مرد و مرد-زن و در همپوشانی های مختلف.<br>\r\nدر حین اجرای کد برای تولید دیتاست سیستمم به صورت خودسرانه خاموش شد و با کمک اقای بایبوردی روشن شد.</p>\r\n",
+              "created": "2025-12-03T13:39:22.707000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">بدست اوردن فایل های جیسون مخصوص هر پوشه.<br>\r\nبه نظر میاید که دیتاست غیر تلفنی - غیر تلفنی و تلفنی - تلفنی به طور کامل با سوئیچ های مختلف و همپوشانی های مختلف بدست امد. یکبار دیگر بررسی می شود تا مطمئن شویم قبل از قراردادن تسک در in review.</p>\r\n",
+              "created": "2025-12-06T05:01:28.063000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">بررسی تعداد فایل های توولید شده هر پوشه&nbsp;</p>\r\n",
+              "created": "2025-12-08T07:57:23.837000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Parisa Absavaran",
+              "body": "<p dir=\"auto\">دیتاست ها بررسی شد و برای اقای فراهانی ارسال شد.</p>\r\n",
+              "created": "2025-12-08T12:17:23.260000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Parisa Absavaran",
+              "body": "<p dir=\"auto\">کد فعلی پیوست شده که خانم خالقی زحمتشو کشیده بودن برای ساخت دیتاست تلفنی- تلفنی و غیر تلفنی- غیر تلفنی مناسب و کافی بود. دیتاست با توجه به انواع پارامترها و نیازمندی ها تشکیل شد و برای اقای فراهانی ارسال شدند.</p>\r\n\r\n<p dir=\"auto\">برای هر فایل صوتی، مکالمه بین دو گوینده ایجاد شده است.</p>\r\n\r\n<p dir=\"auto\">الگوهای تغییر نوبت (Speaker Switches):&nbsp;1، 3، 6، 9، 12 و 15 سوییچ</p>\r\n\r\n<p dir=\"auto\">همپوشانی گفتاری (Overlap)</p>\r\n\r\n<ul dir=\"auto\">\r\n\t<li>۰.۰ : بدون همپوشانی</li>\r\n\t<li>۰.۱</li>\r\n\t<li>۰.۲</li>\r\n\t<li>۰.۳</li>\r\n\t<li>۰.۴</li>\r\n</ul>\r\n\r\n<p dir=\"auto\">سناریوهای جنسیتی گویندگان</p>\r\n\r\n<ul dir=\"auto\">\r\n\t<li>زن – زن</li>\r\n\t<li>مرد – مرد</li>\r\n\t<li>زن – مرد</li>\r\n</ul>\r\n\r\n<p dir=\"auto\"><br>\r\nهمچنین در لینک پیوست شده به KB انالیز اماری این دیتاست نوشته شده است.<br>\r\n<a href=\"https://kb.bz91.ir/uploads/images/gallery/2025-12/jiiedy3fUR4Iq7Iz-image.png\" rel=\"noopener\" target=\"_blank\"><span class=\"image-wrap\" style=\"\"><img src=\"https://kb.bz91.ir/uploads/images/gallery/2025-12/scaled-1680-/jiiedy3fUR4Iq7Iz-image.png\" alt=\"https://kb.bz91.ir/uploads/images/gallery/2025-12/scaled-1680-/jiiedy3fUR4Iq7Iz-image.png\" class=\"align-center je-pasted-image\" style=\"border: 0px solid black;\"></span></a>&nbsp;</p>\r\n",
+              "created": "2025-12-13T10:39:00.560000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mohammad Farahani",
+              "body": "<p dir=\"auto\">دیتاست SCT بر روی کیس لوکال قرار گرفت:<br>\r\n<span class=\"image-wrap\" style=\"\"><img src=\"https://jira.bz91.ir/secure/attachment/13864/pastedImage.png\" alt=\"pastedImage.png\" class=\"je-pasted-image\" width=\"578\" height=\"143\" style=\"border: 0px solid black;\"></span></p>\r\n",
+              "created": "2025-12-13T10:55:13.070000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">با توجه به اینکه تایم سگمنت ها در فایل جیسون نهایی دارای خطا بود. خطا بررسی شد و فایل جیسون نهایی مجدد تولید شد.<br>\r\nخود دیتا نیازی به تغییر نداشت و کد generator درست بود.&nbsp; کد ساخت جیسون نهایی نیاز بود تغییر جزئی ای داشته باشه.&nbsp;</p>\r\n\r\n<p dir=\"auto\">فقط فایل های جیسون دیتاست ها مجددا باید برای اقای فراهانی ارسال شود.(امروز به علت تسک با اولویت بالاتر این کار انجام نمی شود ولی در اسرع وقت میفرستم)</p>\r\n",
+              "created": "2025-12-22T09:30:43.103000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">فایل های جیسون به تسک پیوست شد و برای اقای فراهانی مجدد فرستاده شد.</p>\r\n",
+              "created": "2025-12-24T03:40:05.447000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">ارسال سمپل هایی برای اقای معصوم برای ریویو.</p>\r\n\r\n<p dir=\"auto\">خودم هم اون سمپل هارو بررسی کردم و مشکلی نداشتن</p>\r\n",
+              "created": "2025-12-30T06:23:55.900000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Amir Hossein Masoum",
+              "body": "<p dir=\"auto\">تایید تسک</p>\r\n",
+              "created": "2026-01-06T07:19:08.550000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 34800,
+          "total_time_spent_formatted": "9h 40m"
+        },
+        {
+          "issue_key": "DS-1043",
+          "issue_summary": "As Sajjad data scientist, I want to read the model analysis for Conversation Chain model, so that I can understand where the model performs well and where it has weaknesses",
+          "assignee": "Parisa Absavaran",
+          "reporter": "Parisa Absavaran",
+          "status": "In Review",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": true,
+          "missing_fields": [],
+          "quality_score": 100.0,
+          "issues_found": [],
+          "created": "2025-11-16T09:20:39.937000+00:00",
+          "updated": "2026-01-24T12:59:07.790000+00:00",
+          "worklogs": [
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "10m",
+              "time_spent_seconds": 600,
+              "started": "2025-12-06T05:07:00+00:00",
+              "comment": "<p dir=\"auto\">با استفاده از کد تحلیل مدل sct و یکی از پوشه ها از دیتاست تولید شده، الین انالیز رو اجرا گذاشتم تا موارد خطا و نتایج تحلیل مدل بدست بیاد.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "2h 5m",
+              "time_spent_seconds": 7500,
+              "started": "2025-12-07T06:22:00+00:00",
+              "comment": "<p dir=\"auto\">نتایج یکی از پوشه ها آماده شد. outlier هایی که بدست اومده بود غیر عادی بودند. بررسی هایی انجام شد که روش بهتری پیدا بشه. باید با خانم خالقی و اقای معصوم مشورت بشه.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "1h 20m",
+              "time_spent_seconds": 4800,
+              "started": "2025-12-07T09:54:00+00:00",
+              "comment": "<p dir=\"auto\">با توجه به صحبت با خانم خالقی، تری شلد های جدیدی برای بدست اوردن outlier ها گذاشته شد.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-08T11:47:00+00:00",
+              "comment": "<p dir=\"auto\">مجددا اجرای انالیز sct به اجرا در آمد ولی باز هم ری استارت شده و وسط اجرا قطع شده<br>\r\nمن در این حین سعی کردم خروجی انالیز دیتاست رو بدست بیارم.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-12-08T13:08:00+00:00",
+              "comment": "<p dir=\"auto\">خروجی انالیز اماری دیتاست های تولید شده بدست اومد. برای همه ی پوشه ها (180 تا پوشه وجود داره! 90 تا غیر تلفنی و 90 تا تلفنی)</p>\r\n\r\n<p dir=\"auto\"><span class=\"image-wrap\" style=\"\"><img src=\"https://jira.bz91.ir/plugins/servlet/jeditor_file_provider?imgId=ckupload2025120810541794881606807691&amp;fileName=pastedImage.png\" alt=\"pastedImage.png\" class=\"je-pasted-image\" style=\"border: 0px solid black;\" width=\"335\" height=\"456\"></span></p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "45m",
+              "time_spent_seconds": 2700,
+              "started": "2025-12-09T04:24:00+00:00",
+              "comment": "<p dir=\"auto\">یک کد برای اجرا کردن به صورت thread pool نوشتم تا ببینم چقدر سرعت اجرا افزایش پیدا میکنه.</p>\r\n\r\n<p dir=\"auto\">با توجه به یک سری از نتایج توجه شدم اون طور که فکر میکردیم مدل sct به اولین گوینده ای که میشنوه لیبل speaker_0 نمیده و همین باعث میشه که محاسبات من در wer و cer و حالت custom آنها اشتباه بشه؛ بنابراین نیازه که این مورد در بخش ارزیابی کد sct analyzer اصلاح بشه و متکی به لیبل speaker_x نباشه برای محاسبه WER و ..</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "1h 50m",
+              "time_spent_seconds": 6600,
+              "started": "2025-12-09T09:31:00+00:00",
+              "comment": "<p dir=\"auto\">نوشتن بخش مقدمه و بخش ابتدایی ارزیابی دیتاست.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "15m",
+              "time_spent_seconds": 900,
+              "started": "2025-12-09T10:12:00+00:00",
+              "comment": "<p dir=\"auto\">اضافه کردن جدول (خالی) برای ارزیابی متن دیتاست به KB</p>\r\n\r\n<p dir=\"auto\">باز هم مدل SSE که روی سرور 15 بود time out error خورد و اجرا دچار مشکل شد (در حقیقت خروجی خالیه)</p>\r\n\r\n<p dir=\"auto\">مجدد sse رو بردم روی سیستم خودم ببینم باز قطع میشه یا نه&nbsp;</p>\r\n\r\n<p dir=\"auto\">هنوز هیچ نتیجه ای از مدل بدست نیومده که بتونم گزارش بنویسم.</p>\r\n\r\n<p dir=\"auto\">بلاک و چالش: مدل sse روی سرور های مختلف همش به ارور timeout میخوره حالا یا مدل پایین میاد یا network قطع میشه.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "1h 45m",
+              "time_spent_seconds": 6300,
+              "started": "2025-12-10T09:08:00+00:00",
+              "comment": "<p dir=\"auto\">نوشتن بخشی از انالیز دیتاست غیر تلفنی و وارد کردن اطلاعاتش در جدول</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "15m",
+              "time_spent_seconds": 900,
+              "started": "2025-12-10T12:58:00+00:00",
+              "comment": "<p dir=\"auto\">بررسی اجرای انالیز مدل sct و روند اجرا (در بعضی از فایل ها ASR به این ارور میخوره و خروجی براش نمیده:</p>\r\n\r\n<p dir=\"auto\">Failed to process the request(s) for model instance 'fa_asr_rnnt_decoder_0_0', message: ValueError:...</p>\r\n\r\n<p dir=\"auto\">باید بررسی بشه که چرا نمیتونه خروجی بده برای این نوع فایل ها</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "45m",
+              "time_spent_seconds": 2700,
+              "started": "2025-12-13T05:21:00+00:00",
+              "comment": "<p dir=\"auto\">با توجه به اینکه بعضی از پوشه ها تعداد خروجی مدل از تعداد فایل هایی که باید خروجی براشون بدست میومد کمتر بود (مثلا از 31 فایل برای 22 فایل خروجی بدست اومده بود) بررسی ای انجام شد تا علت آن مشخص شود. برای همین به صورت جداگانه اون فایل ها با کد inference عادی مدل sct به اجرا درامد. اروری که حاصل شد به نظر میاد از&nbsp;fa_asr_rnnt_decoder_0_0 باشه. این ارور برای خانم خالقی ارسال شد تا بررسی های بیشتری صورت گیرد.</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "2h 10m",
+              "time_spent_seconds": 7800,
+              "started": "2025-12-13T08:08:00+00:00",
+              "comment": "<p dir=\"auto\">نوشتن بخش دیگری از جداول مربوط به انالیز دیتاست.</p>\r\n\r\n<p dir=\"auto\">ارور گرفته شده مدل ASR توسط آقای معصوم رفع شد. لذا مجددا تمامی پوشه ها رو از اول برای ارزیابی مجدد ران گذاشتم.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "1h 45m",
+              "time_spent_seconds": 6300,
+              "started": "2025-12-13T12:58:00+00:00",
+              "comment": "<p dir=\"auto\">تکمیل جدول و ارزیابی دیتاست غیر تلفنی در بخش 2&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "1h 45m",
+              "time_spent_seconds": 6300,
+              "started": "2025-12-13T12:58:00+00:00",
+              "comment": "<p dir=\"auto\">نوشتن بخش 3 از گزارش انالیز مدل SCT (روش ارزیابی و متریک های ارزیابی)</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "4h 45m",
+              "time_spent_seconds": 17100,
+              "started": "2025-12-14T10:06:00+00:00",
+              "comment": "<p dir=\"auto\">بررسی روند اینکه چجوری نتایج گزارش شود بهتر است. نوشتن بخش نتایج کلی و داده های پرت برای پوشه زن -زن با 9 فایل صوتی برای هر گوینده و 0.1 همپوشانی.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "15m",
+              "time_spent_seconds": 900,
+              "started": "2025-12-14T10:16:00+00:00",
+              "comment": "<p dir=\"auto\">ادامه نوشتن گزارش مربوط به داده های پرت برای پوشه زن-زن 9 فایل و 0.1 همپوشانی</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-12-21T05:20:00+00:00",
+              "comment": "<p dir=\"auto\">با توجه به کد جدید نتایج مجدد بدست اومد (از اونجایی که خروجی مدل رو داشتم فقط evaluation یکبار دیگه با توجه به کد جدید custom segmental wer انجام شد.)</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "15m",
+              "time_spent_seconds": 900,
+              "started": "2025-12-21T05:41:00+00:00",
+              "comment": "<p dir=\"auto\">راه اندازی مجدد کد برای بدست اوردن نتایج 0 درصد همپوشانی</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "2h 15m",
+              "time_spent_seconds": 8100,
+              "started": "2025-12-21T08:48:00+00:00",
+              "comment": "<p dir=\"auto\">اصلاح گزارش نوشته شده بخش زن زن با توجه به تغییر نتایج معیار segmental wer&nbsp;</p>\r\n\r\n<p dir=\"auto\">انالیز پوشه مرد-مرد با 0.1 همپوشانی و نوشتن بخش اولیه آن</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "40m",
+              "time_spent_seconds": 2400,
+              "started": "2025-12-21T10:32:00+00:00",
+              "comment": "<p dir=\"auto\">با توجه به بررسی و انالیز یکی از پوشه ها متوجه شدم که gt لیبل ها برای حالت multi دارای time اشتباهی می باشد که باید اول کد generator اصلاح بشه مجدد لیبل ها و داده ها تولید بشه و نتایج مجدد بدست بیاد.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "1h 15m",
+              "time_spent_seconds": 4500,
+              "started": "2025-12-27T09:46:00+00:00",
+              "comment": "<p dir=\"auto\">بدست اوردن مجدد نتایج با متریک جدید custom-segmental-wer برای تمامی پوشه ها</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "20m",
+              "time_spent_seconds": 1200,
+              "started": "2025-12-28T06:27:00+00:00",
+              "comment": "<p dir=\"auto\">وارد کردن نتایج مربوط به پوشه های مرد-مرد و زن-مرد با نتایج جدید در گزارش.&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "3h 40m",
+              "time_spent_seconds": 13200,
+              "started": "2025-12-30T12:43:00+00:00",
+              "comment": "<p dir=\"auto\">بررسی داده های پرت پوشه زن زن برای 9 گوینده و 0.1 همپوشانی&nbsp;</p>\r\n\r\n<p dir=\"auto\">با بررسی این داده ها یک سری نکاتی بدست اومد که همزمان هم به اقای معصوم اطلاع داده شد و هم در گزارش نوشته شد.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "4h 10m",
+              "time_spent_seconds": 15000,
+              "started": "2025-12-31T09:29:00+00:00",
+              "comment": "<p dir=\"auto\">بررسی داده های پرت پوشه مرد مرد و بدست اوردن علت بروز این اشتباهات</p>\r\n\r\n<p dir=\"auto\">همچنین بدست اوردن رابطه مشکل و ضعف sct با مقدار معیارهای ارزیابی&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "1h 45m",
+              "time_spent_seconds": 6300,
+              "started": "2025-12-31T12:13:00+00:00",
+              "comment": "<p dir=\"auto\">نوشتن گزارش و تحلیل داده های پرت مربوط به پوشه مرد-مرد در kb و بررسی بخشی از داده های پرت پوشه زن-مرد.</p>\r\n\r\n<p dir=\"auto\">در ادامه باید بقیه داده های پرتش بررسی بشه و علت خطا یا موارد نیاز به بررسی بیشتر پیدا بشه تا گزارش مربوط به این پوشه تمام بشه و جدول مقایسه ای حالات مختلف نیز در ادامه نوشته بشه تا بتوان برای مدل به جمع بندی ای برسیم.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "2h 35m",
+              "time_spent_seconds": 9300,
+              "started": "2026-01-06T07:34:00+00:00",
+              "comment": "<p dir=\"auto\">بررسی داده های پرت پوشه زن-مرد و نوشتن گزارش این بخش از این پوشه در kb</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "1h 55m",
+              "time_spent_seconds": 6900,
+              "started": "2026-01-06T09:50:00+00:00",
+              "comment": "<p dir=\"auto\">وارد کردن اطلاعات باقی پوشه ها در جدول برای فراهم اوردن شرایط برای مقایسه حالت ها.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "1h 35m",
+              "time_spent_seconds": 5700,
+              "started": "2026-01-06T12:07:00+00:00",
+              "comment": "<p dir=\"auto\">بررسی روند نتایج در هرپوشه با حالت های مختلف برای ارائه تحلیلی مناسب برای مدل sct. با توجه به نتایج به طور اجمالی مشاهده می شود که بهترین نتایج در حالت 9 گفتار برای هر گوینده بوده است و همچنین بدترین حالت همپوشانی همانطور که انتظار میرفت برای 0 و بهترین برای 0.1 است.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "4h 25m",
+              "time_spent_seconds": 15900,
+              "started": "2026-01-07T09:43:00+00:00",
+              "comment": "<p dir=\"auto\">نوشتن بخش مقایسه با همپوشانی های مختلف، و همینطور مقایسه با تعداد گفتارهای متفاوت و بخش جمع بندی و بخش 5 برای جمع بندی کلی و پیشنهادات</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2026-01-19T06:45:00+00:00",
+              "comment": "<p dir=\"auto\">اصلاح جدول 2 با توجه به فیدبک ارسالی</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2026-01-20T08:41:00+00:00",
+              "comment": "<p dir=\"auto\">اصلاح برخی از کامنت ها. برای اصلاح کامنت مربوط به miss و confusion به یک چالشی خوردم که برای حلش نیاز به بررسی خروجی های vad و sse از ماژول sct است.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "1h 40m",
+              "time_spent_seconds": 6000,
+              "started": "2026-01-20T12:51:00+00:00",
+              "comment": "<p dir=\"auto\">با استفاده از برنچ جدیدی که در ماژول sct خانم خالقی ایجاد کرده بودند. نتایج خروجی sse و vad رو برای پوشه مرد-مرد بدست اوردم تا با استفاده از نتایج جدید انالیز تکمیل شود.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2026-01-21T10:35:00+00:00",
+              "comment": "<p dir=\"auto\">بررسی خروجی های sse و vad چندتا از فایل های پوشه مرد-مرد</p>\r\n\r\n<p dir=\"auto\">بررسی درصد تاثیر miss, false alarm , confusion در&nbsp; DER و محاسبه درصد آن ها برای تکمیل گزارش انالیز و پاسخ به فیدبک ها.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2026-01-21T12:17:00+00:00",
+              "comment": "<p dir=\"auto\">اصلاح برخی از فیدبک های گفته شده در گزارش.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "5h",
+              "time_spent_seconds": 18000,
+              "started": "2026-01-24T12:03:00+00:00",
+              "comment": "<p dir=\"auto\">اصلاح کامنت ها و فیدبک های خانم خالقی برروی گزارش.&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2026-01-24T12:55:00+00:00",
+              "comment": "<p dir=\"auto\">چک کردن مجدد گزارش برای بررسی اصلاح تمامی فیدبک ها و صحبت با خانم خالقی در این رابطه&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">با استفاده از کد تحلیل مدل sct و یکی از پوشه ها از دیتاست تولید شده، الین انالیز رو اجرا گذاشتم تا موارد خطا و نتایج تحلیل مدل بدست بیاد.</p>\r\n",
+              "created": "2025-12-06T05:08:45.770000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">نتایج یکی از پوشه ها آماده شد. outlier هایی که بدست اومده بود غیر عادی بودند. بررسی هایی انجام شد که روش بهتری پیدا بشه. باید با خانم خالقی و اقای معصوم مشورت بشه.</p>\r\n",
+              "created": "2025-12-07T06:23:18.890000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">با توجه به صحبت با خانم خالقی، تری شلد های جدیدی برای بدست اوردن outlier ها گذاشته شد.</p>\r\n",
+              "created": "2025-12-07T09:55:36.473000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Parisa Absavaran",
+              "body": "<p dir=\"auto\">وسط اجرای انالیز سرور 35 خاموش شده بود و اجرا دوباره انجام شد.</p>\r\n",
+              "created": "2025-12-08T09:08:47.413000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">مجددا اجرای انالیز sct به اجرا در آمد ولی باز هم ری استارت شده و وسط اجرا قطع شده<br>\r\nمن در این حین سعی کردم خروجی انالیز دیتاست رو بدست بیارم.</p>\r\n",
+              "created": "2025-12-08T12:11:06.147000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">خروجی انالیز اماری دیتاست های تولید شده بدست اومد. برای همه ی پوشه ها (180 تا پوشه وجود داره! 90 تا غیر تلفنی و 90 تا تلفنی)</p>\r\n\r\n<p dir=\"auto\"><span class=\"image-wrap\" style=\"\"><img src=\"https://jira.bz91.ir/secure/attachment/13859/pastedImage.png\" alt=\"pastedImage.png\" class=\"je-pasted-image\" style=\"border: 0px solid black;\" width=\"335\" height=\"456\"></span></p>\r\n",
+              "created": "2025-12-08T13:11:44.053000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">یک کد برای اجرا کردن به صورت thread pool نوشتم تا ببینم چقدر سرعت اجرا افزایش پیدا میکنه.</p>\r\n\r\n<p dir=\"auto\">با توجه به یک سری از نتایج توجه شدم اون طور که فکر میکردیم مدل sct به اولین گوینده ای که میشنوه لیبل speaker_0 نمیده و همین باعث میشه که محاسبات من در wer و cer و حالت custom آنها اشتباه بشه؛ بنابراین نیازه که این مورد در بخش ارزیابی کد sct analyzer اصلاح بشه و متکی به لیبل speaker_x نباشه برای محاسبه WER و ..</p>\r\n",
+              "created": "2025-12-09T04:27:54.723000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">یک کد برای اجرا کردن به صورت thread pool نوشتم تا ببینم چقدر سرعت اجرا افزایش پیدا میکنه.</p>\r\n\r\n<p dir=\"auto\">با توجه به یک سری از نتایج توجه شدم اون طور که فکر میکردیم مدل sct به اولین گوینده ای که میشنوه لیبل speaker_0 نمیده و همین باعث میشه که محاسبات من در wer و cer و حالت custom آنها اشتباه بشه؛ بنابراین نیازه که این مورد در بخش ارزیابی کد sct analyzer اصلاح بشه و متکی به لیبل speaker_x نباشه برای محاسبه WER و ..</p>\r\n",
+              "created": "2025-12-09T04:55:45.027000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Parisa Absavaran",
+              "body": "<p dir=\"auto\">کد با توجه به مسئله مطرح شده در خروجی مدل sct تغییر یافت و مجددا انالیز به اجرا درآمد.</p>\r\n",
+              "created": "2025-12-09T07:15:42.233000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">نوشتن بخش مقدمه و بخش ابتدایی ارزیابی دیتاست.</p>\r\n",
+              "created": "2025-12-09T09:32:27.787000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">اضافه کردن جدول (خالی) برای ارزیابی متن دیتاست به KB</p>\r\n\r\n<p dir=\"auto\">باز هم مدل SSE که روی سرور 15 بود time out error خورد و اجرا دچار مشکل شد (در حقیقت خروجی خالیه)</p>\r\n\r\n<p dir=\"auto\">مجدد sse رو بردم روی سیستم خودم ببینم باز قطع میشه یا نه&nbsp;</p>\r\n\r\n<p dir=\"auto\">هنوز هیچ نتیجه ای از مدل بدست نیومده که بتونم گزارش بنویسم.</p>\r\n\r\n<p dir=\"auto\">بلاک و چالش: مدل sse روی سرور های مختلف همش به ارور timeout میخوره حالا یا مدل پایین میاد یا network قطع میشه.</p>\r\n",
+              "created": "2025-12-09T10:17:07.927000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">نوشتن بخشی از انالیز دیتاست غیر تلفنی و وارد کردن اطلاعاتش در جدول</p>\r\n",
+              "created": "2025-12-10T09:08:51.297000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">بررسی اجرای انالیز مدل sct و روند اجرا (در بعضی از فایل ها ASR به این ارور میخوره و خروجی براش نمیده:</p>\r\n\r\n<p dir=\"auto\">Failed to process the request(s) for model instance 'fa_asr_rnnt_decoder_0_0', message: ValueError:...</p>\r\n\r\n<p dir=\"auto\">باید بررسی بشه که چرا نمیتونه خروجی بده برای این نوع فایل ها</p>\r\n",
+              "created": "2025-12-10T13:04:52.953000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">با توجه به اینکه بعضی از پوشه ها تعداد خروجی مدل از تعداد فایل هایی که باید خروجی براشون بدست میومد کمتر بود (مثلا از 31 فایل برای 22 فایل خروجی بدست اومده بود) بررسی ای انجام شد تا علت آن مشخص شود. برای همین به صورت جداگانه اون فایل ها با کد inference عادی مدل sct به اجرا درامد. اروری که حاصل شد به نظر میاد از&nbsp;fa_asr_rnnt_decoder_0_0 باشه. این ارور برای خانم خالقی ارسال شد تا بررسی های بیشتری صورت گیرد.</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-12-13T05:24:44.287000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">نوشتن بخش دیگری از جداول مربوط به انالیز دیتاست.</p>\r\n\r\n<p dir=\"auto\">ارور گرفته شده مدل ASR توسط آقای معصوم رفع شد. لذا مجددا تمامی پوشه ها رو از اول برای ارزیابی مجدد ران گذاشتم.</p>\r\n",
+              "created": "2025-12-13T08:09:32.080000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">تکمیل جدول و ارزیابی دیتاست غیر تلفنی در بخش 2&nbsp;</p>\r\n",
+              "created": "2025-12-13T12:58:54.447000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">نوشتن بخش 3 از گزارش انالیز مدل SCT (روش ارزیابی و متریک های ارزیابی)</p>\r\n",
+              "created": "2025-12-13T12:59:33.090000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">بررسی روند اینکه چجوری نتایج گزارش شود بهتر است. نوشتن بخش نتایج کلی و داده های پرت برای پوشه زن -زن با 9 فایل صوتی برای هر گوینده و 0.1 همپوشانی.</p>\r\n",
+              "created": "2025-12-14T10:07:47.243000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">ادامه نوشتن گزارش مربوط به داده های پرت برای پوشه زن-زن 9 فایل و 0.1 همپوشانی</p>\r\n",
+              "created": "2025-12-14T10:18:10.510000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">با توجه به کد جدید نتایج مجدد بدست اومد (از اونجایی که خروجی مدل رو داشتم فقط evaluation یکبار دیگه با توجه به کد جدید custom segmental wer انجام شد.)</p>\r\n",
+              "created": "2025-12-21T05:24:06.473000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">راه اندازی مجدد کد برای بدست اوردن نتایج 0 درصد همپوشانی</p>\r\n",
+              "created": "2025-12-21T05:42:24.883000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">اصلاح گزارش نوشته شده بخش زن زن با توجه به تغییر نتایج معیار segmental wer&nbsp;</p>\r\n\r\n<p dir=\"auto\">انالیز پوشه مرد-مرد با 0.1 همپوشانی و نوشتن بخش اولیه آن</p>\r\n",
+              "created": "2025-12-21T08:49:44.680000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">با توجه به بررسی و انالیز یکی از پوشه ها متوجه شدم که gt لیبل ها برای حالت multi دارای time اشتباهی می باشد که باید اول کد generator اصلاح بشه مجدد لیبل ها و داده ها تولید بشه و نتایج مجدد بدست بیاد.</p>\r\n",
+              "created": "2025-12-21T10:34:28.457000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Parisa Absavaran",
+              "body": "<p dir=\"auto\">با توجه به اولویت بالای دو تسک&nbsp;<a href=\"https://jira.bz91.ir/browse/DS-1195\">DS-1195</a>&nbsp;و&nbsp;<a href=\"https://jira.bz91.ir/browse/DS-1196\">DS-1196</a>&nbsp;و تغییر سبک پاورپوینت درخواستی در وسط اسپرینت و به صورت unplanned به احتمال خیلی زیاد این تسک به طور کامل در اسپرینت 46 انجام نشود.</p>\r\n",
+              "created": "2025-12-22T12:12:57.697000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Parisa Absavaran",
+              "body": "<p dir=\"auto\">با توجه به اولویت بالای دو تسک&nbsp;<a href=\"https://jira.bz91.ir/browse/DS-1195\" rel=\"noopener\">DS-1195</a>&nbsp;و&nbsp;<a href=\"https://jira.bz91.ir/browse/DS-1196\" rel=\"noopener\">DS-1196</a>&nbsp;و تغییر بعضی از بخش های پاورپوینت (حتی بعد از اعمال تغییر استایل) با توجه به جلسه با اقای صیادی در تاریخ 2 دی به احتمال خیلی زیاد این تسک در اسپرینت 46 انجام نشود.</p>\r\n",
+              "created": "2025-12-24T06:52:51.077000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">بدست اوردن مجدد نتایج با متریک جدید custom-segmental-wer برای تمامی پوشه ها</p>\r\n",
+              "created": "2025-12-27T09:47:49.763000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">وارد کردن نتایج مربوط به پوشه های مرد-مرد و زن-مرد با نتایج جدید در گزارش.&nbsp;</p>\r\n",
+              "created": "2025-12-28T06:27:39.217000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">بررسی داده های پرت پوشه زن زن برای 9 گوینده و 0.1 همپوشانی&nbsp;</p>\r\n\r\n<p dir=\"auto\">با بررسی این داده ها یک سری نکاتی بدست اومد که همزمان هم به اقای معصوم اطلاع داده شد و هم در گزارش نوشته شد.</p>\r\n",
+              "created": "2025-12-30T12:46:40.120000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">بررسی داده های پرت پوشه مرد مرد و بدست اوردن علت بروز این اشتباهات</p>\r\n\r\n<p dir=\"auto\">همچنین بدست اوردن رابطه مشکل و ضعف sct با مقدار معیارهای ارزیابی&nbsp;</p>\r\n",
+              "created": "2025-12-31T09:30:10.763000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">نوشتن گزارش و تحلیل داده های پرت مربوط به پوشه مرد-مرد در kb و بررسی بخشی از داده های پرت پوشه زن-مرد.</p>\r\n\r\n<p dir=\"auto\">در ادامه باید بقیه داده های پرتش بررسی بشه و علت خطا یا موارد نیاز به بررسی بیشتر پیدا بشه تا گزارش مربوط به این پوشه تمام بشه و جدول مقایسه ای حالات مختلف نیز در ادامه نوشته بشه تا بتوان برای مدل به جمع بندی ای برسیم.</p>\r\n",
+              "created": "2025-12-31T12:15:29.960000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "The linked issue - DS-1066 has been resolved",
+              "created": "2026-01-06T07:19:09.743000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">بررسی داده های پرت پوشه زن-مرد و نوشتن گزارش این بخش از این پوشه در kb</p>\r\n",
+              "created": "2026-01-06T07:35:16.787000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">وارد کردن اطلاعات باقی پوشه ها در جدول برای فراهم اوردن شرایط برای مقایسه حالت ها.</p>\r\n",
+              "created": "2026-01-06T09:52:03.650000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">بررسی روند نتایج در هرپوشه با حالت های مختلف برای ارائه تحلیلی مناسب برای مدل sct. با توجه به نتایج به طور اجمالی مشاهده می شود که بهترین نتایج در حالت 9 گفتار برای هر گوینده بوده است و همچنین بدترین حالت همپوشانی همانطور که انتظار میرفت برای 0 و بهترین برای 0.1 است.</p>\r\n",
+              "created": "2026-01-06T12:09:56.193000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">نوشتن بخش مقایسه با همپوشانی های مختلف، و همینطور مقایسه با تعداد گفتارهای متفاوت و بخش جمع بندی و بخش 5 برای جمع بندی کلی و پیشنهادات</p>\r\n",
+              "created": "2026-01-07T09:44:43.377000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">اصلاح جدول 2 با توجه به فیدبک ارسالی</p>\r\n",
+              "created": "2026-01-19T06:45:51.087000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Arefeh Khaleghi",
+              "body": "<p dir=\"auto\">داکیومنت ریویو شد و کامنت ها ارسال شد</p>\r\n",
+              "created": "2026-01-19T06:58:08.480000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">اصلاح برخی از کامنت ها. برای اصلاح کامنت مربوط به miss و confusion به یک چالشی خوردم که برای حلش نیاز به بررسی خروجی های vad و sse از ماژول sct است.</p>\r\n",
+              "created": "2026-01-20T08:43:30.793000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">با استفاده از برنچ جدیدی که در ماژول sct خانم خالقی ایجاد کرده بودند. نتایج خروجی sse و vad رو برای پوشه مرد-مرد بدست اوردم تا با استفاده از نتایج جدید انالیز تکمیل شود.</p>\r\n",
+              "created": "2026-01-20T12:53:01.473000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">بررسی خروجی های sse و vad چندتا از فایل های پوشه مرد-مرد</p>\r\n\r\n<p dir=\"auto\">بررسی درصد تاثیر miss, false alarm , confusion در&nbsp; DER و محاسبه درصد آن ها برای تکمیل گزارش انالیز و پاسخ به فیدبک ها.</p>\r\n",
+              "created": "2026-01-21T10:37:46.260000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">اصلاح برخی از فیدبک های گفته شده در گزارش.</p>\r\n",
+              "created": "2026-01-21T12:18:10.460000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">اصلاح کامنت ها و فیدبک های خانم خالقی برروی گزارش.&nbsp;</p>\r\n",
+              "created": "2026-01-24T12:04:02.387000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">چک کردن مجدد گزارش برای بررسی اصلاح تمامی فیدبک ها و صحبت با خانم خالقی در این رابطه&nbsp;</p>\r\n",
+              "created": "2026-01-24T12:56:27.093000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Parisa Absavaran",
+              "body": "<p dir=\"auto\">مدل SCT با 9 سوییچ گفتار برای هر گوینده و با همپوشانی 0.1 بهترین عملکرد را بین تمامی حالات دارد. همچنین در حالتی که معیارهای DER, custom wer, custom cer, custom segmental wer بالاتر از 10% باشه، مدل sct دارای خطا است و این خطا ناشی از مدل sse است. اگر فقط custom wer یا custom segmental wer بالاتر از 10% باشد، خطا ناشی از مدل asr است.&nbsp;</p>\r\n",
+              "created": "2026-01-24T12:59:07.790000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 233400,
+          "total_time_spent_formatted": "64h 50m"
+        },
+        {
+          "issue_key": "DS-979",
+          "issue_summary": "Split - As Sajjad data scientist, I want to read the model analysis for SSE model so that I can understand where the model performs well and where it has weaknesses",
+          "assignee": "Parisa Absavaran",
+          "reporter": "Parisa Absavaran",
+          "status": "In Review",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": true,
+          "missing_fields": [],
+          "quality_score": 100.0,
+          "issues_found": [],
+          "created": "2025-10-19T11:52:15.110000+00:00",
+          "updated": "2026-01-27T09:22:21.727000+00:00",
+          "worklogs": [
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-11-04T09:23:00+00:00",
+              "comment": "<p dir=\"auto\">انالیز پوشه بدون همپوشانی بخش زن-زن نوشته شد و همچنین نصف انالیز پوشه 20% همپوشانی انجام شد.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "1h 15m",
+              "time_spent_seconds": 4500,
+              "started": "2025-11-04T09:38:00+00:00",
+              "comment": "<p dir=\"auto\">گزارش انالیز پوشه 80% و 100% همپوشانی</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "1h 20m",
+              "time_spent_seconds": 4800,
+              "started": "2025-11-04T11:04:00+00:00",
+              "comment": "<p dir=\"auto\">انالیز پوشه 0% و 20% همپوشانی پوشه مرد-مرد</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "1h 15m",
+              "time_spent_seconds": 4500,
+              "started": "2025-11-04T12:08:00+00:00",
+              "comment": "<p dir=\"auto\">انالیز پوشه 80% و 100% از پوشه مرد-مرد.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "5h 40m",
+              "time_spent_seconds": 20400,
+              "started": "2025-11-05T10:16:00+00:00",
+              "comment": "<p dir=\"auto\">آنالیز پوشه زن-مرد در هر 4 حالت همپوشانی 0%، 20%، 80% و 100%</p>\r\n\r\n<p dir=\"auto\">ریویو گزارش یوتیوبی نوشته شده توسط آقای صائمی و دو جلسه 15 دقیقه ای با آقای صائمی برای اصلاح گزارش بخش یوتیوبی</p>\r\n\r\n<p dir=\"auto\">نوشتن بخش نتیجه گیری برای پوشه تلفنی.</p>\r\n\r\n<p dir=\"auto\">کاری که در ادامه باید انجام بدم: نوشتن آنالیز داده های تلفنی مورد استفاده شده و همچنین نتیجه گیری کلی انالیز مدل SSE با استفاده از نتایج این سه سری آنالیز</p>\r\n\r\n<p dir=\"auto\">با توجه به صحبت های انجام شده با خانم خالقی و آقای رودباری با decode window های مختلف نتایج بدست بیاد تا در گزارش مدل بذاریم.&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "1h 40m",
+              "time_spent_seconds": 6000,
+              "started": "2025-11-05T12:11:00+00:00",
+              "comment": "<p dir=\"auto\">نوشتن آنالیز داده های تلفنی مورد استفاده شده و همچنین نتیجه گیری کلی انالیز مدل SSE با استفاده از نتایج این سه سری آنالیز</p>\r\n\r\n<p dir=\"auto\">با decodewindow60 اجرا گذاشتم تا مجدد نتایج رو بدست بیارم. اول ارور space خورد که اقای رودباری رفع کردند. مجددا گذاشتم تا نتایج بدست بیاد. و سپس نتایج تک تک پوشه ها با ویندو سایز های مختلف بدست بیاد</p>\r\n\r\n<p dir=\"auto\">گزارش داده های تلفنی و به طور کلی انالیز مدل SSE برای ریویو آماده است.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "15m",
+              "time_spent_seconds": 900,
+              "started": "2025-11-16T05:01:00+00:00",
+              "comment": "<p dir=\"auto\">اصلاح جدول</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-11-16T05:53:00+00:00",
+              "comment": "<p dir=\"auto\">update SSE model report on KB</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2026-01-19T05:50:00+00:00",
+              "comment": "<p dir=\"auto\">اصلاح فیدبک های ارسالی در kb.</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "MRM",
+              "body": "<p dir=\"auto\">The story point is given to this task in backlog grooming.</p>\r\n",
+              "created": "2025-10-25T07:14:07.977000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "The linked issue - DS-906 has been resolved",
+              "created": "2025-11-02T11:35:43.353000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "The linked issue - DS-980 has been resolved",
+              "created": "2025-11-02T11:37:54.327000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "The linked issue - DS-980 has been resolved",
+              "created": "2025-11-03T04:50:50.723000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "The linked issue - DS-906 has been resolved",
+              "created": "2025-11-03T04:55:16.743000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">انالیز پوشه بدون همپوشانی بخش زن-زن نوشته شد و همچنین نصف انالیز پوشه 20% همپوشانی انجام شد.</p>\r\n",
+              "created": "2025-11-04T09:23:54.343000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">گزارش انالیز پوشه 80% و 100% همپوشانی</p>\r\n",
+              "created": "2025-11-04T09:38:44.860000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">انالیز پوشه 0% و 20% همپوشانی پوشه مرد-مرد</p>\r\n",
+              "created": "2025-11-04T11:05:00.650000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">انالیز پوشه 80% و 100% از پوشه مرد-مرد.</p>\r\n",
+              "created": "2025-11-04T12:08:21.510000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">آنالیز پوشه زن-مرد در هر 4 حالت همپوشانی 0%، 20%، 80% و 100%</p>\r\n\r\n<p dir=\"auto\">ریویو گزارش یوتیوبی نوشته شده توسط آقای صائمی و دو جلسه 15 دقیقه ای با آقای صائمی برای اصلاح گزارش بخش یوتیوبی</p>\r\n\r\n<p dir=\"auto\">نوشتن بخش نتیجه گیری برای پوشه تلفنی.</p>\r\n\r\n<p dir=\"auto\">کاری که در ادامه باید انجام بدم: نوشتن آنالیز داده های تلفنی مورد استفاده شده و همچنین نتیجه گیری کلی انالیز مدل SSE با استفاده از نتایج این سه سری آنالیز</p>\r\n\r\n<p dir=\"auto\">با توجه به صحبت های انجام شده با خانم خالقی و آقای رودباری با decode window های مختلف نتایج بدست بیاد تا در گزارش مدل بذاریم.&nbsp;</p>\r\n",
+              "created": "2025-11-05T10:20:20.430000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">نوشتن آنالیز داده های تلفنی مورد استفاده شده و همچنین نتیجه گیری کلی انالیز مدل SSE با استفاده از نتایج این سه سری آنالیز</p>\r\n\r\n<p dir=\"auto\">با decodewindow60 اجرا گذاشتم تا مجدد نتایج رو بدست بیارم. اول ارور space خورد که اقای رودباری رفع کردند. مجددا گذاشتم تا نتایج بدست بیاد. و سپس نتایج تک تک پوشه ها با ویندو سایز های مختلف بدست بیاد</p>\r\n\r\n<p dir=\"auto\">گزارش داده های تلفنی و به طور کلی انالیز مدل SSE برای ریویو آماده است.</p>\r\n",
+              "created": "2025-11-05T12:14:27.800000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mohammad Roodbari",
+              "body": "<p dir=\"auto\">مورد تایید است</p>\r\n",
+              "created": "2025-11-16T04:45:26.077000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">اصلاح جدول</p>\r\n",
+              "created": "2025-11-16T05:01:57.803000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">update SSE model report on KB</p>\r\n",
+              "created": "2025-11-16T05:53:45.957000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Parisa Absavaran",
+              "body": "<p dir=\"auto\">خروجی های انالیز مدل SSE و همینطور خورجی های مدل SSE برای دیتاست های ارزیابی در fileshare اپلود شده است. (حجم 21 گیگ)</p>\r\n",
+              "created": "2025-11-16T07:31:08.800000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">اصلاح فیدبک های ارسالی در kb.</p>\r\n",
+              "created": "2026-01-19T05:51:26.023000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Arefeh Khaleghi",
+              "body": "<p dir=\"auto\">داکیومنت اول ریویو شد و کامنت ها ارسال شد</p>\r\n",
+              "created": "2026-01-19T06:57:52.043000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Arefeh Khaleghi",
+              "body": "<p dir=\"auto\">مورد تایید است</p>\r\n",
+              "created": "2026-01-27T09:22:21.727000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 53700,
+          "total_time_spent_formatted": "14h 55m"
+        },
+        {
+          "issue_key": "DS-436",
+          "issue_summary": "As Sajjad data scientist, I want to analyze the conversation chain model, so that I can understand where the model performs well and where it has weaknesses",
+          "assignee": "Parisa Absavaran",
+          "reporter": "Fatemeh Samadi",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": true,
+          "missing_fields": [],
+          "quality_score": 100.0,
+          "issues_found": [],
+          "created": "2025-03-01T08:22:24.970000+00:00",
+          "updated": "2026-01-27T07:18:03+00:00",
+          "worklogs": [
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "2h 35m",
+              "time_spent_seconds": 9300,
+              "started": "2025-11-19T07:04:00+00:00",
+              "comment": "<p dir=\"auto\">با استفاده از دو سمپل (5 حالت سمپل با اورلپ های مختلف و manifest مربوطه (شروع و پایان زمان صحبت گوینده) ساخته شد. با استفاده از این چند سمپل مدل sct اجرا شد تا env مربوطه ساخته و verify بشه. در یکی از سمپل ها یک اروری یافت شد که به خانم خالقی انتقال داده شد. طراحی کلی برای پایلاین انالیز مدل در نظر گرفته شد.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "3h 40m",
+              "time_spent_seconds": 13200,
+              "started": "2025-11-19T11:56:00+00:00",
+              "comment": "<p dir=\"auto\">راه اندازی مجدد env با کد جدید مدل sct که بعد از رفع خطای گفته شده (تولید none برای confidence) بهم داده شد. خروجی چند سمپل بدست اومد و به بررسی حالت هایی که میشه باهاش مدل رو انالیز کرد پرداختم. در این باره صحبتی نیز با خانم خالقی انجام شد. در نهایت تصمیم بر این شد که wer, cer هر گوینده در هر فایل بدست بیاد و معیار DER نیز برای هر فایل بدست بیاد. به همین منظور برای یکی از خروجی ها این دو تا معیار محاسبه شد.</p>\r\n\r\n<p dir=\"auto\">در ادامه باید کد مربوط به این قسمت به صورت یکپارچه نوشته شود.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "3h 50m",
+              "time_spent_seconds": 13800,
+              "started": "2025-11-22T09:39:00+00:00",
+              "comment": "<p dir=\"auto\">کد به صورت یکپارچه و کلاس نوشته شد. ورودی: path پوشه فایل های صوتی و manifest آن ها و خروجی (خروجی مدل و متریک های مد نظر (wer, cer, der) برای هر فایل و یک فایل هم برای average این متریک ها روی تمامی فایل ها).</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "2h 45m",
+              "time_spent_seconds": 9900,
+              "started": "2025-11-22T12:21:00+00:00",
+              "comment": "<p dir=\"auto\">نوشتن تست های مرتبط با پایپلاین و سپس نوشتن کد پایلاین با توجه به تست ها.</p>\r\n\r\n<p dir=\"auto\">در حال حاضر کاورج 93% عه.&nbsp;</p>\r\n\r\n<p dir=\"auto\">logger باید اضافه شود.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "2h 45m",
+              "time_spent_seconds": 9900,
+              "started": "2025-11-23T07:17:00+00:00",
+              "comment": "<p dir=\"auto\">اضافه کردن requirement, readme و logger به کد و همچنین اپدیت کد با استفاده از logger بعد از اضافه کردن logger کاورج از 93% به 83% رسید که نیاز هست که تست ها اضافه بشن.</p>\r\n\r\n<p dir=\"auto\">متریک جدید از تلفیق UR و WER از سمت اقای معصوم پیشنهاد شده است که در ادامه باید روش کار بشه.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "1h 15m",
+              "time_spent_seconds": 4500,
+              "started": "2025-11-23T08:57:00+00:00",
+              "comment": "<p dir=\"auto\">اضافه کردن متریک UR و custom UR به کد.</p>\r\n\r\n<p dir=\"auto\">مرحله بعدی: update docstring, increasing coverage.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "1h 45m",
+              "time_spent_seconds": 6300,
+              "started": "2025-11-23T11:37:00+00:00",
+              "comment": "<p dir=\"auto\">add docstring to functions and classes. (now coverage is 86%)</p>\r\n\r\n<p dir=\"auto\">next step: increasing test to enhance coverage</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "45m",
+              "time_spent_seconds": 2700,
+              "started": "2025-11-25T04:52:00+00:00",
+              "comment": "<p dir=\"auto\">اضافه کردن چند تست جدید برای افزایش کاورج</p>\r\n\r\n<p dir=\"auto\">اپدیت merge request&nbsp;</p>\r\n\r\n<p dir=\"auto\">این کد برای ریویو آماده است و به ریویور اساین شد.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-12-02T10:11:00+00:00",
+              "comment": "<p dir=\"auto\">اضافه کردن outlier به کد برای یافتن داده های پرت هر معیار</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-08T09:15:00+00:00",
+              "comment": "<p dir=\"auto\">اضافه کردن کد مربوط به plot داده های پرت و تری شلد های جدید outlier ها در پایپلاین</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "20m",
+              "time_spent_seconds": 1200,
+              "started": "2025-12-08T09:42:00+00:00",
+              "comment": "<p dir=\"auto\">اضافه کردن ساختن پوشه خروجی برای نمودارهای outlier ها</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-09T05:29:00+00:00",
+              "comment": "<p dir=\"auto\">با توجه به اینکه متوجه شدم خروجی مدل با توالی صحبت گویندگان لیبل گذاری نمیکند و speaker_0 و speaker_1 با توالی صحبت لیبل گذاری نمیشوند. باید بررسی معیار ارزیابی WERو CER در کد تغییر کند.</p>\r\n\r\n<p dir=\"auto\">تغییر کدش رو در عرض 35 دقیقه نوشتم ولی برای تستش باید برای SSE به سروری وصل بشم که مدل روش بالا باشه سرور 15 هم timeout error میده و برای همین مجدد میخوام مدل رو ببرم روی سیستم خودم. (دلیل اینکه مدل ها تقسیم شده بودن روی سرور های مختلف oom ارور بود که امیدوارم الان بهش برنخورم)</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "45m",
+              "time_spent_seconds": 2700,
+              "started": "2025-12-09T07:09:00+00:00",
+              "comment": "<p dir=\"auto\">بررسی کد نوشته شده، پاس شدن تست ها با کد تغییر یافته، بررسی چند سمپل با سناریوهای مختلف برای چک کردن کد و در نهایت پوش روی گیت.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "1h 45m",
+              "time_spent_seconds": 6300,
+              "started": "2025-12-16T09:48:00+00:00",
+              "comment": "<p dir=\"auto\">بررسی کد به صورت کامل برای رفع مشکلی که خانم خالقی در گیت برای کد اعلام کرده بودن. با توجه به اینکه custom_ur در حال حاضر مشکل داره باید مجددا براش فکری بشه. sent_tokenizer هضم فقط با punctuation کار میکند و در حال حاضر دیتاست ما به نحوی نیست که شامل اعراب باشه. باید pos tagger برای این کار استفاده بشه.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "50m",
+              "time_spent_seconds": 3000,
+              "started": "2025-12-16T09:52:00+00:00",
+              "comment": "<p dir=\"auto\">بررسی pos tagger و اجرای اون برروی یک نمونه برای اینکه ببینم چجوری باید ازش استفاده کنیم.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-12-16T09:52:00+00:00",
+              "comment": "<p dir=\"auto\">با توجه به سناریوهای خطایی که به ذهنم میرسید چند سناریو با خروجی درست و غلط مدل نوشتم و به دنبال پیدا کردن متریک custom ur درست بودم طبق تعریفی که قبلا ارائه شده بود. در نهایت یک راه حلی که میشد با همان فرمول قبلی اجرا بشه به ذهنم رسید و اجراش کردم. با این راه حل سخت گیری بیشتری نسبت به wer داریم و میتونیم این معیار رو به عنوان معیار سخت گیرانه لحاظ کنیم. البته تمامی این موارد و سناریو های تست فردا به اقای معصوم توضیح داده می شود تا نظر ایشان را هم در این باره بدونم.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "45m",
+              "time_spent_seconds": 2700,
+              "started": "2025-12-17T11:59:00+00:00",
+              "comment": "<p dir=\"auto\">اضافه کردن کد pos tagger به evaluation پایپلاین</p>\r\n\r\n<p dir=\"auto\">نیاز به اپدیت کردن نتایج برای پوشه ها هست.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "2h 30m",
+              "time_spent_seconds": 9000,
+              "started": "2025-12-20T12:22:00+00:00",
+              "comment": "<p dir=\"auto\">اصلاح کد و اپدیت داک استرینگ و مرتب سازی کد. پوش کد در گیت</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "20m",
+              "time_spent_seconds": 1200,
+              "started": "2025-12-21T05:19:00+00:00",
+              "comment": "<p dir=\"auto\">تمامی فیدبک های گیت پاسخ داده شد و کد اماده ریویو گردید</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "1h 15m",
+              "time_spent_seconds": 4500,
+              "started": "2025-12-24T05:12:00+00:00",
+              "comment": "<p dir=\"auto\">کامنت های گیت لب پاسخ داده شد. فعلا نیازی به تغییر کد نبود.</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">با استفاده از دو سمپل (5 حالت سمپل با اورلپ های مختلف و manifest مربوطه (شروع و پایان زمان صحبت گوینده) ساخته شد. با استفاده از این چند سمپل مدل sct اجرا شد تا env مربوطه ساخته و verify بشه. در یکی از سمپل ها یک اروری یافت شد که به خانم خالقی انتقال داده شد. طراحی کلی برای پایلاین انالیز مدل در نظر گرفته شد.</p>\r\n",
+              "created": "2025-11-19T07:07:11.510000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">راه اندازی مجدد env با کد جدید مدل sct که بعد از رفع خطای گفته شده (تولید none برای confidence) بهم داده شد. خروجی چند سمپل بدست اومد و به بررسی حالت هایی که میشه باهاش مدل رو انالیز کرد پرداختم. در این باره صحبتی نیز با خانم خالقی انجام شد. در نهایت تصمیم بر این شد که wer, cer هر گوینده در هر فایل بدست بیاد و معیار DER نیز برای هر فایل بدست بیاد. به همین منظور برای یکی از خروجی ها این دو تا معیار محاسبه شد.</p>\r\n\r\n<p dir=\"auto\">در ادامه باید کد مربوط به این قسمت به صورت یکپارچه نوشته شود.</p>\r\n",
+              "created": "2025-11-19T11:59:30.833000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">کد به صورت یکپارچه و کلاس نوشته شد. ورودی: path پوشه فایل های صوتی و manifest آن ها و خروجی (خروجی مدل و متریک های مد نظر (wer, cer, der) برای هر فایل و یک فایل هم برای average این متریک ها روی تمامی فایل ها).</p>\r\n",
+              "created": "2025-11-22T09:43:06.197000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">نوشتن تست های مرتبط با پایپلاین و سپس نوشتن کد پایلاین با توجه به تست ها.</p>\r\n\r\n<p dir=\"auto\">در حال حاضر کاورج 93% عه.&nbsp;</p>\r\n\r\n<p dir=\"auto\">logger باید اضافه شود.</p>\r\n",
+              "created": "2025-11-22T12:24:21.007000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">اضافه کردن requirement, readme و logger به کد و همچنین اپدیت کد با استفاده از logger بعد از اضافه کردن logger کاورج از 93% به 83% رسید که نیاز هست که تست ها اضافه بشن.</p>\r\n\r\n<p dir=\"auto\">متریک جدید از تلفیق UR و WER از سمت اقای معصوم پیشنهاد شده است که در ادامه باید روش کار بشه.</p>\r\n",
+              "created": "2025-11-23T07:19:25.937000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">اضافه کردن متریک UR و custom UR به کد.</p>\r\n\r\n<p dir=\"auto\">مرحله بعدی: update docstring, increasing coverage.</p>\r\n",
+              "created": "2025-11-23T08:58:25.177000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">add docstring to functions and classes. (now coverage is 86%)</p>\r\n\r\n<p dir=\"auto\">next step: increasing test to enhance coverage</p>\r\n",
+              "created": "2025-11-23T11:38:33.237000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">اضافه کردن چند تست جدید برای افزایش کاورج</p>\r\n\r\n<p dir=\"auto\">اپدیت merge request&nbsp;</p>\r\n\r\n<p dir=\"auto\">این کد برای ریویو آماده است و به ریویور اساین شد.</p>\r\n",
+              "created": "2025-11-25T04:53:23.190000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">اضافه کردن outlier به کد برای یافتن داده های پرت هر معیار</p>\r\n",
+              "created": "2025-12-02T10:11:46.520000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">اضافه کردن کد مربوط به plot داده های پرت و تری شلد های جدید outlier ها در پایپلاین</p>\r\n",
+              "created": "2025-12-08T09:15:49.497000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">اضافه کردن ساختن پوشه خروجی برای نمودارهای outlier ها</p>\r\n",
+              "created": "2025-12-08T09:43:04.490000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">با توجه به اینکه متوجه شدم خروجی مدل با توالی صحبت گویندگان لیبل گذاری نمیکند و speaker_0 و speaker_1 با توالی صحبت لیبل گذاری نمیشوند. باید بررسی معیار ارزیابی WERو CER در کد تغییر کند.</p>\r\n\r\n<p dir=\"auto\">تغییر کدش رو در عرض 35 دقیقه نوشتم ولی برای تستش باید برای SSE به سروری وصل بشم که مدل روش بالا باشه سرور 15 هم timeout error میده و برای همین مجدد میخوام مدل رو ببرم روی سیستم خودم. (دلیل اینکه مدل ها تقسیم شده بودن روی سرور های مختلف oom ارور بود که امیدوارم الان بهش برنخورم)</p>\r\n",
+              "created": "2025-12-09T05:35:25.623000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">بررسی کد نوشته شده، پاس شدن تست ها با کد تغییر یافته، بررسی چند سمپل با سناریوهای مختلف برای چک کردن کد و در نهایت پوش روی گیت.</p>\r\n",
+              "created": "2025-12-09T07:13:39.067000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">بررسی کد به صورت کامل برای رفع مشکلی که خانم خالقی در گیت برای کد اعلام کرده بودن. با توجه به اینکه custom_ur در حال حاضر مشکل داره باید مجددا براش فکری بشه. sent_tokenizer هضم فقط با punctuation کار میکند و در حال حاضر دیتاست ما به نحوی نیست که شامل اعراب باشه. باید pos tagger برای این کار استفاده بشه.</p>\r\n",
+              "created": "2025-12-16T09:52:06.520000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">بررسی pos tagger و اجرای اون برروی یک نمونه برای اینکه ببینم چجوری باید ازش استفاده کنیم.</p>\r\n",
+              "created": "2025-12-16T09:52:38.917000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">با توجه به سناریوهای خطایی که به ذهنم میرسید چند سناریو با خروجی درست و غلط مدل نوشتم و به دنبال پیدا کردن متریک custom ur درست بودم طبق تعریفی که قبلا ارائه شده بود. در نهایت یک راه حلی که میشد با همان فرمول قبلی اجرا بشه به ذهنم رسید و اجراش کردم. با این راه حل سخت گیری بیشتری نسبت به wer داریم و میتونیم این معیار رو به عنوان معیار سخت گیرانه لحاظ کنیم. البته تمامی این موارد و سناریو های تست فردا به اقای معصوم توضیح داده می شود تا نظر ایشان را هم در این باره بدونم.</p>\r\n",
+              "created": "2025-12-16T09:55:39.437000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">اضافه کردن کد pos tagger به evaluation پایپلاین</p>\r\n\r\n<p dir=\"auto\">نیاز به اپدیت کردن نتایج برای پوشه ها هست.</p>\r\n",
+              "created": "2025-12-17T12:01:07.097000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">اصلاح کد و اپدیت داک استرینگ و مرتب سازی کد. پوش کد در گیت</p>\r\n",
+              "created": "2025-12-20T12:23:23.387000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">تمامی فیدبک های گیت پاسخ داده شد و کد اماده ریویو گردید</p>\r\n",
+              "created": "2025-12-21T05:19:52.883000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Arefeh Khaleghi",
+              "body": "<p dir=\"auto\">کد بررسی شد و تعدادی کامنت گذاشته شد. لطفا کامنت‌ها را بررسی کنید</p>\r\n",
+              "created": "2025-12-23T13:56:39.717000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">کامنت های گیت لب پاسخ داده شد. فعلا نیازی به تغییر کد نبود.</p>\r\n",
+              "created": "2025-12-24T05:12:54.117000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Arefeh Khaleghi",
+              "body": "<p dir=\"auto\">مورد تایید است</p>\r\n",
+              "created": "2026-01-18T12:24:09.380000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Parisa Absavaran",
+              "body": "<p dir=\"auto\">با توجه به حجم بالای ریویوی سمت اقای محمدزاده ریویور دوم این تسک به اقای فتحی تغییر پیدا کرد.</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2026-01-27T07:18:03+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 129000,
+          "total_time_spent_formatted": "35h 50m"
+        }
+      ],
+      "overall_quality_score": 98.0,
+      "total_time_spent": 540300,
+      "total_time_spent_formatted": "150h 5m"
+    }
+  ]
+}

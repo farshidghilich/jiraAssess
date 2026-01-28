@@ -1,0 +1,826 @@
+{
+  "metadata": {
+    "timestamp": "20251026_160934",
+    "project": "DS",
+    "sprint": 50279,
+    "user": "Payam Saemi",
+    "total_issues": 4,
+    "issues_with_problems": 0
+  },
+  "user_reports": [
+    {
+      "username": "Payam Saemi",
+      "email": null,
+      "total_issues": 4,
+      "issues_with_problems": 0,
+      "quality_issues": [],
+      "all_issues": [
+        {
+          "issue_key": "DS-980",
+          "issue_summary": "Split - As Sajjad data scientist, I want to read the model analysis for SSE model so that I can understand where the model performs well and where it has weaknesses",
+          "assignee": "Payam Saemi",
+          "reporter": "Parisa Absavaran",
+          "status": "In Progress",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": true,
+          "missing_fields": [],
+          "quality_score": 100.0,
+          "issues_found": [],
+          "created": "2025-10-19 11:52:49.137000+00:00",
+          "updated": "2025-10-26 12:36:29.373000+00:00",
+          "worklogs": [
+            {
+              "author": "Payam Saemi",
+              "time_spent": "2h 30m",
+              "time_spent_seconds": 9000,
+              "started": "2025-10-26 12:35:00+00:00",
+              "comment": "<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: گوش دادن به صوت های یوتوبی مشکوک و درست و یادداشت&nbsp; الگوهای تکرار شونده<br>\r\nقدم بعدی: نوشتن داکیومنت آنالیز</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">بنظر بنده خروجی تسک قبلی که دی او ار این تسک را تعریف میکند از استاندارد های کافی برای شروع برخوردار نیست&nbsp;<br>\r\nمگر اینکه با خانم آبسواران جلسه ای برگزار بشه که ابهام های پیش آمده شفاف سازی شود</p>\r\n",
+              "created": "2025-10-20 12:25:27.347000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">DOR به علت لوکال بودن آدرس ها در جیسون قابل پاس نشده است</p>\r\n",
+              "created": "2025-10-25 05:50:26.103000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: گوش دادن به صوت های یوتوبی مشکوک و درست و یادداشت&nbsp; الگوهای تکرار شونده<br>\r\nقدم بعدی: نوشتن داکیومنت آنالیز</p>\r\n",
+              "created": "2025-10-26 12:36:29.373000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 9000,
+          "total_time_spent_formatted": "2h 30m"
+        },
+        {
+          "issue_key": "DS-976",
+          "issue_summary": "Correction of Persian documents of Sajjad",
+          "assignee": "Payam Saemi",
+          "reporter": "Payam Saemi",
+          "status": "In Progress",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": true,
+          "missing_fields": [],
+          "quality_score": 100.0,
+          "issues_found": [],
+          "created": "2025-10-19 11:22:50.577000+00:00",
+          "updated": "2025-10-26 12:13:40.793000+00:00",
+          "worklogs": [
+            {
+              "author": "Payam Saemi",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-10-22 08:22:00+00:00",
+              "comment": "<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: تا حد امکان تمام کلمات هوش مصنوعی را به یادگیری ماشین تبدیل کردم (یه سری هاش به دلایلی انجام نشد به علت md بودن متن ها)</p>\r\n\r\n<p dir=\"auto\" style=\"text-align:right\">زمان صرف شد: 4 h</p>\r\n"
+            },
+            {
+              "author": "Payam Saemi",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-10-25 10:38:00+00:00",
+              "comment": "<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: نوشتن ترجمه مناسب برای کلمات، نوشتن و اصلاح ایرادها<br>\r\nتبدیل کلمه پلتفرم به سکو</p>\r\n"
+            },
+            {
+              "author": "Payam Saemi",
+              "time_spent": "1h 15m",
+              "time_spent_seconds": 4500,
+              "started": "2025-10-26 06:16:00+00:00",
+              "comment": "<p dir=\"auto\">کاری که کردم: تمام کلمه های پلتفرم به سکو تبدیل شد</p>\r\n"
+            },
+            {
+              "author": "Payam Saemi",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-10-26 06:27:00+00:00",
+              "comment": "<p dir=\"auto\">کاری که کردم: اصلاح و تکمیل تعریف سکو و سامانه سجاد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">در انتظار تایید یا رد فیدبک های داده شده</p>\r\n",
+              "created": "2025-10-20 12:25:43.860000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: تا حد امکان تمام کلمات هوش مصنوعی را به یادگیری ماشین تبدیل کردم (یه سری هاش به دلایلی انجام نشد به علت md بودن متن ها)</p>\r\n\r\n<p dir=\"auto\" style=\"text-align:right\">زمان صرف شد: 4 h</p>\r\n",
+              "created": "2025-10-22 08:23:41.127000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: نوشتن ترجمه مناسب برای کلمات، نوشتن و اصلاح ایرادها<br>\r\nتبدیل کلمه پلتفرم به سکو</p>\r\n",
+              "created": "2025-10-25 10:38:55.137000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\">کاری که کردم: تمام کلمه های پلتفرم به سکو تبدیل شد</p>\r\n",
+              "created": "2025-10-26 06:16:36.580000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\">کاری که کردم: اصلاح و تکمیل تعریف سکو و سامانه سجاد</p>\r\n",
+              "created": "2025-10-26 06:28:10.507000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 35100,
+          "total_time_spent_formatted": "9h 45m"
+        },
+        {
+          "issue_key": "DS-761",
+          "issue_summary": "Writing a document on how to name Minio datasets",
+          "assignee": "Payam Saemi",
+          "reporter": "Payam Saemi",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": true,
+          "missing_fields": [],
+          "quality_score": 100.0,
+          "issues_found": [],
+          "created": "2025-08-11 07:13:18.893000+00:00",
+          "updated": "2025-10-26 12:11:48.657000+00:00",
+          "worklogs": [
+            {
+              "author": "Payam Saemi",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-08-18 12:59:00+00:00",
+              "comment": "<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: داکیومنت رو در وورد نوشتم&nbsp;<br>\r\nبلاک ها : kb برای بنده بالا نمیاد<br>\r\nچالش ها : چالش خاصی نداشتم<br>\r\nزمان صرف شده:&nbsp; ساعت</p>\r\n"
+            },
+            {
+              "author": "Payam Saemi",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-08-19 10:05:00+00:00",
+              "comment": "<p dir=\"auto\">کاری که کردم: نوشتن داک به انگلیسی در kb<br>\r\nچالش ها: مشکلات kb که حل شد</p>\r\n"
+            },
+            {
+              "author": "Payam Saemi",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-10-04 08:06:00+00:00",
+              "comment": "<p dir=\"auto\" style=\"text-align:right\">کاری که کردم به داکیومنت چند سطر مثال به جدول اضافه کردم</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\" style=\"text-align:right\">kb بالا نمیاد</p>\r\n",
+              "created": "2025-08-18 11:28:22.040000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: داکیومنت رو در وورد نوشتم&nbsp;<br>\r\nبلاک ها : kb برای بنده بالا نمیاد<br>\r\nچالش ها : چالش خاصی نداشتم<br>\r\nزمان صرف شده:&nbsp; ساعت</p>\r\n",
+              "created": "2025-08-18 13:00:57.160000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">محتوای داکیومنت بصورت کامل بارگذاری شده اما به دلیل عدم امکان بارگذاری تصویر این تسک بلاک میماند</p>\r\n",
+              "created": "2025-08-19 06:15:32.867000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">مشکلات kb برطرف شد و داکیومنت کامل بارگذاری شد</p>\r\n",
+              "created": "2025-08-19 06:27:59.630000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\">کاری که کردم: نوشتن داک به انگلیسی در kb<br>\r\nچالش ها: مشکلات kb که حل شد</p>\r\n",
+              "created": "2025-08-19 10:05:45.130000+00:00",
+              "updated": null
+            },
+            {
+              "author": "MRM",
+              "body": "<p dir=\"auto\">There are some comments on the document:</p>\r\n\r\n<ul dir=\"auto\">\r\n\t<li>The document currently lacks an explanation of versioning practices and how they should be managed. Please include a dedicated section addressing this.</li>\r\n\t<li>Kindly incorporate additional examples, particularly datasets aggregated from multiple sources, to enhance clarity and applicability.</li>\r\n\t<li>While we discussed the use of single-character domain names in the meeting, it's worth considering the potential for future expansion. We should evaluate whether this approach remains sufficient if new domain types (e.g., video, tabular) are introduced.</li>\r\n</ul>\r\n\r\n<p dir=\"auto\">And finally to ensure accuracy and alignment with the discussions held during our meetings, it is requested that all team members review and provide their approval.</p>\r\n",
+              "created": "2025-09-07 06:07:02.677000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">این تسک صرفا برای نحوه نام گذاری است و سیاست برای ورژن بندی دیتاست ها در داکیومنتی دیگر باید نوشته شود<br>\r\n, و در کل سیاست نسخه بنده از شرح وظایف مدیر داده است.<br>\r\nباقی فیدبک ها در اسرع وقت اصلاح میشوند</p>\r\n",
+              "created": "2025-09-07 23:53:31.637000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">از آقای فتحی جهت&nbsp;&nbsp;کامل کردن مثال دیتاست ها درخواست شد&nbsp;<br>\r\nدر انتظار ایشون&nbsp;</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-09-17 10:02:14.423000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">آخرین فیدبک اضافه شد<br>\r\nاصلاحات: نوشته شدن نمونه مثال های بیشتر</p>\r\n",
+              "created": "2025-09-21 06:14:59.510000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\" style=\"text-align:right\">کاری که کردم به داکیومنت چند سطر مثال به جدول اضافه کردم</p>\r\n",
+              "created": "2025-10-04 08:06:51.790000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mostafa Bazzaz",
+              "body": "<p dir=\"auto\">Waiting for MRM</p>\r\n",
+              "created": "2025-10-06 05:39:44.573000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mostafa Bazzaz",
+              "body": "<p dir=\"auto\">Still waiting for <a class=\"user-hover\" data-context=\"\" data-issue=\"19244\" data-mention=\"qoY35Ki1\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=m.mohammadzade\" rel=\"m.mohammadzade\" data-wiki=\"[~m.mohammadzade]\">MRM</a>&nbsp;...</p>\r\n",
+              "created": "2025-10-19 12:04:51.753000+00:00",
+              "updated": null
+            },
+            {
+              "author": "MRM",
+              "body": "<p dir=\"auto\">The document is approved</p>\r\n",
+              "created": "2025-10-20 05:07:16.380000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 23400,
+          "total_time_spent_formatted": "6h 30m"
+        },
+        {
+          "issue_key": "DS-580",
+          "issue_summary": "As Sajad Data Scientist I want to evaluate model using SSE dataset so that prepare SSE model report ",
+          "assignee": "Payam Saemi",
+          "reporter": "Payam Saemi",
+          "status": "To Do",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": true,
+          "missing_fields": [],
+          "quality_score": 100.0,
+          "issues_found": [],
+          "created": "2025-04-26 08:52:58.710000+00:00",
+          "updated": "2025-10-26 12:37:45.663000+00:00",
+          "worklogs": [
+            {
+              "author": "Payam Saemi",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-07-07 13:15:00+00:00",
+              "comment": "<p dir=\"auto\">ویدیوها از یوتوب دانلود شدن تبدیل به صوت شدن به بخش های 30 دقیقه ای تقسیم شدند&nbsp;<br>\r\nعملیات های فایل ها انجام شد&nbsp;<br>\r\nمدل دیاریزیشن آماده شد و روی صوت ها ران شد<br>\r\nقدم بعدی گرفتن نتیجه از مدل&nbsp;<br>\r\nچالش های همرو ssh زدم و در ترمینال کار کردم</p>\r\n"
+            },
+            {
+              "author": "Payam Saemi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-08-24 17:56:00+00:00",
+              "comment": "<p dir=\"auto\">با توجه به سفارش و شرایط جدید 1 ساعت دیتای بالانس جمع شد</p>\r\n"
+            },
+            {
+              "author": "Payam Saemi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-21 11:26:00+00:00",
+              "comment": "<p dir=\"auto\">کاری که کردم: بررسی دیتای لیبل زده شده&nbsp;<br>\r\nنتیجه: متن لیبل ها داره کیفیت مناسبی است، با دقت تقریبی &gt; 98</p>\r\n"
+            },
+            {
+              "author": "Payam Saemi",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-21 11:27:00+00:00",
+              "comment": "<p dir=\"auto\">کاری که کردم: جلسه با سعید و محمدرضا در رابطه با شفاف سازی و تعریف اصطالاحات پایه</p>\r\n"
+            },
+            {
+              "author": "Payam Saemi",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-10-25 10:38:00+00:00",
+              "comment": "<p dir=\"auto\">کاری که کردم اجرای کد سورس سپریشن و&nbsp; راه اندازی asr برای آماده سازی دیتا</p>\r\n"
+            },
+            {
+              "author": "Payam Saemi",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-26 12:36:00+00:00",
+              "comment": "<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: اجرا ای اس ار و اس اس ای روی دیتاها&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\">ویدیوها از یوتوب دانلود شدن تبدیل به صوت شدن به بخش های 30 دقیقه ای تقسیم شدند&nbsp;<br>\r\nعملیات های فایل ها انجام شد&nbsp;<br>\r\nمدل دیاریزیشن آماده شد و روی صوت ها ران شد<br>\r\nقدم بعدی گرفتن نتیجه از مدل&nbsp;<br>\r\nچالش های همرو ssh زدم و در ترمینال کار کردم</p>\r\n",
+              "created": "2025-07-07 13:17:21.327000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">به علت قطعی مکرر سیستم بنده و بالا نیومدن مجدد به علت خرابی سیستم عامل این تسک بلاک شد</p>\r\n",
+              "created": "2025-07-12 16:13:04.113000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">این تسک به سیستم نیاز دارد</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-07-28 05:40:19.010000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">به مینآیو دسترسی نداشتم در نتیجه یکی از دی او دی ها دان نمیشود</p>\r\n",
+              "created": "2025-08-11 04:37:13.587000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">عدم دسترسی به مین آیو برطرف شد</p>\r\n",
+              "created": "2025-08-24 11:52:29.747000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\">با توجه به سفارش و شرایط جدید 1 ساعت دیتای بالانس جمع شد</p>\r\n",
+              "created": "2025-08-24 17:56:43.173000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">دیتا تحویل داده شد برای آنالیز<br>\r\nو در مین آیو بارگذاری شده است&nbsp;</p>\r\n",
+              "created": "2025-09-15 10:28:32.630000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">سرویس دیاریزیشن به دلیل مشکلاتی در نسخه قابل استفاده نیست</p>\r\n",
+              "created": "2025-10-07 07:14:30.087000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">تقریبا تمام داده ها لیبل خوردند اما فرصت برای بازبینی نشد به دلیل ورود تسک در اسپرینت</p>\r\n",
+              "created": "2025-10-20 05:54:56.897000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\">کاری که کردم: بررسی دیتای لیبل زده شده&nbsp;<br>\r\nنتیجه: متن لیبل ها داره کیفیت مناسبی است، با دقت تقریبی &gt; 98</p>\r\n",
+              "created": "2025-10-21 11:27:39.407000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\">کاری که کردم: جلسه با سعید و محمدرضا در رابطه با شفاف سازی و تعریف اصطالاحات پایه</p>\r\n",
+              "created": "2025-10-21 11:28:38.017000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mostafa Bazzaz",
+              "body": "<p dir=\"auto\">What does \"<span style=\"background-color:#f1f2f4\">As Sajad Data Scientist I want to evaluate model using SSE dataset so that prepare SSE model report\"</span> mean?</p>\r\n\r\n<p dir=\"auto\">The description is not helping either.</p>\r\n",
+              "created": "2025-10-24 20:49:26.323000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\">کاری که کردم اجرای کد سورس سپریشن و&nbsp; راه اندازی asr برای آماده سازی دیتا</p>\r\n",
+              "created": "2025-10-25 10:39:27.257000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: اجرا ای اس ار و اس اس ای روی دیتاها&nbsp;</p>\r\n",
+              "created": "2025-10-26 12:37:25.170000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 52200,
+          "total_time_spent_formatted": "14h 30m"
+        }
+      ],
+      "overall_quality_score": 100.0,
+      "total_time_spent": 119700,
+      "total_time_spent_formatted": "33h 15m"
+    }
+  ],
+  "detailed_issues": [
+    {
+      "issue_key": "DS-980",
+      "issue_summary": "Split - As Sajjad data scientist, I want to read the model analysis for SSE model so that I can understand where the model performs well and where it has weaknesses",
+      "assignee": "Payam Saemi",
+      "reporter": "Parisa Absavaran",
+      "status": "In Progress",
+      "priority": "High",
+      "has_description": true,
+      "has_dod": true,
+      "has_reviewer": true,
+      "has_acceptance_criteria": true,
+      "missing_fields": [],
+      "quality_score": 100.0,
+      "issues_found": [],
+      "created": "2025-10-19 11:52:49.137000+00:00",
+      "updated": "2025-10-26 12:36:29.373000+00:00",
+      "worklogs": [
+        {
+          "author": "Payam Saemi",
+          "time_spent": "2h 30m",
+          "time_spent_seconds": 9000,
+          "started": "2025-10-26 12:35:00+00:00",
+          "comment": "<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: گوش دادن به صوت های یوتوبی مشکوک و درست و یادداشت&nbsp; الگوهای تکرار شونده<br>\r\nقدم بعدی: نوشتن داکیومنت آنالیز</p>\r\n"
+        }
+      ],
+      "comments": [
+        {
+          "author": "Payam Saemi",
+          "body": "<p dir=\"auto\">بنظر بنده خروجی تسک قبلی که دی او ار این تسک را تعریف میکند از استاندارد های کافی برای شروع برخوردار نیست&nbsp;<br>\r\nمگر اینکه با خانم آبسواران جلسه ای برگزار بشه که ابهام های پیش آمده شفاف سازی شود</p>\r\n",
+          "created": "2025-10-20 12:25:27.347000+00:00",
+          "updated": null
+        },
+        {
+          "author": "Payam Saemi",
+          "body": "<p dir=\"auto\">DOR به علت لوکال بودن آدرس ها در جیسون قابل پاس نشده است</p>\r\n",
+          "created": "2025-10-25 05:50:26.103000+00:00",
+          "updated": null
+        },
+        {
+          "author": "Commenter",
+          "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: گوش دادن به صوت های یوتوبی مشکوک و درست و یادداشت&nbsp; الگوهای تکرار شونده<br>\r\nقدم بعدی: نوشتن داکیومنت آنالیز</p>\r\n",
+          "created": "2025-10-26 12:36:29.373000+00:00",
+          "updated": null
+        }
+      ],
+      "total_time_spent": 9000,
+      "total_time_spent_formatted": "2h 30m"
+    },
+    {
+      "issue_key": "DS-976",
+      "issue_summary": "Correction of Persian documents of Sajjad",
+      "assignee": "Payam Saemi",
+      "reporter": "Payam Saemi",
+      "status": "In Progress",
+      "priority": "Very High",
+      "has_description": true,
+      "has_dod": true,
+      "has_reviewer": true,
+      "has_acceptance_criteria": true,
+      "missing_fields": [],
+      "quality_score": 100.0,
+      "issues_found": [],
+      "created": "2025-10-19 11:22:50.577000+00:00",
+      "updated": "2025-10-26 12:13:40.793000+00:00",
+      "worklogs": [
+        {
+          "author": "Payam Saemi",
+          "time_spent": "4h",
+          "time_spent_seconds": 14400,
+          "started": "2025-10-22 08:22:00+00:00",
+          "comment": "<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: تا حد امکان تمام کلمات هوش مصنوعی را به یادگیری ماشین تبدیل کردم (یه سری هاش به دلایلی انجام نشد به علت md بودن متن ها)</p>\r\n\r\n<p dir=\"auto\" style=\"text-align:right\">زمان صرف شد: 4 h</p>\r\n"
+        },
+        {
+          "author": "Payam Saemi",
+          "time_spent": "4h",
+          "time_spent_seconds": 14400,
+          "started": "2025-10-25 10:38:00+00:00",
+          "comment": "<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: نوشتن ترجمه مناسب برای کلمات، نوشتن و اصلاح ایرادها<br>\r\nتبدیل کلمه پلتفرم به سکو</p>\r\n"
+        },
+        {
+          "author": "Payam Saemi",
+          "time_spent": "1h 15m",
+          "time_spent_seconds": 4500,
+          "started": "2025-10-26 06:16:00+00:00",
+          "comment": "<p dir=\"auto\">کاری که کردم: تمام کلمه های پلتفرم به سکو تبدیل شد</p>\r\n"
+        },
+        {
+          "author": "Payam Saemi",
+          "time_spent": "30m",
+          "time_spent_seconds": 1800,
+          "started": "2025-10-26 06:27:00+00:00",
+          "comment": "<p dir=\"auto\">کاری که کردم: اصلاح و تکمیل تعریف سکو و سامانه سجاد</p>\r\n"
+        }
+      ],
+      "comments": [
+        {
+          "author": "Payam Saemi",
+          "body": "<p dir=\"auto\">در انتظار تایید یا رد فیدبک های داده شده</p>\r\n",
+          "created": "2025-10-20 12:25:43.860000+00:00",
+          "updated": null
+        },
+        {
+          "author": "Commenter",
+          "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: تا حد امکان تمام کلمات هوش مصنوعی را به یادگیری ماشین تبدیل کردم (یه سری هاش به دلایلی انجام نشد به علت md بودن متن ها)</p>\r\n\r\n<p dir=\"auto\" style=\"text-align:right\">زمان صرف شد: 4 h</p>\r\n",
+          "created": "2025-10-22 08:23:41.127000+00:00",
+          "updated": null
+        },
+        {
+          "author": "Commenter",
+          "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: نوشتن ترجمه مناسب برای کلمات، نوشتن و اصلاح ایرادها<br>\r\nتبدیل کلمه پلتفرم به سکو</p>\r\n",
+          "created": "2025-10-25 10:38:55.137000+00:00",
+          "updated": null
+        },
+        {
+          "author": "Commenter",
+          "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\">کاری که کردم: تمام کلمه های پلتفرم به سکو تبدیل شد</p>\r\n",
+          "created": "2025-10-26 06:16:36.580000+00:00",
+          "updated": null
+        },
+        {
+          "author": "Commenter",
+          "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\">کاری که کردم: اصلاح و تکمیل تعریف سکو و سامانه سجاد</p>\r\n",
+          "created": "2025-10-26 06:28:10.507000+00:00",
+          "updated": null
+        }
+      ],
+      "total_time_spent": 35100,
+      "total_time_spent_formatted": "9h 45m"
+    },
+    {
+      "issue_key": "DS-761",
+      "issue_summary": "Writing a document on how to name Minio datasets",
+      "assignee": "Payam Saemi",
+      "reporter": "Payam Saemi",
+      "status": "In Review",
+      "priority": "Medium",
+      "has_description": true,
+      "has_dod": true,
+      "has_reviewer": true,
+      "has_acceptance_criteria": true,
+      "missing_fields": [],
+      "quality_score": 100.0,
+      "issues_found": [],
+      "created": "2025-08-11 07:13:18.893000+00:00",
+      "updated": "2025-10-26 12:11:48.657000+00:00",
+      "worklogs": [
+        {
+          "author": "Payam Saemi",
+          "time_spent": "4h",
+          "time_spent_seconds": 14400,
+          "started": "2025-08-18 12:59:00+00:00",
+          "comment": "<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: داکیومنت رو در وورد نوشتم&nbsp;<br>\r\nبلاک ها : kb برای بنده بالا نمیاد<br>\r\nچالش ها : چالش خاصی نداشتم<br>\r\nزمان صرف شده:&nbsp; ساعت</p>\r\n"
+        },
+        {
+          "author": "Payam Saemi",
+          "time_spent": "2h",
+          "time_spent_seconds": 7200,
+          "started": "2025-08-19 10:05:00+00:00",
+          "comment": "<p dir=\"auto\">کاری که کردم: نوشتن داک به انگلیسی در kb<br>\r\nچالش ها: مشکلات kb که حل شد</p>\r\n"
+        },
+        {
+          "author": "Payam Saemi",
+          "time_spent": "30m",
+          "time_spent_seconds": 1800,
+          "started": "2025-10-04 08:06:00+00:00",
+          "comment": "<p dir=\"auto\" style=\"text-align:right\">کاری که کردم به داکیومنت چند سطر مثال به جدول اضافه کردم</p>\r\n"
+        }
+      ],
+      "comments": [
+        {
+          "author": "Payam Saemi",
+          "body": "<p dir=\"auto\" style=\"text-align:right\">kb بالا نمیاد</p>\r\n",
+          "created": "2025-08-18 11:28:22.040000+00:00",
+          "updated": null
+        },
+        {
+          "author": "Commenter",
+          "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: داکیومنت رو در وورد نوشتم&nbsp;<br>\r\nبلاک ها : kb برای بنده بالا نمیاد<br>\r\nچالش ها : چالش خاصی نداشتم<br>\r\nزمان صرف شده:&nbsp; ساعت</p>\r\n",
+          "created": "2025-08-18 13:00:57.160000+00:00",
+          "updated": null
+        },
+        {
+          "author": "Payam Saemi",
+          "body": "<p dir=\"auto\">محتوای داکیومنت بصورت کامل بارگذاری شده اما به دلیل عدم امکان بارگذاری تصویر این تسک بلاک میماند</p>\r\n",
+          "created": "2025-08-19 06:15:32.867000+00:00",
+          "updated": null
+        },
+        {
+          "author": "Payam Saemi",
+          "body": "<p dir=\"auto\">مشکلات kb برطرف شد و داکیومنت کامل بارگذاری شد</p>\r\n",
+          "created": "2025-08-19 06:27:59.630000+00:00",
+          "updated": null
+        },
+        {
+          "author": "Commenter",
+          "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\">کاری که کردم: نوشتن داک به انگلیسی در kb<br>\r\nچالش ها: مشکلات kb که حل شد</p>\r\n",
+          "created": "2025-08-19 10:05:45.130000+00:00",
+          "updated": null
+        },
+        {
+          "author": "MRM",
+          "body": "<p dir=\"auto\">There are some comments on the document:</p>\r\n\r\n<ul dir=\"auto\">\r\n\t<li>The document currently lacks an explanation of versioning practices and how they should be managed. Please include a dedicated section addressing this.</li>\r\n\t<li>Kindly incorporate additional examples, particularly datasets aggregated from multiple sources, to enhance clarity and applicability.</li>\r\n\t<li>While we discussed the use of single-character domain names in the meeting, it's worth considering the potential for future expansion. We should evaluate whether this approach remains sufficient if new domain types (e.g., video, tabular) are introduced.</li>\r\n</ul>\r\n\r\n<p dir=\"auto\">And finally to ensure accuracy and alignment with the discussions held during our meetings, it is requested that all team members review and provide their approval.</p>\r\n",
+          "created": "2025-09-07 06:07:02.677000+00:00",
+          "updated": null
+        },
+        {
+          "author": "Payam Saemi",
+          "body": "<p dir=\"auto\">این تسک صرفا برای نحوه نام گذاری است و سیاست برای ورژن بندی دیتاست ها در داکیومنتی دیگر باید نوشته شود<br>\r\n, و در کل سیاست نسخه بنده از شرح وظایف مدیر داده است.<br>\r\nباقی فیدبک ها در اسرع وقت اصلاح میشوند</p>\r\n",
+          "created": "2025-09-07 23:53:31.637000+00:00",
+          "updated": null
+        },
+        {
+          "author": "Payam Saemi",
+          "body": "<p dir=\"auto\">از آقای فتحی جهت&nbsp;&nbsp;کامل کردن مثال دیتاست ها درخواست شد&nbsp;<br>\r\nدر انتظار ایشون&nbsp;</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+          "created": "2025-09-17 10:02:14.423000+00:00",
+          "updated": null
+        },
+        {
+          "author": "Payam Saemi",
+          "body": "<p dir=\"auto\">آخرین فیدبک اضافه شد<br>\r\nاصلاحات: نوشته شدن نمونه مثال های بیشتر</p>\r\n",
+          "created": "2025-09-21 06:14:59.510000+00:00",
+          "updated": null
+        },
+        {
+          "author": "Commenter",
+          "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\" style=\"text-align:right\">کاری که کردم به داکیومنت چند سطر مثال به جدول اضافه کردم</p>\r\n",
+          "created": "2025-10-04 08:06:51.790000+00:00",
+          "updated": null
+        },
+        {
+          "author": "Mostafa Bazzaz",
+          "body": "<p dir=\"auto\">Waiting for MRM</p>\r\n",
+          "created": "2025-10-06 05:39:44.573000+00:00",
+          "updated": null
+        },
+        {
+          "author": "Mostafa Bazzaz",
+          "body": "<p dir=\"auto\">Still waiting for <a class=\"user-hover\" data-context=\"\" data-issue=\"19244\" data-mention=\"qoY35Ki1\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=m.mohammadzade\" rel=\"m.mohammadzade\" data-wiki=\"[~m.mohammadzade]\">MRM</a>&nbsp;...</p>\r\n",
+          "created": "2025-10-19 12:04:51.753000+00:00",
+          "updated": null
+        },
+        {
+          "author": "MRM",
+          "body": "<p dir=\"auto\">The document is approved</p>\r\n",
+          "created": "2025-10-20 05:07:16.380000+00:00",
+          "updated": null
+        }
+      ],
+      "total_time_spent": 23400,
+      "total_time_spent_formatted": "6h 30m"
+    },
+    {
+      "issue_key": "DS-580",
+      "issue_summary": "As Sajad Data Scientist I want to evaluate model using SSE dataset so that prepare SSE model report ",
+      "assignee": "Payam Saemi",
+      "reporter": "Payam Saemi",
+      "status": "To Do",
+      "priority": "Very High",
+      "has_description": true,
+      "has_dod": true,
+      "has_reviewer": true,
+      "has_acceptance_criteria": true,
+      "missing_fields": [],
+      "quality_score": 100.0,
+      "issues_found": [],
+      "created": "2025-04-26 08:52:58.710000+00:00",
+      "updated": "2025-10-26 12:37:45.663000+00:00",
+      "worklogs": [
+        {
+          "author": "Payam Saemi",
+          "time_spent": "4h",
+          "time_spent_seconds": 14400,
+          "started": "2025-07-07 13:15:00+00:00",
+          "comment": "<p dir=\"auto\">ویدیوها از یوتوب دانلود شدن تبدیل به صوت شدن به بخش های 30 دقیقه ای تقسیم شدند&nbsp;<br>\r\nعملیات های فایل ها انجام شد&nbsp;<br>\r\nمدل دیاریزیشن آماده شد و روی صوت ها ران شد<br>\r\nقدم بعدی گرفتن نتیجه از مدل&nbsp;<br>\r\nچالش های همرو ssh زدم و در ترمینال کار کردم</p>\r\n"
+        },
+        {
+          "author": "Payam Saemi",
+          "time_spent": "3h",
+          "time_spent_seconds": 10800,
+          "started": "2025-08-24 17:56:00+00:00",
+          "comment": "<p dir=\"auto\">با توجه به سفارش و شرایط جدید 1 ساعت دیتای بالانس جمع شد</p>\r\n"
+        },
+        {
+          "author": "Payam Saemi",
+          "time_spent": "3h",
+          "time_spent_seconds": 10800,
+          "started": "2025-10-21 11:26:00+00:00",
+          "comment": "<p dir=\"auto\">کاری که کردم: بررسی دیتای لیبل زده شده&nbsp;<br>\r\nنتیجه: متن لیبل ها داره کیفیت مناسبی است، با دقت تقریبی &gt; 98</p>\r\n"
+        },
+        {
+          "author": "Payam Saemi",
+          "time_spent": "2h",
+          "time_spent_seconds": 7200,
+          "started": "2025-10-21 11:27:00+00:00",
+          "comment": "<p dir=\"auto\">کاری که کردم: جلسه با سعید و محمدرضا در رابطه با شفاف سازی و تعریف اصطالاحات پایه</p>\r\n"
+        },
+        {
+          "author": "Payam Saemi",
+          "time_spent": "1h 30m",
+          "time_spent_seconds": 5400,
+          "started": "2025-10-25 10:38:00+00:00",
+          "comment": "<p dir=\"auto\">کاری که کردم اجرای کد سورس سپریشن و&nbsp; راه اندازی asr برای آماده سازی دیتا</p>\r\n"
+        },
+        {
+          "author": "Payam Saemi",
+          "time_spent": "1h",
+          "time_spent_seconds": 3600,
+          "started": "2025-10-26 12:36:00+00:00",
+          "comment": "<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: اجرا ای اس ار و اس اس ای روی دیتاها&nbsp;</p>\r\n"
+        }
+      ],
+      "comments": [
+        {
+          "author": "Commenter",
+          "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\">ویدیوها از یوتوب دانلود شدن تبدیل به صوت شدن به بخش های 30 دقیقه ای تقسیم شدند&nbsp;<br>\r\nعملیات های فایل ها انجام شد&nbsp;<br>\r\nمدل دیاریزیشن آماده شد و روی صوت ها ران شد<br>\r\nقدم بعدی گرفتن نتیجه از مدل&nbsp;<br>\r\nچالش های همرو ssh زدم و در ترمینال کار کردم</p>\r\n",
+          "created": "2025-07-07 13:17:21.327000+00:00",
+          "updated": null
+        },
+        {
+          "author": "Payam Saemi",
+          "body": "<p dir=\"auto\">به علت قطعی مکرر سیستم بنده و بالا نیومدن مجدد به علت خرابی سیستم عامل این تسک بلاک شد</p>\r\n",
+          "created": "2025-07-12 16:13:04.113000+00:00",
+          "updated": null
+        },
+        {
+          "author": "Payam Saemi",
+          "body": "<p dir=\"auto\">این تسک به سیستم نیاز دارد</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+          "created": "2025-07-28 05:40:19.010000+00:00",
+          "updated": null
+        },
+        {
+          "author": "Payam Saemi",
+          "body": "<p dir=\"auto\">به مینآیو دسترسی نداشتم در نتیجه یکی از دی او دی ها دان نمیشود</p>\r\n",
+          "created": "2025-08-11 04:37:13.587000+00:00",
+          "updated": null
+        },
+        {
+          "author": "Payam Saemi",
+          "body": "<p dir=\"auto\">عدم دسترسی به مین آیو برطرف شد</p>\r\n",
+          "created": "2025-08-24 11:52:29.747000+00:00",
+          "updated": null
+        },
+        {
+          "author": "Commenter",
+          "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\">با توجه به سفارش و شرایط جدید 1 ساعت دیتای بالانس جمع شد</p>\r\n",
+          "created": "2025-08-24 17:56:43.173000+00:00",
+          "updated": null
+        },
+        {
+          "author": "Payam Saemi",
+          "body": "<p dir=\"auto\">دیتا تحویل داده شد برای آنالیز<br>\r\nو در مین آیو بارگذاری شده است&nbsp;</p>\r\n",
+          "created": "2025-09-15 10:28:32.630000+00:00",
+          "updated": null
+        },
+        {
+          "author": "Payam Saemi",
+          "body": "<p dir=\"auto\">سرویس دیاریزیشن به دلیل مشکلاتی در نسخه قابل استفاده نیست</p>\r\n",
+          "created": "2025-10-07 07:14:30.087000+00:00",
+          "updated": null
+        },
+        {
+          "author": "Payam Saemi",
+          "body": "<p dir=\"auto\">تقریبا تمام داده ها لیبل خوردند اما فرصت برای بازبینی نشد به دلیل ورود تسک در اسپرینت</p>\r\n",
+          "created": "2025-10-20 05:54:56.897000+00:00",
+          "updated": null
+        },
+        {
+          "author": "Commenter",
+          "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\">کاری که کردم: بررسی دیتای لیبل زده شده&nbsp;<br>\r\nنتیجه: متن لیبل ها داره کیفیت مناسبی است، با دقت تقریبی &gt; 98</p>\r\n",
+          "created": "2025-10-21 11:27:39.407000+00:00",
+          "updated": null
+        },
+        {
+          "author": "Commenter",
+          "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\">کاری که کردم: جلسه با سعید و محمدرضا در رابطه با شفاف سازی و تعریف اصطالاحات پایه</p>\r\n",
+          "created": "2025-10-21 11:28:38.017000+00:00",
+          "updated": null
+        },
+        {
+          "author": "Mostafa Bazzaz",
+          "body": "<p dir=\"auto\">What does \"<span style=\"background-color:#f1f2f4\">As Sajad Data Scientist I want to evaluate model using SSE dataset so that prepare SSE model report\"</span> mean?</p>\r\n\r\n<p dir=\"auto\">The description is not helping either.</p>\r\n",
+          "created": "2025-10-24 20:49:26.323000+00:00",
+          "updated": null
+        },
+        {
+          "author": "Commenter",
+          "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\">کاری که کردم اجرای کد سورس سپریشن و&nbsp; راه اندازی asr برای آماده سازی دیتا</p>\r\n",
+          "created": "2025-10-25 10:39:27.257000+00:00",
+          "updated": null
+        },
+        {
+          "author": "Commenter",
+          "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: اجرا ای اس ار و اس اس ای روی دیتاها&nbsp;</p>\r\n",
+          "created": "2025-10-26 12:37:25.170000+00:00",
+          "updated": null
+        }
+      ],
+      "total_time_spent": 52200,
+      "total_time_spent_formatted": "14h 30m"
+    }
+  ]
+}

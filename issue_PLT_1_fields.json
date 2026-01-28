@@ -1,0 +1,552 @@
+{
+  "expand": "renderedFields,names,schema,operations,editmeta,changelog,versionedRepresentations",
+  "id": "16943",
+  "self": "https://jira.bz91.ir/rest/api/2/issue/16943",
+  "key": "PLT-1",
+  "fields": {
+    "issuetype": {
+      "self": "https://jira.bz91.ir/rest/api/2/issuetype/10000",
+      "id": "10000",
+      "description": "Created by Jira Software - do not edit or delete. Issue type for a big user story that needs to be broken down.",
+      "iconUrl": "https://jira.bz91.ir/images/icons/issuetypes/epic.svg",
+      "name": "Epic",
+      "subtask": false
+    },
+    "timespent": null,
+    "project": {
+      "self": "https://jira.bz91.ir/rest/api/2/project/11001",
+      "id": "11001",
+      "key": "PLT",
+      "name": "Platform",
+      "projectTypeKey": "software",
+      "avatarUrls": {
+        "48x48": "https://jira.bz91.ir/secure/projectavatar?pid=11001&avatarId=10011",
+        "24x24": "https://jira.bz91.ir/secure/projectavatar?size=small&pid=11001&avatarId=10011",
+        "16x16": "https://jira.bz91.ir/secure/projectavatar?size=xsmall&pid=11001&avatarId=10011",
+        "32x32": "https://jira.bz91.ir/secure/projectavatar?size=medium&pid=11001&avatarId=10011"
+      }
+    },
+    "fixVersions": [],
+    "customfield_10110": null,
+    "customfield_10111": null,
+    "aggregatetimespent": null,
+    "resolution": null,
+    "customfield_10112": null,
+    "customfield_10104": "Sajad'S Manager, Role Assigning in Panel",
+    "customfield_10500": null,
+    "customfield_10105": null,
+    "customfield_10501": null,
+    "customfield_10106": null,
+    "customfield_10107": null,
+    "customfield_10108": null,
+    "customfield_10109": "0|i00r99:",
+    "resolutiondate": null,
+    "workratio": -1,
+    "lastViewed": null,
+    "watches": {
+      "self": "https://jira.bz91.ir/rest/api/2/issue/PLT-1/watchers",
+      "watchCount": 1,
+      "isWatching": false
+    },
+    "created": "2025-01-12T09:51:34.193+0000",
+    "priority": {
+      "self": "https://jira.bz91.ir/rest/api/2/priority/3",
+      "iconUrl": "https://jira.bz91.ir/images/icons/priorities/medium.svg",
+      "name": "Medium",
+      "id": "3"
+    },
+    "customfield_10100": null,
+    "customfield_10101": null,
+    "customfield_10102": null,
+    "labels": [
+      "Panel"
+    ],
+    "customfield_10103": null,
+    "customfield_10301": null,
+    "timeestimate": null,
+    "aggregatetimeoriginalestimate": null,
+    "versions": [],
+    "issuelinks": [],
+    "assignee": null,
+    "updated": "2025-04-22T08:34:28.260+0000",
+    "status": {
+      "self": "https://jira.bz91.ir/rest/api/2/status/10000",
+      "description": "The issue is ready for the assignee to start work on it.",
+      "iconUrl": "https://jira.bz91.ir/",
+      "name": "To Do",
+      "id": "10000",
+      "statusCategory": {
+        "self": "https://jira.bz91.ir/rest/api/2/statuscategory/2",
+        "id": 2,
+        "key": "new",
+        "colorName": "default",
+        "name": "To Do"
+      }
+    },
+    "components": [],
+    "timeoriginalestimate": null,
+    "description": "<p dir=\"auto\">\"As a Sajad's manager, I need to be able to create new customer managers and technical managers and assign them roles and access levels so that their roles in the project are clearly defined.\"<br>\r\n\"به عنوان مدیر سجاد، باید بتوانم مدیران مشتریان و مدیران فنی جدیدی ایجاد کنم و نقش ها و سطوح دسترسی را به آنها اختصاص دهم تا نقش آنها در پروژه به وضوح مشخص شود\"</p>\r\n\r\n<h5 id=\"bkmrk-%E2%9C%85-acceptance-criteri-2\" style=\"-webkit-text-stroke-width:0px; background-color:#ffffff; border:0px; box-sizing:border-box; clear:left; color:#222222; display:block; font-family:-apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,Oxygen,Ubuntu,Roboto,Cantarell,&quot;Fira Sans&quot;,&quot;Droid Sans&quot;,&quot;Helvetica Neue&quot;,sans-serif; font-feature-settings:inherit; font-kerning:inherit; font-optical-sizing:inherit; font-size-adjust:inherit; font-size:1.4em; font-stretch:inherit; font-style:normal; font-variant-alternates:inherit; font-variant-caps:normal; font-variant-east-asian:inherit; font-variant-emoji:inherit; font-variant-ligatures:normal; font-variant-numeric:inherit; font-variant-position:inherit; font-variation-settings:inherit; font-weight:400; letter-spacing:normal; line-height:1.2em; margin-bottom:0.66em; margin-left:0px; margin-right:0px; margin-top:0.785714em; orphans:2; outline-color:#206ea7; outline-width:1px; padding:0px; position:relative; text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-decoration-thickness:initial; text-indent:0px; text-transform:none; vertical-align:baseline; white-space:normal; widows:2; word-spacing:0px\"><span style=\"color:#ecf0f1\"><span style=\"box-sizing:border-box; outline-color:#206ea7; outline-width:1px; vertical-align:baseline\"><span style=\"background-color:#000000\">✅ Acceptance Criteria</span></span></span></h5>\r\n\r\n<p data-end=\"650\" data-start=\"609\" dir=\"auto\" id=\"bkmrk-ac2.1-%E2%80%93-display-mana-1\" style=\"box-sizing:border-box; color:#444444; font-family:-apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,Oxygen,Ubuntu,Roboto,Cantarell,&quot;Fira Sans&quot;,&quot;Droid Sans&quot;,&quot;Helvetica Neue&quot;,sans-serif; margin-bottom:1.375em; margin-left:0px; margin-right:0px; margin-top:0.3em; outline-color:#206ea7; outline-width:1px; overflow-wrap:break-word; text-align:start; vertical-align:baseline; word-break:break-word\"><span style=\"color:#ecf0f1\"><span style=\"box-sizing:border-box; outline-color:#206ea7; outline-width:1px; vertical-align:baseline\"><b data-end=\"650\" data-start=\"609\" style=\"border:0px; box-sizing:border-box; font-family:inherit; font-feature-settings:inherit; font-kerning:inherit; font-optical-sizing:inherit; font-size-adjust:inherit; font-size:inherit; font-stretch:inherit; font-style:inherit; font-variant:inherit; font-variation-settings:inherit; font-weight:bold; line-height:inherit; margin:0px; outline-color:#206ea7; outline-width:1px; padding:0px; vertical-align:baseline\">AC3.1 – Display manager creation form</b></span></span></p>\r\n\r\n<p data-end=\"826\" data-start=\"654\" dir=\"auto\" id=\"bkmrk-given%C2%A0i-am-on-the-ma-1\" style=\"box-sizing:border-box; color:#444444; font-family:-apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,Oxygen,Ubuntu,Roboto,Cantarell,&quot;Fira Sans&quot;,&quot;Droid Sans&quot;,&quot;Helvetica Neue&quot;,sans-serif; margin-bottom:1.375em; margin-left:0px; margin-right:0px; margin-top:0.3em; outline-color:#206ea7; outline-width:1px; overflow-wrap:break-word; text-align:start; vertical-align:baseline; word-break:break-word\"><span style=\"color:#ecf0f1\"><span style=\"box-sizing:border-box; outline-color:#206ea7; outline-width:1px; vertical-align:baseline\"><b data-end=\"675\" data-start=\"666\" style=\"border:0px; box-sizing:border-box; font-family:inherit; font-feature-settings:inherit; font-kerning:inherit; font-optical-sizing:inherit; font-size-adjust:inherit; font-size:inherit; font-stretch:inherit; font-style:inherit; font-variant:inherit; font-variation-settings:inherit; font-weight:bold; line-height:inherit; margin:0px; outline-color:#206ea7; outline-width:1px; padding:0px; vertical-align:baseline\">Given</b>&nbsp;I am on the manager administration page</span><br data-end=\"718\" data-start=\"715\">\r\n<span style=\"box-sizing:border-box; outline-color:#206ea7; outline-width:1px; vertical-align:baseline\"><b data-end=\"728\" data-start=\"720\" style=\"border:0px; box-sizing:border-box; font-family:inherit; font-feature-settings:inherit; font-kerning:inherit; font-optical-sizing:inherit; font-size-adjust:inherit; font-size:inherit; font-stretch:inherit; font-style:inherit; font-variant:inherit; font-variation-settings:inherit; font-weight:bold; line-height:inherit; margin:0px; outline-color:#206ea7; outline-width:1px; padding:0px; vertical-align:baseline\">When</b>&nbsp;I click on the \"Add New Manager\" button</span><br data-end=\"771\" data-start=\"768\">\r\n<span style=\"box-sizing:border-box; outline-color:#206ea7; outline-width:1px; vertical-align:baseline\"><b data-end=\"781\" data-start=\"773\" style=\"border:0px; box-sizing:border-box; font-family:inherit; font-feature-settings:inherit; font-kerning:inherit; font-optical-sizing:inherit; font-size-adjust:inherit; font-size:inherit; font-stretch:inherit; font-style:inherit; font-variant:inherit; font-variation-settings:inherit; font-weight:bold; line-height:inherit; margin:0px; outline-color:#206ea7; outline-width:1px; padding:0px; vertical-align:baseline\">Then</b>&nbsp;I should see a form to enter manager details&nbsp;&nbsp;</span></span></p>\r\n\r\n<div aria-expanded=\"false\" class=\"notranslate\" style=\"transform:translate(440px, 189px)\">&nbsp;</div>\r\n",
+    "timetracking": {},
+    "archiveddate": null,
+    "customfield_10600": null,
+    "attachment": [],
+    "aggregatetimeestimate": null,
+    "summary": "Sajad'S Manager, Role Assigning in Panel",
+    "creator": {
+      "self": "https://jira.bz91.ir/rest/api/2/user?username=m.arefi",
+      "name": "m.arefi",
+      "key": "JIRAUSER10901",
+      "emailAddress": "m.arefi@paya-local.net",
+      "avatarUrls": {
+        "48x48": "https://jira.bz91.ir/secure/useravatar?avatarId=10338",
+        "24x24": "https://jira.bz91.ir/secure/useravatar?size=small&avatarId=10338",
+        "16x16": "https://jira.bz91.ir/secure/useravatar?size=xsmall&avatarId=10338",
+        "32x32": "https://jira.bz91.ir/secure/useravatar?size=medium&avatarId=10338"
+      },
+      "displayName": "Erfan Arefi",
+      "active": false,
+      "timeZone": "Asia/Tehran"
+    },
+    "subtasks": [],
+    "reporter": {
+      "self": "https://jira.bz91.ir/rest/api/2/user?username=m.arefi",
+      "name": "m.arefi",
+      "key": "JIRAUSER10901",
+      "emailAddress": "m.arefi@paya-local.net",
+      "avatarUrls": {
+        "48x48": "https://jira.bz91.ir/secure/useravatar?avatarId=10338",
+        "24x24": "https://jira.bz91.ir/secure/useravatar?size=small&avatarId=10338",
+        "16x16": "https://jira.bz91.ir/secure/useravatar?size=xsmall&avatarId=10338",
+        "32x32": "https://jira.bz91.ir/secure/useravatar?size=medium&avatarId=10338"
+      },
+      "displayName": "Erfan Arefi",
+      "active": false,
+      "timeZone": "Asia/Tehran"
+    },
+    "customfield_10000": "{summaryBean=com.atlassian.jira.plugin.devstatus.rest.SummaryBean@19350619[summary={pullrequest=com.atlassian.jira.plugin.devstatus.rest.SummaryItemBean@5029f33f[byInstanceType={},overall=PullRequestOverallBean{stateCount=0, state='OPEN', details=PullRequestOverallDetails{openCount=0, mergedCount=0, declinedCount=0}}], build=com.atlassian.jira.plugin.devstatus.rest.SummaryItemBean@39794ecc[byInstanceType={},overall=com.atlassian.jira.plugin.devstatus.summary.beans.BuildOverallBean@26d6e2d7[failedBuildCount=0,successfulBuildCount=0,unknownBuildCount=0,count=0,lastUpdated=<null>,lastUpdatedTimestamp=<null>]], review=com.atlassian.jira.plugin.devstatus.rest.SummaryItemBean@213ec438[byInstanceType={},overall=com.atlassian.jira.plugin.devstatus.summary.beans.ReviewsOverallBean@45b7a989[dueDate=<null>,overDue=false,state=<null>,stateCount=0,count=0,lastUpdated=<null>,lastUpdatedTimestamp=<null>]], deployment-environment=com.atlassian.jira.plugin.devstatus.rest.SummaryItemBean@36cb90dd[byInstanceType={},overall=com.atlassian.jira.plugin.devstatus.summary.beans.DeploymentOverallBean@271a1c89[showProjects=false,successfulCount=0,topEnvironments=[],count=0,lastUpdated=<null>,lastUpdatedTimestamp=<null>]], repository=com.atlassian.jira.plugin.devstatus.rest.SummaryItemBean@70521356[byInstanceType={},overall=com.atlassian.jira.plugin.devstatus.summary.beans.CommitOverallBean@8d11734[count=0,lastUpdated=<null>,lastUpdatedTimestamp=<null>]], branch=com.atlassian.jira.plugin.devstatus.rest.SummaryItemBean@6276338b[byInstanceType={},overall=com.atlassian.jira.plugin.devstatus.summary.beans.BranchOverallBean@15ff9518[count=0,lastUpdated=<null>,lastUpdatedTimestamp=<null>]]},configErrors=[],errors=[]], devSummaryJson={\"cachedValue\":{\"errors\":[],\"configErrors\":[],\"summary\":{\"pullrequest\":{\"overall\":{\"count\":0,\"lastUpdated\":null,\"stateCount\":0,\"state\":\"OPEN\",\"details\":{\"openCount\":0,\"mergedCount\":0,\"declinedCount\":0,\"total\":0},\"open\":true},\"byInstanceType\":{}},\"build\":{\"overall\":{\"count\":0,\"lastUpdated\":null,\"failedBuildCount\":0,\"successfulBuildCount\":0,\"unknownBuildCount\":0},\"byInstanceType\":{}},\"review\":{\"overall\":{\"count\":0,\"lastUpdated\":null,\"stateCount\":0,\"state\":null,\"dueDate\":null,\"overDue\":false,\"completed\":false},\"byInstanceType\":{}},\"deployment-environment\":{\"overall\":{\"count\":0,\"lastUpdated\":null,\"topEnvironments\":[],\"showProjects\":false,\"successfulCount\":0},\"byInstanceType\":{}},\"repository\":{\"overall\":{\"count\":0,\"lastUpdated\":null},\"byInstanceType\":{}},\"branch\":{\"overall\":{\"count\":0,\"lastUpdated\":null},\"byInstanceType\":{}}}},\"isStale\":false}}",
+    "aggregateprogress": {
+      "progress": 0,
+      "total": 0
+    },
+    "customfield_10200": null,
+    "environment": null,
+    "duedate": null,
+    "progress": {
+      "progress": 0,
+      "total": 0
+    },
+    "comment": {
+      "comments": [],
+      "maxResults": 0,
+      "total": 0,
+      "startAt": 0
+    },
+    "votes": {
+      "self": "https://jira.bz91.ir/rest/api/2/issue/PLT-1/votes",
+      "votes": 0,
+      "hasVoted": false
+    },
+    "worklog": {
+      "startAt": 0,
+      "maxResults": 20,
+      "total": 0,
+      "worklogs": []
+    },
+    "archivedby": null
+  },
+  "renderedFields": {
+    "issuetype": null,
+    "timespent": null,
+    "project": null,
+    "fixVersions": null,
+    "customfield_10110": null,
+    "customfield_10111": null,
+    "aggregatetimespent": null,
+    "resolution": null,
+    "customfield_10112": null,
+    "customfield_10104": "Sajad&#39;S Manager, Role Assigning in Panel",
+    "customfield_10500": "",
+    "customfield_10105": null,
+    "customfield_10501": "",
+    "customfield_10106": "",
+    "customfield_10107": null,
+    "customfield_10108": null,
+    "customfield_10109": null,
+    "resolutiondate": null,
+    "workratio": null,
+    "lastViewed": null,
+    "watches": null,
+    "created": "12/Jan/25 1:21 PM",
+    "priority": null,
+    "customfield_10100": null,
+    "customfield_10101": null,
+    "customfield_10102": null,
+    "labels": null,
+    "customfield_10103": null,
+    "customfield_10301": null,
+    "timeestimate": null,
+    "aggregatetimeoriginalestimate": null,
+    "versions": null,
+    "issuelinks": null,
+    "assignee": null,
+    "updated": "22/Apr/25 12:04 PM",
+    "status": null,
+    "components": null,
+    "timeoriginalestimate": null,
+    "description": "<div class='je_rdata_container je_html' style='text-align:start'><div class='je_preview'><p dir=\"auto\">\"As a Sajad's manager, I need to be able to create new customer managers and technical managers and assign them roles and access levels so that their roles in the project are clearly defined.\"<br>\r\n\"به عنوان مدیر سجاد، باید بتوانم مدیران مشتریان و مدیران فنی جدیدی ایجاد کنم و نقش ها و سطوح دسترسی را به آنها اختصاص دهم تا نقش آنها در پروژه به وضوح مشخص شود\"</p>\r\n\r\n<h5 style=\"-webkit-text-stroke-width:0px; background-color:#ffffff; border:0px; box-sizing:border-box; clear:left; color:#222222; display:block; font-family:-apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,Oxygen,Ubuntu,Roboto,Cantarell,&quot;Fira Sans&quot;,&quot;Droid Sans&quot;,&quot;Helvetica Neue&quot;,sans-serif; font-feature-settings:inherit; font-kerning:inherit; font-optical-sizing:inherit; font-size-adjust:inherit; font-size:1.4em; font-stretch:inherit; font-style:normal; font-variant-alternates:inherit; font-variant-caps:normal; font-variant-east-asian:inherit; font-variant-emoji:inherit; font-variant-ligatures:normal; font-variant-numeric:inherit; font-variant-position:inherit; font-variation-settings:inherit; font-weight:400; letter-spacing:normal; line-height:1.2em; margin-bottom:0.66em; margin-left:0px; margin-right:0px; margin-top:0.785714em; orphans:2; outline-color:#206ea7; outline-width:1px; padding:0px; position:relative; text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-decoration-thickness:initial; text-indent:0px; text-transform:none; vertical-align:baseline; white-space:normal; widows:2; word-spacing:0px\"><span style=\"color:#ecf0f1\"><span style=\"box-sizing:border-box; outline-color:#206ea7; outline-width:1px; vertical-align:baseline\"><span style=\"background-color:#000000\">✅ Acceptance Criteria</span></span></span></h5>\r\n\r\n<p dir=\"auto\" style=\"box-sizing:border-box; color:#444444; font-family:-apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,Oxygen,Ubuntu,Roboto,Cantarell,&quot;Fira Sans&quot;,&quot;Droid Sans&quot;,&quot;Helvetica Neue&quot;,sans-serif; margin-bottom:1.375em; margin-left:0px; margin-right:0px; margin-top:0.3em; outline-color:#206ea7; outline-width:1px; overflow-wrap:break-word; text-align:start; vertical-align:baseline; word-break:break-word\"><span style=\"color:#ecf0f1\"><span style=\"box-sizing:border-box; outline-color:#206ea7; outline-width:1px; vertical-align:baseline\"><b style=\"border:0px; box-sizing:border-box; font-family:inherit; font-feature-settings:inherit; font-kerning:inherit; font-optical-sizing:inherit; font-size-adjust:inherit; font-size:inherit; font-stretch:inherit; font-style:inherit; font-variant:inherit; font-variation-settings:inherit; font-weight:bold; line-height:inherit; margin:0px; outline-color:#206ea7; outline-width:1px; padding:0px; vertical-align:baseline\">AC3.1 – Display manager creation form</b></span></span></p>\r\n\r\n<p dir=\"auto\" style=\"box-sizing:border-box; color:#444444; font-family:-apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,Oxygen,Ubuntu,Roboto,Cantarell,&quot;Fira Sans&quot;,&quot;Droid Sans&quot;,&quot;Helvetica Neue&quot;,sans-serif; margin-bottom:1.375em; margin-left:0px; margin-right:0px; margin-top:0.3em; outline-color:#206ea7; outline-width:1px; overflow-wrap:break-word; text-align:start; vertical-align:baseline; word-break:break-word\"><span style=\"color:#ecf0f1\"><span style=\"box-sizing:border-box; outline-color:#206ea7; outline-width:1px; vertical-align:baseline\"><b style=\"border:0px; box-sizing:border-box; font-family:inherit; font-feature-settings:inherit; font-kerning:inherit; font-optical-sizing:inherit; font-size-adjust:inherit; font-size:inherit; font-stretch:inherit; font-style:inherit; font-variant:inherit; font-variation-settings:inherit; font-weight:bold; line-height:inherit; margin:0px; outline-color:#206ea7; outline-width:1px; padding:0px; vertical-align:baseline\">Given</b>&nbsp;I am on the manager administration page</span><br>\r\n<span style=\"box-sizing:border-box; outline-color:#206ea7; outline-width:1px; vertical-align:baseline\"><b style=\"border:0px; box-sizing:border-box; font-family:inherit; font-feature-settings:inherit; font-kerning:inherit; font-optical-sizing:inherit; font-size-adjust:inherit; font-size:inherit; font-stretch:inherit; font-style:inherit; font-variant:inherit; font-variation-settings:inherit; font-weight:bold; line-height:inherit; margin:0px; outline-color:#206ea7; outline-width:1px; padding:0px; vertical-align:baseline\">When</b>&nbsp;I click on the \"Add New Manager\" button</span><br>\r\n<span style=\"box-sizing:border-box; outline-color:#206ea7; outline-width:1px; vertical-align:baseline\"><b style=\"border:0px; box-sizing:border-box; font-family:inherit; font-feature-settings:inherit; font-kerning:inherit; font-optical-sizing:inherit; font-size-adjust:inherit; font-size:inherit; font-stretch:inherit; font-style:inherit; font-variant:inherit; font-variation-settings:inherit; font-weight:bold; line-height:inherit; margin:0px; outline-color:#206ea7; outline-width:1px; padding:0px; vertical-align:baseline\">Then</b>&nbsp;I should see a form to enter manager details&nbsp;&nbsp;</span></span></p>\r\n\r\n<div class=\"notranslate\" style=\"transform:translate440px, 189px)\">&nbsp;</div></div><div class='je_sep' style='display:none'>&nbsp;&zwnj;</div><div class='je_cdata' style='display:none'><!--&lt;p dir=\"auto\"&gt;\"As a Sajad's manager, I need to be able to create new customer managers and technical managers and assign them roles and access levels so that their roles in the project are clearly defined.\"&lt;br&gt;\r\n\"به عنوان مدیر سجاد، باید بتوانم مدیران مشتریان و مدیران فنی جدیدی ایجاد کنم و نقش ها و سطوح دسترسی را به آنها اختصاص دهم تا نقش آنها در پروژه به وضوح مشخص شود\"&lt;/p&gt;\r\n\r\n&lt;h5 id=\"bkmrk-%E2%9C%85-acceptance-criteri-2\" style=\"-webkit-text-stroke-width:0px; background-color:#ffffff; border:0px; box-sizing:border-box; clear:left; color:#222222; display:block; font-family:-apple-system,BlinkMacSystemFont,&amp;quot;Segoe UI&amp;quot;,Oxygen,Ubuntu,Roboto,Cantarell,&amp;quot;Fira Sans&amp;quot;,&amp;quot;Droid Sans&amp;quot;,&amp;quot;Helvetica Neue&amp;quot;,sans-serif; font-feature-settings:inherit; font-kerning:inherit; font-optical-sizing:inherit; font-size-adjust:inherit; font-size:1.4em; font-stretch:inherit; font-style:normal; font-variant-alternates:inherit; font-variant-caps:normal; font-variant-east-asian:inherit; font-variant-emoji:inherit; font-variant-ligatures:normal; font-variant-numeric:inherit; font-variant-position:inherit; font-variation-settings:inherit; font-weight:400; letter-spacing:normal; line-height:1.2em; margin-bottom:0.66em; margin-left:0px; margin-right:0px; margin-top:0.785714em; orphans:2; outline-color:#206ea7; outline-width:1px; padding:0px; position:relative; text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-decoration-thickness:initial; text-indent:0px; text-transform:none; vertical-align:baseline; white-space:normal; widows:2; word-spacing:0px\"&gt;&lt;span style=\"color:#ecf0f1\"&gt;&lt;span style=\"box-sizing:border-box; outline-color:#206ea7; outline-width:1px; vertical-align:baseline\"&gt;&lt;span style=\"background-color:#000000\"&gt;✅ Acceptance Criteria&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;/h5&gt;\r\n\r\n&lt;p data-end=\"650\" data-start=\"609\" dir=\"auto\" id=\"bkmrk-ac2.1-%E2%80%93-display-mana-1\" style=\"box-sizing:border-box; color:#444444; font-family:-apple-system,BlinkMacSystemFont,&amp;quot;Segoe UI&amp;quot;,Oxygen,Ubuntu,Roboto,Cantarell,&amp;quot;Fira Sans&amp;quot;,&amp;quot;Droid Sans&amp;quot;,&amp;quot;Helvetica Neue&amp;quot;,sans-serif; margin-bottom:1.375em; margin-left:0px; margin-right:0px; margin-top:0.3em; outline-color:#206ea7; outline-width:1px; overflow-wrap:break-word; text-align:start; vertical-align:baseline; word-break:break-word\"&gt;&lt;span style=\"color:#ecf0f1\"&gt;&lt;span style=\"box-sizing:border-box; outline-color:#206ea7; outline-width:1px; vertical-align:baseline\"&gt;&lt;b data-end=\"650\" data-start=\"609\" style=\"border:0px; box-sizing:border-box; font-family:inherit; font-feature-settings:inherit; font-kerning:inherit; font-optical-sizing:inherit; font-size-adjust:inherit; font-size:inherit; font-stretch:inherit; font-style:inherit; font-variant:inherit; font-variation-settings:inherit; font-weight:bold; line-height:inherit; margin:0px; outline-color:#206ea7; outline-width:1px; padding:0px; vertical-align:baseline\"&gt;AC3.1 – Display manager creation form&lt;/b&gt;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;\r\n\r\n&lt;p data-end=\"826\" data-start=\"654\" dir=\"auto\" id=\"bkmrk-given%C2%A0i-am-on-the-ma-1\" style=\"box-sizing:border-box; color:#444444; font-family:-apple-system,BlinkMacSystemFont,&amp;quot;Segoe UI&amp;quot;,Oxygen,Ubuntu,Roboto,Cantarell,&amp;quot;Fira Sans&amp;quot;,&amp;quot;Droid Sans&amp;quot;,&amp;quot;Helvetica Neue&amp;quot;,sans-serif; margin-bottom:1.375em; margin-left:0px; margin-right:0px; margin-top:0.3em; outline-color:#206ea7; outline-width:1px; overflow-wrap:break-word; text-align:start; vertical-align:baseline; word-break:break-word\"&gt;&lt;span style=\"color:#ecf0f1\"&gt;&lt;span style=\"box-sizing:border-box; outline-color:#206ea7; outline-width:1px; vertical-align:baseline\"&gt;&lt;b data-end=\"675\" data-start=\"666\" style=\"border:0px; box-sizing:border-box; font-family:inherit; font-feature-settings:inherit; font-kerning:inherit; font-optical-sizing:inherit; font-size-adjust:inherit; font-size:inherit; font-stretch:inherit; font-style:inherit; font-variant:inherit; font-variation-settings:inherit; font-weight:bold; line-height:inherit; margin:0px; outline-color:#206ea7; outline-width:1px; padding:0px; vertical-align:baseline\"&gt;Given&lt;/b&gt;&amp;nbsp;I am on the manager administration page&lt;/span&gt;&lt;br data-end=\"718\" data-start=\"715\"&gt;\r\n&lt;span style=\"box-sizing:border-box; outline-color:#206ea7; outline-width:1px; vertical-align:baseline\"&gt;&lt;b data-end=\"728\" data-start=\"720\" style=\"border:0px; box-sizing:border-box; font-family:inherit; font-feature-settings:inherit; font-kerning:inherit; font-optical-sizing:inherit; font-size-adjust:inherit; font-size:inherit; font-stretch:inherit; font-style:inherit; font-variant:inherit; font-variation-settings:inherit; font-weight:bold; line-height:inherit; margin:0px; outline-color:#206ea7; outline-width:1px; padding:0px; vertical-align:baseline\"&gt;When&lt;/b&gt;&amp;nbsp;I click on the \"Add New Manager\" button&lt;/span&gt;&lt;br data-end=\"771\" data-start=\"768\"&gt;\r\n&lt;span style=\"box-sizing:border-box; outline-color:#206ea7; outline-width:1px; vertical-align:baseline\"&gt;&lt;b data-end=\"781\" data-start=\"773\" style=\"border:0px; box-sizing:border-box; font-family:inherit; font-feature-settings:inherit; font-kerning:inherit; font-optical-sizing:inherit; font-size-adjust:inherit; font-size:inherit; font-stretch:inherit; font-style:inherit; font-variant:inherit; font-variation-settings:inherit; font-weight:bold; line-height:inherit; margin:0px; outline-color:#206ea7; outline-width:1px; padding:0px; vertical-align:baseline\"&gt;Then&lt;/b&gt;&amp;nbsp;I should see a form to enter manager details&amp;nbsp;&amp;nbsp;&lt;/span&gt;&lt;/span&gt;&lt;/p&gt;\r\n\r\n&lt;div aria-expanded=\"false\" class=\"notranslate\" style=\"transform:translate(440px, 189px)\"&gt;&amp;nbsp;&lt;/div&gt;\r\n--></div><div class='je_cdata_js je_cgt' style='display:none'><!----></div><div class='je_cdata_styles je_cgt' style='display:none'><!----></div><div class='je_pr_rrj je_cgt' style='display:none'><!--[]--></div><div class='je_pr_ssj je_cgt' style='display:none'><!--{\"sf\":true,\"dir_auto\":true}--></div><div class='je_pr_atj je_cgt' style='display:none'><!--[]--></div><span class='jeditor_renderer' renderer='html' key='PLT-1' name='8800329c2f0ac92042f4ffe503581efa' style='display:none'></span></div>",
+    "timetracking": {},
+    "archiveddate": null,
+    "customfield_10600": null,
+    "attachment": [],
+    "aggregatetimeestimate": null,
+    "summary": null,
+    "creator": null,
+    "subtasks": null,
+    "reporter": null,
+    "customfield_10000": null,
+    "aggregateprogress": null,
+    "customfield_10200": null,
+    "environment": "",
+    "duedate": null,
+    "progress": null,
+    "comment": {
+      "comments": [],
+      "maxResults": 0,
+      "total": 0,
+      "startAt": 0
+    },
+    "votes": null,
+    "worklog": {
+      "startAt": 0,
+      "maxResults": 20,
+      "total": 0,
+      "worklogs": []
+    },
+    "archivedby": null
+  },
+  "names": {
+    "issuetype": "Issue Type",
+    "timespent": "Time Spent",
+    "project": "Project",
+    "fixVersions": "Fix Version/s",
+    "customfield_10110": "Story Points",
+    "customfield_10111": "Team",
+    "aggregatetimespent": "Σ Time Spent",
+    "resolution": "Resolution",
+    "customfield_10112": "issueFunction",
+    "customfield_10104": "Epic Name",
+    "customfield_10500": "GtmhubObjectID",
+    "customfield_10105": "Epic Status",
+    "customfield_10501": "GtmhubTaskParentType",
+    "customfield_10106": "Epic Colour",
+    "customfield_10107": "Sprint",
+    "customfield_10108": "Epic Link",
+    "customfield_10109": "Rank",
+    "resolutiondate": "Resolved",
+    "workratio": "Work Ratio",
+    "lastViewed": "Last Viewed",
+    "watches": "Watchers",
+    "created": "Created",
+    "priority": "Priority",
+    "customfield_10100": "Parent Link",
+    "customfield_10101": "Target start",
+    "customfield_10102": "Target end",
+    "labels": "Labels",
+    "customfield_10103": "Original story points",
+    "customfield_10301": "Collaborators",
+    "timeestimate": "Remaining Estimate",
+    "aggregatetimeoriginalestimate": "Σ Original Estimate",
+    "versions": "Affects Version/s",
+    "issuelinks": "Linked Issues",
+    "assignee": "Assignee",
+    "updated": "Updated",
+    "status": "Status",
+    "components": "Component/s",
+    "timeoriginalestimate": "Original Estimate",
+    "description": "Description",
+    "timetracking": "Time Tracking",
+    "archiveddate": "Archived",
+    "customfield_10600": "Reviewer",
+    "attachment": "Attachment",
+    "aggregatetimeestimate": "Σ Remaining Estimate",
+    "summary": "Summary",
+    "creator": "Creator",
+    "subtasks": "Sub-Tasks",
+    "reporter": "Reporter",
+    "customfield_10000": "Development",
+    "aggregateprogress": "Σ Progress",
+    "customfield_10200": "Flagged",
+    "environment": "Environment",
+    "duedate": "Due Date",
+    "progress": "Progress",
+    "comment": "Comment",
+    "votes": "Votes",
+    "worklog": "Log Work",
+    "archivedby": "Archiver"
+  },
+  "schema": {
+    "issuetype": {
+      "type": "issuetype",
+      "system": "issuetype"
+    },
+    "timespent": {
+      "type": "number",
+      "system": "timespent"
+    },
+    "project": {
+      "type": "project",
+      "system": "project"
+    },
+    "fixVersions": {
+      "type": "array",
+      "items": "version",
+      "system": "fixVersions"
+    },
+    "customfield_10110": {
+      "type": "number",
+      "custom": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+      "customId": 10110
+    },
+    "customfield_10111": {
+      "type": "any",
+      "custom": "com.atlassian.teams:rm-teams-custom-field-team",
+      "customId": 10111
+    },
+    "aggregatetimespent": {
+      "type": "number",
+      "system": "aggregatetimespent"
+    },
+    "resolution": {
+      "type": "resolution",
+      "system": "resolution"
+    },
+    "customfield_10112": {
+      "type": "any",
+      "custom": "com.onresolve.jira.groovy.groovyrunner:jqlFunctionsCustomFieldType",
+      "customId": 10112
+    },
+    "customfield_10104": {
+      "type": "string",
+      "custom": "com.pyxis.greenhopper.jira:gh-epic-label",
+      "customId": 10104
+    },
+    "customfield_10500": {
+      "type": "string",
+      "custom": "com.atlassian.jira.plugin.system.customfieldtypes:textfield",
+      "customId": 10500
+    },
+    "customfield_10105": {
+      "type": "option",
+      "custom": "com.pyxis.greenhopper.jira:gh-epic-status",
+      "customId": 10105
+    },
+    "customfield_10501": {
+      "type": "string",
+      "custom": "com.atlassian.jira.plugin.system.customfieldtypes:textfield",
+      "customId": 10501
+    },
+    "customfield_10106": {
+      "type": "string",
+      "custom": "com.pyxis.greenhopper.jira:gh-epic-color",
+      "customId": 10106
+    },
+    "customfield_10107": {
+      "type": "array",
+      "items": "string",
+      "custom": "com.pyxis.greenhopper.jira:gh-sprint",
+      "customId": 10107
+    },
+    "customfield_10108": {
+      "type": "any",
+      "custom": "com.pyxis.greenhopper.jira:gh-epic-link",
+      "customId": 10108
+    },
+    "customfield_10109": {
+      "type": "any",
+      "custom": "com.pyxis.greenhopper.jira:gh-lexo-rank",
+      "customId": 10109
+    },
+    "resolutiondate": {
+      "type": "datetime",
+      "system": "resolutiondate"
+    },
+    "workratio": {
+      "type": "number",
+      "system": "workratio"
+    },
+    "lastViewed": {
+      "type": "datetime",
+      "system": "lastViewed"
+    },
+    "watches": {
+      "type": "watches",
+      "system": "watches"
+    },
+    "created": {
+      "type": "datetime",
+      "system": "created"
+    },
+    "priority": {
+      "type": "priority",
+      "system": "priority"
+    },
+    "customfield_10100": {
+      "type": "any",
+      "custom": "com.atlassian.jpo:jpo-custom-field-parent",
+      "customId": 10100
+    },
+    "customfield_10101": {
+      "type": "date",
+      "custom": "com.atlassian.jpo:jpo-custom-field-baseline-start",
+      "customId": 10101
+    },
+    "customfield_10102": {
+      "type": "date",
+      "custom": "com.atlassian.jpo:jpo-custom-field-baseline-end",
+      "customId": 10102
+    },
+    "labels": {
+      "type": "array",
+      "items": "string",
+      "system": "labels"
+    },
+    "customfield_10103": {
+      "type": "number",
+      "custom": "com.atlassian.jpo:jpo-custom-field-original-story-points",
+      "customId": 10103
+    },
+    "customfield_10301": {
+      "type": "array",
+      "items": "user",
+      "custom": "com.atlassian.jira.plugin.system.customfieldtypes:multiuserpicker",
+      "customId": 10301
+    },
+    "timeestimate": {
+      "type": "number",
+      "system": "timeestimate"
+    },
+    "aggregatetimeoriginalestimate": {
+      "type": "number",
+      "system": "aggregatetimeoriginalestimate"
+    },
+    "versions": {
+      "type": "array",
+      "items": "version",
+      "system": "versions"
+    },
+    "issuelinks": {
+      "type": "array",
+      "items": "issuelinks",
+      "system": "issuelinks"
+    },
+    "assignee": {
+      "type": "user",
+      "system": "assignee"
+    },
+    "updated": {
+      "type": "datetime",
+      "system": "updated"
+    },
+    "status": {
+      "type": "status",
+      "system": "status"
+    },
+    "components": {
+      "type": "array",
+      "items": "component",
+      "system": "components"
+    },
+    "timeoriginalestimate": {
+      "type": "number",
+      "system": "timeoriginalestimate"
+    },
+    "description": {
+      "type": "string",
+      "system": "description"
+    },
+    "timetracking": {
+      "type": "timetracking",
+      "system": "timetracking"
+    },
+    "archiveddate": {
+      "type": "datetime",
+      "system": "archiveddate"
+    },
+    "customfield_10600": {
+      "type": "array",
+      "items": "user",
+      "custom": "com.atlassian.jira.plugin.system.customfieldtypes:multiuserpicker",
+      "customId": 10600
+    },
+    "attachment": {
+      "type": "array",
+      "items": "attachment",
+      "system": "attachment"
+    },
+    "aggregatetimeestimate": {
+      "type": "number",
+      "system": "aggregatetimeestimate"
+    },
+    "summary": {
+      "type": "string",
+      "system": "summary"
+    },
+    "creator": {
+      "type": "user",
+      "system": "creator"
+    },
+    "subtasks": {
+      "type": "array",
+      "items": "issuelinks",
+      "system": "subtasks"
+    },
+    "reporter": {
+      "type": "user",
+      "system": "reporter"
+    },
+    "customfield_10000": {
+      "type": "any",
+      "custom": "com.atlassian.jira.plugins.jira-development-integration-plugin:devsummary",
+      "customId": 10000
+    },
+    "aggregateprogress": {
+      "type": "progress",
+      "system": "aggregateprogress"
+    },
+    "customfield_10200": {
+      "type": "array",
+      "items": "option",
+      "custom": "com.atlassian.jira.plugin.system.customfieldtypes:multicheckboxes",
+      "customId": 10200
+    },
+    "environment": {
+      "type": "string",
+      "system": "environment"
+    },
+    "duedate": {
+      "type": "date",
+      "system": "duedate"
+    },
+    "progress": {
+      "type": "progress",
+      "system": "progress"
+    },
+    "comment": {
+      "type": "comments-page",
+      "system": "comment"
+    },
+    "votes": {
+      "type": "votes",
+      "system": "votes"
+    },
+    "worklog": {
+      "type": "array",
+      "items": "worklog",
+      "system": "worklog"
+    },
+    "archivedby": {
+      "type": "user",
+      "system": "archivedby"
+    }
+  }
+}

@@ -1,0 +1,1667 @@
+{
+  "metadata": {
+    "timestamp": "20251027_121428",
+    "project": "OP",
+    "sprint": null,
+    "user": "Farshid GhelichKhani",
+    "total_issues": 17,
+    "issues_with_problems": 17
+  },
+  "user_reports": [
+    {
+      "username": "Farshid GhelichKhani",
+      "email": null,
+      "total_issues": 17,
+      "issues_with_problems": 17,
+      "quality_issues": [
+        {
+          "issue_key": "OP-103",
+          "issue_summary": "تهیه ردیاب خطاها در جیرا",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 70.0,
+          "issues_found": [
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-25 11:43:59.430000+00:00",
+          "updated": "2025-10-27 06:32:45.013000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-25 13:20:00+00:00",
+              "comment": "<p dir=\"auto\">این تسک ۳ ساعت از من زمان برد&nbsp;<br>\r\nولی اسکریپی نوشتم که تمام مشکلات تسک های اون کاربر رو در این اسپرینت گزارش می دهد جزییات رو به دکتر توضیح میدم فردا&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-26 11:00:00+00:00",
+              "comment": "<p dir=\"auto\">فایل نهایی</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-26 13:20:00+00:00",
+              "comment": "<p dir=\"auto\">مجدد روی پروژه کار کردمم یکم اشتباهات داشت&nbsp;<br>\r\nالان ظاهر ui هم دارد&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-26 16:35:00+00:00",
+              "comment": "<p dir=\"auto\">یک رابط کاربری زیبا برای راحتی کاربر پیاده سازی شد&nbsp;<br>\r\n<span class=\"image-wrap\" style=\"\"><img src=\"https://jira.bz91.ir/plugins/servlet/jeditor_file_provider?imgId=ckupload20251026840685458549591541&amp;fileName=pastedImage_10_26_2025__19_35_49_999.png\" alt=\"pastedImage_10_26_2025__19_35_49_999.png\" class=\"je-pasted-image\" width=\"553\" height=\"293\" style=\"border: 0px solid black;\"></span></p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">این تسک ۳ ساعت از من زمان برد&nbsp;<br>\r\nولی اسکریپی نوشتم که تمام مشکلات تسک های اون کاربر رو در این اسپرینت گزارش می دهد جزییات رو به دکتر توضیح میدم فردا&nbsp;</p>\r\n",
+              "created": "2025-10-25 13:22:13.403000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">فایل نهایی</p>\r\n",
+              "created": "2025-10-26 11:01:05.863000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">مجدد روی پروژه کار کردمم یکم اشتباهات داشت&nbsp;<br>\r\nالان ظاهر ui هم دارد&nbsp;</p>\r\n",
+              "created": "2025-10-26 13:20:50.043000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "body": "<p dir=\"auto\">یک رابط کاربر برای راحتی بهتر برای کاربر پیاده سازی شد&nbsp;<br>\r\n<span class=\"image-wrap\" style=\"\"><img src=\"https://jira.bz91.ir/secure/attachment/13764/pastedImage_10_26_2025__19_35_15_404.png\" alt=\"pastedImage_10_26_2025__19_35_15_404.png\" class=\"je-pasted-image\" width=\"904\" height=\"479\" style=\"border: 0px solid black;\"></span></p>\r\n",
+              "created": "2025-10-26 16:35:22.607000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">یک رابط کاربری زیبا برای راحتی کاربر پیاده سازی شد&nbsp;<br>\r\n<span class=\"image-wrap\" style=\"\"><img src=\"https://jira.bz91.ir/secure/attachment/13765/pastedImage_10_26_2025__19_35_49_999.png\" alt=\"pastedImage_10_26_2025__19_35_49_999.png\" class=\"je-pasted-image\" width=\"553\" height=\"293\" style=\"border: 0px solid black;\"></span></p>\r\n",
+              "created": "2025-10-26 16:36:07.107000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "body": "<p dir=\"auto\"><a href=\"http://10.17.111.10:5000\">http://10.17.111.10:5000</a>&nbsp;</p>\r\n",
+              "created": "2025-10-27 06:32:45.013000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 28800,
+          "total_time_spent_formatted": "8h"
+        },
+        {
+          "issue_key": "OP-102",
+          "issue_summary": "ساخت اسکریپت گزارش گیر از متر موست ",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 70.0,
+          "issues_found": [
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-25 11:40:25.787000+00:00",
+          "updated": "2025-10-26 10:59:58.867000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-10-25 13:22:00+00:00",
+              "comment": "<p dir=\"auto\">این اسکریپت با توکن متر موست کار میکند فایل برای دکتر ارسال شده این اسکریپت طبق نیاز گزارش اولی پیام و اخرین پیام در روز های خواسته شده را به ما میدهد</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-26 10:59:00+00:00",
+              "comment": "<p dir=\"auto\">فایل نهایی :<br>\r\n&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">این اسکریپت با توکن متر موست کار میکند فایل برای دکتر ارسال شده این اسکریپت طبق نیاز گزارش اولی پیام و اخرین پیام در روز های خواسته شده را به ما میدهد</p>\r\n",
+              "created": "2025-10-25 13:23:20.383000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">فایل نهایی :<br>\r\n&nbsp;</p>\r\n",
+              "created": "2025-10-26 10:59:58.867000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 9000,
+          "total_time_spent_formatted": "2h 30m"
+        },
+        {
+          "issue_key": "OP-101",
+          "issue_summary": "پیگیری پروژه مانیتورینگ ",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 40.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-25 06:08:02.847000+00:00",
+          "updated": "2025-10-25 13:23:57.817000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-10-25 13:23:00+00:00",
+              "comment": "<p dir=\"auto\">با اقای صیادی تماس گرفته شد ولی پاسخ نداد پیام هم ارسال شد ولی جوابی نیومد&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">با اقای صیادی تماس گرفته شد ولی پاسخ نداد پیام هم ارسال شد ولی جوابی نیومد&nbsp;</p>\r\n",
+              "created": "2025-10-25 13:23:57.817000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 1800,
+          "total_time_spent_formatted": "30m"
+        },
+        {
+          "issue_key": "OP-100",
+          "issue_summary": "پیدا کردن ابزار جدید برای ارتباط  اعضا تیم  ",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 40.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-25 06:07:05.813000+00:00",
+          "updated": "2025-10-25 13:25:33.033000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-25 13:24:00+00:00",
+              "comment": "<p dir=\"auto\">دیسکورد ابزار خوبیه ولی فیلتر است باید برسی کنم فیتر رو رد کنم&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">دیسکورد ابزار خوبیه ولی فیلتر است باید برسی کنم فیتر رو رد کنم&nbsp;</p>\r\n",
+              "created": "2025-10-25 13:25:33.033000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 3600,
+          "total_time_spent_formatted": "1h"
+        },
+        {
+          "issue_key": "OP-99",
+          "issue_summary": "پیدا کردن راه حل ضبط جلسات",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "Backlog",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 40.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-25 05:50:42.717000+00:00",
+          "updated": "2025-10-25 06:34:26.337000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "OP-98",
+          "issue_summary": "انجام نظرسنجی در مورد اعضای تیم",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Mostafa Bazzaz",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 40.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-19 11:55:30.743000+00:00",
+          "updated": "2025-10-21 11:24:50.977000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-10-21 11:21:00+00:00",
+              "comment": "<p dir=\"auto\">فرم هر شخص ساخته شد در گوگل فرم&nbsp;<br>\r\nاکسل هر شخص نیز ساخته شد&nbsp;<br>\r\nریپورت تجمیعی هم ساخته شد&nbsp;<br>\r\nاین کار نصف روز از من زمان گرفت&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">فرم هر شخص ساخته شد در گوگل فرم&nbsp;<br>\r\nاکسل هر شخص نیز ساخته شد&nbsp;<br>\r\nریپورت تجمیعی هم ساخته شد&nbsp;<br>\r\nاین کار نصف روز از من زمان گرفت&nbsp;</p>\r\n",
+              "created": "2025-10-21 11:24:50.977000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 14400,
+          "total_time_spent_formatted": "4h"
+        },
+        {
+          "issue_key": "OP-97",
+          "issue_summary": "پیگیری خرید vm",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 40.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-19 08:18:47.897000+00:00",
+          "updated": "2025-10-21 05:02:11.677000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-20 12:41:00+00:00",
+              "comment": "<p dir=\"auto\">با اقای حستی تماس گرفته شد&nbsp;<br>\r\nالان ایثار همه چیش اوکی شده&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Farshid GhelichKhani",
+              "body": "<p dir=\"auto\">ایمیل برای اقای صیادی فرستاده شد&nbsp;<br>\r\nتماس با اقای صیادی و حسنی گرفته شد ولی جواب ندادند</p>\r\n",
+              "created": "2025-10-19 08:19:38.320000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">با هاقای حستی تماس گرفته شد&nbsp;<br>\r\nالان ایثار همه چیش اوکی شده&nbsp;</p>\r\n",
+              "created": "2025-10-20 12:41:47.247000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">با اقای حستی تماس گرفته شد&nbsp;<br>\r\nالان ایثار همه چیش اوکی شده&nbsp;</p>\r\n",
+              "created": "2025-10-21 05:02:11.677000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 3600,
+          "total_time_spent_formatted": "1h"
+        },
+        {
+          "issue_key": "OP-96",
+          "issue_summary": "پیگیری کارهای آقای فعلی طبق ایمیل پیوست شده",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Mostafa Bazzaz",
+          "status": "In Progress",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 40.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14 14:11:58.827000+00:00",
+          "updated": "2025-10-15 08:40:00.860000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "15m",
+              "time_spent_seconds": 900,
+              "started": "2025-10-15 08:38:00+00:00",
+              "comment": "<p dir=\"auto\">برای اقای حسنی ایمیل فوق ارسال شد و دکتر بزاز و اقای افراد ccشدند&nbsp;<br>\r\nاگر پیگیری نشد تماس میگیرم&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Farshid GhelichKhani",
+              "body": "<p dir=\"auto\">چهارشنبه صبح با اقای حسنی تماس گرفتم مرخصی بود&nbsp;<br>\r\nانشالا شنبه صبح پیگیری میکنم&nbsp;</p>\r\n",
+              "created": "2025-10-15 07:17:24.927000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">برای اقای حسنی ایمیل فوق ارسال شد و دکتر بزاز و اقای افراد ccشدند&nbsp;<br>\r\nاگر پیگیری نشد تماس میگیرم&nbsp;</p>\r\n",
+              "created": "2025-10-15 08:40:00.860000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 900,
+          "total_time_spent_formatted": "15m"
+        },
+        {
+          "issue_key": "OP-95",
+          "issue_summary": "اقای شادمانی ",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "Done",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 40.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14 10:25:57.990000+00:00",
+          "updated": "2025-10-15 05:59:04.757000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "OP-94",
+          "issue_summary": "پیگیری vpn و kerio برای اعضای جدید",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 70.0,
+          "issues_found": [
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14 09:38:43.813000+00:00",
+          "updated": "2025-10-15 10:01:52.597000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-14 13:15:00+00:00",
+              "comment": "<p dir=\"auto\">با اقای افراد و حسنی و جلالی تماس گرفته شد&nbsp;<br>\r\nقرار شد اقای حسنی فرم های افراد جدید رو تحویل اقای افراد بده&nbsp;<br>\r\nمن فردا مجدد پیگیری میکنم&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1m",
+              "time_spent_seconds": 60,
+              "started": "2025-10-15 07:12:00+00:00",
+              "comment": "<p dir=\"auto\">دسترسی خانم صمدی اوکی شده</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">با اقای افراد و حسنی و جلالی تماس گرفته شد&nbsp;<br>\r\nقرار شد اقای حسنی فرم های افراد جدید رو تحویل اقای افراد بده&nbsp;<br>\r\nمن فردا مجدد پیگیری میکنم&nbsp;</p>\r\n",
+              "created": "2025-10-14 13:16:54.140000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">دسترسی خانم صمدی اوکی شده</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-10-15 07:12:43.603000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 3660,
+          "total_time_spent_formatted": "1h 1m"
+        },
+        {
+          "issue_key": "OP-93",
+          "issue_summary": "پیگیری جذب نیروی دواپس ",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Mostafa Bazzaz",
+          "status": "In Progress",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 40.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14 08:48:26.810000+00:00",
+          "updated": "2025-10-19 10:59:56.293000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-15 05:59:00+00:00",
+              "comment": "<p dir=\"auto\">با تمامی کارجویات تایید شده تماس گرفته شد و جزیات مصاحبه اولیه در اکسل ثبت شد</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-15 08:33:00+00:00",
+              "comment": "<p dir=\"auto\">مجدد با کسانی که دیروز&nbsp; جواب نداده بودند تماس گرفته ام ومصاحبه اولیه انجام دادم&nbsp;<br>\r\nاکسل جزیات مصاحبه اماده اس&nbsp;<br>\r\nایثار ندیده هنوز لیست رزومه ها رو باید برای ایشون هم بفرستم&nbsp;</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-10-16 19:54:00+00:00",
+              "comment": "<p dir=\"auto\">ساخت اکسل برای کسانی که تایید اوله شدند و دعوت شدن مصاحبه حضوری</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-19 10:59:00+00:00",
+              "comment": "<p dir=\"auto\" style=\"text-align:start\">ابدیت اکسل برای کسانی که تایید اوله شدند و دعوت شدن مصاحبه حضوری بر&nbsp; ایی سه شنبهست شد&nbsp;</p>\r\n\r\n<p dir=\"auto\" style=\"text-align:start\">&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">با تمامی کارجویات تایید شده تماس گرفته شد و جزیات مصاحبه اولیه در اکسل ثبت شد</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-10-15 06:00:02.927000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">مجدد با کسانی که دیروز&nbsp; جواب نداده بودند تماس گرفته ام ومصاحبه اولیه انجام دادم&nbsp;<br>\r\nاکسل جزیات مصاحبه اماده اس&nbsp;<br>\r\nایثار ندیده هنوز لیست رزومه ها رو باید برای ایشون هم بفرستم&nbsp;</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-10-15 08:36:31.353000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">ساخت اکسل برای کسانی که تایید اوله شدند و دعوت شدن مصاحبه حضوری</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-10-16 19:55:04.553000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\" style=\"text-align:start\">ابدیت اکسل برای کسانی که تایید اوله شدند و دعوت شدن مصاحبه حضوری بر&nbsp; ایی سه شنبهست شد&nbsp;</p>\r\n\r\n<p dir=\"auto\" style=\"text-align:start\">&nbsp;</p>\r\n",
+              "created": "2025-10-19 10:59:56.293000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 23400,
+          "total_time_spent_formatted": "6h 30m"
+        },
+        {
+          "issue_key": "OP-91",
+          "issue_summary": "ست کردن قرار مصاحبه با آقای محمدجواد احمدی",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "MRM",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 40.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-05-28 07:43:45.793000+00:00",
+          "updated": "2025-06-02 12:54:26.963000+00:00",
+          "worklogs": [],
+          "comments": [
+            {
+              "author": "Farshid GhelichKhani",
+              "body": "<p dir=\"auto\">برای سه شنبه به صورت انلاین با اقای محمد زاده ست شد&nbsp;</p>\r\n",
+              "created": "2025-06-02 12:54:24.867000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "OP-90",
+          "issue_summary": "درخواست ایجاد ایمیل و ساخت اکانت جدید ChatGPT برای تیم هوش مصنوعی",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "MRM",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 40.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-05-28 06:30:26.157000+00:00",
+          "updated": "2025-10-15 10:01:22.003000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "OP-88",
+          "issue_summary": "ست کردن مصاحبه آنلاین با دو کاندید بک‌اند سرباز",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Mostafa Bazzaz",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 40.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-05-03 12:33:44.893000+00:00",
+          "updated": "2025-06-02 12:53:55.147000+00:00",
+          "worklogs": [],
+          "comments": [
+            {
+              "author": "Sina AllahKaram",
+              "body": "<p dir=\"auto\">لطفا زمان&nbsp;&nbsp;مصاحبه ها برا اساس زمان های آزاد بنده که در&nbsp;Kerio مشخص است تنظیم شود. Calender بنده با شما به اشتراک گذاشته شده است.</p>\r\n",
+              "created": "2025-05-04 12:29:11.937000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "body": "<p dir=\"auto\">تایید نشده اند&nbsp;</p>\r\n",
+              "created": "2025-06-02 12:53:53.277000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "OP-87",
+          "issue_summary": "ست کردن قرار مصاحبه اسکرام مستر part4",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Navid Nouri",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 40.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-05-03 11:55:58.870000+00:00",
+          "updated": "2025-06-02 12:53:34.197000+00:00",
+          "worklogs": [],
+          "comments": [
+            {
+              "author": "Mohammad Naghiyan",
+              "body": "<p dir=\"auto\">سلام باتوجه به جذب اقای خباز دیگر زنگی به انها زده نشد</p>\r\n",
+              "created": "2025-06-01 05:51:20.993000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "body": "<p dir=\"auto\">با تک تک تماس گرفته شده همه مشغول شده اند یا علاقه ای به همکاری ندارند</p>\r\n",
+              "created": "2025-06-02 11:29:54.717000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "OP-86",
+          "issue_summary": "ست کردن قرار مصاحبه اسکرام مستر part3",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Navid Nouri",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 40.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-04-26 06:51:01.230000+00:00",
+          "updated": "2025-06-02 12:53:26.503000+00:00",
+          "worklogs": [],
+          "comments": [
+            {
+              "author": "Mohammad Naghiyan",
+              "body": "<p dir=\"auto\">سلام باتوجه به جذب اقای خباز دیگر زنگی به انها زده نشد</p>\r\n",
+              "created": "2025-06-01 05:51:15.233000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "body": "<p dir=\"auto\">اقای باقر : علاقه مند به همکاری و 1 روز قبل برای جلسه انلاین با ایشون تماس گرفته شود&nbsp;</p>\r\n\r\n<p dir=\"auto\">اقای باقری پور :علاقه مند به همکاری و 1 روز قبل برای جلسه انلاین با ایشون تماس گرفته شود</p>\r\n\r\n<p dir=\"auto\">اقای قاسمی :علاقه مند به همکاری و دوشنبه ساعت 2 با نوید جلسه انلاین ست شده&nbsp;</p>\r\n",
+              "created": "2025-06-02 11:28:52.107000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "body": "<p dir=\"auto\">تست دسترسی</p>\r\n",
+              "created": "2025-06-02 12:50:27.503000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "OP-85",
+          "issue_summary": "ست کردن قرار مصاحبه اسکرام مستر part1",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Navid Nouri",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 40.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-04-12 12:00:40.553000+00:00",
+          "updated": "2025-06-02 12:50:55.250000+00:00",
+          "worklogs": [],
+          "comments": [
+            {
+              "author": "Mohammad Naghiyan",
+              "body": "<p dir=\"auto\">سلام باتوجه به جذب اقای خباز دیگر زنگی به انها زده نشد</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-06-01 05:50:33.537000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "body": "<p dir=\"auto\">اقای گیتی علاقه ای به همکاری نداشتند&nbsp;</p>\r\n\r\n<p dir=\"auto\">اقای بیداری مشغول شده اند&nbsp;</p>\r\n\r\n<p dir=\"auto\">اقای جعفری جواب نداد</p>\r\n",
+              "created": "2025-06-02 11:24:44.940000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        }
+      ],
+      "all_issues": [
+        {
+          "issue_key": "OP-103",
+          "issue_summary": "تهیه ردیاب خطاها در جیرا",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 70.0,
+          "issues_found": [
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-25T11:43:59.430000+00:00",
+          "updated": "2025-10-27T06:32:45.013000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-25T13:20:00+00:00",
+              "comment": "<p dir=\"auto\">این تسک ۳ ساعت از من زمان برد&nbsp;<br>\r\nولی اسکریپی نوشتم که تمام مشکلات تسک های اون کاربر رو در این اسپرینت گزارش می دهد جزییات رو به دکتر توضیح میدم فردا&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-26T11:00:00+00:00",
+              "comment": "<p dir=\"auto\">فایل نهایی</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-26T13:20:00+00:00",
+              "comment": "<p dir=\"auto\">مجدد روی پروژه کار کردمم یکم اشتباهات داشت&nbsp;<br>\r\nالان ظاهر ui هم دارد&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-26T16:35:00+00:00",
+              "comment": "<p dir=\"auto\">یک رابط کاربری زیبا برای راحتی کاربر پیاده سازی شد&nbsp;<br>\r\n<span class=\"image-wrap\" style=\"\"><img src=\"https://jira.bz91.ir/plugins/servlet/jeditor_file_provider?imgId=ckupload20251026840685458549591541&amp;fileName=pastedImage_10_26_2025__19_35_49_999.png\" alt=\"pastedImage_10_26_2025__19_35_49_999.png\" class=\"je-pasted-image\" width=\"553\" height=\"293\" style=\"border: 0px solid black;\"></span></p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">این تسک ۳ ساعت از من زمان برد&nbsp;<br>\r\nولی اسکریپی نوشتم که تمام مشکلات تسک های اون کاربر رو در این اسپرینت گزارش می دهد جزییات رو به دکتر توضیح میدم فردا&nbsp;</p>\r\n",
+              "created": "2025-10-25T13:22:13.403000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">فایل نهایی</p>\r\n",
+              "created": "2025-10-26T11:01:05.863000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">مجدد روی پروژه کار کردمم یکم اشتباهات داشت&nbsp;<br>\r\nالان ظاهر ui هم دارد&nbsp;</p>\r\n",
+              "created": "2025-10-26T13:20:50.043000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "body": "<p dir=\"auto\">یک رابط کاربر برای راحتی بهتر برای کاربر پیاده سازی شد&nbsp;<br>\r\n<span class=\"image-wrap\" style=\"\"><img src=\"https://jira.bz91.ir/secure/attachment/13764/pastedImage_10_26_2025__19_35_15_404.png\" alt=\"pastedImage_10_26_2025__19_35_15_404.png\" class=\"je-pasted-image\" width=\"904\" height=\"479\" style=\"border: 0px solid black;\"></span></p>\r\n",
+              "created": "2025-10-26T16:35:22.607000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">یک رابط کاربری زیبا برای راحتی کاربر پیاده سازی شد&nbsp;<br>\r\n<span class=\"image-wrap\" style=\"\"><img src=\"https://jira.bz91.ir/secure/attachment/13765/pastedImage_10_26_2025__19_35_49_999.png\" alt=\"pastedImage_10_26_2025__19_35_49_999.png\" class=\"je-pasted-image\" width=\"553\" height=\"293\" style=\"border: 0px solid black;\"></span></p>\r\n",
+              "created": "2025-10-26T16:36:07.107000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "body": "<p dir=\"auto\"><a href=\"http://10.17.111.10:5000\">http://10.17.111.10:5000</a>&nbsp;</p>\r\n",
+              "created": "2025-10-27T06:32:45.013000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 28800,
+          "total_time_spent_formatted": "8h"
+        },
+        {
+          "issue_key": "OP-102",
+          "issue_summary": "ساخت اسکریپت گزارش گیر از متر موست ",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 70.0,
+          "issues_found": [
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-25T11:40:25.787000+00:00",
+          "updated": "2025-10-26T10:59:58.867000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-10-25T13:22:00+00:00",
+              "comment": "<p dir=\"auto\">این اسکریپت با توکن متر موست کار میکند فایل برای دکتر ارسال شده این اسکریپت طبق نیاز گزارش اولی پیام و اخرین پیام در روز های خواسته شده را به ما میدهد</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-26T10:59:00+00:00",
+              "comment": "<p dir=\"auto\">فایل نهایی :<br>\r\n&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">این اسکریپت با توکن متر موست کار میکند فایل برای دکتر ارسال شده این اسکریپت طبق نیاز گزارش اولی پیام و اخرین پیام در روز های خواسته شده را به ما میدهد</p>\r\n",
+              "created": "2025-10-25T13:23:20.383000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">فایل نهایی :<br>\r\n&nbsp;</p>\r\n",
+              "created": "2025-10-26T10:59:58.867000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 9000,
+          "total_time_spent_formatted": "2h 30m"
+        },
+        {
+          "issue_key": "OP-101",
+          "issue_summary": "پیگیری پروژه مانیتورینگ ",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 40.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-25T06:08:02.847000+00:00",
+          "updated": "2025-10-25T13:23:57.817000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-10-25T13:23:00+00:00",
+              "comment": "<p dir=\"auto\">با اقای صیادی تماس گرفته شد ولی پاسخ نداد پیام هم ارسال شد ولی جوابی نیومد&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">با اقای صیادی تماس گرفته شد ولی پاسخ نداد پیام هم ارسال شد ولی جوابی نیومد&nbsp;</p>\r\n",
+              "created": "2025-10-25T13:23:57.817000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 1800,
+          "total_time_spent_formatted": "30m"
+        },
+        {
+          "issue_key": "OP-100",
+          "issue_summary": "پیدا کردن ابزار جدید برای ارتباط  اعضا تیم  ",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 40.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-25T06:07:05.813000+00:00",
+          "updated": "2025-10-25T13:25:33.033000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-25T13:24:00+00:00",
+              "comment": "<p dir=\"auto\">دیسکورد ابزار خوبیه ولی فیلتر است باید برسی کنم فیتر رو رد کنم&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">دیسکورد ابزار خوبیه ولی فیلتر است باید برسی کنم فیتر رو رد کنم&nbsp;</p>\r\n",
+              "created": "2025-10-25T13:25:33.033000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 3600,
+          "total_time_spent_formatted": "1h"
+        },
+        {
+          "issue_key": "OP-99",
+          "issue_summary": "پیدا کردن راه حل ضبط جلسات",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "Backlog",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 40.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-25T05:50:42.717000+00:00",
+          "updated": "2025-10-25T06:34:26.337000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "OP-98",
+          "issue_summary": "انجام نظرسنجی در مورد اعضای تیم",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Mostafa Bazzaz",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 40.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-19T11:55:30.743000+00:00",
+          "updated": "2025-10-21T11:24:50.977000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-10-21T11:21:00+00:00",
+              "comment": "<p dir=\"auto\">فرم هر شخص ساخته شد در گوگل فرم&nbsp;<br>\r\nاکسل هر شخص نیز ساخته شد&nbsp;<br>\r\nریپورت تجمیعی هم ساخته شد&nbsp;<br>\r\nاین کار نصف روز از من زمان گرفت&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">فرم هر شخص ساخته شد در گوگل فرم&nbsp;<br>\r\nاکسل هر شخص نیز ساخته شد&nbsp;<br>\r\nریپورت تجمیعی هم ساخته شد&nbsp;<br>\r\nاین کار نصف روز از من زمان گرفت&nbsp;</p>\r\n",
+              "created": "2025-10-21T11:24:50.977000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 14400,
+          "total_time_spent_formatted": "4h"
+        },
+        {
+          "issue_key": "OP-97",
+          "issue_summary": "پیگیری خرید vm",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 40.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-19T08:18:47.897000+00:00",
+          "updated": "2025-10-21T05:02:11.677000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-20T12:41:00+00:00",
+              "comment": "<p dir=\"auto\">با اقای حستی تماس گرفته شد&nbsp;<br>\r\nالان ایثار همه چیش اوکی شده&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Farshid GhelichKhani",
+              "body": "<p dir=\"auto\">ایمیل برای اقای صیادی فرستاده شد&nbsp;<br>\r\nتماس با اقای صیادی و حسنی گرفته شد ولی جواب ندادند</p>\r\n",
+              "created": "2025-10-19T08:19:38.320000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">با هاقای حستی تماس گرفته شد&nbsp;<br>\r\nالان ایثار همه چیش اوکی شده&nbsp;</p>\r\n",
+              "created": "2025-10-20T12:41:47.247000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">با اقای حستی تماس گرفته شد&nbsp;<br>\r\nالان ایثار همه چیش اوکی شده&nbsp;</p>\r\n",
+              "created": "2025-10-21T05:02:11.677000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 3600,
+          "total_time_spent_formatted": "1h"
+        },
+        {
+          "issue_key": "OP-96",
+          "issue_summary": "پیگیری کارهای آقای فعلی طبق ایمیل پیوست شده",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Mostafa Bazzaz",
+          "status": "In Progress",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 40.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14T14:11:58.827000+00:00",
+          "updated": "2025-10-15T08:40:00.860000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "15m",
+              "time_spent_seconds": 900,
+              "started": "2025-10-15T08:38:00+00:00",
+              "comment": "<p dir=\"auto\">برای اقای حسنی ایمیل فوق ارسال شد و دکتر بزاز و اقای افراد ccشدند&nbsp;<br>\r\nاگر پیگیری نشد تماس میگیرم&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Farshid GhelichKhani",
+              "body": "<p dir=\"auto\">چهارشنبه صبح با اقای حسنی تماس گرفتم مرخصی بود&nbsp;<br>\r\nانشالا شنبه صبح پیگیری میکنم&nbsp;</p>\r\n",
+              "created": "2025-10-15T07:17:24.927000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">برای اقای حسنی ایمیل فوق ارسال شد و دکتر بزاز و اقای افراد ccشدند&nbsp;<br>\r\nاگر پیگیری نشد تماس میگیرم&nbsp;</p>\r\n",
+              "created": "2025-10-15T08:40:00.860000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 900,
+          "total_time_spent_formatted": "15m"
+        },
+        {
+          "issue_key": "OP-95",
+          "issue_summary": "اقای شادمانی ",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "Done",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 40.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14T10:25:57.990000+00:00",
+          "updated": "2025-10-15T05:59:04.757000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "OP-94",
+          "issue_summary": "پیگیری vpn و kerio برای اعضای جدید",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 70.0,
+          "issues_found": [
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14T09:38:43.813000+00:00",
+          "updated": "2025-10-15T10:01:52.597000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-14T13:15:00+00:00",
+              "comment": "<p dir=\"auto\">با اقای افراد و حسنی و جلالی تماس گرفته شد&nbsp;<br>\r\nقرار شد اقای حسنی فرم های افراد جدید رو تحویل اقای افراد بده&nbsp;<br>\r\nمن فردا مجدد پیگیری میکنم&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1m",
+              "time_spent_seconds": 60,
+              "started": "2025-10-15T07:12:00+00:00",
+              "comment": "<p dir=\"auto\">دسترسی خانم صمدی اوکی شده</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">با اقای افراد و حسنی و جلالی تماس گرفته شد&nbsp;<br>\r\nقرار شد اقای حسنی فرم های افراد جدید رو تحویل اقای افراد بده&nbsp;<br>\r\nمن فردا مجدد پیگیری میکنم&nbsp;</p>\r\n",
+              "created": "2025-10-14T13:16:54.140000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">دسترسی خانم صمدی اوکی شده</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-10-15T07:12:43.603000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 3660,
+          "total_time_spent_formatted": "1h 1m"
+        },
+        {
+          "issue_key": "OP-93",
+          "issue_summary": "پیگیری جذب نیروی دواپس ",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Mostafa Bazzaz",
+          "status": "In Progress",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 40.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14T08:48:26.810000+00:00",
+          "updated": "2025-10-19T10:59:56.293000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-15T05:59:00+00:00",
+              "comment": "<p dir=\"auto\">با تمامی کارجویات تایید شده تماس گرفته شد و جزیات مصاحبه اولیه در اکسل ثبت شد</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-15T08:33:00+00:00",
+              "comment": "<p dir=\"auto\">مجدد با کسانی که دیروز&nbsp; جواب نداده بودند تماس گرفته ام ومصاحبه اولیه انجام دادم&nbsp;<br>\r\nاکسل جزیات مصاحبه اماده اس&nbsp;<br>\r\nایثار ندیده هنوز لیست رزومه ها رو باید برای ایشون هم بفرستم&nbsp;</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-10-16T19:54:00+00:00",
+              "comment": "<p dir=\"auto\">ساخت اکسل برای کسانی که تایید اوله شدند و دعوت شدن مصاحبه حضوری</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-19T10:59:00+00:00",
+              "comment": "<p dir=\"auto\" style=\"text-align:start\">ابدیت اکسل برای کسانی که تایید اوله شدند و دعوت شدن مصاحبه حضوری بر&nbsp; ایی سه شنبهست شد&nbsp;</p>\r\n\r\n<p dir=\"auto\" style=\"text-align:start\">&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">با تمامی کارجویات تایید شده تماس گرفته شد و جزیات مصاحبه اولیه در اکسل ثبت شد</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-10-15T06:00:02.927000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">مجدد با کسانی که دیروز&nbsp; جواب نداده بودند تماس گرفته ام ومصاحبه اولیه انجام دادم&nbsp;<br>\r\nاکسل جزیات مصاحبه اماده اس&nbsp;<br>\r\nایثار ندیده هنوز لیست رزومه ها رو باید برای ایشون هم بفرستم&nbsp;</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-10-15T08:36:31.353000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">ساخت اکسل برای کسانی که تایید اوله شدند و دعوت شدن مصاحبه حضوری</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-10-16T19:55:04.553000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\" style=\"text-align:start\">ابدیت اکسل برای کسانی که تایید اوله شدند و دعوت شدن مصاحبه حضوری بر&nbsp; ایی سه شنبهست شد&nbsp;</p>\r\n\r\n<p dir=\"auto\" style=\"text-align:start\">&nbsp;</p>\r\n",
+              "created": "2025-10-19T10:59:56.293000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 23400,
+          "total_time_spent_formatted": "6h 30m"
+        },
+        {
+          "issue_key": "OP-91",
+          "issue_summary": "ست کردن قرار مصاحبه با آقای محمدجواد احمدی",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "MRM",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 40.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-05-28T07:43:45.793000+00:00",
+          "updated": "2025-06-02T12:54:26.963000+00:00",
+          "worklogs": [],
+          "comments": [
+            {
+              "author": "Farshid GhelichKhani",
+              "body": "<p dir=\"auto\">برای سه شنبه به صورت انلاین با اقای محمد زاده ست شد&nbsp;</p>\r\n",
+              "created": "2025-06-02T12:54:24.867000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "OP-90",
+          "issue_summary": "درخواست ایجاد ایمیل و ساخت اکانت جدید ChatGPT برای تیم هوش مصنوعی",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "MRM",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 40.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-05-28T06:30:26.157000+00:00",
+          "updated": "2025-10-15T10:01:22.003000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "OP-88",
+          "issue_summary": "ست کردن مصاحبه آنلاین با دو کاندید بک‌اند سرباز",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Mostafa Bazzaz",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 40.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-05-03T12:33:44.893000+00:00",
+          "updated": "2025-06-02T12:53:55.147000+00:00",
+          "worklogs": [],
+          "comments": [
+            {
+              "author": "Sina AllahKaram",
+              "body": "<p dir=\"auto\">لطفا زمان&nbsp;&nbsp;مصاحبه ها برا اساس زمان های آزاد بنده که در&nbsp;Kerio مشخص است تنظیم شود. Calender بنده با شما به اشتراک گذاشته شده است.</p>\r\n",
+              "created": "2025-05-04T12:29:11.937000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "body": "<p dir=\"auto\">تایید نشده اند&nbsp;</p>\r\n",
+              "created": "2025-06-02T12:53:53.277000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "OP-87",
+          "issue_summary": "ست کردن قرار مصاحبه اسکرام مستر part4",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Navid Nouri",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 40.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-05-03T11:55:58.870000+00:00",
+          "updated": "2025-06-02T12:53:34.197000+00:00",
+          "worklogs": [],
+          "comments": [
+            {
+              "author": "Mohammad Naghiyan",
+              "body": "<p dir=\"auto\">سلام باتوجه به جذب اقای خباز دیگر زنگی به انها زده نشد</p>\r\n",
+              "created": "2025-06-01T05:51:20.993000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "body": "<p dir=\"auto\">با تک تک تماس گرفته شده همه مشغول شده اند یا علاقه ای به همکاری ندارند</p>\r\n",
+              "created": "2025-06-02T11:29:54.717000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "OP-86",
+          "issue_summary": "ست کردن قرار مصاحبه اسکرام مستر part3",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Navid Nouri",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 40.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-04-26T06:51:01.230000+00:00",
+          "updated": "2025-06-02T12:53:26.503000+00:00",
+          "worklogs": [],
+          "comments": [
+            {
+              "author": "Mohammad Naghiyan",
+              "body": "<p dir=\"auto\">سلام باتوجه به جذب اقای خباز دیگر زنگی به انها زده نشد</p>\r\n",
+              "created": "2025-06-01T05:51:15.233000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "body": "<p dir=\"auto\">اقای باقر : علاقه مند به همکاری و 1 روز قبل برای جلسه انلاین با ایشون تماس گرفته شود&nbsp;</p>\r\n\r\n<p dir=\"auto\">اقای باقری پور :علاقه مند به همکاری و 1 روز قبل برای جلسه انلاین با ایشون تماس گرفته شود</p>\r\n\r\n<p dir=\"auto\">اقای قاسمی :علاقه مند به همکاری و دوشنبه ساعت 2 با نوید جلسه انلاین ست شده&nbsp;</p>\r\n",
+              "created": "2025-06-02T11:28:52.107000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "body": "<p dir=\"auto\">تست دسترسی</p>\r\n",
+              "created": "2025-06-02T12:50:27.503000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "OP-85",
+          "issue_summary": "ست کردن قرار مصاحبه اسکرام مستر part1",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Navid Nouri",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 40.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-04-12T12:00:40.553000+00:00",
+          "updated": "2025-06-02T12:50:55.250000+00:00",
+          "worklogs": [],
+          "comments": [
+            {
+              "author": "Mohammad Naghiyan",
+              "body": "<p dir=\"auto\">سلام باتوجه به جذب اقای خباز دیگر زنگی به انها زده نشد</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-06-01T05:50:33.537000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "body": "<p dir=\"auto\">اقای گیتی علاقه ای به همکاری نداشتند&nbsp;</p>\r\n\r\n<p dir=\"auto\">اقای بیداری مشغول شده اند&nbsp;</p>\r\n\r\n<p dir=\"auto\">اقای جعفری جواب نداد</p>\r\n",
+              "created": "2025-06-02T11:24:44.940000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        }
+      ],
+      "overall_quality_score": 45.294117647058826,
+      "total_time_spent": 89160,
+      "total_time_spent_formatted": "24h 46m"
+    }
+  ]
+}

@@ -1,0 +1,1658 @@
+{
+  "metadata": {
+    "timestamp": "20251027_091719",
+    "project": "PLT",
+    "sprint": "50271",
+    "user": "Shervin Saeedi",
+    "total_issues": 10,
+    "issues_with_problems": 9
+  },
+  "user_reports": [
+    {
+      "username": "Shervin Saeedi",
+      "email": null,
+      "total_issues": 10,
+      "issues_with_problems": 9,
+      "quality_issues": [
+        {
+          "issue_key": "PLT-961",
+          "issue_summary": "Meeting for AIModule mock solutions",
+          "assignee": "Shervin Saeedi",
+          "reporter": "Shervin Saeedi",
+          "status": "Done",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 40.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14 07:02:19.870000+00:00",
+          "updated": "2025-10-19 08:08:13.490000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-947",
+          "issue_summary": "Create diagrams for mock design",
+          "assignee": "Shervin Saeedi",
+          "reporter": "Shervin Saeedi",
+          "status": "Done",
+          "priority": "Very High",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-11 03:53:03.057000+00:00",
+          "updated": "2025-10-12 04:48:20.783000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-932",
+          "issue_summary": "create a backend project",
+          "assignee": "Shervin Saeedi",
+          "reporter": "Farshid GhelichKhani",
+          "status": "In Progress",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-01 06:06:35.857000+00:00",
+          "updated": "2025-10-18 07:58:05.600000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-930",
+          "issue_summary": "Pair with Farshid to fix JWT issue",
+          "assignee": "Shervin Saeedi",
+          "reporter": "Shervin Saeedi",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-09-30 07:02:16.447000+00:00",
+          "updated": "2025-10-27 06:15:17.557000+00:00",
+          "worklogs": [
+            {
+              "author": "Shervin Saeedi",
+              "time_spent": "45m",
+              "time_spent_seconds": 2700,
+              "started": "2025-09-30 04:30:00+00:00",
+              "comment": "Discuss and find the bug for JWT issue.\nThe issue was identified due to token "
+            },
+            {
+              "author": "Shervin Saeedi",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-09-30 06:30:00+00:00",
+              "comment": "Discuss Farshid’s decision for backend framework choice which is NestJS, and discuss its capabilities and whether its suitable for SCT backend."
+            },
+            {
+              "author": "Shervin Saeedi",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-04 03:30:00+00:00",
+              "comment": "Paired with Farshid to resolve python installation issue on his system, discuss the requirements and the early design choice for SCT application."
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\nDiscuss and find the bug for JWT issue.\nThe issue was identified due to token ",
+              "created": "2025-09-30 12:59:27.897000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\nDiscuss Farshid’s decision for backend framework choice which is NestJS, and discuss its capabilities and whether its suitable for SCT backend.",
+              "created": "2025-09-30 13:06:40.430000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\nPaired with Farshid to resolve python installation issue on his system, discuss the requirements and the early design choice for SCT application.",
+              "created": "2025-10-04 05:34:37.800000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 11700,
+          "total_time_spent_formatted": "3h 15m"
+        },
+        {
+          "issue_key": "PLT-853",
+          "issue_summary": "Potential customer, upload files to see the chat in text",
+          "assignee": "Shervin Saeedi",
+          "reporter": "Farshid GhelichKhani",
+          "status": "In Progress",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": false,
+          "has_acceptance_criteria": true,
+          "missing_fields": [
+            "Reviewer"
+          ],
+          "quality_score": 80.0,
+          "issues_found": [
+            "Reviewer is not assigned"
+          ],
+          "created": "2025-09-16 11:00:03.410000+00:00",
+          "updated": "2025-10-27 05:43:54.803000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-09-30 11:07:00+00:00",
+              "comment": "<p data-end=\"298\" data-start=\"53\" dir=\"auto\">I created a project with the NestJS framework and also started reading its documentation to use it in the backend of my application.<br data-end=\"188\" data-start=\"185\">\r\nThat’s why I’d like to work with this framework, but I still need to study the docs and set up the database.</p>\r\n\r\n<h3 data-end=\"402\" data-start=\"300\" dir=\"auto\">Advantages of NestJS compared to other frameworks (like Express, Fastify, Django REST, FastAPI):</h3>\r\n\r\n<p data-end=\"443\" data-start=\"404\" dir=\"auto\"><b data-end=\"441\" data-start=\"404\">1. Modular and scalable structure</b></p>\r\n\r\n<ul data-end=\"776\" data-start=\"444\" dir=\"auto\">\r\n\t<li data-end=\"536\" data-start=\"444\">\r\n\t<p data-end=\"536\" data-start=\"446\" dir=\"auto\">Express is very simple, but as the project grows it can easily turn into spaghetti code.</p>\r\n\t</li>\r\n\t<li data-end=\"776\" data-start=\"537\">\r\n\t<p data-end=\"776\" data-start=\"539\" dir=\"auto\">NestJS has modular structure and Dependency Injection built-in from the start.<br data-end=\"620\" data-start=\"617\">\r\n\t→ Each module (Upload, Results, AI) is separate, so maintenance and development are much easier.<br data-end=\"721\" data-start=\"718\">\r\n\t→ It’s much better for enterprise or team projects.</p>\r\n\t</li>\r\n</ul>\r\n\r\n<p data-end=\"806\" data-start=\"778\" dir=\"auto\"><b data-end=\"804\" data-start=\"778\">2. Built-in TypeScript</b></p>\r\n\r\n<ul data-end=\"1052\" data-start=\"807\" dir=\"auto\">\r\n\t<li data-end=\"892\" data-start=\"807\">\r\n\t<p data-end=\"892\" data-start=\"809\" dir=\"auto\">With Express, you have to configure TS separately, and optimization is difficult.</p>\r\n\t</li>\r\n\t<li data-end=\"1052\" data-start=\"893\">\r\n\t<p data-end=\"1052\" data-start=\"895\" dir=\"auto\">NestJS is built natively with TypeScript.<br data-end=\"939\" data-start=\"936\">\r\n\t→ Strong typing, better autocompletion, and fewer bugs, especially when handling heavy data or multiple APIs.</p>\r\n\t</li>\r\n</ul>\r\n\r\n<p data-end=\"1104\" data-start=\"1054\" dir=\"auto\"><b data-end=\"1102\" data-start=\"1054\">3. Support for modern architectural patterns</b></p>\r\n\r\n<ul data-end=\"1317\" data-start=\"1105\" dir=\"auto\">\r\n\t<li data-end=\"1229\" data-start=\"1105\">\r\n\t<p data-end=\"1229\" data-start=\"1107\" dir=\"auto\">NestJS is inspired by Angular → concepts like Controller, Service, Module are fully standardized and easy to understand.</p>\r\n\t</li>\r\n\t<li data-end=\"1317\" data-start=\"1230\">\r\n\t<p data-end=\"1317\" data-start=\"1232\" dir=\"auto\">It’s easy to implement architectural patterns like Clean Architecture or Hexagonal.</p>\r\n\t</li>\r\n</ul>\r\n\r\n<p data-end=\"1373\" data-start=\"1319\" dir=\"auto\"><b data-end=\"1371\" data-start=\"1319\">4. Ready-to-use integrations for important tools</b></p>\r\n\r\n<ul data-end=\"1696\" data-start=\"1374\" dir=\"auto\">\r\n\t<li data-end=\"1438\" data-start=\"1374\">\r\n\t<p data-end=\"1438\" data-start=\"1376\" dir=\"auto\">Database: TypeORM, Prisma, Sequelize → officially supported.</p>\r\n\t</li>\r\n\t<li data-end=\"1540\" data-start=\"1439\">\r\n\t<p data-end=\"1540\" data-start=\"1441\" dir=\"auto\">Queues: @nestjs/bull for Redis → great for async processing (e.g., large files like audio/video).</p>\r\n\t</li>\r\n\t<li data-end=\"1625\" data-start=\"1541\">\r\n\t<p data-end=\"1625\" data-start=\"1543\" dir=\"auto\">WebSockets, GraphQL, gRPC → all available with decorators and official packages.</p>\r\n\t</li>\r\n\t<li data-end=\"1696\" data-start=\"1626\">\r\n\t<p data-end=\"1696\" data-start=\"1628\" dir=\"auto\">In Express or FastAPI, you’d need a lot of manual setup for these.</p>\r\n\t</li>\r\n</ul>\r\n\r\n<p data-end=\"1741\" data-start=\"1698\" dir=\"auto\"><b data-end=\"1739\" data-start=\"1698\">5. Community and enterprise standards</b></p>\r\n\r\n<ul data-end=\"2011\" data-start=\"1742\" dir=\"auto\">\r\n\t<li data-end=\"1844\" data-start=\"1742\">\r\n\t<p data-end=\"1844\" data-start=\"1744\" dir=\"auto\">NestJS has quickly become popular in enterprises (companies like Adidas, Roche, Capgemini use it).</p>\r\n\t</li>\r\n\t<li data-end=\"1898\" data-start=\"1845\">\r\n\t<p data-end=\"1898\" data-start=\"1847\" dir=\"auto\">Strong official documentation + active community.</p>\r\n\t</li>\r\n\t<li data-end=\"2011\" data-start=\"1899\">\r\n\t<p data-end=\"2011\" data-start=\"1901\" dir=\"auto\">Compared to FastAPI or Django REST, it’s more established for large-scale projects in the Node.js ecosystem.</p>\r\n\t</li>\r\n</ul>\r\n\r\n<p data-end=\"2033\" data-start=\"2013\" dir=\"auto\"><b data-end=\"2031\" data-start=\"2013\">6. Performance</b></p>\r\n\r\n<ul data-end=\"2237\" data-start=\"2034\" dir=\"auto\">\r\n\t<li data-end=\"2082\" data-start=\"2034\">\r\n\t<p data-end=\"2082\" data-start=\"2036\" dir=\"auto\">Under the hood, NestJS = Express or Fastify.</p>\r\n\t</li>\r\n\t<li data-end=\"2170\" data-start=\"2083\">\r\n\t<p data-end=\"2170\" data-start=\"2085\" dir=\"auto\">If performance is critical, you can easily switch to Fastify → faster than Express.</p>\r\n\t</li>\r\n\t<li data-end=\"2237\" data-start=\"2171\">\r\n\t<p data-end=\"2237\" data-start=\"2173\" dir=\"auto\">So NestJS provides both high scalability and good performance.</p>\r\n\t</li>\r\n</ul>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-04 11:41:00+00:00",
+              "comment": "<p dir=\"auto\">changes and updates :</p>\r\n\r\n<ul dir=\"auto\">\r\n\t<li>created project with fast api&nbsp;</li>\r\n\t<li>modify portal backend with this project&nbsp;</li>\r\n\t<li>i just need a nfs to test it&nbsp; i want to upload files and send it to sct application</li>\r\n</ul>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-10-05 09:29:00+00:00",
+              "comment": "<p dir=\"auto\">changes and updates :</p>\r\n\r\n<p dir=\"auto\">the project is now ready it takes files and store it in local i just need to test in nfs&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-05 09:30:00+00:00",
+              "comment": "<p dir=\"auto\">i pulled portal backend i removed other services and added multi file upload to this project&nbsp;</p>\r\n\r\n<p dir=\"auto\">this work is an option for sct backend&nbsp;</p>\r\n\r\n<p dir=\"auto\">its now just working for sct service i need to test it&nbsp;</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-10-06 06:15:00+00:00",
+              "comment": "<p dir=\"auto\">changes and updates :</p>\r\n\r\n<p dir=\"auto\">fixed front end bugs it now is requesting to my backend and the backend is saving it i just need to call ai service and show the results to front end&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-06 07:31:00+00:00",
+              "comment": "<p data-end=\"370\" data-start=\"265\" dir=\"auto\"><b data-end=\"277\" data-start=\"265\">Summary:</b><br data-end=\"280\" data-start=\"277\">\r\nInitial backend integration for file upload and mock AI processing completed successfully.</p>\r\n\r\n<p data-end=\"386\" data-start=\"372\" dir=\"auto\"><b data-end=\"384\" data-start=\"372\">Details:</b></p>\r\n\r\n<ul data-end=\"873\" data-start=\"387\" dir=\"auto\">\r\n\t<li data-end=\"490\" data-start=\"387\">\r\n\t<p data-end=\"490\" data-start=\"389\" dir=\"auto\">Implemented <code data-end=\"410\" data-start=\"401\">/upload</code> endpoint using <b data-end=\"437\" data-start=\"426\">FastAPI</b> to handle multiple file uploads from the frontend.</p>\r\n\t</li>\r\n\t<li data-end=\"615\" data-start=\"491\">\r\n\t<p data-end=\"615\" data-start=\"493\" dir=\"auto\">Uploaded files are being correctly saved in the local <b data-end=\"567\" data-start=\"547\"><code data-end=\"555\" data-start=\"549\">nfs/</code> directory</b> (temporary simulation of shared NFS storage).</p>\r\n\t</li>\r\n\t<li data-end=\"705\" data-start=\"616\">\r\n\t<p data-end=\"705\" data-start=\"618\" dir=\"auto\">After upload, each file is being sent sequentially to a <b data-end=\"702\" data-start=\"674\">mock AI service endpoint</b>.</p>\r\n\t</li>\r\n\t<li data-end=\"795\" data-start=\"706\">\r\n\t<p data-end=\"795\" data-start=\"708\" dir=\"auto\">The backend receives a simulated response and returns it to the frontend as expected.</p>\r\n\t</li>\r\n\t<li data-end=\"873\" data-start=\"796\">\r\n\t<p data-end=\"873\" data-start=\"798\" dir=\"auto\">Verified end-to-end flow between frontend → backend → mock AI → frontend.</p>\r\n\t</li>\r\n</ul>\r\n\r\n<p data-end=\"950\" data-start=\"933\" dir=\"auto\"><b data-end=\"948\" data-start=\"933\">Next Steps:</b></p>\r\n\r\n<ul data-end=\"1214\" data-start=\"951\" dir=\"auto\">\r\n\t<li data-end=\"1013\" data-start=\"951\">\r\n\t<p data-end=\"1013\" data-start=\"953\" dir=\"auto\">Replace mock AI call with the actual SCT service endpoint.</p>\r\n\t</li>\r\n\t<li data-end=\"1086\" data-start=\"1014\">\r\n\t<p data-end=\"1086\" data-start=\"1016\" dir=\"auto\">Store AI results in a persistent layer (e.g., SQLite or PostgreSQL).</p>\r\n\t</li>\r\n\t<li data-end=\"1154\" data-start=\"1087\">\r\n\t<p data-end=\"1154\" data-start=\"1089\" dir=\"auto\">Implement <code data-end=\"1118\" data-start=\"1099\">/results/{fileId}</code> for retrieving processed outputs.</p>\r\n\t</li>\r\n\t<li data-end=\"1214\" data-start=\"1155\">\r\n\t<p data-end=\"1214\" data-start=\"1157\" dir=\"auto\">Prepare for integration with real NFS shared environment.</p>\r\n\t</li>\r\n</ul>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-06 12:32:00+00:00",
+              "comment": "<p data-end=\"213\" data-start=\"170\" dir=\"auto\"><b data-end=\"211\" data-start=\"170\">Changes &amp; Progress Since Last Report:</b></p>\r\n\r\n<ul data-end=\"1027\" data-start=\"214\" dir=\"auto\">\r\n\t<li data-end=\"368\" data-start=\"214\">\r\n\t<p data-end=\"368\" data-start=\"216\" dir=\"auto\">Implemented and tested the <b data-end=\"262\" data-start=\"243\">file upload API</b> — backend now successfully receives files from the frontend and stores them under the <code data-end=\"355\" data-start=\"349\">/nfs</code> directory.</p>\r\n\t</li>\r\n\t<li data-end=\"455\" data-start=\"369\">\r\n\t<p data-end=\"455\" data-start=\"371\" dir=\"auto\">Added <b data-end=\"402\" data-start=\"377\">mock SCT service call</b> to simulate AI processing and return test results.</p>\r\n\t</li>\r\n\t<li data-end=\"560\" data-start=\"456\">\r\n\t<p data-end=\"560\" data-start=\"458\" dir=\"auto\">Defined and verified the <b data-end=\"510\" data-start=\"483\">actual SCT service flow</b> (upload → predict → task polling → serve-json).</p>\r\n\t</li>\r\n\t<li data-end=\"664\" data-start=\"561\">\r\n\t<p data-end=\"664\" data-start=\"563\" dir=\"auto\">Configured the test SCT endpoint:<br data-end=\"599\" data-start=\"596\">\r\n\t<code data-end=\"662\" data-start=\"601\"><a href=\"https://stage.bz91.ir/api/v1/sct/conversation_chain/predict\">https://stage.bz91.ir/api/v1/sct/conversation_chain/predict</a></code></p>\r\n\t</li>\r\n\t<li data-end=\"847\" data-start=\"665\">\r\n\t<p data-end=\"847\" data-start=\"667\" dir=\"auto\">Planned logic for <code data-end=\"699\" data-start=\"685\">/results/:id</code> endpoint — backend should now <b data-end=\"750\" data-start=\"730\">poll SCT service</b> and <b data-end=\"799\" data-start=\"755\">return the real response to the frontend</b> once the result is ready (no early response).</p>\r\n\t</li>\r\n\t<li data-end=\"950\" data-start=\"848\">\r\n\t<p data-end=\"950\" data-start=\"850\" dir=\"auto\">Confirmed that current phase works locally and is ready for integration with NFS and live SCT API.</p>\r\n\t</li>\r\n\t<li data-end=\"1027\" data-start=\"951\">\r\n\t<p data-end=\"1027\" data-start=\"953\" dir=\"auto\">Development paused temporarily while frontend force tasks are prioritized.</p>\r\n\t</li>\r\n</ul>\r\n"
+            },
+            {
+              "author": "Shervin Saeedi",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-10-14 13:12:00+00:00",
+              "comment": "Gathered a list of usecases for requirement and sent them to Saeed for reviewing and improving it\nReviewed some design plans and useful libraries which can be utilized to implement SCT backend application (still dependent on clarifying the requirements)\n*Next steps:* wait for Saeed’s requirement update and start designing SCT backend application  "
+            },
+            {
+              "author": "Shervin Saeedi",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-10-15 06:29:00+00:00",
+              "comment": "* Conducted an in-depth review of the *Portal backend codebase* to evaluate the feasibility of reusing its *file uploading mechanism* in the *SCT application backend*\r\n* Identified multiple *critical security and design flaws*, including:\r\n** JWT authentication implemented but *not enforced* on any API routes (no authorization checks)\r\n** *All user management endpoints* (create, update, delete) accessible without proper authentication\r\n** File upload endpoints also *lack authorization validation*\r\n\r\n*Details / Notes:*\r\n\r\n* Additional issues discovered: inefficient database file handling, poor logging practices, and potential file exposure risks due to missing path validation\r\n* Recommended immediate review and patching before any code reuse\r\n* *Next*: prepare a summary of issues for discussion with the team\r\n\r\n"
+            },
+            {
+              "author": "Shervin Saeedi",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-10-15 06:30:00+00:00",
+              "comment": "*Work Description:*\n\n* Assessed the implications of the *Portal backend review* on the *SCT application’s file upload design*\n* Determined that while most of the SCT backend design is complete, the *file uploading and management module* requires redesign due to the *vague and buggy implementation* in the source system\n* Outlined potential alternative approaches for a secure and modular file upload architecture\n\n*Details / Notes:*\n\n* Requires team discussion to finalize approach for integrating or rewriting upload logic\n* Focus areas for next iteration:\n** Secure authorization checks for upload routes\n** Efficient file validation and storage mechanisms\n** Robust error handling and logging structure\n* Next: schedule design review meeting with team to finalize decision\n\n"
+            },
+            {
+              "author": "Shervin Saeedi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-18 04:56:00+00:00",
+              "comment": "*Work Description:*\r\n\r\n* Collaborated with *Saeed* to refine and update the *SCT backend application requirements*\r\n* Began *early system design* by creating a *sequence diagram* to visualize the end-to-end workflow of the backend system\r\n* Discussed initial component responsibilities and data flow between major modules\r\n\r\n*Details / Notes:*\r\n\r\n* Sequence diagram helps clarify interactions between user management, file processing, and service orchestration layers\r\n* Next steps:\r\n** Finalize overall design architecture\r\n** Begin implementation phase starting with the *user module*\r\n\r\n"
+            },
+            {
+              "author": "Shervin Saeedi",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-19 04:01:00+00:00",
+              "comment": "* Completed the *sequence diagram design* for the *SCT backend application*.\r\n* The diagram illustrates key workflows, including:\r\n** *User authentication and authorization flow*\r\n** *File uploading process* via both *file selection* and *voice recording*\r\n** *Real-time user notifications* using *Server-Sent Events (SSE)* for file result status updates\r\n\r\n*Details / Notes:*\r\n\r\n* The design provides a clear high-level view of component interactions and data flow.\r\n* Ready for review and feedback from the team before proceeding with backend implementation.\r\n* Next: finalize service-level design and begin coding the user authentication module.\r\n\r\n"
+            },
+            {
+              "author": "Shervin Saeedi",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-10-25 05:30:00+00:00",
+              "comment": "<p data-end=\"379\" data-start=\"289\" dir=\"auto\"><b data-end=\"301\" data-start=\"289\">Summary:</b><br data-end=\"304\" data-start=\"301\">\r\nBegan implementing the core functionality of the SCT backend application.</p>\r\n\r\n<p data-end=\"395\" data-start=\"381\" dir=\"auto\"><b data-end=\"393\" data-start=\"381\">Details:</b></p>\r\n\r\n<ul data-end=\"956\" data-start=\"396\" dir=\"auto\">\r\n\t<li data-end=\"480\" data-start=\"396\">\r\n\t<p data-end=\"480\" data-start=\"398\" dir=\"auto\">Initialized the project and installed required Python packages using <b data-end=\"477\" data-start=\"467\">Poetry</b>.</p>\r\n\t</li>\r\n\t<li data-end=\"843\" data-start=\"481\">\r\n\t<p data-end=\"517\" data-start=\"483\" dir=\"auto\">Implemented key backend modules:</p>\r\n\r\n\t<ul data-end=\"843\" data-start=\"520\">\r\n\t\t<li data-end=\"574\" data-start=\"520\">\r\n\t\t<p data-end=\"574\" data-start=\"522\" dir=\"auto\"><b data-end=\"541\" data-start=\"522\">User management</b> and <b data-end=\"564\" data-start=\"546\">authentication</b> system.</p>\r\n\t\t</li>\r\n\t\t<li data-end=\"640\" data-start=\"577\">\r\n\t\t<p data-end=\"640\" data-start=\"579\" dir=\"auto\"><b data-end=\"594\" data-start=\"579\">File upload</b> API endpoint for handling file submissions.</p>\r\n\t\t</li>\r\n\t\t<li data-end=\"730\" data-start=\"643\">\r\n\t\t<p data-end=\"730\" data-start=\"645\" dir=\"auto\"><b data-end=\"673\" data-start=\"645\">Server-Sent Events (SSE)</b> endpoint to provide real-time status updates to users.</p>\r\n\t\t</li>\r\n\t\t<li data-end=\"843\" data-start=\"733\">\r\n\t\t<p data-end=\"843\" data-start=\"735\" dir=\"auto\"><b data-end=\"751\" data-start=\"735\">Celery tasks</b> for polling file processing status and updating the corresponding results asynchronously.</p>\r\n\t\t</li>\r\n\t</ul>\r\n\t</li>\r\n\t<li data-end=\"956\" data-start=\"844\">\r\n\t<p data-end=\"956\" data-start=\"846\" dir=\"auto\">Defined and configured <b data-end=\"893\" data-start=\"869\">environment settings</b>, <b data-end=\"919\" data-start=\"895\">FastAPI dependencies</b>, and <b data-end=\"953\" data-start=\"925\">Redis client integration</b>.</p>\r\n\t</li>\r\n</ul>\r\n\r\n<p data-end=\"1167\" data-start=\"958\" dir=\"auto\"><b data-end=\"970\" data-start=\"958\">Outcome:</b><br data-end=\"973\" data-start=\"970\">\r\nThe foundational SCT backend structure is now functional and integrated with task queue and real-time update mechanisms.<br data-end=\"1096\" data-start=\"1093\">\r\n<b data-end=\"1111\" data-start=\"1096\">Next Steps:</b> Begin writing unit tests for the implemented modules.</p>\r\n"
+            },
+            {
+              "author": "Shervin Saeedi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-25 05:41:00+00:00",
+              "comment": "<p data-end=\"1380\" data-start=\"1287\" dir=\"auto\"><b data-end=\"1299\" data-start=\"1287\">Summary:</b><br data-end=\"1302\" data-start=\"1299\">\r\nSet up and validated the local development environment using Docker Compose.</p>\r\n\r\n<p data-end=\"1396\" data-start=\"1382\" dir=\"auto\"><b data-end=\"1394\" data-start=\"1382\">Details:</b></p>\r\n\r\n<ul data-end=\"1810\" data-start=\"1397\" dir=\"auto\">\r\n\t<li data-end=\"1517\" data-start=\"1397\">\r\n\t<p data-end=\"1517\" data-start=\"1399\" dir=\"auto\">Created a <b data-end=\"1427\" data-start=\"1409\">Docker Compose</b> configuration to spin up all required services (FastAPI app, Redis, and Celery worker).</p>\r\n\t</li>\r\n\t<li data-end=\"1614\" data-start=\"1518\">\r\n\t<p data-end=\"1614\" data-start=\"1520\" dir=\"auto\">Integrated the SCT backend application into the Docker setup for seamless local development.</p>\r\n\t</li>\r\n\t<li data-end=\"1695\" data-start=\"1615\">\r\n\t<p data-end=\"1695\" data-start=\"1617\" dir=\"auto\">Tested the environment to ensure containers start and communicate correctly.</p>\r\n\t</li>\r\n\t<li data-end=\"1810\" data-start=\"1696\">\r\n\t<p data-end=\"1810\" data-start=\"1698\" dir=\"auto\">Verified that backend APIs and Celery background tasks function properly within the containerized environment.</p>\r\n\t</li>\r\n</ul>\r\n\r\n<p data-end=\"2006\" data-start=\"1812\" dir=\"auto\"><b data-end=\"1824\" data-start=\"1812\">Outcome:</b><br data-end=\"1827\" data-start=\"1824\">\r\nDocker-based local development setup successfully created and tested.<br data-end=\"1899\" data-start=\"1896\">\r\n<b data-end=\"1914\" data-start=\"1899\">Next Steps:</b> Maintain environment parity for staging/production and continue with test implementation.</p>\r\n"
+            },
+            {
+              "author": "Shervin Saeedi",
+              "time_spent": "1d",
+              "time_spent_seconds": 28800,
+              "started": "2025-10-27 05:43:00+00:00",
+              "comment": "<p data-end=\"299\" data-start=\"194\" dir=\"auto\"><b data-end=\"206\" data-start=\"194\">Summary:</b><br data-end=\"209\" data-start=\"206\">\r\nFocused on improving test coverage and code reliability for the SCT backend application.</p>\r\n\r\n<p data-end=\"315\" data-start=\"301\" dir=\"auto\"><b data-end=\"313\" data-start=\"301\">Details:</b></p>\r\n\r\n<ul data-end=\"667\" data-start=\"316\" dir=\"auto\">\r\n\t<li data-end=\"372\" data-start=\"316\">\r\n\t<p data-end=\"372\" data-start=\"318\" dir=\"auto\">Fixed existing issues in the SCT backend unit tests.</p>\r\n\t</li>\r\n\t<li data-end=\"482\" data-start=\"373\">\r\n\t<p data-end=\"482\" data-start=\"375\" dir=\"auto\">Added approximately <b data-end=\"417\" data-start=\"395\">180 new unit tests</b>, achieving <b data-end=\"455\" data-start=\"429\">over 90% test coverage</b> across critical modules.</p>\r\n\t</li>\r\n\t<li data-end=\"561\" data-start=\"483\">\r\n\t<p data-end=\"561\" data-start=\"485\" dir=\"auto\">Identified and resolved multiple <b data-end=\"526\" data-start=\"518\">bugs</b> uncovered during test execution.</p>\r\n\t</li>\r\n\t<li data-end=\"667\" data-start=\"562\">\r\n\t<p data-end=\"667\" data-start=\"564\" dir=\"auto\">Ensured stable test runs and improved overall maintainability and confidence in the backend codebase.</p>\r\n\t</li>\r\n</ul>\r\n\r\n<p data-end=\"806\" data-start=\"669\" dir=\"auto\"><b data-end=\"681\" data-start=\"669\">Outcome:</b><br data-end=\"684\" data-start=\"681\">\r\nThe SCT backend now has comprehensive test coverage and improved stability following extensive debugging and validation.</p>\r\n\r\n<p data-end=\"924\" data-start=\"808\" dir=\"auto\"><b data-end=\"823\" data-start=\"808\">Next Steps:</b><br data-end=\"826\" data-start=\"823\">\r\nContinue with the integration tests with and e2e tests, if possible.</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p data-end=\"298\" data-start=\"53\" dir=\"auto\">I created a project with the NestJS framework and also started reading its documentation to use it in the backend of my application.<br data-end=\"188\" data-start=\"185\">\r\nThat’s why I’d like to work with this framework, but I still need to study the docs and set up the database.</p>\r\n\r\n<h3 data-end=\"402\" data-start=\"300\" dir=\"auto\">Advantages of NestJS compared to other frameworks (like Express, Fastify, Django REST, FastAPI):</h3>\r\n\r\n<p data-end=\"443\" data-start=\"404\" dir=\"auto\"><b data-end=\"441\" data-start=\"404\">1. Modular and scalable structure</b></p>\r\n\r\n<ul data-end=\"776\" data-start=\"444\" dir=\"auto\">\r\n\t<li data-end=\"536\" data-start=\"444\">\r\n\t<p data-end=\"536\" data-start=\"446\" dir=\"auto\">Express is very simple, but as the project grows it can easily turn into spaghetti code.</p>\r\n\t</li>\r\n\t<li data-end=\"776\" data-start=\"537\">\r\n\t<p data-end=\"776\" data-start=\"539\" dir=\"auto\">NestJS has modular structure and Dependency Injection built-in from the start.<br data-end=\"620\" data-start=\"617\">\r\n\t→ Each module (Upload, Results, AI) is separate, so maintenance and development are much easier.<br data-end=\"721\" data-start=\"718\">\r\n\t→ It’s much better for enterprise or team projects.</p>\r\n\t</li>\r\n</ul>\r\n\r\n<p data-end=\"806\" data-start=\"778\" dir=\"auto\"><b data-end=\"804\" data-start=\"778\">2. Built-in TypeScript</b></p>\r\n\r\n<ul data-end=\"1052\" data-start=\"807\" dir=\"auto\">\r\n\t<li data-end=\"892\" data-start=\"807\">\r\n\t<p data-end=\"892\" data-start=\"809\" dir=\"auto\">With Express, you have to configure TS separately, and optimization is difficult.</p>\r\n\t</li>\r\n\t<li data-end=\"1052\" data-start=\"893\">\r\n\t<p data-end=\"1052\" data-start=\"895\" dir=\"auto\">NestJS is built natively with TypeScript.<br data-end=\"939\" data-start=\"936\">\r\n\t→ Strong typing, better autocompletion, and fewer bugs, especially when handling heavy data or multiple APIs.</p>\r\n\t</li>\r\n</ul>\r\n\r\n<p data-end=\"1104\" data-start=\"1054\" dir=\"auto\"><b data-end=\"1102\" data-start=\"1054\">3. Support for modern architectural patterns</b></p>\r\n\r\n<ul data-end=\"1317\" data-start=\"1105\" dir=\"auto\">\r\n\t<li data-end=\"1229\" data-start=\"1105\">\r\n\t<p data-end=\"1229\" data-start=\"1107\" dir=\"auto\">NestJS is inspired by Angular → concepts like Controller, Service, Module are fully standardized and easy to understand.</p>\r\n\t</li>\r\n\t<li data-end=\"1317\" data-start=\"1230\">\r\n\t<p data-end=\"1317\" data-start=\"1232\" dir=\"auto\">It’s easy to implement architectural patterns like Clean Architecture or Hexagonal.</p>\r\n\t</li>\r\n</ul>\r\n\r\n<p data-end=\"1373\" data-start=\"1319\" dir=\"auto\"><b data-end=\"1371\" data-start=\"1319\">4. Ready-to-use integrations for important tools</b></p>\r\n\r\n<ul data-end=\"1696\" data-start=\"1374\" dir=\"auto\">\r\n\t<li data-end=\"1438\" data-start=\"1374\">\r\n\t<p data-end=\"1438\" data-start=\"1376\" dir=\"auto\">Database: TypeORM, Prisma, Sequelize → officially supported.</p>\r\n\t</li>\r\n\t<li data-end=\"1540\" data-start=\"1439\">\r\n\t<p data-end=\"1540\" data-start=\"1441\" dir=\"auto\">Queues: @nestjs/bull for Redis → great for async processing (e.g., large files like audio/video).</p>\r\n\t</li>\r\n\t<li data-end=\"1625\" data-start=\"1541\">\r\n\t<p data-end=\"1625\" data-start=\"1543\" dir=\"auto\">WebSockets, GraphQL, gRPC → all available with decorators and official packages.</p>\r\n\t</li>\r\n\t<li data-end=\"1696\" data-start=\"1626\">\r\n\t<p data-end=\"1696\" data-start=\"1628\" dir=\"auto\">In Express or FastAPI, you’d need a lot of manual setup for these.</p>\r\n\t</li>\r\n</ul>\r\n\r\n<p data-end=\"1741\" data-start=\"1698\" dir=\"auto\"><b data-end=\"1739\" data-start=\"1698\">5. Community and enterprise standards</b></p>\r\n\r\n<ul data-end=\"2011\" data-start=\"1742\" dir=\"auto\">\r\n\t<li data-end=\"1844\" data-start=\"1742\">\r\n\t<p data-end=\"1844\" data-start=\"1744\" dir=\"auto\">NestJS has quickly become popular in enterprises (companies like Adidas, Roche, Capgemini use it).</p>\r\n\t</li>\r\n\t<li data-end=\"1898\" data-start=\"1845\">\r\n\t<p data-end=\"1898\" data-start=\"1847\" dir=\"auto\">Strong official documentation + active community.</p>\r\n\t</li>\r\n\t<li data-end=\"2011\" data-start=\"1899\">\r\n\t<p data-end=\"2011\" data-start=\"1901\" dir=\"auto\">Compared to FastAPI or Django REST, it’s more established for large-scale projects in the Node.js ecosystem.</p>\r\n\t</li>\r\n</ul>\r\n\r\n<p data-end=\"2033\" data-start=\"2013\" dir=\"auto\"><b data-end=\"2031\" data-start=\"2013\">6. Performance</b></p>\r\n\r\n<ul data-end=\"2237\" data-start=\"2034\" dir=\"auto\">\r\n\t<li data-end=\"2082\" data-start=\"2034\">\r\n\t<p data-end=\"2082\" data-start=\"2036\" dir=\"auto\">Under the hood, NestJS = Express or Fastify.</p>\r\n\t</li>\r\n\t<li data-end=\"2170\" data-start=\"2083\">\r\n\t<p data-end=\"2170\" data-start=\"2085\" dir=\"auto\">If performance is critical, you can easily switch to Fastify → faster than Express.</p>\r\n\t</li>\r\n\t<li data-end=\"2237\" data-start=\"2171\">\r\n\t<p data-end=\"2237\" data-start=\"2173\" dir=\"auto\">So NestJS provides both high scalability and good performance.</p>\r\n\t</li>\r\n</ul>\r\n",
+              "created": "2025-09-30 11:12:05.770000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">changes and updates :</p>\r\n\r\n<ul dir=\"auto\">\r\n\t<li>created project with fast api&nbsp;</li>\r\n\t<li>modify portal backend with this project&nbsp;</li>\r\n\t<li>i just need a nfs to test it&nbsp; i want to upload files and send it to sct application</li>\r\n</ul>\r\n",
+              "created": "2025-10-04 11:43:45.107000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">changes and updates :</p>\r\n\r\n<p dir=\"auto\">the project is now ready it takes files and store it in local i just need to test in nfs&nbsp;</p>\r\n",
+              "created": "2025-10-05 09:30:32.053000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">i pulled portal backend i removed other services and added multi file upload to this project&nbsp;</p>\r\n\r\n<p dir=\"auto\">this work is an option for sct backend&nbsp;</p>\r\n\r\n<p dir=\"auto\">its now just working for sct service i need to test it&nbsp;</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-10-05 09:32:29.637000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">changes and updates :</p>\r\n\r\n<p dir=\"auto\">fixed front end bugs it now is requesting to my backend and the backend is saving it i just need to call ai service and show the results to front end&nbsp;</p>\r\n",
+              "created": "2025-10-06 06:16:44.417000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p data-end=\"370\" data-start=\"265\" dir=\"auto\"><b data-end=\"277\" data-start=\"265\">Summary:</b><br data-end=\"280\" data-start=\"277\">\r\nInitial backend integration for file upload and mock AI processing completed successfully.</p>\r\n\r\n<p data-end=\"386\" data-start=\"372\" dir=\"auto\"><b data-end=\"384\" data-start=\"372\">Details:</b></p>\r\n\r\n<ul data-end=\"873\" data-start=\"387\" dir=\"auto\">\r\n\t<li data-end=\"490\" data-start=\"387\">\r\n\t<p data-end=\"490\" data-start=\"389\" dir=\"auto\">Implemented <code data-end=\"410\" data-start=\"401\">/upload</code> endpoint using <b data-end=\"437\" data-start=\"426\">FastAPI</b> to handle multiple file uploads from the frontend.</p>\r\n\t</li>\r\n\t<li data-end=\"615\" data-start=\"491\">\r\n\t<p data-end=\"615\" data-start=\"493\" dir=\"auto\">Uploaded files are being correctly saved in the local <b data-end=\"567\" data-start=\"547\"><code data-end=\"555\" data-start=\"549\">nfs/</code> directory</b> (temporary simulation of shared NFS storage).</p>\r\n\t</li>\r\n\t<li data-end=\"705\" data-start=\"616\">\r\n\t<p data-end=\"705\" data-start=\"618\" dir=\"auto\">After upload, each file is being sent sequentially to a <b data-end=\"702\" data-start=\"674\">mock AI service endpoint</b>.</p>\r\n\t</li>\r\n\t<li data-end=\"795\" data-start=\"706\">\r\n\t<p data-end=\"795\" data-start=\"708\" dir=\"auto\">The backend receives a simulated response and returns it to the frontend as expected.</p>\r\n\t</li>\r\n\t<li data-end=\"873\" data-start=\"796\">\r\n\t<p data-end=\"873\" data-start=\"798\" dir=\"auto\">Verified end-to-end flow between frontend → backend → mock AI → frontend.</p>\r\n\t</li>\r\n</ul>\r\n\r\n<p data-end=\"950\" data-start=\"933\" dir=\"auto\"><b data-end=\"948\" data-start=\"933\">Next Steps:</b></p>\r\n\r\n<ul data-end=\"1214\" data-start=\"951\" dir=\"auto\">\r\n\t<li data-end=\"1013\" data-start=\"951\">\r\n\t<p data-end=\"1013\" data-start=\"953\" dir=\"auto\">Replace mock AI call with the actual SCT service endpoint.</p>\r\n\t</li>\r\n\t<li data-end=\"1086\" data-start=\"1014\">\r\n\t<p data-end=\"1086\" data-start=\"1016\" dir=\"auto\">Store AI results in a persistent layer (e.g., SQLite or PostgreSQL).</p>\r\n\t</li>\r\n\t<li data-end=\"1154\" data-start=\"1087\">\r\n\t<p data-end=\"1154\" data-start=\"1089\" dir=\"auto\">Implement <code data-end=\"1118\" data-start=\"1099\">/results/{fileId}</code> for retrieving processed outputs.</p>\r\n\t</li>\r\n\t<li data-end=\"1214\" data-start=\"1155\">\r\n\t<p data-end=\"1214\" data-start=\"1157\" dir=\"auto\">Prepare for integration with real NFS shared environment.</p>\r\n\t</li>\r\n</ul>\r\n",
+              "created": "2025-10-06 07:35:23.287000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p data-end=\"213\" data-start=\"170\" dir=\"auto\"><b data-end=\"211\" data-start=\"170\">Changes &amp; Progress Since Last Report:</b></p>\r\n\r\n<ul data-end=\"1027\" data-start=\"214\" dir=\"auto\">\r\n\t<li data-end=\"368\" data-start=\"214\">\r\n\t<p data-end=\"368\" data-start=\"216\" dir=\"auto\">Implemented and tested the <b data-end=\"262\" data-start=\"243\">file upload API</b> — backend now successfully receives files from the frontend and stores them under the <code data-end=\"355\" data-start=\"349\">/nfs</code> directory.</p>\r\n\t</li>\r\n\t<li data-end=\"455\" data-start=\"369\">\r\n\t<p data-end=\"455\" data-start=\"371\" dir=\"auto\">Added <b data-end=\"402\" data-start=\"377\">mock SCT service call</b> to simulate AI processing and return test results.</p>\r\n\t</li>\r\n\t<li data-end=\"560\" data-start=\"456\">\r\n\t<p data-end=\"560\" data-start=\"458\" dir=\"auto\">Defined and verified the <b data-end=\"510\" data-start=\"483\">actual SCT service flow</b> (upload → predict → task polling → serve-json).</p>\r\n\t</li>\r\n\t<li data-end=\"664\" data-start=\"561\">\r\n\t<p data-end=\"664\" data-start=\"563\" dir=\"auto\">Configured the test SCT endpoint:<br data-end=\"599\" data-start=\"596\">\r\n\t<code data-end=\"662\" data-start=\"601\"><a href=\"https://stage.bz91.ir/api/v1/sct/conversation_chain/predict\">https://stage.bz91.ir/api/v1/sct/conversation_chain/predict</a></code></p>\r\n\t</li>\r\n\t<li data-end=\"847\" data-start=\"665\">\r\n\t<p data-end=\"847\" data-start=\"667\" dir=\"auto\">Planned logic for <code data-end=\"699\" data-start=\"685\">/results/:id</code> endpoint — backend should now <b data-end=\"750\" data-start=\"730\">poll SCT service</b> and <b data-end=\"799\" data-start=\"755\">return the real response to the frontend</b> once the result is ready (no early response).</p>\r\n\t</li>\r\n\t<li data-end=\"950\" data-start=\"848\">\r\n\t<p data-end=\"950\" data-start=\"850\" dir=\"auto\">Confirmed that current phase works locally and is ready for integration with NFS and live SCT API.</p>\r\n\t</li>\r\n\t<li data-end=\"1027\" data-start=\"951\">\r\n\t<p data-end=\"1027\" data-start=\"953\" dir=\"auto\">Development paused temporarily while frontend force tasks are prioritized.</p>\r\n\t</li>\r\n</ul>\r\n",
+              "created": "2025-10-06 12:33:30.947000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">changes and updates :</p>\r\n\r\n<p dir=\"auto\">fixed front end bugs it now is requesting to my backend and the backend is saving it i just need to call ai service and show the results to front end&nbsp;</p>\r\n",
+              "created": "2025-10-08 10:03:20.217000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\nGathered a list of usecases for requirement and sent them to Saeed for reviewing and improving it\nReviewed some design plans and useful libraries which can be utilized to implement SCT backend application (still dependent on clarifying the requirements)\n*Next steps:* wait for Saeed’s requirement update and start designing SCT backend application  ",
+              "created": "2025-10-14 13:14:41.790000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\n* Conducted an in-depth review of the *Portal backend codebase* to evaluate the feasibility of reusing its *file uploading mechanism* in the *SCT application backend*\n* Identified multiple *critical security and design flaws*, including:\n** JWT authentication implemented but *not enforced* on any API routes (no authorization checks)\n** *All user management endpoints* (create, update, delete) accessible without proper authentication\n** File upload endpoints also *lack authorization validation*\n\n*Details / Notes:*\n\n* Additional issues discovered: inefficient database file handling, poor logging practices, and potential file exposure risks due to missing path validation\n* Recommended immediate review and patching before any code reuse\n* *Next*: prepare a summary of issues for discussion with the team\n\n",
+              "created": "2025-10-18 06:30:44.820000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\n*Work Description:*\n\n* Assessed the implications of the *Portal backend review* on the *SCT application’s file upload design*\n* Determined that while most of the SCT backend design is complete, the *file uploading and management module* requires redesign due to the *vague and buggy implementation* in the source system\n* Outlined potential alternative approaches for a secure and modular file upload architecture\n\n*Details / Notes:*\n\n* Requires team discussion to finalize approach for integrating or rewriting upload logic\n* Focus areas for next iteration:\n** Secure authorization checks for upload routes\n** Efficient file validation and storage mechanisms\n** Robust error handling and logging structure\n* Next: schedule design review meeting with team to finalize decision\n\n",
+              "created": "2025-10-18 06:31:18.653000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\n* Conducted an in-depth review of the *Portal backend codebase* to evaluate the feasibility of reusing its *file uploading mechanism* in the *SCT application backend*\r\n* Identified multiple *critical security and design flaws*, including:\r\n** JWT authentication implemented but *not enforced* on any API routes (no authorization checks)\r\n** *All user management endpoints* (create, update, delete) accessible without proper authentication\r\n** File upload endpoints also *lack authorization validation*\r\n\r\n*Details / Notes:*\r\n\r\n* Additional issues discovered: inefficient database file handling, poor logging practices, and potential file exposure risks due to missing path validation\r\n* Recommended immediate review and patching before any code reuse\r\n* *Next*: prepare a summary of issues for discussion with the team\r\n\r\n",
+              "created": "2025-10-18 06:32:12.307000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\n*Work Description:*\n\n* Collaborated with *Saeed* to refine and update the *SCT backend application requirements*\n* Began *early system design* by creating a *sequence diagram* to visualize the end-to-end workflow of the backend system\n* Discussed initial component responsibilities and data flow between major modules\n\n*Details / Notes:*\n\n* Sequence diagram helps clarify interactions between user management, file processing, and service orchestration layers\n* Next steps:\n** Finalize overall design architecture\n** Begin implementation phase starting with the *user module*\n\n",
+              "created": "2025-10-19 04:56:54.017000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\n* Completed the *sequence diagram design* for the *SCT backend application*.\n* The diagram illustrates key workflows, including:\n** *User authentication and authorization flow*\n** *File uploading process* via both *file selection* and *voice recording*\n** *Real-time user notifications* using *Server-Sent Events (SSE)* for file result status updates\n\n*Details / Notes:*\n\n* The design provides a clear high-level view of component interactions and data flow.\n* Ready for review and feedback from the team before proceeding with backend implementation.\n* Next: finalize service-level design and begin coding the user authentication module.\n\n",
+              "created": "2025-10-20 04:24:27.430000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\n* Completed the *sequence diagram design* for the *SCT backend application*.\r\n* The diagram illustrates key workflows, including:\r\n** *User authentication and authorization flow*\r\n** *File uploading process* via both *file selection* and *voice recording*\r\n** *Real-time user notifications* using *Server-Sent Events (SSE)* for file result status updates\r\n\r\n*Details / Notes:*\r\n\r\n* The design provides a clear high-level view of component interactions and data flow.\r\n* Ready for review and feedback from the team before proceeding with backend implementation.\r\n* Next: finalize service-level design and begin coding the user authentication module.\r\n\r\n",
+              "created": "2025-10-20 04:26:31.053000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\n* Completed the *sequence diagram design* for the *SCT backend application*.\r\n* The diagram illustrates key workflows, including:\r\n** *User authentication and authorization flow*\r\n** *File uploading process* via both *file selection* and *voice recording*\r\n** *Real-time user notifications* using *Server-Sent Events (SSE)* for file result status updates\r\n\r\n*Details / Notes:*\r\n\r\n* The design provides a clear high-level view of component interactions and data flow.\r\n* Ready for review and feedback from the team before proceeding with backend implementation.\r\n* Next: finalize service-level design and begin coding the user authentication module.\r\n\r\n",
+              "created": "2025-10-20 04:27:06.707000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\n*Work Description:*\r\n\r\n* Collaborated with *Saeed* to refine and update the *SCT backend application requirements*\r\n* Began *early system design* by creating a *sequence diagram* to visualize the end-to-end workflow of the backend system\r\n* Discussed initial component responsibilities and data flow between major modules\r\n\r\n*Details / Notes:*\r\n\r\n* Sequence diagram helps clarify interactions between user management, file processing, and service orchestration layers\r\n* Next steps:\r\n** Finalize overall design architecture\r\n** Begin implementation phase starting with the *user module*\r\n\r\n",
+              "created": "2025-10-20 04:36:55.847000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\n<p data-end=\"379\" data-start=\"289\" dir=\"auto\"><b data-end=\"301\" data-start=\"289\">Summary:</b><br data-end=\"304\" data-start=\"301\">\r\nBegan implementing the core functionality of the SCT backend application.</p>\r\n\r\n<p data-end=\"395\" data-start=\"381\" dir=\"auto\"><b data-end=\"393\" data-start=\"381\">Details:</b></p>\r\n\r\n<ul data-end=\"956\" data-start=\"396\" dir=\"auto\">\r\n\t<li data-end=\"480\" data-start=\"396\">\r\n\t<p data-end=\"480\" data-start=\"398\" dir=\"auto\">Initialized the project and installed required Python packages using <b data-end=\"477\" data-start=\"467\">Poetry</b>.</p>\r\n\t</li>\r\n\t<li data-end=\"843\" data-start=\"481\">\r\n\t<p data-end=\"517\" data-start=\"483\" dir=\"auto\">Implemented key backend modules:</p>\r\n\r\n\t<ul data-end=\"843\" data-start=\"520\">\r\n\t\t<li data-end=\"574\" data-start=\"520\">\r\n\t\t<p data-end=\"574\" data-start=\"522\" dir=\"auto\"><b data-end=\"541\" data-start=\"522\">User management</b> and <b data-end=\"564\" data-start=\"546\">authentication</b> system.</p>\r\n\t\t</li>\r\n\t\t<li data-end=\"640\" data-start=\"577\">\r\n\t\t<p data-end=\"640\" data-start=\"579\" dir=\"auto\"><b data-end=\"594\" data-start=\"579\">File upload</b> API endpoint for handling file submissions.</p>\r\n\t\t</li>\r\n\t\t<li data-end=\"730\" data-start=\"643\">\r\n\t\t<p data-end=\"730\" data-start=\"645\" dir=\"auto\"><b data-end=\"673\" data-start=\"645\">Server-Sent Events (SSE)</b> endpoint to provide real-time status updates to users.</p>\r\n\t\t</li>\r\n\t\t<li data-end=\"843\" data-start=\"733\">\r\n\t\t<p data-end=\"843\" data-start=\"735\" dir=\"auto\"><b data-end=\"751\" data-start=\"735\">Celery tasks</b> for polling file processing status and updating the corresponding results asynchronously.</p>\r\n\t\t</li>\r\n\t</ul>\r\n\t</li>\r\n\t<li data-end=\"956\" data-start=\"844\">\r\n\t<p data-end=\"956\" data-start=\"846\" dir=\"auto\">Defined and configured <b data-end=\"893\" data-start=\"869\">environment settings</b>, <b data-end=\"919\" data-start=\"895\">FastAPI dependencies</b>, and <b data-end=\"953\" data-start=\"925\">Redis client integration</b>.</p>\r\n\t</li>\r\n</ul>\r\n\r\n<p data-end=\"1167\" data-start=\"958\" dir=\"auto\"><b data-end=\"970\" data-start=\"958\">Outcome:</b><br data-end=\"973\" data-start=\"970\">\r\nThe foundational SCT backend structure is now functional and integrated with task queue and real-time update mechanisms.<br data-end=\"1096\" data-start=\"1093\">\r\n<b data-end=\"1111\" data-start=\"1096\">Next Steps:</b> Begin writing unit tests for the implemented modules.</p>\r\n",
+              "created": "2025-10-27 05:40:51.247000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\n<p data-end=\"1380\" data-start=\"1287\" dir=\"auto\"><b data-end=\"1299\" data-start=\"1287\">Summary:</b><br data-end=\"1302\" data-start=\"1299\">\r\nSet up and validated the local development environment using Docker Compose.</p>\r\n\r\n<p data-end=\"1396\" data-start=\"1382\" dir=\"auto\"><b data-end=\"1394\" data-start=\"1382\">Details:</b></p>\r\n\r\n<ul data-end=\"1810\" data-start=\"1397\" dir=\"auto\">\r\n\t<li data-end=\"1517\" data-start=\"1397\">\r\n\t<p data-end=\"1517\" data-start=\"1399\" dir=\"auto\">Created a <b data-end=\"1427\" data-start=\"1409\">Docker Compose</b> configuration to spin up all required services (FastAPI app, Redis, and Celery worker).</p>\r\n\t</li>\r\n\t<li data-end=\"1614\" data-start=\"1518\">\r\n\t<p data-end=\"1614\" data-start=\"1520\" dir=\"auto\">Integrated the SCT backend application into the Docker setup for seamless local development.</p>\r\n\t</li>\r\n\t<li data-end=\"1695\" data-start=\"1615\">\r\n\t<p data-end=\"1695\" data-start=\"1617\" dir=\"auto\">Tested the environment to ensure containers start and communicate correctly.</p>\r\n\t</li>\r\n\t<li data-end=\"1810\" data-start=\"1696\">\r\n\t<p data-end=\"1810\" data-start=\"1698\" dir=\"auto\">Verified that backend APIs and Celery background tasks function properly within the containerized environment.</p>\r\n\t</li>\r\n</ul>\r\n\r\n<p data-end=\"2006\" data-start=\"1812\" dir=\"auto\"><b data-end=\"1824\" data-start=\"1812\">Outcome:</b><br data-end=\"1827\" data-start=\"1824\">\r\nDocker-based local development setup successfully created and tested.<br data-end=\"1899\" data-start=\"1896\">\r\n<b data-end=\"1914\" data-start=\"1899\">Next Steps:</b> Maintain environment parity for staging/production and continue with test implementation.</p>\r\n",
+              "created": "2025-10-27 05:41:45.957000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\n<p data-end=\"299\" data-start=\"194\" dir=\"auto\"><b data-end=\"206\" data-start=\"194\">Summary:</b><br data-end=\"209\" data-start=\"206\">\r\nFocused on improving test coverage and code reliability for the SCT backend application.</p>\r\n\r\n<p data-end=\"315\" data-start=\"301\" dir=\"auto\"><b data-end=\"313\" data-start=\"301\">Details:</b></p>\r\n\r\n<ul data-end=\"667\" data-start=\"316\" dir=\"auto\">\r\n\t<li data-end=\"372\" data-start=\"316\">\r\n\t<p data-end=\"372\" data-start=\"318\" dir=\"auto\">Fixed existing issues in the SCT backend unit tests.</p>\r\n\t</li>\r\n\t<li data-end=\"482\" data-start=\"373\">\r\n\t<p data-end=\"482\" data-start=\"375\" dir=\"auto\">Added approximately <b data-end=\"417\" data-start=\"395\">180 new unit tests</b>, achieving <b data-end=\"455\" data-start=\"429\">over 90% test coverage</b> across critical modules.</p>\r\n\t</li>\r\n\t<li data-end=\"561\" data-start=\"483\">\r\n\t<p data-end=\"561\" data-start=\"485\" dir=\"auto\">Identified and resolved multiple <b data-end=\"526\" data-start=\"518\">bugs</b> uncovered during test execution.</p>\r\n\t</li>\r\n\t<li data-end=\"667\" data-start=\"562\">\r\n\t<p data-end=\"667\" data-start=\"564\" dir=\"auto\">Ensured stable test runs and improved overall maintainability and confidence in the backend codebase.</p>\r\n\t</li>\r\n</ul>\r\n\r\n<p data-end=\"806\" data-start=\"669\" dir=\"auto\"><b data-end=\"681\" data-start=\"669\">Outcome:</b><br data-end=\"684\" data-start=\"681\">\r\nThe SCT backend now has comprehensive test coverage and improved stability following extensive debugging and validation.</p>\r\n\r\n<p data-end=\"924\" data-start=\"808\" dir=\"auto\"><b data-end=\"823\" data-start=\"808\">Next Steps:</b><br data-end=\"826\" data-start=\"823\">\r\nContinue with the integration tests with and e2e tests, if possible.</p>\r\n",
+              "created": "2025-10-27 05:43:54.803000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 145800,
+          "total_time_spent_formatted": "40h 30m"
+        },
+        {
+          "issue_key": "PLT-844",
+          "issue_summary": "Design meeting for AIModule mock",
+          "assignee": "Shervin Saeedi",
+          "reporter": "Shervin Saeedi",
+          "status": "Done",
+          "priority": "Very High",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-09-07 06:29:15.880000+00:00",
+          "updated": "2025-09-29 11:36:00.240000+00:00",
+          "worklogs": [],
+          "comments": [
+            {
+              "author": "Shervin Saeedi",
+              "body": "<p dir=\"auto\">Issue was discussed in meeting on 22th of Shahrivar</p>\r\n",
+              "created": "2025-09-16 06:41:16.697000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-782",
+          "issue_summary": "Write documentation for Office Automation System services and modules",
+          "assignee": "Shervin Saeedi",
+          "reporter": "Shervin Saeedi",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-08-05 06:06:52.973000+00:00",
+          "updated": "2025-10-27 05:46:50.143000+00:00",
+          "worklogs": [
+            {
+              "author": "Shervin Saeedi",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-12 07:20:00+00:00",
+              "comment": "<p dir=\"auto\">Create user service documentation</p>\r\n"
+            },
+            {
+              "author": "Shervin Saeedi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-12 08:50:00+00:00",
+              "comment": "<p dir=\"auto\"><b>Work Description:</b></p>\r\n\r\n<ul dir=\"auto\">\r\n\t<li>Authored a <b>Knowledge Base (KB) document</b> for the <b>Office Automation Software System project</b></li>\r\n\t<li>Summarized system architecture, workflow automation logic, and module integration points</li>\r\n\t<li>Document Link:<a href=\"https://kb.bz91.ir/books/office-automation\">https://kb.bz91.ir/books/office-automation</a>&nbsp;</li>\r\n</ul>\r\n\r\n<p dir=\"auto\"><b>Details / Notes:</b></p>\r\n\r\n<ul dir=\"auto\">\r\n\t<li>Document intended for internal technical reference</li>\r\n\t<li>Next: documents get reviewed by team</li>\r\n</ul>\r\n\r\n<hr>"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\n<p dir=\"auto\">Create user service documentation</p>\r\n",
+              "created": "2025-10-12 07:21:06.907000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\n*Work Description:*\n\n* Authored a *Knowledge Base (KB) document* for the *Office Automation Software System project*\n* Summarized system architecture, workflow automation logic, and module integration points\n\n*Details / Notes:*\n\n* Document intended for internal technical reference\n* Next: documents get reviewed by team\n\n----",
+              "created": "2025-10-13 08:52:01.077000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\n<p dir=\"auto\"><b>Work Description:</b></p>\r\n\r\n<ul dir=\"auto\">\r\n\t<li>Authored a <b>Knowledge Base (KB) document</b> for the <b>Office Automation Software System project</b></li>\r\n\t<li>Summarized system architecture, workflow automation logic, and module integration points</li>\r\n\t<li>Document Link:<a href=\"https://kb.bz91.ir/books/office-automation\">https://kb.bz91.ir/books/office-automation</a>&nbsp;</li>\r\n</ul>\r\n\r\n<p dir=\"auto\"><b>Details / Notes:</b></p>\r\n\r\n<ul dir=\"auto\">\r\n\t<li>Document intended for internal technical reference</li>\r\n\t<li>Next: documents get reviewed by team</li>\r\n</ul>\r\n\r\n<hr>",
+              "created": "2025-10-13 08:53:02.140000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mostafa Bazzaz",
+              "body": "<p dir=\"auto\">Where is the description?</p>\r\n",
+              "created": "2025-10-24 20:12:08.950000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 14400,
+          "total_time_spent_formatted": "4h"
+        },
+        {
+          "issue_key": "PLT-749",
+          "issue_summary": "Explain authentication and authorization design",
+          "assignee": "Shervin Saeedi",
+          "reporter": "Shervin Saeedi",
+          "status": "Done",
+          "priority": "High",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-07-08 08:03:48.603000+00:00",
+          "updated": "2025-08-05 07:32:13.713000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-747",
+          "issue_summary": "Implement services shared packages",
+          "assignee": "Shervin Saeedi",
+          "reporter": "Shervin Saeedi",
+          "status": "To Do",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-07-08 07:59:13.897000+00:00",
+          "updated": "2025-10-27 05:45:36.997000+00:00",
+          "worklogs": [],
+          "comments": [
+            {
+              "author": "Shervin Saeedi",
+              "body": "<p dir=\"auto\">The current authenthication implementation needs improvement since in current design, each service decodes the JWT token and attempts to authorize the user, which isn't efficient since the decoding process executes one time in the API gateway layer, and one time in the&nbsp;service layer.</p>\r\n\r\n<p dir=\"auto\">The improved solution would be to exceute the JWT decoding process and authentication process and the API gateway layer, and let each service check the user's authorization for their requested endpoint accesss, by passing the user id and their role id to the service with headers and ensuring such requests are also safe in case of security, i.e. making sure the services only respond to API gateway and no external requests.<br>\r\n&nbsp;</p>\r\n",
+              "created": "2025-07-13 12:55:25.800000+00:00",
+              "updated": "2025-07-13 13:29:28.807000+00:00"
+            },
+            {
+              "author": "Shervin Saeedi",
+              "body": "<p dir=\"auto\">(Note: Merge request link is updated):</p>\r\n\r\n<p dir=\"auto\">MR:&nbsp;<a href=\"https://gitlab.bz91.ir/applications/office-automation-system/-/merge_requests/6\">https://gitlab.bz91.ir/applications/office-automation-system/-/merge_requests/6</a>&nbsp;</p>\r\n",
+              "created": "2025-07-29 11:55:04.773000+00:00",
+              "updated": "2025-08-02 05:52:51.260000+00:00"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "body": "<p dir=\"auto\">This task seems to be still in progress because its subtasks are not done yet, so it is not yet reviewable.<br>\r\n<a class=\"user-hover\" data-context=\"\" data-issue=\"19113\" data-mention=\"pPd5yJVx\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=sh.saeedi\" rel=\"sh.saeedi\" data-wiki=\"[~sh.saeedi]\">Shervin Saeedi</a>&nbsp;</p>\r\n",
+              "created": "2025-09-29 05:14:02.407000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Sina AllahKaram",
+              "body": "<p data-end=\"90\" data-start=\"61\" dir=\"auto\">&nbsp;</p>\r\n\r\n<p data-end=\"324\" data-start=\"92\" dir=\"auto\">I have reviewed this task. The implementation mainly focuses on refactoring and improving the code by applying the DRY principle, which enhances maintainability and readability. Implementing reusable functions is also acceptable.</p>\r\n\r\n<p data-end=\"424\" data-start=\"326\" dir=\"auto\">However, I only reviewed the code itself and did not see any output to verify its functionality.</p>\r\n",
+              "created": "2025-10-01 05:47:05.177000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mostafa Bazzaz",
+              "body": "<p dir=\"auto\">Where is the description?</p>\r\n",
+              "created": "2025-10-24 20:11:15.670000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        }
+      ],
+      "all_issues": [
+        {
+          "issue_key": "PLT-961",
+          "issue_summary": "Meeting for AIModule mock solutions",
+          "assignee": "Shervin Saeedi",
+          "reporter": "Shervin Saeedi",
+          "status": "Done",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 40.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14T07:02:19.870000+00:00",
+          "updated": "2025-10-19T08:08:13.490000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-947",
+          "issue_summary": "Create diagrams for mock design",
+          "assignee": "Shervin Saeedi",
+          "reporter": "Shervin Saeedi",
+          "status": "Done",
+          "priority": "Very High",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-11T03:53:03.057000+00:00",
+          "updated": "2025-10-12T04:48:20.783000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-932",
+          "issue_summary": "create a backend project",
+          "assignee": "Shervin Saeedi",
+          "reporter": "Farshid GhelichKhani",
+          "status": "In Progress",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-01T06:06:35.857000+00:00",
+          "updated": "2025-10-18T07:58:05.600000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-930",
+          "issue_summary": "Pair with Farshid to fix JWT issue",
+          "assignee": "Shervin Saeedi",
+          "reporter": "Shervin Saeedi",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-09-30T07:02:16.447000+00:00",
+          "updated": "2025-10-27T06:15:17.557000+00:00",
+          "worklogs": [
+            {
+              "author": "Shervin Saeedi",
+              "time_spent": "45m",
+              "time_spent_seconds": 2700,
+              "started": "2025-09-30T04:30:00+00:00",
+              "comment": "Discuss and find the bug for JWT issue.\nThe issue was identified due to token "
+            },
+            {
+              "author": "Shervin Saeedi",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-09-30T06:30:00+00:00",
+              "comment": "Discuss Farshid’s decision for backend framework choice which is NestJS, and discuss its capabilities and whether its suitable for SCT backend."
+            },
+            {
+              "author": "Shervin Saeedi",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-04T03:30:00+00:00",
+              "comment": "Paired with Farshid to resolve python installation issue on his system, discuss the requirements and the early design choice for SCT application."
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\nDiscuss and find the bug for JWT issue.\nThe issue was identified due to token ",
+              "created": "2025-09-30T12:59:27.897000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\nDiscuss Farshid’s decision for backend framework choice which is NestJS, and discuss its capabilities and whether its suitable for SCT backend.",
+              "created": "2025-09-30T13:06:40.430000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\nPaired with Farshid to resolve python installation issue on his system, discuss the requirements and the early design choice for SCT application.",
+              "created": "2025-10-04T05:34:37.800000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 11700,
+          "total_time_spent_formatted": "3h 15m"
+        },
+        {
+          "issue_key": "PLT-853",
+          "issue_summary": "Potential customer, upload files to see the chat in text",
+          "assignee": "Shervin Saeedi",
+          "reporter": "Farshid GhelichKhani",
+          "status": "In Progress",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": false,
+          "has_acceptance_criteria": true,
+          "missing_fields": [
+            "Reviewer"
+          ],
+          "quality_score": 80.0,
+          "issues_found": [
+            "Reviewer is not assigned"
+          ],
+          "created": "2025-09-16T11:00:03.410000+00:00",
+          "updated": "2025-10-27T05:43:54.803000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-09-30T11:07:00+00:00",
+              "comment": "<p data-end=\"298\" data-start=\"53\" dir=\"auto\">I created a project with the NestJS framework and also started reading its documentation to use it in the backend of my application.<br data-end=\"188\" data-start=\"185\">\r\nThat’s why I’d like to work with this framework, but I still need to study the docs and set up the database.</p>\r\n\r\n<h3 data-end=\"402\" data-start=\"300\" dir=\"auto\">Advantages of NestJS compared to other frameworks (like Express, Fastify, Django REST, FastAPI):</h3>\r\n\r\n<p data-end=\"443\" data-start=\"404\" dir=\"auto\"><b data-end=\"441\" data-start=\"404\">1. Modular and scalable structure</b></p>\r\n\r\n<ul data-end=\"776\" data-start=\"444\" dir=\"auto\">\r\n\t<li data-end=\"536\" data-start=\"444\">\r\n\t<p data-end=\"536\" data-start=\"446\" dir=\"auto\">Express is very simple, but as the project grows it can easily turn into spaghetti code.</p>\r\n\t</li>\r\n\t<li data-end=\"776\" data-start=\"537\">\r\n\t<p data-end=\"776\" data-start=\"539\" dir=\"auto\">NestJS has modular structure and Dependency Injection built-in from the start.<br data-end=\"620\" data-start=\"617\">\r\n\t→ Each module (Upload, Results, AI) is separate, so maintenance and development are much easier.<br data-end=\"721\" data-start=\"718\">\r\n\t→ It’s much better for enterprise or team projects.</p>\r\n\t</li>\r\n</ul>\r\n\r\n<p data-end=\"806\" data-start=\"778\" dir=\"auto\"><b data-end=\"804\" data-start=\"778\">2. Built-in TypeScript</b></p>\r\n\r\n<ul data-end=\"1052\" data-start=\"807\" dir=\"auto\">\r\n\t<li data-end=\"892\" data-start=\"807\">\r\n\t<p data-end=\"892\" data-start=\"809\" dir=\"auto\">With Express, you have to configure TS separately, and optimization is difficult.</p>\r\n\t</li>\r\n\t<li data-end=\"1052\" data-start=\"893\">\r\n\t<p data-end=\"1052\" data-start=\"895\" dir=\"auto\">NestJS is built natively with TypeScript.<br data-end=\"939\" data-start=\"936\">\r\n\t→ Strong typing, better autocompletion, and fewer bugs, especially when handling heavy data or multiple APIs.</p>\r\n\t</li>\r\n</ul>\r\n\r\n<p data-end=\"1104\" data-start=\"1054\" dir=\"auto\"><b data-end=\"1102\" data-start=\"1054\">3. Support for modern architectural patterns</b></p>\r\n\r\n<ul data-end=\"1317\" data-start=\"1105\" dir=\"auto\">\r\n\t<li data-end=\"1229\" data-start=\"1105\">\r\n\t<p data-end=\"1229\" data-start=\"1107\" dir=\"auto\">NestJS is inspired by Angular → concepts like Controller, Service, Module are fully standardized and easy to understand.</p>\r\n\t</li>\r\n\t<li data-end=\"1317\" data-start=\"1230\">\r\n\t<p data-end=\"1317\" data-start=\"1232\" dir=\"auto\">It’s easy to implement architectural patterns like Clean Architecture or Hexagonal.</p>\r\n\t</li>\r\n</ul>\r\n\r\n<p data-end=\"1373\" data-start=\"1319\" dir=\"auto\"><b data-end=\"1371\" data-start=\"1319\">4. Ready-to-use integrations for important tools</b></p>\r\n\r\n<ul data-end=\"1696\" data-start=\"1374\" dir=\"auto\">\r\n\t<li data-end=\"1438\" data-start=\"1374\">\r\n\t<p data-end=\"1438\" data-start=\"1376\" dir=\"auto\">Database: TypeORM, Prisma, Sequelize → officially supported.</p>\r\n\t</li>\r\n\t<li data-end=\"1540\" data-start=\"1439\">\r\n\t<p data-end=\"1540\" data-start=\"1441\" dir=\"auto\">Queues: @nestjs/bull for Redis → great for async processing (e.g., large files like audio/video).</p>\r\n\t</li>\r\n\t<li data-end=\"1625\" data-start=\"1541\">\r\n\t<p data-end=\"1625\" data-start=\"1543\" dir=\"auto\">WebSockets, GraphQL, gRPC → all available with decorators and official packages.</p>\r\n\t</li>\r\n\t<li data-end=\"1696\" data-start=\"1626\">\r\n\t<p data-end=\"1696\" data-start=\"1628\" dir=\"auto\">In Express or FastAPI, you’d need a lot of manual setup for these.</p>\r\n\t</li>\r\n</ul>\r\n\r\n<p data-end=\"1741\" data-start=\"1698\" dir=\"auto\"><b data-end=\"1739\" data-start=\"1698\">5. Community and enterprise standards</b></p>\r\n\r\n<ul data-end=\"2011\" data-start=\"1742\" dir=\"auto\">\r\n\t<li data-end=\"1844\" data-start=\"1742\">\r\n\t<p data-end=\"1844\" data-start=\"1744\" dir=\"auto\">NestJS has quickly become popular in enterprises (companies like Adidas, Roche, Capgemini use it).</p>\r\n\t</li>\r\n\t<li data-end=\"1898\" data-start=\"1845\">\r\n\t<p data-end=\"1898\" data-start=\"1847\" dir=\"auto\">Strong official documentation + active community.</p>\r\n\t</li>\r\n\t<li data-end=\"2011\" data-start=\"1899\">\r\n\t<p data-end=\"2011\" data-start=\"1901\" dir=\"auto\">Compared to FastAPI or Django REST, it’s more established for large-scale projects in the Node.js ecosystem.</p>\r\n\t</li>\r\n</ul>\r\n\r\n<p data-end=\"2033\" data-start=\"2013\" dir=\"auto\"><b data-end=\"2031\" data-start=\"2013\">6. Performance</b></p>\r\n\r\n<ul data-end=\"2237\" data-start=\"2034\" dir=\"auto\">\r\n\t<li data-end=\"2082\" data-start=\"2034\">\r\n\t<p data-end=\"2082\" data-start=\"2036\" dir=\"auto\">Under the hood, NestJS = Express or Fastify.</p>\r\n\t</li>\r\n\t<li data-end=\"2170\" data-start=\"2083\">\r\n\t<p data-end=\"2170\" data-start=\"2085\" dir=\"auto\">If performance is critical, you can easily switch to Fastify → faster than Express.</p>\r\n\t</li>\r\n\t<li data-end=\"2237\" data-start=\"2171\">\r\n\t<p data-end=\"2237\" data-start=\"2173\" dir=\"auto\">So NestJS provides both high scalability and good performance.</p>\r\n\t</li>\r\n</ul>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-04T11:41:00+00:00",
+              "comment": "<p dir=\"auto\">changes and updates :</p>\r\n\r\n<ul dir=\"auto\">\r\n\t<li>created project with fast api&nbsp;</li>\r\n\t<li>modify portal backend with this project&nbsp;</li>\r\n\t<li>i just need a nfs to test it&nbsp; i want to upload files and send it to sct application</li>\r\n</ul>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-10-05T09:29:00+00:00",
+              "comment": "<p dir=\"auto\">changes and updates :</p>\r\n\r\n<p dir=\"auto\">the project is now ready it takes files and store it in local i just need to test in nfs&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-05T09:30:00+00:00",
+              "comment": "<p dir=\"auto\">i pulled portal backend i removed other services and added multi file upload to this project&nbsp;</p>\r\n\r\n<p dir=\"auto\">this work is an option for sct backend&nbsp;</p>\r\n\r\n<p dir=\"auto\">its now just working for sct service i need to test it&nbsp;</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-10-06T06:15:00+00:00",
+              "comment": "<p dir=\"auto\">changes and updates :</p>\r\n\r\n<p dir=\"auto\">fixed front end bugs it now is requesting to my backend and the backend is saving it i just need to call ai service and show the results to front end&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-06T07:31:00+00:00",
+              "comment": "<p data-end=\"370\" data-start=\"265\" dir=\"auto\"><b data-end=\"277\" data-start=\"265\">Summary:</b><br data-end=\"280\" data-start=\"277\">\r\nInitial backend integration for file upload and mock AI processing completed successfully.</p>\r\n\r\n<p data-end=\"386\" data-start=\"372\" dir=\"auto\"><b data-end=\"384\" data-start=\"372\">Details:</b></p>\r\n\r\n<ul data-end=\"873\" data-start=\"387\" dir=\"auto\">\r\n\t<li data-end=\"490\" data-start=\"387\">\r\n\t<p data-end=\"490\" data-start=\"389\" dir=\"auto\">Implemented <code data-end=\"410\" data-start=\"401\">/upload</code> endpoint using <b data-end=\"437\" data-start=\"426\">FastAPI</b> to handle multiple file uploads from the frontend.</p>\r\n\t</li>\r\n\t<li data-end=\"615\" data-start=\"491\">\r\n\t<p data-end=\"615\" data-start=\"493\" dir=\"auto\">Uploaded files are being correctly saved in the local <b data-end=\"567\" data-start=\"547\"><code data-end=\"555\" data-start=\"549\">nfs/</code> directory</b> (temporary simulation of shared NFS storage).</p>\r\n\t</li>\r\n\t<li data-end=\"705\" data-start=\"616\">\r\n\t<p data-end=\"705\" data-start=\"618\" dir=\"auto\">After upload, each file is being sent sequentially to a <b data-end=\"702\" data-start=\"674\">mock AI service endpoint</b>.</p>\r\n\t</li>\r\n\t<li data-end=\"795\" data-start=\"706\">\r\n\t<p data-end=\"795\" data-start=\"708\" dir=\"auto\">The backend receives a simulated response and returns it to the frontend as expected.</p>\r\n\t</li>\r\n\t<li data-end=\"873\" data-start=\"796\">\r\n\t<p data-end=\"873\" data-start=\"798\" dir=\"auto\">Verified end-to-end flow between frontend → backend → mock AI → frontend.</p>\r\n\t</li>\r\n</ul>\r\n\r\n<p data-end=\"950\" data-start=\"933\" dir=\"auto\"><b data-end=\"948\" data-start=\"933\">Next Steps:</b></p>\r\n\r\n<ul data-end=\"1214\" data-start=\"951\" dir=\"auto\">\r\n\t<li data-end=\"1013\" data-start=\"951\">\r\n\t<p data-end=\"1013\" data-start=\"953\" dir=\"auto\">Replace mock AI call with the actual SCT service endpoint.</p>\r\n\t</li>\r\n\t<li data-end=\"1086\" data-start=\"1014\">\r\n\t<p data-end=\"1086\" data-start=\"1016\" dir=\"auto\">Store AI results in a persistent layer (e.g., SQLite or PostgreSQL).</p>\r\n\t</li>\r\n\t<li data-end=\"1154\" data-start=\"1087\">\r\n\t<p data-end=\"1154\" data-start=\"1089\" dir=\"auto\">Implement <code data-end=\"1118\" data-start=\"1099\">/results/{fileId}</code> for retrieving processed outputs.</p>\r\n\t</li>\r\n\t<li data-end=\"1214\" data-start=\"1155\">\r\n\t<p data-end=\"1214\" data-start=\"1157\" dir=\"auto\">Prepare for integration with real NFS shared environment.</p>\r\n\t</li>\r\n</ul>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-06T12:32:00+00:00",
+              "comment": "<p data-end=\"213\" data-start=\"170\" dir=\"auto\"><b data-end=\"211\" data-start=\"170\">Changes &amp; Progress Since Last Report:</b></p>\r\n\r\n<ul data-end=\"1027\" data-start=\"214\" dir=\"auto\">\r\n\t<li data-end=\"368\" data-start=\"214\">\r\n\t<p data-end=\"368\" data-start=\"216\" dir=\"auto\">Implemented and tested the <b data-end=\"262\" data-start=\"243\">file upload API</b> — backend now successfully receives files from the frontend and stores them under the <code data-end=\"355\" data-start=\"349\">/nfs</code> directory.</p>\r\n\t</li>\r\n\t<li data-end=\"455\" data-start=\"369\">\r\n\t<p data-end=\"455\" data-start=\"371\" dir=\"auto\">Added <b data-end=\"402\" data-start=\"377\">mock SCT service call</b> to simulate AI processing and return test results.</p>\r\n\t</li>\r\n\t<li data-end=\"560\" data-start=\"456\">\r\n\t<p data-end=\"560\" data-start=\"458\" dir=\"auto\">Defined and verified the <b data-end=\"510\" data-start=\"483\">actual SCT service flow</b> (upload → predict → task polling → serve-json).</p>\r\n\t</li>\r\n\t<li data-end=\"664\" data-start=\"561\">\r\n\t<p data-end=\"664\" data-start=\"563\" dir=\"auto\">Configured the test SCT endpoint:<br data-end=\"599\" data-start=\"596\">\r\n\t<code data-end=\"662\" data-start=\"601\"><a href=\"https://stage.bz91.ir/api/v1/sct/conversation_chain/predict\">https://stage.bz91.ir/api/v1/sct/conversation_chain/predict</a></code></p>\r\n\t</li>\r\n\t<li data-end=\"847\" data-start=\"665\">\r\n\t<p data-end=\"847\" data-start=\"667\" dir=\"auto\">Planned logic for <code data-end=\"699\" data-start=\"685\">/results/:id</code> endpoint — backend should now <b data-end=\"750\" data-start=\"730\">poll SCT service</b> and <b data-end=\"799\" data-start=\"755\">return the real response to the frontend</b> once the result is ready (no early response).</p>\r\n\t</li>\r\n\t<li data-end=\"950\" data-start=\"848\">\r\n\t<p data-end=\"950\" data-start=\"850\" dir=\"auto\">Confirmed that current phase works locally and is ready for integration with NFS and live SCT API.</p>\r\n\t</li>\r\n\t<li data-end=\"1027\" data-start=\"951\">\r\n\t<p data-end=\"1027\" data-start=\"953\" dir=\"auto\">Development paused temporarily while frontend force tasks are prioritized.</p>\r\n\t</li>\r\n</ul>\r\n"
+            },
+            {
+              "author": "Shervin Saeedi",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-10-14T13:12:00+00:00",
+              "comment": "Gathered a list of usecases for requirement and sent them to Saeed for reviewing and improving it\nReviewed some design plans and useful libraries which can be utilized to implement SCT backend application (still dependent on clarifying the requirements)\n*Next steps:* wait for Saeed’s requirement update and start designing SCT backend application  "
+            },
+            {
+              "author": "Shervin Saeedi",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-10-15T06:29:00+00:00",
+              "comment": "* Conducted an in-depth review of the *Portal backend codebase* to evaluate the feasibility of reusing its *file uploading mechanism* in the *SCT application backend*\r\n* Identified multiple *critical security and design flaws*, including:\r\n** JWT authentication implemented but *not enforced* on any API routes (no authorization checks)\r\n** *All user management endpoints* (create, update, delete) accessible without proper authentication\r\n** File upload endpoints also *lack authorization validation*\r\n\r\n*Details / Notes:*\r\n\r\n* Additional issues discovered: inefficient database file handling, poor logging practices, and potential file exposure risks due to missing path validation\r\n* Recommended immediate review and patching before any code reuse\r\n* *Next*: prepare a summary of issues for discussion with the team\r\n\r\n"
+            },
+            {
+              "author": "Shervin Saeedi",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-10-15T06:30:00+00:00",
+              "comment": "*Work Description:*\n\n* Assessed the implications of the *Portal backend review* on the *SCT application’s file upload design*\n* Determined that while most of the SCT backend design is complete, the *file uploading and management module* requires redesign due to the *vague and buggy implementation* in the source system\n* Outlined potential alternative approaches for a secure and modular file upload architecture\n\n*Details / Notes:*\n\n* Requires team discussion to finalize approach for integrating or rewriting upload logic\n* Focus areas for next iteration:\n** Secure authorization checks for upload routes\n** Efficient file validation and storage mechanisms\n** Robust error handling and logging structure\n* Next: schedule design review meeting with team to finalize decision\n\n"
+            },
+            {
+              "author": "Shervin Saeedi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-18T04:56:00+00:00",
+              "comment": "*Work Description:*\r\n\r\n* Collaborated with *Saeed* to refine and update the *SCT backend application requirements*\r\n* Began *early system design* by creating a *sequence diagram* to visualize the end-to-end workflow of the backend system\r\n* Discussed initial component responsibilities and data flow between major modules\r\n\r\n*Details / Notes:*\r\n\r\n* Sequence diagram helps clarify interactions between user management, file processing, and service orchestration layers\r\n* Next steps:\r\n** Finalize overall design architecture\r\n** Begin implementation phase starting with the *user module*\r\n\r\n"
+            },
+            {
+              "author": "Shervin Saeedi",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-19T04:01:00+00:00",
+              "comment": "* Completed the *sequence diagram design* for the *SCT backend application*.\r\n* The diagram illustrates key workflows, including:\r\n** *User authentication and authorization flow*\r\n** *File uploading process* via both *file selection* and *voice recording*\r\n** *Real-time user notifications* using *Server-Sent Events (SSE)* for file result status updates\r\n\r\n*Details / Notes:*\r\n\r\n* The design provides a clear high-level view of component interactions and data flow.\r\n* Ready for review and feedback from the team before proceeding with backend implementation.\r\n* Next: finalize service-level design and begin coding the user authentication module.\r\n\r\n"
+            },
+            {
+              "author": "Shervin Saeedi",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-10-25T05:30:00+00:00",
+              "comment": "<p data-end=\"379\" data-start=\"289\" dir=\"auto\"><b data-end=\"301\" data-start=\"289\">Summary:</b><br data-end=\"304\" data-start=\"301\">\r\nBegan implementing the core functionality of the SCT backend application.</p>\r\n\r\n<p data-end=\"395\" data-start=\"381\" dir=\"auto\"><b data-end=\"393\" data-start=\"381\">Details:</b></p>\r\n\r\n<ul data-end=\"956\" data-start=\"396\" dir=\"auto\">\r\n\t<li data-end=\"480\" data-start=\"396\">\r\n\t<p data-end=\"480\" data-start=\"398\" dir=\"auto\">Initialized the project and installed required Python packages using <b data-end=\"477\" data-start=\"467\">Poetry</b>.</p>\r\n\t</li>\r\n\t<li data-end=\"843\" data-start=\"481\">\r\n\t<p data-end=\"517\" data-start=\"483\" dir=\"auto\">Implemented key backend modules:</p>\r\n\r\n\t<ul data-end=\"843\" data-start=\"520\">\r\n\t\t<li data-end=\"574\" data-start=\"520\">\r\n\t\t<p data-end=\"574\" data-start=\"522\" dir=\"auto\"><b data-end=\"541\" data-start=\"522\">User management</b> and <b data-end=\"564\" data-start=\"546\">authentication</b> system.</p>\r\n\t\t</li>\r\n\t\t<li data-end=\"640\" data-start=\"577\">\r\n\t\t<p data-end=\"640\" data-start=\"579\" dir=\"auto\"><b data-end=\"594\" data-start=\"579\">File upload</b> API endpoint for handling file submissions.</p>\r\n\t\t</li>\r\n\t\t<li data-end=\"730\" data-start=\"643\">\r\n\t\t<p data-end=\"730\" data-start=\"645\" dir=\"auto\"><b data-end=\"673\" data-start=\"645\">Server-Sent Events (SSE)</b> endpoint to provide real-time status updates to users.</p>\r\n\t\t</li>\r\n\t\t<li data-end=\"843\" data-start=\"733\">\r\n\t\t<p data-end=\"843\" data-start=\"735\" dir=\"auto\"><b data-end=\"751\" data-start=\"735\">Celery tasks</b> for polling file processing status and updating the corresponding results asynchronously.</p>\r\n\t\t</li>\r\n\t</ul>\r\n\t</li>\r\n\t<li data-end=\"956\" data-start=\"844\">\r\n\t<p data-end=\"956\" data-start=\"846\" dir=\"auto\">Defined and configured <b data-end=\"893\" data-start=\"869\">environment settings</b>, <b data-end=\"919\" data-start=\"895\">FastAPI dependencies</b>, and <b data-end=\"953\" data-start=\"925\">Redis client integration</b>.</p>\r\n\t</li>\r\n</ul>\r\n\r\n<p data-end=\"1167\" data-start=\"958\" dir=\"auto\"><b data-end=\"970\" data-start=\"958\">Outcome:</b><br data-end=\"973\" data-start=\"970\">\r\nThe foundational SCT backend structure is now functional and integrated with task queue and real-time update mechanisms.<br data-end=\"1096\" data-start=\"1093\">\r\n<b data-end=\"1111\" data-start=\"1096\">Next Steps:</b> Begin writing unit tests for the implemented modules.</p>\r\n"
+            },
+            {
+              "author": "Shervin Saeedi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-25T05:41:00+00:00",
+              "comment": "<p data-end=\"1380\" data-start=\"1287\" dir=\"auto\"><b data-end=\"1299\" data-start=\"1287\">Summary:</b><br data-end=\"1302\" data-start=\"1299\">\r\nSet up and validated the local development environment using Docker Compose.</p>\r\n\r\n<p data-end=\"1396\" data-start=\"1382\" dir=\"auto\"><b data-end=\"1394\" data-start=\"1382\">Details:</b></p>\r\n\r\n<ul data-end=\"1810\" data-start=\"1397\" dir=\"auto\">\r\n\t<li data-end=\"1517\" data-start=\"1397\">\r\n\t<p data-end=\"1517\" data-start=\"1399\" dir=\"auto\">Created a <b data-end=\"1427\" data-start=\"1409\">Docker Compose</b> configuration to spin up all required services (FastAPI app, Redis, and Celery worker).</p>\r\n\t</li>\r\n\t<li data-end=\"1614\" data-start=\"1518\">\r\n\t<p data-end=\"1614\" data-start=\"1520\" dir=\"auto\">Integrated the SCT backend application into the Docker setup for seamless local development.</p>\r\n\t</li>\r\n\t<li data-end=\"1695\" data-start=\"1615\">\r\n\t<p data-end=\"1695\" data-start=\"1617\" dir=\"auto\">Tested the environment to ensure containers start and communicate correctly.</p>\r\n\t</li>\r\n\t<li data-end=\"1810\" data-start=\"1696\">\r\n\t<p data-end=\"1810\" data-start=\"1698\" dir=\"auto\">Verified that backend APIs and Celery background tasks function properly within the containerized environment.</p>\r\n\t</li>\r\n</ul>\r\n\r\n<p data-end=\"2006\" data-start=\"1812\" dir=\"auto\"><b data-end=\"1824\" data-start=\"1812\">Outcome:</b><br data-end=\"1827\" data-start=\"1824\">\r\nDocker-based local development setup successfully created and tested.<br data-end=\"1899\" data-start=\"1896\">\r\n<b data-end=\"1914\" data-start=\"1899\">Next Steps:</b> Maintain environment parity for staging/production and continue with test implementation.</p>\r\n"
+            },
+            {
+              "author": "Shervin Saeedi",
+              "time_spent": "1d",
+              "time_spent_seconds": 28800,
+              "started": "2025-10-27T05:43:00+00:00",
+              "comment": "<p data-end=\"299\" data-start=\"194\" dir=\"auto\"><b data-end=\"206\" data-start=\"194\">Summary:</b><br data-end=\"209\" data-start=\"206\">\r\nFocused on improving test coverage and code reliability for the SCT backend application.</p>\r\n\r\n<p data-end=\"315\" data-start=\"301\" dir=\"auto\"><b data-end=\"313\" data-start=\"301\">Details:</b></p>\r\n\r\n<ul data-end=\"667\" data-start=\"316\" dir=\"auto\">\r\n\t<li data-end=\"372\" data-start=\"316\">\r\n\t<p data-end=\"372\" data-start=\"318\" dir=\"auto\">Fixed existing issues in the SCT backend unit tests.</p>\r\n\t</li>\r\n\t<li data-end=\"482\" data-start=\"373\">\r\n\t<p data-end=\"482\" data-start=\"375\" dir=\"auto\">Added approximately <b data-end=\"417\" data-start=\"395\">180 new unit tests</b>, achieving <b data-end=\"455\" data-start=\"429\">over 90% test coverage</b> across critical modules.</p>\r\n\t</li>\r\n\t<li data-end=\"561\" data-start=\"483\">\r\n\t<p data-end=\"561\" data-start=\"485\" dir=\"auto\">Identified and resolved multiple <b data-end=\"526\" data-start=\"518\">bugs</b> uncovered during test execution.</p>\r\n\t</li>\r\n\t<li data-end=\"667\" data-start=\"562\">\r\n\t<p data-end=\"667\" data-start=\"564\" dir=\"auto\">Ensured stable test runs and improved overall maintainability and confidence in the backend codebase.</p>\r\n\t</li>\r\n</ul>\r\n\r\n<p data-end=\"806\" data-start=\"669\" dir=\"auto\"><b data-end=\"681\" data-start=\"669\">Outcome:</b><br data-end=\"684\" data-start=\"681\">\r\nThe SCT backend now has comprehensive test coverage and improved stability following extensive debugging and validation.</p>\r\n\r\n<p data-end=\"924\" data-start=\"808\" dir=\"auto\"><b data-end=\"823\" data-start=\"808\">Next Steps:</b><br data-end=\"826\" data-start=\"823\">\r\nContinue with the integration tests with and e2e tests, if possible.</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p data-end=\"298\" data-start=\"53\" dir=\"auto\">I created a project with the NestJS framework and also started reading its documentation to use it in the backend of my application.<br data-end=\"188\" data-start=\"185\">\r\nThat’s why I’d like to work with this framework, but I still need to study the docs and set up the database.</p>\r\n\r\n<h3 data-end=\"402\" data-start=\"300\" dir=\"auto\">Advantages of NestJS compared to other frameworks (like Express, Fastify, Django REST, FastAPI):</h3>\r\n\r\n<p data-end=\"443\" data-start=\"404\" dir=\"auto\"><b data-end=\"441\" data-start=\"404\">1. Modular and scalable structure</b></p>\r\n\r\n<ul data-end=\"776\" data-start=\"444\" dir=\"auto\">\r\n\t<li data-end=\"536\" data-start=\"444\">\r\n\t<p data-end=\"536\" data-start=\"446\" dir=\"auto\">Express is very simple, but as the project grows it can easily turn into spaghetti code.</p>\r\n\t</li>\r\n\t<li data-end=\"776\" data-start=\"537\">\r\n\t<p data-end=\"776\" data-start=\"539\" dir=\"auto\">NestJS has modular structure and Dependency Injection built-in from the start.<br data-end=\"620\" data-start=\"617\">\r\n\t→ Each module (Upload, Results, AI) is separate, so maintenance and development are much easier.<br data-end=\"721\" data-start=\"718\">\r\n\t→ It’s much better for enterprise or team projects.</p>\r\n\t</li>\r\n</ul>\r\n\r\n<p data-end=\"806\" data-start=\"778\" dir=\"auto\"><b data-end=\"804\" data-start=\"778\">2. Built-in TypeScript</b></p>\r\n\r\n<ul data-end=\"1052\" data-start=\"807\" dir=\"auto\">\r\n\t<li data-end=\"892\" data-start=\"807\">\r\n\t<p data-end=\"892\" data-start=\"809\" dir=\"auto\">With Express, you have to configure TS separately, and optimization is difficult.</p>\r\n\t</li>\r\n\t<li data-end=\"1052\" data-start=\"893\">\r\n\t<p data-end=\"1052\" data-start=\"895\" dir=\"auto\">NestJS is built natively with TypeScript.<br data-end=\"939\" data-start=\"936\">\r\n\t→ Strong typing, better autocompletion, and fewer bugs, especially when handling heavy data or multiple APIs.</p>\r\n\t</li>\r\n</ul>\r\n\r\n<p data-end=\"1104\" data-start=\"1054\" dir=\"auto\"><b data-end=\"1102\" data-start=\"1054\">3. Support for modern architectural patterns</b></p>\r\n\r\n<ul data-end=\"1317\" data-start=\"1105\" dir=\"auto\">\r\n\t<li data-end=\"1229\" data-start=\"1105\">\r\n\t<p data-end=\"1229\" data-start=\"1107\" dir=\"auto\">NestJS is inspired by Angular → concepts like Controller, Service, Module are fully standardized and easy to understand.</p>\r\n\t</li>\r\n\t<li data-end=\"1317\" data-start=\"1230\">\r\n\t<p data-end=\"1317\" data-start=\"1232\" dir=\"auto\">It’s easy to implement architectural patterns like Clean Architecture or Hexagonal.</p>\r\n\t</li>\r\n</ul>\r\n\r\n<p data-end=\"1373\" data-start=\"1319\" dir=\"auto\"><b data-end=\"1371\" data-start=\"1319\">4. Ready-to-use integrations for important tools</b></p>\r\n\r\n<ul data-end=\"1696\" data-start=\"1374\" dir=\"auto\">\r\n\t<li data-end=\"1438\" data-start=\"1374\">\r\n\t<p data-end=\"1438\" data-start=\"1376\" dir=\"auto\">Database: TypeORM, Prisma, Sequelize → officially supported.</p>\r\n\t</li>\r\n\t<li data-end=\"1540\" data-start=\"1439\">\r\n\t<p data-end=\"1540\" data-start=\"1441\" dir=\"auto\">Queues: @nestjs/bull for Redis → great for async processing (e.g., large files like audio/video).</p>\r\n\t</li>\r\n\t<li data-end=\"1625\" data-start=\"1541\">\r\n\t<p data-end=\"1625\" data-start=\"1543\" dir=\"auto\">WebSockets, GraphQL, gRPC → all available with decorators and official packages.</p>\r\n\t</li>\r\n\t<li data-end=\"1696\" data-start=\"1626\">\r\n\t<p data-end=\"1696\" data-start=\"1628\" dir=\"auto\">In Express or FastAPI, you’d need a lot of manual setup for these.</p>\r\n\t</li>\r\n</ul>\r\n\r\n<p data-end=\"1741\" data-start=\"1698\" dir=\"auto\"><b data-end=\"1739\" data-start=\"1698\">5. Community and enterprise standards</b></p>\r\n\r\n<ul data-end=\"2011\" data-start=\"1742\" dir=\"auto\">\r\n\t<li data-end=\"1844\" data-start=\"1742\">\r\n\t<p data-end=\"1844\" data-start=\"1744\" dir=\"auto\">NestJS has quickly become popular in enterprises (companies like Adidas, Roche, Capgemini use it).</p>\r\n\t</li>\r\n\t<li data-end=\"1898\" data-start=\"1845\">\r\n\t<p data-end=\"1898\" data-start=\"1847\" dir=\"auto\">Strong official documentation + active community.</p>\r\n\t</li>\r\n\t<li data-end=\"2011\" data-start=\"1899\">\r\n\t<p data-end=\"2011\" data-start=\"1901\" dir=\"auto\">Compared to FastAPI or Django REST, it’s more established for large-scale projects in the Node.js ecosystem.</p>\r\n\t</li>\r\n</ul>\r\n\r\n<p data-end=\"2033\" data-start=\"2013\" dir=\"auto\"><b data-end=\"2031\" data-start=\"2013\">6. Performance</b></p>\r\n\r\n<ul data-end=\"2237\" data-start=\"2034\" dir=\"auto\">\r\n\t<li data-end=\"2082\" data-start=\"2034\">\r\n\t<p data-end=\"2082\" data-start=\"2036\" dir=\"auto\">Under the hood, NestJS = Express or Fastify.</p>\r\n\t</li>\r\n\t<li data-end=\"2170\" data-start=\"2083\">\r\n\t<p data-end=\"2170\" data-start=\"2085\" dir=\"auto\">If performance is critical, you can easily switch to Fastify → faster than Express.</p>\r\n\t</li>\r\n\t<li data-end=\"2237\" data-start=\"2171\">\r\n\t<p data-end=\"2237\" data-start=\"2173\" dir=\"auto\">So NestJS provides both high scalability and good performance.</p>\r\n\t</li>\r\n</ul>\r\n",
+              "created": "2025-09-30T11:12:05.770000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">changes and updates :</p>\r\n\r\n<ul dir=\"auto\">\r\n\t<li>created project with fast api&nbsp;</li>\r\n\t<li>modify portal backend with this project&nbsp;</li>\r\n\t<li>i just need a nfs to test it&nbsp; i want to upload files and send it to sct application</li>\r\n</ul>\r\n",
+              "created": "2025-10-04T11:43:45.107000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">changes and updates :</p>\r\n\r\n<p dir=\"auto\">the project is now ready it takes files and store it in local i just need to test in nfs&nbsp;</p>\r\n",
+              "created": "2025-10-05T09:30:32.053000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">i pulled portal backend i removed other services and added multi file upload to this project&nbsp;</p>\r\n\r\n<p dir=\"auto\">this work is an option for sct backend&nbsp;</p>\r\n\r\n<p dir=\"auto\">its now just working for sct service i need to test it&nbsp;</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-10-05T09:32:29.637000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">changes and updates :</p>\r\n\r\n<p dir=\"auto\">fixed front end bugs it now is requesting to my backend and the backend is saving it i just need to call ai service and show the results to front end&nbsp;</p>\r\n",
+              "created": "2025-10-06T06:16:44.417000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p data-end=\"370\" data-start=\"265\" dir=\"auto\"><b data-end=\"277\" data-start=\"265\">Summary:</b><br data-end=\"280\" data-start=\"277\">\r\nInitial backend integration for file upload and mock AI processing completed successfully.</p>\r\n\r\n<p data-end=\"386\" data-start=\"372\" dir=\"auto\"><b data-end=\"384\" data-start=\"372\">Details:</b></p>\r\n\r\n<ul data-end=\"873\" data-start=\"387\" dir=\"auto\">\r\n\t<li data-end=\"490\" data-start=\"387\">\r\n\t<p data-end=\"490\" data-start=\"389\" dir=\"auto\">Implemented <code data-end=\"410\" data-start=\"401\">/upload</code> endpoint using <b data-end=\"437\" data-start=\"426\">FastAPI</b> to handle multiple file uploads from the frontend.</p>\r\n\t</li>\r\n\t<li data-end=\"615\" data-start=\"491\">\r\n\t<p data-end=\"615\" data-start=\"493\" dir=\"auto\">Uploaded files are being correctly saved in the local <b data-end=\"567\" data-start=\"547\"><code data-end=\"555\" data-start=\"549\">nfs/</code> directory</b> (temporary simulation of shared NFS storage).</p>\r\n\t</li>\r\n\t<li data-end=\"705\" data-start=\"616\">\r\n\t<p data-end=\"705\" data-start=\"618\" dir=\"auto\">After upload, each file is being sent sequentially to a <b data-end=\"702\" data-start=\"674\">mock AI service endpoint</b>.</p>\r\n\t</li>\r\n\t<li data-end=\"795\" data-start=\"706\">\r\n\t<p data-end=\"795\" data-start=\"708\" dir=\"auto\">The backend receives a simulated response and returns it to the frontend as expected.</p>\r\n\t</li>\r\n\t<li data-end=\"873\" data-start=\"796\">\r\n\t<p data-end=\"873\" data-start=\"798\" dir=\"auto\">Verified end-to-end flow between frontend → backend → mock AI → frontend.</p>\r\n\t</li>\r\n</ul>\r\n\r\n<p data-end=\"950\" data-start=\"933\" dir=\"auto\"><b data-end=\"948\" data-start=\"933\">Next Steps:</b></p>\r\n\r\n<ul data-end=\"1214\" data-start=\"951\" dir=\"auto\">\r\n\t<li data-end=\"1013\" data-start=\"951\">\r\n\t<p data-end=\"1013\" data-start=\"953\" dir=\"auto\">Replace mock AI call with the actual SCT service endpoint.</p>\r\n\t</li>\r\n\t<li data-end=\"1086\" data-start=\"1014\">\r\n\t<p data-end=\"1086\" data-start=\"1016\" dir=\"auto\">Store AI results in a persistent layer (e.g., SQLite or PostgreSQL).</p>\r\n\t</li>\r\n\t<li data-end=\"1154\" data-start=\"1087\">\r\n\t<p data-end=\"1154\" data-start=\"1089\" dir=\"auto\">Implement <code data-end=\"1118\" data-start=\"1099\">/results/{fileId}</code> for retrieving processed outputs.</p>\r\n\t</li>\r\n\t<li data-end=\"1214\" data-start=\"1155\">\r\n\t<p data-end=\"1214\" data-start=\"1157\" dir=\"auto\">Prepare for integration with real NFS shared environment.</p>\r\n\t</li>\r\n</ul>\r\n",
+              "created": "2025-10-06T07:35:23.287000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p data-end=\"213\" data-start=\"170\" dir=\"auto\"><b data-end=\"211\" data-start=\"170\">Changes &amp; Progress Since Last Report:</b></p>\r\n\r\n<ul data-end=\"1027\" data-start=\"214\" dir=\"auto\">\r\n\t<li data-end=\"368\" data-start=\"214\">\r\n\t<p data-end=\"368\" data-start=\"216\" dir=\"auto\">Implemented and tested the <b data-end=\"262\" data-start=\"243\">file upload API</b> — backend now successfully receives files from the frontend and stores them under the <code data-end=\"355\" data-start=\"349\">/nfs</code> directory.</p>\r\n\t</li>\r\n\t<li data-end=\"455\" data-start=\"369\">\r\n\t<p data-end=\"455\" data-start=\"371\" dir=\"auto\">Added <b data-end=\"402\" data-start=\"377\">mock SCT service call</b> to simulate AI processing and return test results.</p>\r\n\t</li>\r\n\t<li data-end=\"560\" data-start=\"456\">\r\n\t<p data-end=\"560\" data-start=\"458\" dir=\"auto\">Defined and verified the <b data-end=\"510\" data-start=\"483\">actual SCT service flow</b> (upload → predict → task polling → serve-json).</p>\r\n\t</li>\r\n\t<li data-end=\"664\" data-start=\"561\">\r\n\t<p data-end=\"664\" data-start=\"563\" dir=\"auto\">Configured the test SCT endpoint:<br data-end=\"599\" data-start=\"596\">\r\n\t<code data-end=\"662\" data-start=\"601\"><a href=\"https://stage.bz91.ir/api/v1/sct/conversation_chain/predict\">https://stage.bz91.ir/api/v1/sct/conversation_chain/predict</a></code></p>\r\n\t</li>\r\n\t<li data-end=\"847\" data-start=\"665\">\r\n\t<p data-end=\"847\" data-start=\"667\" dir=\"auto\">Planned logic for <code data-end=\"699\" data-start=\"685\">/results/:id</code> endpoint — backend should now <b data-end=\"750\" data-start=\"730\">poll SCT service</b> and <b data-end=\"799\" data-start=\"755\">return the real response to the frontend</b> once the result is ready (no early response).</p>\r\n\t</li>\r\n\t<li data-end=\"950\" data-start=\"848\">\r\n\t<p data-end=\"950\" data-start=\"850\" dir=\"auto\">Confirmed that current phase works locally and is ready for integration with NFS and live SCT API.</p>\r\n\t</li>\r\n\t<li data-end=\"1027\" data-start=\"951\">\r\n\t<p data-end=\"1027\" data-start=\"953\" dir=\"auto\">Development paused temporarily while frontend force tasks are prioritized.</p>\r\n\t</li>\r\n</ul>\r\n",
+              "created": "2025-10-06T12:33:30.947000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">changes and updates :</p>\r\n\r\n<p dir=\"auto\">fixed front end bugs it now is requesting to my backend and the backend is saving it i just need to call ai service and show the results to front end&nbsp;</p>\r\n",
+              "created": "2025-10-08T10:03:20.217000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\nGathered a list of usecases for requirement and sent them to Saeed for reviewing and improving it\nReviewed some design plans and useful libraries which can be utilized to implement SCT backend application (still dependent on clarifying the requirements)\n*Next steps:* wait for Saeed’s requirement update and start designing SCT backend application  ",
+              "created": "2025-10-14T13:14:41.790000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\n* Conducted an in-depth review of the *Portal backend codebase* to evaluate the feasibility of reusing its *file uploading mechanism* in the *SCT application backend*\n* Identified multiple *critical security and design flaws*, including:\n** JWT authentication implemented but *not enforced* on any API routes (no authorization checks)\n** *All user management endpoints* (create, update, delete) accessible without proper authentication\n** File upload endpoints also *lack authorization validation*\n\n*Details / Notes:*\n\n* Additional issues discovered: inefficient database file handling, poor logging practices, and potential file exposure risks due to missing path validation\n* Recommended immediate review and patching before any code reuse\n* *Next*: prepare a summary of issues for discussion with the team\n\n",
+              "created": "2025-10-18T06:30:44.820000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\n*Work Description:*\n\n* Assessed the implications of the *Portal backend review* on the *SCT application’s file upload design*\n* Determined that while most of the SCT backend design is complete, the *file uploading and management module* requires redesign due to the *vague and buggy implementation* in the source system\n* Outlined potential alternative approaches for a secure and modular file upload architecture\n\n*Details / Notes:*\n\n* Requires team discussion to finalize approach for integrating or rewriting upload logic\n* Focus areas for next iteration:\n** Secure authorization checks for upload routes\n** Efficient file validation and storage mechanisms\n** Robust error handling and logging structure\n* Next: schedule design review meeting with team to finalize decision\n\n",
+              "created": "2025-10-18T06:31:18.653000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\n* Conducted an in-depth review of the *Portal backend codebase* to evaluate the feasibility of reusing its *file uploading mechanism* in the *SCT application backend*\r\n* Identified multiple *critical security and design flaws*, including:\r\n** JWT authentication implemented but *not enforced* on any API routes (no authorization checks)\r\n** *All user management endpoints* (create, update, delete) accessible without proper authentication\r\n** File upload endpoints also *lack authorization validation*\r\n\r\n*Details / Notes:*\r\n\r\n* Additional issues discovered: inefficient database file handling, poor logging practices, and potential file exposure risks due to missing path validation\r\n* Recommended immediate review and patching before any code reuse\r\n* *Next*: prepare a summary of issues for discussion with the team\r\n\r\n",
+              "created": "2025-10-18T06:32:12.307000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\n*Work Description:*\n\n* Collaborated with *Saeed* to refine and update the *SCT backend application requirements*\n* Began *early system design* by creating a *sequence diagram* to visualize the end-to-end workflow of the backend system\n* Discussed initial component responsibilities and data flow between major modules\n\n*Details / Notes:*\n\n* Sequence diagram helps clarify interactions between user management, file processing, and service orchestration layers\n* Next steps:\n** Finalize overall design architecture\n** Begin implementation phase starting with the *user module*\n\n",
+              "created": "2025-10-19T04:56:54.017000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\n* Completed the *sequence diagram design* for the *SCT backend application*.\n* The diagram illustrates key workflows, including:\n** *User authentication and authorization flow*\n** *File uploading process* via both *file selection* and *voice recording*\n** *Real-time user notifications* using *Server-Sent Events (SSE)* for file result status updates\n\n*Details / Notes:*\n\n* The design provides a clear high-level view of component interactions and data flow.\n* Ready for review and feedback from the team before proceeding with backend implementation.\n* Next: finalize service-level design and begin coding the user authentication module.\n\n",
+              "created": "2025-10-20T04:24:27.430000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\n* Completed the *sequence diagram design* for the *SCT backend application*.\r\n* The diagram illustrates key workflows, including:\r\n** *User authentication and authorization flow*\r\n** *File uploading process* via both *file selection* and *voice recording*\r\n** *Real-time user notifications* using *Server-Sent Events (SSE)* for file result status updates\r\n\r\n*Details / Notes:*\r\n\r\n* The design provides a clear high-level view of component interactions and data flow.\r\n* Ready for review and feedback from the team before proceeding with backend implementation.\r\n* Next: finalize service-level design and begin coding the user authentication module.\r\n\r\n",
+              "created": "2025-10-20T04:26:31.053000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\n* Completed the *sequence diagram design* for the *SCT backend application*.\r\n* The diagram illustrates key workflows, including:\r\n** *User authentication and authorization flow*\r\n** *File uploading process* via both *file selection* and *voice recording*\r\n** *Real-time user notifications* using *Server-Sent Events (SSE)* for file result status updates\r\n\r\n*Details / Notes:*\r\n\r\n* The design provides a clear high-level view of component interactions and data flow.\r\n* Ready for review and feedback from the team before proceeding with backend implementation.\r\n* Next: finalize service-level design and begin coding the user authentication module.\r\n\r\n",
+              "created": "2025-10-20T04:27:06.707000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\n*Work Description:*\r\n\r\n* Collaborated with *Saeed* to refine and update the *SCT backend application requirements*\r\n* Began *early system design* by creating a *sequence diagram* to visualize the end-to-end workflow of the backend system\r\n* Discussed initial component responsibilities and data flow between major modules\r\n\r\n*Details / Notes:*\r\n\r\n* Sequence diagram helps clarify interactions between user management, file processing, and service orchestration layers\r\n* Next steps:\r\n** Finalize overall design architecture\r\n** Begin implementation phase starting with the *user module*\r\n\r\n",
+              "created": "2025-10-20T04:36:55.847000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\n<p data-end=\"379\" data-start=\"289\" dir=\"auto\"><b data-end=\"301\" data-start=\"289\">Summary:</b><br data-end=\"304\" data-start=\"301\">\r\nBegan implementing the core functionality of the SCT backend application.</p>\r\n\r\n<p data-end=\"395\" data-start=\"381\" dir=\"auto\"><b data-end=\"393\" data-start=\"381\">Details:</b></p>\r\n\r\n<ul data-end=\"956\" data-start=\"396\" dir=\"auto\">\r\n\t<li data-end=\"480\" data-start=\"396\">\r\n\t<p data-end=\"480\" data-start=\"398\" dir=\"auto\">Initialized the project and installed required Python packages using <b data-end=\"477\" data-start=\"467\">Poetry</b>.</p>\r\n\t</li>\r\n\t<li data-end=\"843\" data-start=\"481\">\r\n\t<p data-end=\"517\" data-start=\"483\" dir=\"auto\">Implemented key backend modules:</p>\r\n\r\n\t<ul data-end=\"843\" data-start=\"520\">\r\n\t\t<li data-end=\"574\" data-start=\"520\">\r\n\t\t<p data-end=\"574\" data-start=\"522\" dir=\"auto\"><b data-end=\"541\" data-start=\"522\">User management</b> and <b data-end=\"564\" data-start=\"546\">authentication</b> system.</p>\r\n\t\t</li>\r\n\t\t<li data-end=\"640\" data-start=\"577\">\r\n\t\t<p data-end=\"640\" data-start=\"579\" dir=\"auto\"><b data-end=\"594\" data-start=\"579\">File upload</b> API endpoint for handling file submissions.</p>\r\n\t\t</li>\r\n\t\t<li data-end=\"730\" data-start=\"643\">\r\n\t\t<p data-end=\"730\" data-start=\"645\" dir=\"auto\"><b data-end=\"673\" data-start=\"645\">Server-Sent Events (SSE)</b> endpoint to provide real-time status updates to users.</p>\r\n\t\t</li>\r\n\t\t<li data-end=\"843\" data-start=\"733\">\r\n\t\t<p data-end=\"843\" data-start=\"735\" dir=\"auto\"><b data-end=\"751\" data-start=\"735\">Celery tasks</b> for polling file processing status and updating the corresponding results asynchronously.</p>\r\n\t\t</li>\r\n\t</ul>\r\n\t</li>\r\n\t<li data-end=\"956\" data-start=\"844\">\r\n\t<p data-end=\"956\" data-start=\"846\" dir=\"auto\">Defined and configured <b data-end=\"893\" data-start=\"869\">environment settings</b>, <b data-end=\"919\" data-start=\"895\">FastAPI dependencies</b>, and <b data-end=\"953\" data-start=\"925\">Redis client integration</b>.</p>\r\n\t</li>\r\n</ul>\r\n\r\n<p data-end=\"1167\" data-start=\"958\" dir=\"auto\"><b data-end=\"970\" data-start=\"958\">Outcome:</b><br data-end=\"973\" data-start=\"970\">\r\nThe foundational SCT backend structure is now functional and integrated with task queue and real-time update mechanisms.<br data-end=\"1096\" data-start=\"1093\">\r\n<b data-end=\"1111\" data-start=\"1096\">Next Steps:</b> Begin writing unit tests for the implemented modules.</p>\r\n",
+              "created": "2025-10-27T05:40:51.247000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\n<p data-end=\"1380\" data-start=\"1287\" dir=\"auto\"><b data-end=\"1299\" data-start=\"1287\">Summary:</b><br data-end=\"1302\" data-start=\"1299\">\r\nSet up and validated the local development environment using Docker Compose.</p>\r\n\r\n<p data-end=\"1396\" data-start=\"1382\" dir=\"auto\"><b data-end=\"1394\" data-start=\"1382\">Details:</b></p>\r\n\r\n<ul data-end=\"1810\" data-start=\"1397\" dir=\"auto\">\r\n\t<li data-end=\"1517\" data-start=\"1397\">\r\n\t<p data-end=\"1517\" data-start=\"1399\" dir=\"auto\">Created a <b data-end=\"1427\" data-start=\"1409\">Docker Compose</b> configuration to spin up all required services (FastAPI app, Redis, and Celery worker).</p>\r\n\t</li>\r\n\t<li data-end=\"1614\" data-start=\"1518\">\r\n\t<p data-end=\"1614\" data-start=\"1520\" dir=\"auto\">Integrated the SCT backend application into the Docker setup for seamless local development.</p>\r\n\t</li>\r\n\t<li data-end=\"1695\" data-start=\"1615\">\r\n\t<p data-end=\"1695\" data-start=\"1617\" dir=\"auto\">Tested the environment to ensure containers start and communicate correctly.</p>\r\n\t</li>\r\n\t<li data-end=\"1810\" data-start=\"1696\">\r\n\t<p data-end=\"1810\" data-start=\"1698\" dir=\"auto\">Verified that backend APIs and Celery background tasks function properly within the containerized environment.</p>\r\n\t</li>\r\n</ul>\r\n\r\n<p data-end=\"2006\" data-start=\"1812\" dir=\"auto\"><b data-end=\"1824\" data-start=\"1812\">Outcome:</b><br data-end=\"1827\" data-start=\"1824\">\r\nDocker-based local development setup successfully created and tested.<br data-end=\"1899\" data-start=\"1896\">\r\n<b data-end=\"1914\" data-start=\"1899\">Next Steps:</b> Maintain environment parity for staging/production and continue with test implementation.</p>\r\n",
+              "created": "2025-10-27T05:41:45.957000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\n<p data-end=\"299\" data-start=\"194\" dir=\"auto\"><b data-end=\"206\" data-start=\"194\">Summary:</b><br data-end=\"209\" data-start=\"206\">\r\nFocused on improving test coverage and code reliability for the SCT backend application.</p>\r\n\r\n<p data-end=\"315\" data-start=\"301\" dir=\"auto\"><b data-end=\"313\" data-start=\"301\">Details:</b></p>\r\n\r\n<ul data-end=\"667\" data-start=\"316\" dir=\"auto\">\r\n\t<li data-end=\"372\" data-start=\"316\">\r\n\t<p data-end=\"372\" data-start=\"318\" dir=\"auto\">Fixed existing issues in the SCT backend unit tests.</p>\r\n\t</li>\r\n\t<li data-end=\"482\" data-start=\"373\">\r\n\t<p data-end=\"482\" data-start=\"375\" dir=\"auto\">Added approximately <b data-end=\"417\" data-start=\"395\">180 new unit tests</b>, achieving <b data-end=\"455\" data-start=\"429\">over 90% test coverage</b> across critical modules.</p>\r\n\t</li>\r\n\t<li data-end=\"561\" data-start=\"483\">\r\n\t<p data-end=\"561\" data-start=\"485\" dir=\"auto\">Identified and resolved multiple <b data-end=\"526\" data-start=\"518\">bugs</b> uncovered during test execution.</p>\r\n\t</li>\r\n\t<li data-end=\"667\" data-start=\"562\">\r\n\t<p data-end=\"667\" data-start=\"564\" dir=\"auto\">Ensured stable test runs and improved overall maintainability and confidence in the backend codebase.</p>\r\n\t</li>\r\n</ul>\r\n\r\n<p data-end=\"806\" data-start=\"669\" dir=\"auto\"><b data-end=\"681\" data-start=\"669\">Outcome:</b><br data-end=\"684\" data-start=\"681\">\r\nThe SCT backend now has comprehensive test coverage and improved stability following extensive debugging and validation.</p>\r\n\r\n<p data-end=\"924\" data-start=\"808\" dir=\"auto\"><b data-end=\"823\" data-start=\"808\">Next Steps:</b><br data-end=\"826\" data-start=\"823\">\r\nContinue with the integration tests with and e2e tests, if possible.</p>\r\n",
+              "created": "2025-10-27T05:43:54.803000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 145800,
+          "total_time_spent_formatted": "40h 30m"
+        },
+        {
+          "issue_key": "PLT-844",
+          "issue_summary": "Design meeting for AIModule mock",
+          "assignee": "Shervin Saeedi",
+          "reporter": "Shervin Saeedi",
+          "status": "Done",
+          "priority": "Very High",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-09-07T06:29:15.880000+00:00",
+          "updated": "2025-09-29T11:36:00.240000+00:00",
+          "worklogs": [],
+          "comments": [
+            {
+              "author": "Shervin Saeedi",
+              "body": "<p dir=\"auto\">Issue was discussed in meeting on 22th of Shahrivar</p>\r\n",
+              "created": "2025-09-16T06:41:16.697000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-782",
+          "issue_summary": "Write documentation for Office Automation System services and modules",
+          "assignee": "Shervin Saeedi",
+          "reporter": "Shervin Saeedi",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-08-05T06:06:52.973000+00:00",
+          "updated": "2025-10-27T05:46:50.143000+00:00",
+          "worklogs": [
+            {
+              "author": "Shervin Saeedi",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-12T07:20:00+00:00",
+              "comment": "<p dir=\"auto\">Create user service documentation</p>\r\n"
+            },
+            {
+              "author": "Shervin Saeedi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-12T08:50:00+00:00",
+              "comment": "<p dir=\"auto\"><b>Work Description:</b></p>\r\n\r\n<ul dir=\"auto\">\r\n\t<li>Authored a <b>Knowledge Base (KB) document</b> for the <b>Office Automation Software System project</b></li>\r\n\t<li>Summarized system architecture, workflow automation logic, and module integration points</li>\r\n\t<li>Document Link:<a href=\"https://kb.bz91.ir/books/office-automation\">https://kb.bz91.ir/books/office-automation</a>&nbsp;</li>\r\n</ul>\r\n\r\n<p dir=\"auto\"><b>Details / Notes:</b></p>\r\n\r\n<ul dir=\"auto\">\r\n\t<li>Document intended for internal technical reference</li>\r\n\t<li>Next: documents get reviewed by team</li>\r\n</ul>\r\n\r\n<hr>"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\n<p dir=\"auto\">Create user service documentation</p>\r\n",
+              "created": "2025-10-12T07:21:06.907000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\n*Work Description:*\n\n* Authored a *Knowledge Base (KB) document* for the *Office Automation Software System project*\n* Summarized system architecture, workflow automation logic, and module integration points\n\n*Details / Notes:*\n\n* Document intended for internal technical reference\n* Next: documents get reviewed by team\n\n----",
+              "created": "2025-10-13T08:52:01.077000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\n<p dir=\"auto\"><b>Work Description:</b></p>\r\n\r\n<ul dir=\"auto\">\r\n\t<li>Authored a <b>Knowledge Base (KB) document</b> for the <b>Office Automation Software System project</b></li>\r\n\t<li>Summarized system architecture, workflow automation logic, and module integration points</li>\r\n\t<li>Document Link:<a href=\"https://kb.bz91.ir/books/office-automation\">https://kb.bz91.ir/books/office-automation</a>&nbsp;</li>\r\n</ul>\r\n\r\n<p dir=\"auto\"><b>Details / Notes:</b></p>\r\n\r\n<ul dir=\"auto\">\r\n\t<li>Document intended for internal technical reference</li>\r\n\t<li>Next: documents get reviewed by team</li>\r\n</ul>\r\n\r\n<hr>",
+              "created": "2025-10-13T08:53:02.140000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mostafa Bazzaz",
+              "body": "<p dir=\"auto\">Where is the description?</p>\r\n",
+              "created": "2025-10-24T20:12:08.950000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 14400,
+          "total_time_spent_formatted": "4h"
+        },
+        {
+          "issue_key": "PLT-749",
+          "issue_summary": "Explain authentication and authorization design",
+          "assignee": "Shervin Saeedi",
+          "reporter": "Shervin Saeedi",
+          "status": "Done",
+          "priority": "High",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-07-08T08:03:48.603000+00:00",
+          "updated": "2025-08-05T07:32:13.713000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-747",
+          "issue_summary": "Implement services shared packages",
+          "assignee": "Shervin Saeedi",
+          "reporter": "Shervin Saeedi",
+          "status": "To Do",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-07-08T07:59:13.897000+00:00",
+          "updated": "2025-10-27T05:45:36.997000+00:00",
+          "worklogs": [],
+          "comments": [
+            {
+              "author": "Shervin Saeedi",
+              "body": "<p dir=\"auto\">The current authenthication implementation needs improvement since in current design, each service decodes the JWT token and attempts to authorize the user, which isn't efficient since the decoding process executes one time in the API gateway layer, and one time in the&nbsp;service layer.</p>\r\n\r\n<p dir=\"auto\">The improved solution would be to exceute the JWT decoding process and authentication process and the API gateway layer, and let each service check the user's authorization for their requested endpoint accesss, by passing the user id and their role id to the service with headers and ensuring such requests are also safe in case of security, i.e. making sure the services only respond to API gateway and no external requests.<br>\r\n&nbsp;</p>\r\n",
+              "created": "2025-07-13T12:55:25.800000+00:00",
+              "updated": "2025-07-13T13:29:28.807000+00:00"
+            },
+            {
+              "author": "Shervin Saeedi",
+              "body": "<p dir=\"auto\">(Note: Merge request link is updated):</p>\r\n\r\n<p dir=\"auto\">MR:&nbsp;<a href=\"https://gitlab.bz91.ir/applications/office-automation-system/-/merge_requests/6\">https://gitlab.bz91.ir/applications/office-automation-system/-/merge_requests/6</a>&nbsp;</p>\r\n",
+              "created": "2025-07-29T11:55:04.773000+00:00",
+              "updated": "2025-08-02T05:52:51.260000+00:00"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "body": "<p dir=\"auto\">This task seems to be still in progress because its subtasks are not done yet, so it is not yet reviewable.<br>\r\n<a class=\"user-hover\" data-context=\"\" data-issue=\"19113\" data-mention=\"pPd5yJVx\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=sh.saeedi\" rel=\"sh.saeedi\" data-wiki=\"[~sh.saeedi]\">Shervin Saeedi</a>&nbsp;</p>\r\n",
+              "created": "2025-09-29T05:14:02.407000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Sina AllahKaram",
+              "body": "<p data-end=\"90\" data-start=\"61\" dir=\"auto\">&nbsp;</p>\r\n\r\n<p data-end=\"324\" data-start=\"92\" dir=\"auto\">I have reviewed this task. The implementation mainly focuses on refactoring and improving the code by applying the DRY principle, which enhances maintainability and readability. Implementing reusable functions is also acceptable.</p>\r\n\r\n<p data-end=\"424\" data-start=\"326\" dir=\"auto\">However, I only reviewed the code itself and did not see any output to verify its functionality.</p>\r\n",
+              "created": "2025-10-01T05:47:05.177000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mostafa Bazzaz",
+              "body": "<p dir=\"auto\">Where is the description?</p>\r\n",
+              "created": "2025-10-24T20:11:15.670000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-341",
+          "issue_summary": "Customer Software Engineer, use ai service/module mock",
+          "assignee": "Shervin Saeedi",
+          "reporter": "Saeed Samiei",
+          "status": "In Review",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": true,
+          "missing_fields": [],
+          "quality_score": 100.0,
+          "issues_found": [],
+          "created": "2025-02-01T10:52:46.607000+00:00",
+          "updated": "2025-10-27T05:23:29.620000+00:00",
+          "worklogs": [
+            {
+              "author": "Shervin Saeedi",
+              "time_spent": "1d",
+              "time_spent_seconds": 28800,
+              "started": "2025-08-26T06:57:00+00:00",
+              "comment": "<p dir=\"auto\">Read the codebase for AIModule and its components for decision making</p>\r\n"
+            },
+            {
+              "author": "Shervin Saeedi",
+              "time_spent": "2d",
+              "time_spent_seconds": 57600,
+              "started": "2025-08-30T07:09:00+00:00",
+              "comment": "<p dir=\"auto\">Design early implementation&nbsp;of mock components<br>\r\nRefactor after first implementation</p>\r\n"
+            },
+            {
+              "author": "Shervin Saeedi",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-09-27T08:06:00+00:00",
+              "comment": "<p dir=\"auto\">Further mock design thinking and refinement by proposing questions, though the extent of such questions can be expanded to refine the design plan furthermore.</p>\r\n\r\n<p dir=\"auto\">A snapshot (not complete) of the questions proposed is put as attachment for this work log</p>\r\n"
+            },
+            {
+              "author": "Shervin Saeedi",
+              "time_spent": "6h",
+              "time_spent_seconds": 21600,
+              "started": "2025-09-30T04:30:00+00:00",
+              "comment": "Had a brief discussion with sina for mock design.\nWorked on the design furthermore, and deciding on how should the mocking should be implemented on AIModule level, and can it be used inside AIService or AI Applications. the design early ideas have been put into this worklog as attachment.\n\n----"
+            },
+            {
+              "author": "Shervin Saeedi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-04T04:27:00+00:00",
+              "comment": "Improved and polished design plan for mock\n\n"
+            },
+            {
+              "author": "Shervin Saeedi",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-05T03:30:00+00:00",
+              "comment": "*Work Description:*\n\n* Completed *AIModule/AIService design*\n* Finalized approach to use *AIModule’s samples* for creating mock samples mapping\n* Implemented design for a *proxy predictor* to inject mocks into a predictor\n* Designed mocking enablement through *ensembling in AIModule*\n* Integrated ability for *AIService* to toggle mocking via a *mocking flag*\n\n*Details / Notes:*\n\n* Concluded that AIModule is the right layer to manage mock mappings\n* Proxy predictor acts as an abstraction to allow seamless switching between real and mocked outputs\n* AIService can now selectively enable mocking for downstream tests and integrations\n* *Next step*: implement and test the proxy predictor inside AIModule with sample mocks\n\n"
+            },
+            {
+              "author": "Shervin Saeedi",
+              "time_spent": "5h",
+              "time_spent_seconds": 18000,
+              "started": "2025-10-05T05:01:00+00:00",
+              "comment": "Implemented some parts of AIModule mock design (uncomitted changes):\n\n\n* Implemented a PredictorProxy which loads a default mock mapping from the samples\n* Updated Ensembling to initialize an instance of proxy instead of a predictor\n* Updated AIModule to propogate the mocking option to ensembling to enable mocking\n\n"
+            },
+            {
+              "author": "Shervin Saeedi",
+              "time_spent": "5h",
+              "time_spent_seconds": 18000,
+              "started": "2025-10-06T13:38:00+00:00",
+              "comment": "* Decided to move *mock input/output loading* from {{Predictor}} to the *Ensembling class*\n* Designed logic to load mocks by *reading sample files* and converting requested predictors into mocks\n* Encountered uncertainty in *assigning mock output to the correct predictor*, due to vague documentation regarding {{model_expected_output}} in ensembling with multiple predictors\n\n*Details / Notes:*\n\n* Need to clarify how {{model_expected_output}} maps to individual predictors in ensembling\n* Mock loading in Ensembling simplifies handling multiple predictors\n* Next: Investigate or clarify expected behavior of {{model_expected_output}} for multi-predictor ensembling\n\n"
+            },
+            {
+              "author": "Shervin Saeedi",
+              "time_spent": "20m",
+              "time_spent_seconds": 1200,
+              "started": "2025-10-07T13:24:00+00:00",
+              "comment": "Had a discussion with Sina over mattermost about mock design and some question about AIModule"
+            },
+            {
+              "author": "Shervin Saeedi",
+              "time_spent": "2h 30m",
+              "time_spent_seconds": 9000,
+              "started": "2025-10-07T13:25:00+00:00",
+              "comment": "*Work Description:*\n\n* Continued *mock implementation* in {{AIModule}}\n* Followed existing design to *load mock mappings within Ensembling*\n* Validated current approach for integrating mock data loading logic\n\n*Details / Notes:*\n\n* Initial mock mapping successfully loaded through Ensembling\n* Next step: evaluate how predictors interact with mock mappings\n\n"
+            },
+            {
+              "author": "Shervin Saeedi",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-07T13:25:00+00:00",
+              "comment": "*Work Description:*\n\n* Identified *flaw in the current mock design*\n* Problem: predictors in Ensembling had *no clear way to determine* which output to return for a given input\n* Root cause: input data is received by {{AIModule}}, but predictors inside Ensembling *lack context* about input-output mapping\n\n*Details / Notes:*\n\n* Current design unable to correlate predictor input with mock output\n* Requires a mechanism to propagate input context to predictors\n\n"
+            },
+            {
+              "author": "Shervin Saeedi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-07T13:26:00+00:00",
+              "comment": "*Work Description:*\n\n* Proposed and began implementing a *Context Object pattern*\n* The context will be used by {{AIModule}} to indicate when predictors should operate in *mock mode*\n* Designed logic to load mock data using *AIModule sample data* and generate *hash mappings* for predictor lookups\n\n*Details / Notes:*\n\n* Context object provides a structured way for predictors to identify mock execution\n* Next: integrate context passing between AIModule and Ensembling predictors and validate mock mapping correctness\n\n"
+            },
+            {
+              "author": "Shervin Saeedi",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-08T08:33:00+00:00",
+              "comment": "Further worked on design and implementation using context pattern.\nNext steps: After discussion with Sina, started working on design’s diagram for design’s discussion"
+            },
+            {
+              "author": "Shervin Saeedi",
+              "time_spent": "2h 30m",
+              "time_spent_seconds": 9000,
+              "started": "2025-10-08T03:56:00+00:00",
+              "comment": "* Reviewed the *current mock design* for predictors in {{AIModule}}\n* Evaluated possible approaches for *hashing input data* to create deterministic mock mappings\n* Analyzed feasibility and complexity of implementing a reliable hashing mechanism for various input types\n\n*Details / Notes:*\n\n* Hash-based mapping could provide strong consistency but is complex to generalize across different predictor inputs\n* Further experimentation needed to identify a scalable hashing strategy\n\n"
+            },
+            {
+              "author": "Shervin Saeedi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-08T03:57:00+00:00",
+              "comment": "* Explored an *alternative approach*: mocking the {{predict}} method directly on the {{AIModule}}\n* Compared trade-offs: simpler implementation but offers *less granular control* and *lower flexibility* compared to predictor-level mocking\n* Documented findings and prepared discussion points for team review\n\n*Details / Notes:*\n\n* Next step: discuss with team to decide between input-hashing method and AIModule-level predict mocking\n* Decision will influence the long-term maintainability and extensibility of the mocking feature\n\n"
+            },
+            {
+              "author": "Shervin Saeedi",
+              "time_spent": "3h 30m",
+              "time_spent_seconds": 12600,
+              "started": "2025-10-11T11:13:00+00:00",
+              "comment": "* Continued refining the *mock design* for {{AIModule}}\n* Identified *flaws in current approach*: storing state in {{Context}} or {{DataLoader}} may cause issues with *threading* and *batch processing*\n* Proposed an *alternative solution*: attach metadata (e.g., file name) to the data returned by {{DataLoader.read()}} to be used in data flow within AIModule\n\n*Details / Notes:*\n\n* Using samples enables deterministic mock mapping without shared mutable state\n* File names can serve as hashable identifiers for mock input-output resolution\n* Next: evaluate feasibility of integrating sample input file name hashing into AIModule and Predictor layers\n\n"
+            },
+            {
+              "author": "Shervin Saeedi",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-10-11T11:15:00+00:00",
+              "comment": "* Clarified the responsibilities and usage of *auxiliary classes* such as {{MockContext}}\r\n* Documented how sample_file_name-based hashing could be used inside {{AIModule.predict()}} and {{Predictor.predict()}} for mapping {{model_expected_output}}\r\n* Designed and created a *class diagram* illustrating the new proposal for team discussion with Sina\r\n\r\n*Details / Notes:*\r\n\r\n* The proposed approach simplifies state handling and improves testability\r\n* Requires further team discussion to finalize *design patterns* to be used (e.g., Strategy vs. Proxy)\r\n* Next: review and validate diagram and metadata flow with the team before implementation\r\n\r\n"
+            },
+            {
+              "author": "Shervin Saeedi",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-12T07:21:00+00:00",
+              "comment": "Had a meeting with sina and review the current design diagram.\nNext steps: Improve the class diagram and have another meeting with Sina."
+            },
+            {
+              "author": "Shervin Saeedi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-12T08:48:00+00:00",
+              "comment": "*Work Description:*\r\n\r\n* Conducted a *design discussion with Sina* regarding the AIModule mock system\r\n* Reviewed and incorporated *Proxy* and *Builder* patterns into the proposed mock design\r\n* Finalized the conceptual workflow for *DataLoaders in mock mode* — they will either return only file names or include file name metadata for mock identification\r\n* Clarified how the *mock context* will use metadata to locate corresponding mock mappings in the data pipeline\r\n\r\n*Details / Notes:*\r\n\r\n* Further discussion needed to finalize how to distinguish whether an input is a mock sample or not\r\n* Proxy pattern provides extensibility for future mock behaviors, while Builder helps with flexible AIModule construction\r\n* Next: finalize the design \r\n\r\n"
+            },
+            {
+              "author": "Shervin Saeedi",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-14T13:10:00+00:00",
+              "comment": "<p dir=\"auto\">Started reviewing the design plan which Saeed proposed (to create a mock module which only mocks the input to output using samples, without inheriting/using AIModule)<br>\r\n<br>\r\n<b>Next steps:&nbsp;</b>research whether the solution is applicable or not due to constraints such as dataloader and output generators.&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Shervin Saeedi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-18T04:54:00+00:00",
+              "comment": "* Attended *grooming session* and participated in a *design meeting with Sina* regarding the AIModule mocking architecture\n* Evaluated the proposed solution to develop a *separate* {{AIModuleMock}} *package* for each module, which was determined to be *too expensive and complex to maintain*\n* Decided to continue with the {{AIMockProxy}} *solution* as a more practical and extensible alternative\n\n*Details / Notes:*\n\n* The proxy-based design maintains modularity without duplicating module codebases\n* Provides sufficient encapsulation while preserving ease of maintenance\n* Next: finalize {{AIMockProxy}} interface details and begin implementation phase\n\n"
+            },
+            {
+              "author": "Shervin Saeedi",
+              "time_spent": "5h",
+              "time_spent_seconds": 18000,
+              "started": "2025-10-19T04:27:00+00:00",
+              "comment": "* Began implementing the *mocking feature* for AIModule, focusing on the following components:\n** {{AIModuleProxy}} for mock behavior routing\n** {{AIModuleMockContext}} to manage mock execution state\n** Logic for fetching the correct AIModule from *sample data*\n** Creation of a *mock mapping* mechanism used for input lookups via a *MockDataLoaderWrapper*\n\n*Details / Notes:*\n\n* Initial setup completed; further implementation and *unit testing* are required to ensure data consistency and predictability of mock results.\n* Next: finalize mapping generation logic and integrate testing to validate mock data flow.\n\n"
+            },
+            {
+              "author": "Shervin Saeedi",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-10-20T03:42:00+00:00",
+              "comment": "*Summary:*\nStarted implementing the mock feature to simulate deterministic AI module behavior.\n\n*Details:*\n\n* Implemented the following core components:\n** {{AIModuleProxy}}\n** {{MockDataLoader}}\n** {{MockContext}}\n** {{MockContextBuilder}}\n* Faced some unexpected challenges:\n** Determining how to hash input data efficiently for use in the mock map.\n** Figuring out how to dynamically look up the module name from the provided samples.\n\n*Outcome:*\nResolved the hashing problem by using the file’s full path as a stable key for generating the mock map. The module name lookup logic is partially working but needs refinement. \n*Next step:* write some early unit tests."
+            },
+            {
+              "author": "Shervin Saeedi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-20T03:46:00+00:00",
+              "comment": "*Summary:*\nRefined mock feature and started validation through early unit tests.\n\n*Details:*\n\n* Completed the module name lookup mechanism after some trial and error.\n* Integrated the hash-based mock map successfully into the {{MockContext}}.\n* Began writing initial unit tests to verify component interactions and deterministic behavior.\n\n*Outcome:*\nMock system is now functional in early tests, with a stable structure ready for expanded test coverage and integration validation.\n*Next step:* refine the code and add more unit tests, and open a MR for code review."
+            },
+            {
+              "author": "Shervin Saeedi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-21T03:47:00+00:00",
+              "comment": "*Summary:*\nWorked on writing unit tests and refining the mock feature implementation.\n\n*Details:*\n\n* Continued improving the code structure and mock behavior.\n* Explored two testing strategies for {{MockAIModule}}:\n*# Writing *individual unit tests* for each internal component.\n*# Testing the *entire mock workflow* using a sample AI module (e.g., {{PKG}}).\n* Chose to implement both approaches for better coverage and reliability.\n* Prepared and opened a *Merge Request (MR)* for review.\n\n*Outcome:*\nMock feature reached a testable stage with early validation in place. MR submitted for peer review."
+            },
+            {
+              "author": "Shervin Saeedi",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-10-21T03:50:00+00:00",
+              "comment": "*Summary:*\r\nAddressed feedback from Sina’s review of the mock implementation MR.\r\n\r\n*Details:*\r\n\r\n* Received review comments suggesting improvements to the mock design:\r\n** Avoid using {{MockDataLoader}}.\r\n** Instead, generate the mock map directly using data loaded by the existing {{DataLoader}}.\r\n* Discussed the proposed changes and confirmed the direction for refactoring.\r\n* Spent some time thinking to come up with an effective hashing strategy since the whole file can be too large for hashing.\r\n\r\n*Outcome:*\r\nDocumented the feedback and planned to refactor the code accordingly in the next development cycle.\r\n*Next steps:* Find a way for effective hashing mechanism and reflect the new changes."
+            },
+            {
+              "author": "Shervin Saeedi",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-10-22T05:28:00+00:00",
+              "comment": "*Summary:*\nImplemented and validated the test suite for the new AIMockModule feature.\n\n*Details:*\n\n* Developed around *20 comprehensive unit tests* for the AIMockModule.\n* Fixed multiple bugs encountered during test implementation.\n* *Refactored* both the codebase and file structure for improved clarity and maintainability.\n* Ensured all tests passed locally and prepared for integration with CI/CD.\n* Opened a *Merge Request (MR)* on GitLab for review.\n\n"
+            },
+            {
+              "author": "Shervin Saeedi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-22T05:32:00+00:00",
+              "comment": "*Summary:*\nInvestigated and debugged CI/CD pipeline failures related to the AIMockModule MR.\n\n*Details:*\n\n* The CI/CD job failed due to an *environment issue* preventing the creation of temporary file paths for {{samples_dir}}.\n* Analyzed logs and pipeline environment configuration to identify root causes.\n\n*Outcome:*\nSpent time updating the test case to use a hardcoded simples_dir instead of a temporary dir to fix the CI/CD failing issue, which fixed the CI/CD bug."
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "The linked issue - PLT-784 has been resolved",
+              "created": "2025-08-16T10:35:39.703000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\n<p dir=\"auto\">Read the codebase for AIModule and its components for decision making</p>\r\n",
+              "created": "2025-09-02T07:06:58.700000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\n<p dir=\"auto\">Design early implementations of mock components</p>\r\n",
+              "created": "2025-09-02T07:11:07.447000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\n<p dir=\"auto\">Design early implementation&nbsp;of mock components<br>\r\nRefactor after first implementation</p>\r\n",
+              "created": "2025-09-02T07:11:39.230000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Shervin Saeedi",
+              "body": "<p dir=\"auto\">Discuss available solutions for adding mocking feature.</p>\r\n\r\n<p dir=\"auto\">This feature should be usable in AI Service (should be Implemented on top of already existing AI Module/AI&nbsp;components) since it should be usable in AI Service. However, the extent of customizability of such feature (e.g. should the user be able to define the output of the mock? should it even covers side effects such as raising exceptions and etc.?) needs further discussion.</p>\r\n",
+              "created": "2025-09-07T06:28:06.630000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\n<p dir=\"auto\">Further mock design thinking and refinement by proposing questions, though the extent of such questions can be expanded to refine the design plan furthermore.</p>\r\n\r\n<p dir=\"auto\">A snapshot (not complete) of the questions proposed is put as attachment for this work log</p>\r\n",
+              "created": "2025-09-29T08:10:29.787000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\nHad a brief discussion with sina for mock design.\nWorked on the design furthermore, and deciding on how should the mocking should be implemented on AIModule level, and can it be used inside AIService or AI Applications. the design early ideas have been put into this worklog as attachment.\n\n----",
+              "created": "2025-09-30T13:53:41.780000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\nImproved and polished design plan for mock\n\n",
+              "created": "2025-10-05T04:28:17.460000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\n*Work Description:*\n\n* Completed *AIModule/AIService design*\n* Finalized approach to use *AIModule’s samples* for creating mock samples mapping\n* Implemented design for a *proxy predictor* to inject mocks into a predictor\n* Designed mocking enablement through *ensembling in AIModule*\n* Integrated ability for *AIService* to toggle mocking via a *mocking flag*\n\n*Details / Notes:*\n\n* Concluded that AIModule is the right layer to manage mock mappings\n* Proxy predictor acts as an abstraction to allow seamless switching between real and mocked outputs\n* AIService can now selectively enable mocking for downstream tests and integrations\n* *Next step*: implement and test the proxy predictor inside AIModule with sample mocks\n\n",
+              "created": "2025-10-05T09:49:38.827000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\nImplemented some parts of AIModule mock design (uncomitted changes):\n\n\n* Implemented a PredictorProxy which loads a default mock mapping from the samples\n* Updated Ensembling to initialize an instance of proxy instead of a predictor\n* Updated AIModule to propogate the mocking option to ensembling to enable mocking\n\n",
+              "created": "2025-10-06T05:06:45.113000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\n* Decided to move *mock input/output loading* from {{Predictor}} to the *Ensembling class*\n* Designed logic to load mocks by *reading sample files* and converting requested predictors into mocks\n* Encountered uncertainty in *assigning mock output to the correct predictor*, due to vague documentation regarding {{model_expected_output}} in ensembling with multiple predictors\n\n*Details / Notes:*\n\n* Need to clarify how {{model_expected_output}} maps to individual predictors in ensembling\n* Mock loading in Ensembling simplifies handling multiple predictors\n* Next: Investigate or clarify expected behavior of {{model_expected_output}} for multi-predictor ensembling\n\n",
+              "created": "2025-10-06T13:42:02.290000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\nHad a discussion with Sina over mattermost about mock design and some question about AIModule",
+              "created": "2025-10-07T13:25:04.240000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\n*Work Description:*\n\n* Continued *mock implementation* in {{AIModule}}\n* Followed existing design to *load mock mappings within Ensembling*\n* Validated current approach for integrating mock data loading logic\n\n*Details / Notes:*\n\n* Initial mock mapping successfully loaded through Ensembling\n* Next step: evaluate how predictors interact with mock mappings\n\n",
+              "created": "2025-10-07T13:25:25.317000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\n*Work Description:*\n\n* Identified *flaw in the current mock design*\n* Problem: predictors in Ensembling had *no clear way to determine* which output to return for a given input\n* Root cause: input data is received by {{AIModule}}, but predictors inside Ensembling *lack context* about input-output mapping\n\n*Details / Notes:*\n\n* Current design unable to correlate predictor input with mock output\n* Requires a mechanism to propagate input context to predictors\n\n",
+              "created": "2025-10-07T13:26:14.190000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\n*Work Description:*\n\n* Proposed and began implementing a *Context Object pattern*\n* The context will be used by {{AIModule}} to indicate when predictors should operate in *mock mode*\n* Designed logic to load mock data using *AIModule sample data* and generate *hash mappings* for predictor lookups\n\n*Details / Notes:*\n\n* Context object provides a structured way for predictors to identify mock execution\n* Next: integrate context passing between AIModule and Ensembling predictors and validate mock mapping correctness\n\n",
+              "created": "2025-10-07T13:27:03.493000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\nFurther worked on design and implementation using context pattern.\nNext steps: After discussion with Sina, started working on design’s diagram for design’s discussion",
+              "created": "2025-10-08T08:35:18.687000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\n* Reviewed the *current mock design* for predictors in {{AIModule}}\n* Evaluated possible approaches for *hashing input data* to create deterministic mock mappings\n* Analyzed feasibility and complexity of implementing a reliable hashing mechanism for various input types\n\n*Details / Notes:*\n\n* Hash-based mapping could provide strong consistency but is complex to generalize across different predictor inputs\n* Further experimentation needed to identify a scalable hashing strategy\n\n",
+              "created": "2025-10-11T03:57:27.760000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\n* Explored an *alternative approach*: mocking the {{predict}} method directly on the {{AIModule}}\n* Compared trade-offs: simpler implementation but offers *less granular control* and *lower flexibility* compared to predictor-level mocking\n* Documented findings and prepared discussion points for team review\n\n*Details / Notes:*\n\n* Next step: discuss with team to decide between input-hashing method and AIModule-level predict mocking\n* Decision will influence the long-term maintainability and extensibility of the mocking feature\n\n",
+              "created": "2025-10-11T03:58:25.147000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\n* Continued refining the *mock design* for {{AIModule}}\n* Identified *flaws in current approach*: storing state in {{Context}} or {{DataLoader}} may cause issues with *threading* and *batch processing*\n* Proposed an *alternative solution*: attach metadata (e.g., file name) to the data returned by {{DataLoader.read()}} to be used in data flow within AIModule\n\n*Details / Notes:*\n\n* Using samples enables deterministic mock mapping without shared mutable state\n* File names can serve as hashable identifiers for mock input-output resolution\n* Next: evaluate feasibility of integrating sample input file name hashing into AIModule and Predictor layers\n\n",
+              "created": "2025-10-11T11:15:20.303000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\n* Clarified the responsibilities and usage of *auxiliary classes* such as {{MockContext}}\n* Documented how sample_file_name-based hashing could be used inside {{AIModule.predict()}} and {{Predictor.predict()}} for mapping {{model_expected_output}}\n* Designed and created a *class diagram* illustrating the new proposal for team discussion with Sina\n\n*Details / Notes:*\n\n* The proposed approach simplifies state handling and improves testability\n* Requires further team discussion to finalize *design patterns* to be used (e.g., Strategy vs. Proxy)\n* Next: review and validate diagram and metadata flow with the team before implementation\n\n",
+              "created": "2025-10-11T11:17:01.633000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\n* Clarified the responsibilities and usage of *auxiliary classes* such as {{MockContext}}\r\n* Documented how sample_file_name-based hashing could be used inside {{AIModule.predict()}} and {{Predictor.predict()}} for mapping {{model_expected_output}}\r\n* Designed and created a *class diagram* illustrating the new proposal for team discussion with Sina\r\n\r\n*Details / Notes:*\r\n\r\n* The proposed approach simplifies state handling and improves testability\r\n* Requires further team discussion to finalize *design patterns* to be used (e.g., Strategy vs. Proxy)\r\n* Next: review and validate diagram and metadata flow with the team before implementation\r\n\r\n",
+              "created": "2025-10-11T11:21:44.470000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\nHad a meeting with sina and review the current design diagram.\nNext steps: Improve the class diagram and have another meeting with Sina.",
+              "created": "2025-10-12T07:22:19.227000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\n*Work Description:*\n\n* Conducted a *design discussion with Sina* regarding the AIModule mock system\n* Reviewed and incorporated *Proxy* and *Builder* patterns into the proposed mock design\n* Finalized the conceptual workflow for *DataLoaders in mock mode* — they will either return only file names or include file name metadata for mock identification\n* Clarified how the *mock context* will use metadata to locate corresponding mock mappings in the data pipeline\n\n*Details / Notes:*\n\n* Further discussion needed to finalize how to distinguish whether an input is a mock sample or not\n* Proxy pattern provides extensibility for future mock behaviors, while Builder helps with flexible AIModule construction\n* Next: finalize the design \n\n",
+              "created": "2025-10-13T08:50:04.870000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\n*Work Description:*\r\n\r\n* Conducted a *design discussion with Sina* regarding the AIModule mock system\r\n* Reviewed and incorporated *Proxy* and *Builder* patterns into the proposed mock design\r\n* Finalized the conceptual workflow for *DataLoaders in mock mode* — they will either return only file names or include file name metadata for mock identification\r\n* Clarified how the *mock context* will use metadata to locate corresponding mock mappings in the data pipeline\r\n\r\n*Details / Notes:*\r\n\r\n* Further discussion needed to finalize how to distinguish whether an input is a mock sample or not\r\n* Proxy pattern provides extensibility for future mock behaviors, while Builder helps with flexible AIModule construction\r\n* Next: finalize the design \r\n\r\n",
+              "created": "2025-10-13T08:57:28.883000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\nStarted reviewing the design plan which Saeed proposed (to create a mock module which only mocks the input to output using samples, without inheriting/using AIModule)",
+              "created": "2025-10-14T13:11:47.607000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\n<p dir=\"auto\">Started reviewing the design plan which Saeed proposed (to create a mock module which only mocks the input to output using samples, without inheriting/using AIModule)<br>\r\n<br>\r\n<b>Next steps:&nbsp;</b>research whether the solution is applicable or not due to constraints such as dataloader and output generators.&nbsp;</p>\r\n",
+              "created": "2025-10-14T13:16:33.960000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Shervin Saeedi",
+              "body": "<img class='emoticon' src='https://jira.bz91.ir/images/icons/emoticons/flag.png' height='16' width='16' align='absmiddle' alt='' border='0'> Flag added\n\n<p dir=\"auto\">Blocked due to meeting PLT-961 which needs to take place&nbsp;</p>",
+              "created": "2025-10-18T07:59:13.487000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\n* Attended *grooming session* and participated in a *design meeting with Sina* regarding the AIModule mocking architecture\n* Evaluated the proposed solution to develop a *separate* {{AIModuleMock}} *package* for each module, which was determined to be *too expensive and complex to maintain*\n* Decided to continue with the {{AIMockProxy}} *solution* as a more practical and extensible alternative\n\n*Details / Notes:*\n\n* The proxy-based design maintains modularity without duplicating module codebases\n* Provides sufficient encapsulation while preserving ease of maintenance\n* Next: finalize {{AIMockProxy}} interface details and begin implementation phase\n\n",
+              "created": "2025-10-19T04:55:43.530000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Shervin Saeedi",
+              "body": "<img class='emoticon' src='https://jira.bz91.ir/images/icons/emoticons/flag_grey.png' height='16' width='16' align='absmiddle' alt='' border='0'> Flag removed\n\n<p dir=\"auto\">Blocked status is removed since saeed decided to use the previous solution instead of the one which he proposed</p>",
+              "created": "2025-10-19T08:08:07.427000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "The linked issue - PLT-961 has been resolved",
+              "created": "2025-10-19T08:08:14.070000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\n* Began implementing the *mocking feature* for AIModule, focusing on the following components:\n** {{AIModuleProxy}} for mock behavior routing\n** {{AIModuleMockContext}} to manage mock execution state\n** Logic for fetching the correct AIModule from *sample data*\n** Creation of a *mock mapping* mechanism used for input lookups via a *MockDataLoaderWrapper*\n\n*Details / Notes:*\n\n* Initial setup completed; further implementation and *unit testing* are required to ensure data consistency and predictability of mock results.\n* Next: finalize mapping generation logic and integrate testing to validate mock data flow.\n\n",
+              "created": "2025-10-20T04:36:12.827000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\n*Summary:*\nStarted implementing the mock feature to simulate deterministic AI module behavior.\n\n*Details:*\n\n* Implemented the following core components:\n** {{AIModuleProxy}}\n** {{MockDataLoader}}\n** {{MockContext}}\n** {{MockContextBuilder}}\n* Faced some unexpected challenges:\n** Determining how to hash input data efficiently for use in the mock map.\n** Figuring out how to dynamically look up the module name from the provided samples.\n\n*Outcome:*\nResolved the hashing problem by using the file’s full path as a stable key for generating the mock map. The module name lookup logic is partially working but needs refinement. \n*Next step:* write some early unit tests.",
+              "created": "2025-10-22T03:46:25.373000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\n*Summary:*\nRefined mock feature and started validation through early unit tests.\n\n*Details:*\n\n* Completed the module name lookup mechanism after some trial and error.\n* Integrated the hash-based mock map successfully into the {{MockContext}}.\n* Began writing initial unit tests to verify component interactions and deterministic behavior.\n\n*Outcome:*\nMock system is now functional in early tests, with a stable structure ready for expanded test coverage and integration validation.\n*Next step:* refine the code and add more unit tests, and open a MR for code review.",
+              "created": "2025-10-22T03:47:15.673000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\n*Summary:*\nWorked on writing unit tests and refining the mock feature implementation.\n\n*Details:*\n\n* Continued improving the code structure and mock behavior.\n* Explored two testing strategies for {{MockAIModule}}:\n*# Writing *individual unit tests* for each internal component.\n*# Testing the *entire mock workflow* using a sample AI module (e.g., {{PKG}}).\n* Chose to implement both approaches for better coverage and reliability.\n* Prepared and opened a *Merge Request (MR)* for review.\n\n*Outcome:*\nMock feature reached a testable stage with early validation in place. MR submitted for peer review.",
+              "created": "2025-10-22T03:50:23.103000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\n*Summary:*\nAddressed feedback from Sina’s review of the mock implementation MR.\n\n*Details:*\n\n* Received review comments suggesting improvements to the mock design:\n** Avoid using {{MockDataLoader}}.\n** Instead, generate the mock map directly using data loaded by the existing {{DataLoader}}.\n* Discussed the proposed changes and confirmed the direction for refactoring.\n* Spent some time thinking to come up with an effective hashing strategy since the whole file can be too large for hashing.\n\n*Outcome:*\nDocumented the feedback and planned to refactor the code accordingly in the next development cycle.\n*Next steps:* Find a way for effective hashing mechanism and reflect the new changes.",
+              "created": "2025-10-22T03:51:54.373000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\n*Summary:*\r\nAddressed feedback from Sina’s review of the mock implementation MR.\r\n\r\n*Details:*\r\n\r\n* Received review comments suggesting improvements to the mock design:\r\n** Avoid using {{MockDataLoader}}.\r\n** Instead, generate the mock map directly using data loaded by the existing {{DataLoader}}.\r\n* Discussed the proposed changes and confirmed the direction for refactoring.\r\n* Spent some time thinking to come up with an effective hashing strategy since the whole file can be too large for hashing.\r\n\r\n*Outcome:*\r\nDocumented the feedback and planned to refactor the code accordingly in the next development cycle.\r\n*Next steps:* Find a way for effective hashing mechanism and reflect the new changes.",
+              "created": "2025-10-22T03:52:23.493000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\n*Summary:*\nImplemented and validated the test suite for the new AIMockModule feature.\n\n*Details:*\n\n* Developed around *20 comprehensive unit tests* for the AIMockModule.\n* Fixed multiple bugs encountered during test implementation.\n* *Refactored* both the codebase and file structure for improved clarity and maintainability.\n* Ensured all tests passed locally and prepared for integration with CI/CD.\n* Opened a *Merge Request (MR)* on GitLab for review.\n\n",
+              "created": "2025-10-25T05:32:12.537000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Shervin Saeedi:\n*Summary:*\nInvestigated and debugged CI/CD pipeline failures related to the AIMockModule MR.\n\n*Details:*\n\n* The CI/CD job failed due to an *environment issue* preventing the creation of temporary file paths for {{samples_dir}}.\n* Analyzed logs and pipeline environment configuration to identify root causes.\n\n*Outcome:*\nSpent time updating the test case to use a hardcoded simples_dir instead of a temporary dir to fix the CI/CD failing issue, which fixed the CI/CD bug.",
+              "created": "2025-10-25T05:33:37.593000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 384600,
+          "total_time_spent_formatted": "106h 50m"
+        }
+      ],
+      "overall_quality_score": 58.0,
+      "total_time_spent": 556500,
+      "total_time_spent_formatted": "154h 35m"
+    }
+  ]
+}

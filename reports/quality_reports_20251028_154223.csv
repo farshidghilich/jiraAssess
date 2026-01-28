@@ -1,0 +1,14 @@
+﻿کاربر,کلید تسک,عنوان تسک,وضعیت,اولویت,امتیاز کیفیت,توضیحات دارد,DoD دارد,Reviewer دارد,Acceptance Criteria دارد,فیلدهای گمشده,مشکلات
+Isar Afzali,PLT-1038,"Compare AI service execution across different platforms (Kubernetes, Swarm, Docker)",To Do,Low,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Isar Afzali,PLT-1037,"Write a unified monitoring documentation for multiple platforms (Docker, Kubernetes, etc.)",To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Isar Afzali,PLT-1035,Create documentation on the benefits of using Kubernetes,To Do,Low,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Isar Afzali,PLT-1016,"Shrink K8s to one server, release l40Ss",To Do,Very High,60.0,بله,خیر,بله,خیر,"Definition of Done, Acceptance Criteria",Definition of Done (DoD) is not specified | Acceptance Criteria is not specified
+Isar Afzali,PLT-976,Define evaluation task for new Devops ,To Do,Medium,20.0,خیر,خیر,بله,خیر,"Description, Definition of Done, Acceptance Criteria",Description is missing or too short | Definition of Done (DoD) is not specified | Acceptance Criteria is not specified
+Isar Afzali,PLT-973,"CLONE - R&D to best practice network, hardware and resources monitoring and deploy",To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Isar Afzali,PLT-972,Write a technical document detailing the hardware specifications and requirements for deploying a Kubernetes cluster.,To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Isar Afzali,PLT-968,implementation 2new vm for revers proxy for new demo platform on Amin DS,In Progress,Highest,60.0,بله,خیر,بله,خیر,"Definition of Done, Acceptance Criteria",Definition of Done (DoD) is not specified | Acceptance Criteria is not specified
+Isar Afzali,PLT-917,write cicd for deploy applications on k8s cluster,In Progress,Very High,60.0,بله,خیر,بله,خیر,"Definition of Done, Acceptance Criteria",Definition of Done (DoD) is not specified | Acceptance Criteria is not specified
+Isar Afzali,PLT-849,"Research on best practice network, infra and resource monitoring",To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Isar Afzali,PLT-590,deploy alsr v3 on k8s,To Do,High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Isar Afzali,PLT-286,Design Infrastructure and service layer of K8s,In Review,High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Isar Afzali,PLT-244,Monitor k8s Performance Metrics,To Do,Medium,70.0,بله,بله,خیر,خیر,"Reviewer, Acceptance Criteria",Reviewer is not assigned | Acceptance Criteria is not specified

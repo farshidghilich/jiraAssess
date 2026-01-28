@@ -1,0 +1,1762 @@
+{
+  "metadata": {
+    "timestamp": "20251028_125523",
+    "project": "PLT",
+    "sprint": "50272",
+    "user": null,
+    "total_issues": 31,
+    "issues_with_problems": 29
+  },
+  "user_reports": [
+    {
+      "username": "Shervin Saeedi",
+      "email": null,
+      "total_issues": 1,
+      "issues_with_problems": 1,
+      "quality_issues": [
+        {
+          "issue_key": "PLT-1054",
+          "issue_summary": "Write documentation for AIModule Mock",
+          "assignee": "Shervin Saeedi",
+          "reporter": "Shervin Saeedi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27 13:13:16.697000+00:00",
+          "updated": "2025-10-27 13:16:15.533000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        }
+      ],
+      "all_issues": [
+        {
+          "issue_key": "PLT-1054",
+          "issue_summary": "Write documentation for AIModule Mock",
+          "assignee": "Shervin Saeedi",
+          "reporter": "Shervin Saeedi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27T13:13:16.697000+00:00",
+          "updated": "2025-10-27T13:16:15.533000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        }
+      ],
+      "overall_quality_score": 90.0,
+      "total_time_spent": 0,
+      "total_time_spent_formatted": "0m"
+    },
+    {
+      "username": "Fatemeh Samadi",
+      "email": null,
+      "total_issues": 9,
+      "issues_with_problems": 9,
+      "quality_issues": [
+        {
+          "issue_key": "PLT-1053",
+          "issue_summary": "As a data analyst, I want to test the SCT service (version 3)",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Saeed Samiei",
+          "status": "To Do",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27 12:28:10.570000+00:00",
+          "updated": "2025-10-27 12:30:38.093000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1049",
+          "issue_summary": "Design Test Scenarios for ATS Service — Software &amp; Data Analysis Perspectives",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27 12:14:01.897000+00:00",
+          "updated": "2025-10-27 12:16:23.027000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1048",
+          "issue_summary": "As a data analyst, I want to test the ATS service",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27 12:12:33.187000+00:00",
+          "updated": "2025-10-27 12:30:42.737000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-990",
+          "issue_summary": "QA Team Sync Meeting – SCT Service",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18 08:01:22.810000+00:00",
+          "updated": "2025-10-27 10:04:30.573000+00:00",
+          "worklogs": [
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "24m",
+              "time_spent_seconds": 1440,
+              "started": "2025-10-18 09:30:00+00:00",
+              "comment": "<p dir=\"auto\">حضور در جلسه انجام و تقسیم وظایف صورت گرفت</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">حضور در جلسه انجام و تقسیم وظایف صورت گرفت</p>\r\n",
+              "created": "2025-10-18 16:11:15.320000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 1440,
+          "total_time_spent_formatted": "24m"
+        },
+        {
+          "issue_key": "PLT-989",
+          "issue_summary": "QA Team Sync Meeting",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18 07:59:35.157000+00:00",
+          "updated": "2025-10-27 12:22:13.867000+00:00",
+          "worklogs": [],
+          "comments": [
+            {
+              "author": "Mostafa Bazzaz",
+              "body": "<p dir=\"auto\">Where is the description?</p>\r\n",
+              "created": "2025-10-24 20:24:46.513000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohammad baybordi",
+              "body": "<p dir=\"auto\">دو سه جلسه در این اسپرینت&nbsp;برای هماهنگی بیشتر تیم تضمین کیفیت انجام شد</p>\r\n",
+              "created": "2025-10-27 05:05:56.043000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-987",
+          "issue_summary": "Design Test Scenarios for ASR Service — Software &Data Analysis Perspectives",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18 07:54:12.737000+00:00",
+          "updated": "2025-10-28 07:12:43.547000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-986",
+          "issue_summary": "As a data analyst, I want to test the ASR service (version 3)",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18 07:53:27.233000+00:00",
+          "updated": "2025-10-28 07:12:43.553000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-985",
+          "issue_summary": "Design Test Scenarios for ALSR Service — Software &Data Analysis Perspectives",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18 07:46:46.143000+00:00",
+          "updated": "2025-10-28 07:11:42.377000+00:00",
+          "worklogs": [
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-25 08:30:00+00:00",
+              "comment": "<p dir=\"auto\">مقدمه و دامنه و هدف تست بررسی شد و گزارش آن در kb قرار داده شد</p>\r\n"
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-26 17:13:00+00:00",
+              "comment": "<p dir=\"auto\">انواع سناریوهای تست برای تست سرویس ALSR از دید دیتا آنالیز نوشته شد و گزارش آن در kb قرار داده شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">مقدمه و دامنه و هدف تست بررسی شد و گزارش آن در kb قرار داده شد</p>\r\n",
+              "created": "2025-10-26 09:13:38.947000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">انواع سناریوهای تست برای تست سرویس ALSR از دید دیتا آنالیز نوشته شد و گزارش آن در kb قرار داده شد</p>\r\n",
+              "created": "2025-10-26 09:14:44.963000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 21600,
+          "total_time_spent_formatted": "6h"
+        },
+        {
+          "issue_key": "PLT-984",
+          "issue_summary": "As a data analyst, I want to test the ALSR service (version 3)",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18 07:38:13.957000+00:00",
+          "updated": "2025-10-28 07:13:09.220000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        }
+      ],
+      "all_issues": [
+        {
+          "issue_key": "PLT-1053",
+          "issue_summary": "As a data analyst, I want to test the SCT service (version 3)",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Saeed Samiei",
+          "status": "To Do",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27T12:28:10.570000+00:00",
+          "updated": "2025-10-27T12:30:38.093000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1049",
+          "issue_summary": "Design Test Scenarios for ATS Service — Software &amp; Data Analysis Perspectives",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27T12:14:01.897000+00:00",
+          "updated": "2025-10-27T12:16:23.027000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1048",
+          "issue_summary": "As a data analyst, I want to test the ATS service",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27T12:12:33.187000+00:00",
+          "updated": "2025-10-27T12:30:42.737000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-990",
+          "issue_summary": "QA Team Sync Meeting – SCT Service",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18T08:01:22.810000+00:00",
+          "updated": "2025-10-27T10:04:30.573000+00:00",
+          "worklogs": [
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "24m",
+              "time_spent_seconds": 1440,
+              "started": "2025-10-18T09:30:00+00:00",
+              "comment": "<p dir=\"auto\">حضور در جلسه انجام و تقسیم وظایف صورت گرفت</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">حضور در جلسه انجام و تقسیم وظایف صورت گرفت</p>\r\n",
+              "created": "2025-10-18T16:11:15.320000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 1440,
+          "total_time_spent_formatted": "24m"
+        },
+        {
+          "issue_key": "PLT-989",
+          "issue_summary": "QA Team Sync Meeting",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18T07:59:35.157000+00:00",
+          "updated": "2025-10-27T12:22:13.867000+00:00",
+          "worklogs": [],
+          "comments": [
+            {
+              "author": "Mostafa Bazzaz",
+              "body": "<p dir=\"auto\">Where is the description?</p>\r\n",
+              "created": "2025-10-24T20:24:46.513000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohammad baybordi",
+              "body": "<p dir=\"auto\">دو سه جلسه در این اسپرینت&nbsp;برای هماهنگی بیشتر تیم تضمین کیفیت انجام شد</p>\r\n",
+              "created": "2025-10-27T05:05:56.043000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-987",
+          "issue_summary": "Design Test Scenarios for ASR Service — Software &Data Analysis Perspectives",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18T07:54:12.737000+00:00",
+          "updated": "2025-10-28T07:12:43.547000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-986",
+          "issue_summary": "As a data analyst, I want to test the ASR service (version 3)",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18T07:53:27.233000+00:00",
+          "updated": "2025-10-28T07:12:43.553000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-985",
+          "issue_summary": "Design Test Scenarios for ALSR Service — Software &Data Analysis Perspectives",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18T07:46:46.143000+00:00",
+          "updated": "2025-10-28T07:11:42.377000+00:00",
+          "worklogs": [
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-25T08:30:00+00:00",
+              "comment": "<p dir=\"auto\">مقدمه و دامنه و هدف تست بررسی شد و گزارش آن در kb قرار داده شد</p>\r\n"
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-26T17:13:00+00:00",
+              "comment": "<p dir=\"auto\">انواع سناریوهای تست برای تست سرویس ALSR از دید دیتا آنالیز نوشته شد و گزارش آن در kb قرار داده شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">مقدمه و دامنه و هدف تست بررسی شد و گزارش آن در kb قرار داده شد</p>\r\n",
+              "created": "2025-10-26T09:13:38.947000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">انواع سناریوهای تست برای تست سرویس ALSR از دید دیتا آنالیز نوشته شد و گزارش آن در kb قرار داده شد</p>\r\n",
+              "created": "2025-10-26T09:14:44.963000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 21600,
+          "total_time_spent_formatted": "6h"
+        },
+        {
+          "issue_key": "PLT-984",
+          "issue_summary": "As a data analyst, I want to test the ALSR service (version 3)",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18T07:38:13.957000+00:00",
+          "updated": "2025-10-28T07:13:09.220000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        }
+      ],
+      "overall_quality_score": 90.0,
+      "total_time_spent": 23040,
+      "total_time_spent_formatted": "6h 24m"
+    },
+    {
+      "username": "Sina AllahKaram",
+      "email": null,
+      "total_issues": 8,
+      "issues_with_problems": 7,
+      "quality_issues": [
+        {
+          "issue_key": "PLT-1052",
+          "issue_summary": "Direct and Coordinate the Production of Product Demo Video",
+          "assignee": "Sina AllahKaram",
+          "reporter": "Sina AllahKaram",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27 12:18:52.283000+00:00",
+          "updated": "2025-10-28 05:33:51.113000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1047",
+          "issue_summary": "Document Addressed Threats",
+          "assignee": "Sina AllahKaram",
+          "reporter": "Sina AllahKaram",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27 11:53:19.097000+00:00",
+          "updated": "2025-10-28 05:32:08.493000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1046",
+          "issue_summary": "Prepare Security Gaps Document",
+          "assignee": "Sina AllahKaram",
+          "reporter": "Sina AllahKaram",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27 11:50:53.327000+00:00",
+          "updated": "2025-10-28 05:32:03.197000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1045",
+          "issue_summary": "Review Backend portal",
+          "assignee": "Sina AllahKaram",
+          "reporter": "Sina AllahKaram",
+          "status": "To Do",
+          "priority": "Low",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27 11:49:51.877000+00:00",
+          "updated": "2025-10-28 05:31:24.880000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1044",
+          "issue_summary": "Review Gateway Implementation",
+          "assignee": "Sina AllahKaram",
+          "reporter": "Sina AllahKaram",
+          "status": "To Do",
+          "priority": "Low",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27 11:49:11.310000+00:00",
+          "updated": "2025-10-28 05:32:17.657000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1043",
+          "issue_summary": "Study Security Threat Documents",
+          "assignee": "Sina AllahKaram",
+          "reporter": "Sina AllahKaram",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27 11:46:52.030000+00:00",
+          "updated": "2025-10-28 05:31:54.977000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1019",
+          "issue_summary": "Research On how we can expose services securely in the kubernetes",
+          "assignee": "Sina AllahKaram",
+          "reporter": "Sina AllahKaram",
+          "status": "In Review",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27 06:20:29.020000+00:00",
+          "updated": "2025-10-27 12:45:44.117000+00:00",
+          "worklogs": [
+            {
+              "author": "Sina AllahKaram",
+              "time_spent": "6h",
+              "time_spent_seconds": 21600,
+              "started": "2025-10-21 06:41:00+00:00",
+              "comment": "<p data-end=\"270\" data-start=\"206\" dir=\"auto\"><b data-end=\"216\" data-start=\"206\">Title:</b><br data-end=\"219\" data-start=\"216\">\r\nResearch on Secure Service Exposure in Kubernetes</p>\r\n\r\n<p data-end=\"632\" data-start=\"272\" dir=\"auto\"><b data-end=\"288\" data-start=\"272\">Description:</b><br data-end=\"291\" data-start=\"288\">\r\nConducted research on best practices for securely exposing services in <b data-end=\"376\" data-start=\"362\">Kubernetes</b>. The focus was on evaluating different approaches for service exposure, ingress configurations, and network security. Reviewed documentation and community recommendations to understand how to balance accessibility and security in production deployments.</p>\r\n\r\n<p data-end=\"648\" data-start=\"634\" dir=\"auto\"><b data-end=\"646\" data-start=\"634\">Actions:</b></p>\r\n\r\n<ul data-end=\"1039\" data-start=\"649\" dir=\"auto\">\r\n\t<li data-end=\"743\" data-start=\"649\">\r\n\t<p data-end=\"743\" data-start=\"651\" dir=\"auto\">Researched secure exposure options such as <b data-end=\"705\" data-start=\"694\">Ingress</b>, <b data-end=\"723\" data-start=\"707\">LoadBalancer</b>, and <b data-end=\"741\" data-start=\"729\">NodePort</b></p>\r\n\t</li>\r\n\t<li data-end=\"836\" data-start=\"744\">\r\n\t<p data-end=\"836\" data-start=\"746\" dir=\"auto\">Compared using <b data-end=\"784\" data-start=\"761\">Ingress controllers</b> (NGINX, Traefik) with and without TLS termination</p>\r\n\t</li>\r\n\t<li data-end=\"953\" data-start=\"837\">\r\n\t<p data-end=\"953\" data-start=\"839\" dir=\"auto\">Investigated usage of <b data-end=\"881\" data-start=\"861\">Network Policies</b>, <b data-end=\"891\" data-start=\"883\">mTLS</b>, and <b data-end=\"929\" data-start=\"897\">Service Mesh (Istio/Linkerd)</b> for enhanced security</p>\r\n\t</li>\r\n\t<li data-end=\"1039\" data-start=\"954\">\r\n\t<p data-end=\"1039\" data-start=\"956\" dir=\"auto\">Collected insights on authentication, authorization, and API Gateway integrations</p>\r\n\t</li>\r\n</ul>\r\n\r\n<p data-end=\"1060\" data-start=\"1041\" dir=\"auto\"><b data-end=\"1058\" data-start=\"1041\">Next Actions:</b></p>\r\n\r\n<ul data-end=\"1203\" data-start=\"1061\" dir=\"auto\">\r\n\t<li data-end=\"1146\" data-start=\"1061\">\r\n\t<p data-end=\"1146\" data-start=\"1063\" dir=\"auto\">Summarize research findings and create a documentation draft with recommendations</p>\r\n\t</li>\r\n\t<li data-end=\"1203\" data-start=\"1147\">\r\n\t<p data-end=\"1203\" data-start=\"1149\" dir=\"auto\">Share findings with the team for review and feedback</p>\r\n\t</li>\r\n</ul>\r\n"
+            },
+            {
+              "author": "Sina AllahKaram",
+              "time_spent": "7h",
+              "time_spent_seconds": 25200,
+              "started": "2025-10-22 06:46:00+00:00",
+              "comment": "<p data-end=\"1314\" data-start=\"1245\" dir=\"auto\"><b data-end=\"1255\" data-start=\"1245\">Title:</b><br data-end=\"1258\" data-start=\"1255\">\r\nDocumentation on Secure Service Exposure in Kubernetes</p>\r\n\r\n<p data-end=\"1600\" data-start=\"1316\" dir=\"auto\"><b data-end=\"1332\" data-start=\"1316\">Description:</b><br data-end=\"1335\" data-start=\"1332\">\r\nBased on the completed research, prepared a written summary outlining recommended practices for securely exposing Kubernetes services. The document details various exposure methods, their pros and cons, and proposed configurations suitable for our infrastructure.</p>\r\n\r\n<p data-end=\"1616\" data-start=\"1602\" dir=\"auto\"><b data-end=\"1614\" data-start=\"1602\">Actions:</b></p>\r\n\r\n<ul data-end=\"1921\" data-start=\"1617\" dir=\"auto\">\r\n\t<li data-end=\"1684\" data-start=\"1617\">\r\n\t<p data-end=\"1684\" data-start=\"1619\" dir=\"auto\">Drafted documentation describing safe service exposure patterns</p>\r\n\t</li>\r\n\t<li data-end=\"1760\" data-start=\"1685\">\r\n\t<p data-end=\"1760\" data-start=\"1687\" dir=\"auto\">Included comparisons of Ingress-based vs direct LoadBalancer approaches</p>\r\n\t</li>\r\n\t<li data-end=\"1862\" data-start=\"1761\">\r\n\t<p data-end=\"1862\" data-start=\"1763\" dir=\"auto\">Added notes on using <b data-end=\"1804\" data-start=\"1784\">TLS certificates</b>, <b data-end=\"1826\" data-start=\"1806\">Network Policies</b>, and <b data-end=\"1860\" data-start=\"1832\">Service Mesh integration</b></p>\r\n\t</li>\r\n\t<li data-end=\"1921\" data-start=\"1863\">\r\n\t<p data-end=\"1921\" data-start=\"1865\" dir=\"auto\">Highlighted configuration examples and common pitfalls</p>\r\n\t</li>\r\n</ul>\r\n\r\n<p data-end=\"1942\" data-start=\"1923\" dir=\"auto\"><b data-end=\"1940\" data-start=\"1923\">Next Actions:</b></p>\r\n\r\n<ul data-end=\"2072\" data-start=\"1943\" dir=\"auto\">\r\n\t<li data-end=\"2005\" data-start=\"1943\">\r\n\t<p data-end=\"2005\" data-start=\"1945\" dir=\"auto\">Share the document with the team for review and validation</p>\r\n\t</li>\r\n\t<li data-end=\"2072\" data-start=\"2006\">\r\n\t<p data-end=\"2072\" data-start=\"2008\" dir=\"auto\">Incorporate feedback and finalize the security recommendations</p>\r\n\t</li>\r\n</ul>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Sina AllahKaram:\n<p data-end=\"270\" data-start=\"206\" dir=\"auto\"><b data-end=\"216\" data-start=\"206\">Title:</b><br data-end=\"219\" data-start=\"216\">\r\nResearch on Secure Service Exposure in Kubernetes</p>\r\n\r\n<p data-end=\"632\" data-start=\"272\" dir=\"auto\"><b data-end=\"288\" data-start=\"272\">Description:</b><br data-end=\"291\" data-start=\"288\">\r\nConducted research on best practices for securely exposing services in <b data-end=\"376\" data-start=\"362\">Kubernetes</b>. The focus was on evaluating different approaches for service exposure, ingress configurations, and network security. Reviewed documentation and community recommendations to understand how to balance accessibility and security in production deployments.</p>\r\n\r\n<p data-end=\"648\" data-start=\"634\" dir=\"auto\"><b data-end=\"646\" data-start=\"634\">Actions:</b></p>\r\n\r\n<ul data-end=\"1039\" data-start=\"649\" dir=\"auto\">\r\n\t<li data-end=\"743\" data-start=\"649\">\r\n\t<p data-end=\"743\" data-start=\"651\" dir=\"auto\">Researched secure exposure options such as <b data-end=\"705\" data-start=\"694\">Ingress</b>, <b data-end=\"723\" data-start=\"707\">LoadBalancer</b>, and <b data-end=\"741\" data-start=\"729\">NodePort</b></p>\r\n\t</li>\r\n\t<li data-end=\"836\" data-start=\"744\">\r\n\t<p data-end=\"836\" data-start=\"746\" dir=\"auto\">Compared using <b data-end=\"784\" data-start=\"761\">Ingress controllers</b> (NGINX, Traefik) with and without TLS termination</p>\r\n\t</li>\r\n\t<li data-end=\"953\" data-start=\"837\">\r\n\t<p data-end=\"953\" data-start=\"839\" dir=\"auto\">Investigated usage of <b data-end=\"881\" data-start=\"861\">Network Policies</b>, <b data-end=\"891\" data-start=\"883\">mTLS</b>, and <b data-end=\"929\" data-start=\"897\">Service Mesh (Istio/Linkerd)</b> for enhanced security</p>\r\n\t</li>\r\n\t<li data-end=\"1039\" data-start=\"954\">\r\n\t<p data-end=\"1039\" data-start=\"956\" dir=\"auto\">Collected insights on authentication, authorization, and API Gateway integrations</p>\r\n\t</li>\r\n</ul>\r\n\r\n<p data-end=\"1060\" data-start=\"1041\" dir=\"auto\"><b data-end=\"1058\" data-start=\"1041\">Next Actions:</b></p>\r\n\r\n<ul data-end=\"1203\" data-start=\"1061\" dir=\"auto\">\r\n\t<li data-end=\"1146\" data-start=\"1061\">\r\n\t<p data-end=\"1146\" data-start=\"1063\" dir=\"auto\">Summarize research findings and create a documentation draft with recommendations</p>\r\n\t</li>\r\n\t<li data-end=\"1203\" data-start=\"1147\">\r\n\t<p data-end=\"1203\" data-start=\"1149\" dir=\"auto\">Share findings with the team for review and feedback</p>\r\n\t</li>\r\n</ul>\r\n",
+              "created": "2025-10-27 06:43:49.317000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Sina AllahKaram:\n<p data-end=\"1314\" data-start=\"1245\" dir=\"auto\"><b data-end=\"1255\" data-start=\"1245\">Title:</b><br data-end=\"1258\" data-start=\"1255\">\r\nDocumentation on Secure Service Exposure in Kubernetes</p>\r\n\r\n<p data-end=\"1600\" data-start=\"1316\" dir=\"auto\"><b data-end=\"1332\" data-start=\"1316\">Description:</b><br data-end=\"1335\" data-start=\"1332\">\r\nBased on the completed research, prepared a written summary outlining recommended practices for securely exposing Kubernetes services. The document details various exposure methods, their pros and cons, and proposed configurations suitable for our infrastructure.</p>\r\n\r\n<p data-end=\"1616\" data-start=\"1602\" dir=\"auto\"><b data-end=\"1614\" data-start=\"1602\">Actions:</b></p>\r\n\r\n<ul data-end=\"1921\" data-start=\"1617\" dir=\"auto\">\r\n\t<li data-end=\"1684\" data-start=\"1617\">\r\n\t<p data-end=\"1684\" data-start=\"1619\" dir=\"auto\">Drafted documentation describing safe service exposure patterns</p>\r\n\t</li>\r\n\t<li data-end=\"1760\" data-start=\"1685\">\r\n\t<p data-end=\"1760\" data-start=\"1687\" dir=\"auto\">Included comparisons of Ingress-based vs direct LoadBalancer approaches</p>\r\n\t</li>\r\n\t<li data-end=\"1862\" data-start=\"1761\">\r\n\t<p data-end=\"1862\" data-start=\"1763\" dir=\"auto\">Added notes on using <b data-end=\"1804\" data-start=\"1784\">TLS certificates</b>, <b data-end=\"1826\" data-start=\"1806\">Network Policies</b>, and <b data-end=\"1860\" data-start=\"1832\">Service Mesh integration</b></p>\r\n\t</li>\r\n\t<li data-end=\"1921\" data-start=\"1863\">\r\n\t<p data-end=\"1921\" data-start=\"1865\" dir=\"auto\">Highlighted configuration examples and common pitfalls</p>\r\n\t</li>\r\n</ul>\r\n\r\n<p data-end=\"1942\" data-start=\"1923\" dir=\"auto\"><b data-end=\"1940\" data-start=\"1923\">Next Actions:</b></p>\r\n\r\n<ul data-end=\"2072\" data-start=\"1943\" dir=\"auto\">\r\n\t<li data-end=\"2005\" data-start=\"1943\">\r\n\t<p data-end=\"2005\" data-start=\"1945\" dir=\"auto\">Share the document with the team for review and validation</p>\r\n\t</li>\r\n\t<li data-end=\"2072\" data-start=\"2006\">\r\n\t<p data-end=\"2072\" data-start=\"2008\" dir=\"auto\">Incorporate feedback and finalize the security recommendations</p>\r\n\t</li>\r\n</ul>\r\n",
+              "created": "2025-10-27 06:46:43.593000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 46800,
+          "total_time_spent_formatted": "13h"
+        }
+      ],
+      "all_issues": [
+        {
+          "issue_key": "PLT-1052",
+          "issue_summary": "Direct and Coordinate the Production of Product Demo Video",
+          "assignee": "Sina AllahKaram",
+          "reporter": "Sina AllahKaram",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27T12:18:52.283000+00:00",
+          "updated": "2025-10-28T05:33:51.113000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1047",
+          "issue_summary": "Document Addressed Threats",
+          "assignee": "Sina AllahKaram",
+          "reporter": "Sina AllahKaram",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27T11:53:19.097000+00:00",
+          "updated": "2025-10-28T05:32:08.493000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1046",
+          "issue_summary": "Prepare Security Gaps Document",
+          "assignee": "Sina AllahKaram",
+          "reporter": "Sina AllahKaram",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27T11:50:53.327000+00:00",
+          "updated": "2025-10-28T05:32:03.197000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1045",
+          "issue_summary": "Review Backend portal",
+          "assignee": "Sina AllahKaram",
+          "reporter": "Sina AllahKaram",
+          "status": "To Do",
+          "priority": "Low",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27T11:49:51.877000+00:00",
+          "updated": "2025-10-28T05:31:24.880000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1044",
+          "issue_summary": "Review Gateway Implementation",
+          "assignee": "Sina AllahKaram",
+          "reporter": "Sina AllahKaram",
+          "status": "To Do",
+          "priority": "Low",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27T11:49:11.310000+00:00",
+          "updated": "2025-10-28T05:32:17.657000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1043",
+          "issue_summary": "Study Security Threat Documents",
+          "assignee": "Sina AllahKaram",
+          "reporter": "Sina AllahKaram",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27T11:46:52.030000+00:00",
+          "updated": "2025-10-28T05:31:54.977000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1036",
+          "issue_summary": "Propose a Design for Synchronous API Instead of Polling",
+          "assignee": "Sina AllahKaram",
+          "reporter": "Sina AllahKaram",
+          "status": "In Progress",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": true,
+          "missing_fields": [],
+          "quality_score": 100.0,
+          "issues_found": [],
+          "created": "2025-10-27T11:05:17.763000+00:00",
+          "updated": "2025-10-28T05:33:40.597000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1019",
+          "issue_summary": "Research On how we can expose services securely in the kubernetes",
+          "assignee": "Sina AllahKaram",
+          "reporter": "Sina AllahKaram",
+          "status": "In Review",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27T06:20:29.020000+00:00",
+          "updated": "2025-10-27T12:45:44.117000+00:00",
+          "worklogs": [
+            {
+              "author": "Sina AllahKaram",
+              "time_spent": "6h",
+              "time_spent_seconds": 21600,
+              "started": "2025-10-21T06:41:00+00:00",
+              "comment": "<p data-end=\"270\" data-start=\"206\" dir=\"auto\"><b data-end=\"216\" data-start=\"206\">Title:</b><br data-end=\"219\" data-start=\"216\">\r\nResearch on Secure Service Exposure in Kubernetes</p>\r\n\r\n<p data-end=\"632\" data-start=\"272\" dir=\"auto\"><b data-end=\"288\" data-start=\"272\">Description:</b><br data-end=\"291\" data-start=\"288\">\r\nConducted research on best practices for securely exposing services in <b data-end=\"376\" data-start=\"362\">Kubernetes</b>. The focus was on evaluating different approaches for service exposure, ingress configurations, and network security. Reviewed documentation and community recommendations to understand how to balance accessibility and security in production deployments.</p>\r\n\r\n<p data-end=\"648\" data-start=\"634\" dir=\"auto\"><b data-end=\"646\" data-start=\"634\">Actions:</b></p>\r\n\r\n<ul data-end=\"1039\" data-start=\"649\" dir=\"auto\">\r\n\t<li data-end=\"743\" data-start=\"649\">\r\n\t<p data-end=\"743\" data-start=\"651\" dir=\"auto\">Researched secure exposure options such as <b data-end=\"705\" data-start=\"694\">Ingress</b>, <b data-end=\"723\" data-start=\"707\">LoadBalancer</b>, and <b data-end=\"741\" data-start=\"729\">NodePort</b></p>\r\n\t</li>\r\n\t<li data-end=\"836\" data-start=\"744\">\r\n\t<p data-end=\"836\" data-start=\"746\" dir=\"auto\">Compared using <b data-end=\"784\" data-start=\"761\">Ingress controllers</b> (NGINX, Traefik) with and without TLS termination</p>\r\n\t</li>\r\n\t<li data-end=\"953\" data-start=\"837\">\r\n\t<p data-end=\"953\" data-start=\"839\" dir=\"auto\">Investigated usage of <b data-end=\"881\" data-start=\"861\">Network Policies</b>, <b data-end=\"891\" data-start=\"883\">mTLS</b>, and <b data-end=\"929\" data-start=\"897\">Service Mesh (Istio/Linkerd)</b> for enhanced security</p>\r\n\t</li>\r\n\t<li data-end=\"1039\" data-start=\"954\">\r\n\t<p data-end=\"1039\" data-start=\"956\" dir=\"auto\">Collected insights on authentication, authorization, and API Gateway integrations</p>\r\n\t</li>\r\n</ul>\r\n\r\n<p data-end=\"1060\" data-start=\"1041\" dir=\"auto\"><b data-end=\"1058\" data-start=\"1041\">Next Actions:</b></p>\r\n\r\n<ul data-end=\"1203\" data-start=\"1061\" dir=\"auto\">\r\n\t<li data-end=\"1146\" data-start=\"1061\">\r\n\t<p data-end=\"1146\" data-start=\"1063\" dir=\"auto\">Summarize research findings and create a documentation draft with recommendations</p>\r\n\t</li>\r\n\t<li data-end=\"1203\" data-start=\"1147\">\r\n\t<p data-end=\"1203\" data-start=\"1149\" dir=\"auto\">Share findings with the team for review and feedback</p>\r\n\t</li>\r\n</ul>\r\n"
+            },
+            {
+              "author": "Sina AllahKaram",
+              "time_spent": "7h",
+              "time_spent_seconds": 25200,
+              "started": "2025-10-22T06:46:00+00:00",
+              "comment": "<p data-end=\"1314\" data-start=\"1245\" dir=\"auto\"><b data-end=\"1255\" data-start=\"1245\">Title:</b><br data-end=\"1258\" data-start=\"1255\">\r\nDocumentation on Secure Service Exposure in Kubernetes</p>\r\n\r\n<p data-end=\"1600\" data-start=\"1316\" dir=\"auto\"><b data-end=\"1332\" data-start=\"1316\">Description:</b><br data-end=\"1335\" data-start=\"1332\">\r\nBased on the completed research, prepared a written summary outlining recommended practices for securely exposing Kubernetes services. The document details various exposure methods, their pros and cons, and proposed configurations suitable for our infrastructure.</p>\r\n\r\n<p data-end=\"1616\" data-start=\"1602\" dir=\"auto\"><b data-end=\"1614\" data-start=\"1602\">Actions:</b></p>\r\n\r\n<ul data-end=\"1921\" data-start=\"1617\" dir=\"auto\">\r\n\t<li data-end=\"1684\" data-start=\"1617\">\r\n\t<p data-end=\"1684\" data-start=\"1619\" dir=\"auto\">Drafted documentation describing safe service exposure patterns</p>\r\n\t</li>\r\n\t<li data-end=\"1760\" data-start=\"1685\">\r\n\t<p data-end=\"1760\" data-start=\"1687\" dir=\"auto\">Included comparisons of Ingress-based vs direct LoadBalancer approaches</p>\r\n\t</li>\r\n\t<li data-end=\"1862\" data-start=\"1761\">\r\n\t<p data-end=\"1862\" data-start=\"1763\" dir=\"auto\">Added notes on using <b data-end=\"1804\" data-start=\"1784\">TLS certificates</b>, <b data-end=\"1826\" data-start=\"1806\">Network Policies</b>, and <b data-end=\"1860\" data-start=\"1832\">Service Mesh integration</b></p>\r\n\t</li>\r\n\t<li data-end=\"1921\" data-start=\"1863\">\r\n\t<p data-end=\"1921\" data-start=\"1865\" dir=\"auto\">Highlighted configuration examples and common pitfalls</p>\r\n\t</li>\r\n</ul>\r\n\r\n<p data-end=\"1942\" data-start=\"1923\" dir=\"auto\"><b data-end=\"1940\" data-start=\"1923\">Next Actions:</b></p>\r\n\r\n<ul data-end=\"2072\" data-start=\"1943\" dir=\"auto\">\r\n\t<li data-end=\"2005\" data-start=\"1943\">\r\n\t<p data-end=\"2005\" data-start=\"1945\" dir=\"auto\">Share the document with the team for review and validation</p>\r\n\t</li>\r\n\t<li data-end=\"2072\" data-start=\"2006\">\r\n\t<p data-end=\"2072\" data-start=\"2008\" dir=\"auto\">Incorporate feedback and finalize the security recommendations</p>\r\n\t</li>\r\n</ul>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Sina AllahKaram:\n<p data-end=\"270\" data-start=\"206\" dir=\"auto\"><b data-end=\"216\" data-start=\"206\">Title:</b><br data-end=\"219\" data-start=\"216\">\r\nResearch on Secure Service Exposure in Kubernetes</p>\r\n\r\n<p data-end=\"632\" data-start=\"272\" dir=\"auto\"><b data-end=\"288\" data-start=\"272\">Description:</b><br data-end=\"291\" data-start=\"288\">\r\nConducted research on best practices for securely exposing services in <b data-end=\"376\" data-start=\"362\">Kubernetes</b>. The focus was on evaluating different approaches for service exposure, ingress configurations, and network security. Reviewed documentation and community recommendations to understand how to balance accessibility and security in production deployments.</p>\r\n\r\n<p data-end=\"648\" data-start=\"634\" dir=\"auto\"><b data-end=\"646\" data-start=\"634\">Actions:</b></p>\r\n\r\n<ul data-end=\"1039\" data-start=\"649\" dir=\"auto\">\r\n\t<li data-end=\"743\" data-start=\"649\">\r\n\t<p data-end=\"743\" data-start=\"651\" dir=\"auto\">Researched secure exposure options such as <b data-end=\"705\" data-start=\"694\">Ingress</b>, <b data-end=\"723\" data-start=\"707\">LoadBalancer</b>, and <b data-end=\"741\" data-start=\"729\">NodePort</b></p>\r\n\t</li>\r\n\t<li data-end=\"836\" data-start=\"744\">\r\n\t<p data-end=\"836\" data-start=\"746\" dir=\"auto\">Compared using <b data-end=\"784\" data-start=\"761\">Ingress controllers</b> (NGINX, Traefik) with and without TLS termination</p>\r\n\t</li>\r\n\t<li data-end=\"953\" data-start=\"837\">\r\n\t<p data-end=\"953\" data-start=\"839\" dir=\"auto\">Investigated usage of <b data-end=\"881\" data-start=\"861\">Network Policies</b>, <b data-end=\"891\" data-start=\"883\">mTLS</b>, and <b data-end=\"929\" data-start=\"897\">Service Mesh (Istio/Linkerd)</b> for enhanced security</p>\r\n\t</li>\r\n\t<li data-end=\"1039\" data-start=\"954\">\r\n\t<p data-end=\"1039\" data-start=\"956\" dir=\"auto\">Collected insights on authentication, authorization, and API Gateway integrations</p>\r\n\t</li>\r\n</ul>\r\n\r\n<p data-end=\"1060\" data-start=\"1041\" dir=\"auto\"><b data-end=\"1058\" data-start=\"1041\">Next Actions:</b></p>\r\n\r\n<ul data-end=\"1203\" data-start=\"1061\" dir=\"auto\">\r\n\t<li data-end=\"1146\" data-start=\"1061\">\r\n\t<p data-end=\"1146\" data-start=\"1063\" dir=\"auto\">Summarize research findings and create a documentation draft with recommendations</p>\r\n\t</li>\r\n\t<li data-end=\"1203\" data-start=\"1147\">\r\n\t<p data-end=\"1203\" data-start=\"1149\" dir=\"auto\">Share findings with the team for review and feedback</p>\r\n\t</li>\r\n</ul>\r\n",
+              "created": "2025-10-27T06:43:49.317000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Sina AllahKaram:\n<p data-end=\"1314\" data-start=\"1245\" dir=\"auto\"><b data-end=\"1255\" data-start=\"1245\">Title:</b><br data-end=\"1258\" data-start=\"1255\">\r\nDocumentation on Secure Service Exposure in Kubernetes</p>\r\n\r\n<p data-end=\"1600\" data-start=\"1316\" dir=\"auto\"><b data-end=\"1332\" data-start=\"1316\">Description:</b><br data-end=\"1335\" data-start=\"1332\">\r\nBased on the completed research, prepared a written summary outlining recommended practices for securely exposing Kubernetes services. The document details various exposure methods, their pros and cons, and proposed configurations suitable for our infrastructure.</p>\r\n\r\n<p data-end=\"1616\" data-start=\"1602\" dir=\"auto\"><b data-end=\"1614\" data-start=\"1602\">Actions:</b></p>\r\n\r\n<ul data-end=\"1921\" data-start=\"1617\" dir=\"auto\">\r\n\t<li data-end=\"1684\" data-start=\"1617\">\r\n\t<p data-end=\"1684\" data-start=\"1619\" dir=\"auto\">Drafted documentation describing safe service exposure patterns</p>\r\n\t</li>\r\n\t<li data-end=\"1760\" data-start=\"1685\">\r\n\t<p data-end=\"1760\" data-start=\"1687\" dir=\"auto\">Included comparisons of Ingress-based vs direct LoadBalancer approaches</p>\r\n\t</li>\r\n\t<li data-end=\"1862\" data-start=\"1761\">\r\n\t<p data-end=\"1862\" data-start=\"1763\" dir=\"auto\">Added notes on using <b data-end=\"1804\" data-start=\"1784\">TLS certificates</b>, <b data-end=\"1826\" data-start=\"1806\">Network Policies</b>, and <b data-end=\"1860\" data-start=\"1832\">Service Mesh integration</b></p>\r\n\t</li>\r\n\t<li data-end=\"1921\" data-start=\"1863\">\r\n\t<p data-end=\"1921\" data-start=\"1865\" dir=\"auto\">Highlighted configuration examples and common pitfalls</p>\r\n\t</li>\r\n</ul>\r\n\r\n<p data-end=\"1942\" data-start=\"1923\" dir=\"auto\"><b data-end=\"1940\" data-start=\"1923\">Next Actions:</b></p>\r\n\r\n<ul data-end=\"2072\" data-start=\"1943\" dir=\"auto\">\r\n\t<li data-end=\"2005\" data-start=\"1943\">\r\n\t<p data-end=\"2005\" data-start=\"1945\" dir=\"auto\">Share the document with the team for review and validation</p>\r\n\t</li>\r\n\t<li data-end=\"2072\" data-start=\"2006\">\r\n\t<p data-end=\"2072\" data-start=\"2008\" dir=\"auto\">Incorporate feedback and finalize the security recommendations</p>\r\n\t</li>\r\n</ul>\r\n",
+              "created": "2025-10-27T06:46:43.593000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 46800,
+          "total_time_spent_formatted": "13h"
+        }
+      ],
+      "overall_quality_score": 91.25,
+      "total_time_spent": 46800,
+      "total_time_spent_formatted": "13h"
+    },
+    {
+      "username": "Mohammad Farahani",
+      "email": null,
+      "total_issues": 6,
+      "issues_with_problems": 6,
+      "quality_issues": [
+        {
+          "issue_key": "PLT-1039",
+          "issue_summary": "Deploying microservices on Amin Server",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "To Do",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27 11:06:54.587000+00:00",
+          "updated": "2025-10-27 12:10:12.843000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1034",
+          "issue_summary": "Delivering the portal application to stakeholders in the form of Dockerize",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27 10:57:13.507000+00:00",
+          "updated": "2025-10-27 12:10:46.733000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1031",
+          "issue_summary": "MLOps maintenance - Sprint 42",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27 10:38:31.400000+00:00",
+          "updated": "2025-10-27 11:19:42.950000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1030",
+          "issue_summary": "Making a video on how to set up Platform Sajjad services",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27 10:34:51.450000+00:00",
+          "updated": "2025-10-27 12:14:02.267000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1029",
+          "issue_summary": "Preparing packages to be executable selectively",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27 10:30:04.707000+00:00",
+          "updated": "2025-10-27 12:11:42.600000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1025",
+          "issue_summary": "Completing documentation related to the delivery of services to stakeholders",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27 10:18:44.950000+00:00",
+          "updated": "2025-10-27 12:10:40.057000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        }
+      ],
+      "all_issues": [
+        {
+          "issue_key": "PLT-1039",
+          "issue_summary": "Deploying microservices on Amin Server",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "To Do",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27T11:06:54.587000+00:00",
+          "updated": "2025-10-27T12:10:12.843000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1034",
+          "issue_summary": "Delivering the portal application to stakeholders in the form of Dockerize",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27T10:57:13.507000+00:00",
+          "updated": "2025-10-27T12:10:46.733000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1031",
+          "issue_summary": "MLOps maintenance - Sprint 42",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27T10:38:31.400000+00:00",
+          "updated": "2025-10-27T11:19:42.950000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1030",
+          "issue_summary": "Making a video on how to set up Platform Sajjad services",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27T10:34:51.450000+00:00",
+          "updated": "2025-10-27T12:14:02.267000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1029",
+          "issue_summary": "Preparing packages to be executable selectively",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27T10:30:04.707000+00:00",
+          "updated": "2025-10-27T12:11:42.600000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1025",
+          "issue_summary": "Completing documentation related to the delivery of services to stakeholders",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27T10:18:44.950000+00:00",
+          "updated": "2025-10-27T12:10:40.057000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        }
+      ],
+      "overall_quality_score": 90.0,
+      "total_time_spent": 0,
+      "total_time_spent_formatted": "0m"
+    },
+    {
+      "username": "Isar Afzali",
+      "email": null,
+      "total_issues": 4,
+      "issues_with_problems": 4,
+      "quality_issues": [
+        {
+          "issue_key": "PLT-1038",
+          "issue_summary": "Compare AI service execution across different platforms (Kubernetes, Swarm, Docker)",
+          "assignee": "Isar Afzali",
+          "reporter": "Isar Afzali",
+          "status": "To Do",
+          "priority": "Low",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27 11:06:43.297000+00:00",
+          "updated": "2025-10-27 12:50:06.150000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1037",
+          "issue_summary": "Write a unified monitoring documentation for multiple platforms (Docker, Kubernetes, etc.)",
+          "assignee": "Isar Afzali",
+          "reporter": "Isar Afzali",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27 11:05:48.883000+00:00",
+          "updated": "2025-10-27 12:51:29.080000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1035",
+          "issue_summary": "Create documentation on the benefits of using Kubernetes",
+          "assignee": "Isar Afzali",
+          "reporter": "Isar Afzali",
+          "status": "To Do",
+          "priority": "Low",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27 11:04:55.907000+00:00",
+          "updated": "2025-10-27 12:50:06.077000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1016",
+          "issue_summary": "Shrink K8s to one server, release l40Ss",
+          "assignee": "Isar Afzali",
+          "reporter": "Saeed Samiei",
+          "status": "To Do",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 60.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-25 09:51:43.880000+00:00",
+          "updated": "2025-10-27 13:17:29.030000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        }
+      ],
+      "all_issues": [
+        {
+          "issue_key": "PLT-1038",
+          "issue_summary": "Compare AI service execution across different platforms (Kubernetes, Swarm, Docker)",
+          "assignee": "Isar Afzali",
+          "reporter": "Isar Afzali",
+          "status": "To Do",
+          "priority": "Low",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27T11:06:43.297000+00:00",
+          "updated": "2025-10-27T12:50:06.150000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1037",
+          "issue_summary": "Write a unified monitoring documentation for multiple platforms (Docker, Kubernetes, etc.)",
+          "assignee": "Isar Afzali",
+          "reporter": "Isar Afzali",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27T11:05:48.883000+00:00",
+          "updated": "2025-10-27T12:51:29.080000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1035",
+          "issue_summary": "Create documentation on the benefits of using Kubernetes",
+          "assignee": "Isar Afzali",
+          "reporter": "Isar Afzali",
+          "status": "To Do",
+          "priority": "Low",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27T11:04:55.907000+00:00",
+          "updated": "2025-10-27T12:50:06.077000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1016",
+          "issue_summary": "Shrink K8s to one server, release l40Ss",
+          "assignee": "Isar Afzali",
+          "reporter": "Saeed Samiei",
+          "status": "To Do",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 60.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-25T09:51:43.880000+00:00",
+          "updated": "2025-10-27T13:17:29.030000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        }
+      ],
+      "overall_quality_score": 82.5,
+      "total_time_spent": 0,
+      "total_time_spent_formatted": "0m"
+    },
+    {
+      "username": "mohammad baybordi",
+      "email": null,
+      "total_issues": 3,
+      "issues_with_problems": 2,
+      "quality_issues": [
+        {
+          "issue_key": "PLT-994",
+          "issue_summary": "Comprehensive Testing for SSE, SEE Services",
+          "assignee": "mohammad baybordi",
+          "reporter": "mohammad baybordi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18 08:08:03.633000+00:00",
+          "updated": "2025-10-27 12:17:32.897000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-991",
+          "issue_summary": "QA Team Sync Meeting – SCT Service",
+          "assignee": "mohammad baybordi",
+          "reporter": "Fatemeh Samadi",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 20.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18 08:02:08.937000+00:00",
+          "updated": "2025-10-25 05:39:39.607000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        }
+      ],
+      "all_issues": [
+        {
+          "issue_key": "PLT-1008",
+          "issue_summary": "Design and document reusable test scenarios for SSE, SEE, ATS services",
+          "assignee": "mohammad baybordi",
+          "reporter": "mohammad baybordi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": true,
+          "missing_fields": [],
+          "quality_score": 100.0,
+          "issues_found": [],
+          "created": "2025-10-18T08:35:30.477000+00:00",
+          "updated": "2025-10-27T12:19:28.590000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-994",
+          "issue_summary": "Comprehensive Testing for SSE, SEE Services",
+          "assignee": "mohammad baybordi",
+          "reporter": "mohammad baybordi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18T08:08:03.633000+00:00",
+          "updated": "2025-10-27T12:17:32.897000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-991",
+          "issue_summary": "QA Team Sync Meeting – SCT Service",
+          "assignee": "mohammad baybordi",
+          "reporter": "Fatemeh Samadi",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 20.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18T08:02:08.937000+00:00",
+          "updated": "2025-10-25T05:39:39.607000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        }
+      ],
+      "overall_quality_score": 70.0,
+      "total_time_spent": 0,
+      "total_time_spent_formatted": "0m"
+    }
+  ]
+}

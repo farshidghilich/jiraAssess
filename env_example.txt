@@ -1,0 +1,24 @@
+# Jira Assessment Tool - Environment Configuration
+# Copy this file to .env and fill in your actual values
+
+# Jira Data Center Configuration
+JIRA_URL=https://your-jira.company.com
+
+# Authentication Method 1: Personal Access Token (if supported)
+JIRA_PERSONAL_ACCESS_TOKEN=your-personal-access-token
+
+# Authentication Method 2: Basic Auth (username/password) - use if PAT doesn't work
+# JIRA_USERNAME=your-username
+# JIRA_PASSWORD=your-password
+
+# OpenAI Configuration
+OPENAI_API_KEY=your-openai-api-key
+
+# Filtering Configuration (Optional)
+# PROJECT_KEYS=DT,CDO,DS
+# START_DATE=2024-01-01
+# END_DATE=2024-12-31
+
+# Optional: Adjust these settings if needed
+# MAX_RESULTS_PER_PAGE=100
+# REQUEST_TIMEOUT=30

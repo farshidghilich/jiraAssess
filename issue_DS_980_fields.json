@@ -1,0 +1,793 @@
+{
+  "expand": "renderedFields,names,schema,operations,editmeta,changelog,versionedRepresentations",
+  "id": "19784",
+  "self": "https://jira.bz91.ir/rest/api/2/issue/19784",
+  "key": "DS-980",
+  "fields": {
+    "issuetype": {
+      "self": "https://jira.bz91.ir/rest/api/2/issuetype/10001",
+      "id": "10001",
+      "description": "Created by Jira Software - do not edit or delete. Issue type for a user story.",
+      "iconUrl": "https://jira.bz91.ir/images/icons/issuetypes/story.svg",
+      "name": "Story",
+      "subtask": false
+    },
+    "timespent": null,
+    "project": {
+      "self": "https://jira.bz91.ir/rest/api/2/project/11000",
+      "id": "11000",
+      "key": "DS",
+      "name": "Data Science",
+      "projectTypeKey": "software",
+      "avatarUrls": {
+        "48x48": "https://jira.bz91.ir/secure/projectavatar?avatarId=10324",
+        "24x24": "https://jira.bz91.ir/secure/projectavatar?size=small&avatarId=10324",
+        "16x16": "https://jira.bz91.ir/secure/projectavatar?size=xsmall&avatarId=10324",
+        "32x32": "https://jira.bz91.ir/secure/projectavatar?size=medium&avatarId=10324"
+      }
+    },
+    "fixVersions": [],
+    "customfield_10110": 3.0,
+    "customfield_10111": null,
+    "aggregatetimespent": null,
+    "resolution": null,
+    "customfield_10112": null,
+    "customfield_10500": null,
+    "customfield_10501": null,
+    "customfield_10107": [
+      "com.atlassian.greenhopper.service.sprint.Sprint@78914f99[activatedDate=2025-10-20T11:36:26.719Z,autoStartStop=false,completeDate=<null>,endDate=2025-11-02T20:30:00.000Z,goal=All task done,id=50279,incompleteIssuesDestinationId=<null>,name=DS Sprint 42,rapidViewId=60,sequence=50279,startDate=2025-10-19T20:30:00.000Z,state=ACTIVE,synced=false]"
+    ],
+    "customfield_10108": "DS-418",
+    "customfield_10109": "0|hzzzlw:vcs6wf",
+    "resolutiondate": null,
+    "workratio": -1,
+    "lastViewed": null,
+    "watches": {
+      "self": "https://jira.bz91.ir/rest/api/2/issue/DS-980/watchers",
+      "watchCount": 2,
+      "isWatching": false
+    },
+    "created": "2025-10-19T11:52:49.137+0000",
+    "priority": {
+      "self": "https://jira.bz91.ir/rest/api/2/priority/2",
+      "iconUrl": "https://jira.bz91.ir/images/icons/priorities/high.svg",
+      "name": "High",
+      "id": "2"
+    },
+    "customfield_10100": null,
+    "customfield_10101": null,
+    "customfield_10102": null,
+    "labels": [],
+    "customfield_10103": null,
+    "customfield_10301": null,
+    "timeestimate": null,
+    "aggregatetimeoriginalestimate": null,
+    "versions": [],
+    "issuelinks": [
+      {
+        "id": "16133",
+        "self": "https://jira.bz91.ir/rest/api/2/issueLink/16133",
+        "outwardIssue": {
+          "id": "19783",
+          "key": "DS-979",
+          "self": "https://jira.bz91.ir/rest/api/2/issue/19783",
+          "fields": {
+            "summary": "Split - As Sajjad data scientist, I want to read the model analysis for SSE model so that I can understand where the model performs well and where it has weaknesses",
+            "status": {
+              "self": "https://jira.bz91.ir/rest/api/2/status/10000",
+              "description": "The issue is ready for the assignee to start work on it.",
+              "iconUrl": "https://jira.bz91.ir/",
+              "name": "To Do",
+              "id": "10000",
+              "statusCategory": {
+                "self": "https://jira.bz91.ir/rest/api/2/statuscategory/2",
+                "id": 2,
+                "key": "new",
+                "colorName": "default",
+                "name": "To Do"
+              }
+            },
+            "priority": {
+              "self": "https://jira.bz91.ir/rest/api/2/priority/2",
+              "iconUrl": "https://jira.bz91.ir/images/icons/priorities/high.svg",
+              "name": "High",
+              "id": "2"
+            },
+            "issuetype": {
+              "self": "https://jira.bz91.ir/rest/api/2/issuetype/10001",
+              "id": "10001",
+              "description": "Created by Jira Software - do not edit or delete. Issue type for a user story.",
+              "iconUrl": "https://jira.bz91.ir/images/icons/issuetypes/story.svg",
+              "name": "Story",
+              "subtask": false
+            }
+          }
+        },
+        "type": {
+          "id": "10001",
+          "name": "Cloners",
+          "inward": "is cloned by",
+          "outward": "clones",
+          "self": "https://jira.bz91.ir/rest/api/2/issueLinkType/10001"
+        }
+      }
+    ],
+    "assignee": {
+      "self": "https://jira.bz91.ir/rest/api/2/user?username=ps",
+      "name": "ps",
+      "key": "JIRAUSER10605",
+      "emailAddress": "p.saemi@paya-local.net",
+      "avatarUrls": {
+        "48x48": "https://jira.bz91.ir/secure/useravatar?avatarId=10346",
+        "24x24": "https://jira.bz91.ir/secure/useravatar?size=small&avatarId=10346",
+        "16x16": "https://jira.bz91.ir/secure/useravatar?size=xsmall&avatarId=10346",
+        "32x32": "https://jira.bz91.ir/secure/useravatar?size=medium&avatarId=10346"
+      },
+      "displayName": "Payam Saemi",
+      "active": true,
+      "timeZone": "Asia/Tehran"
+    },
+    "updated": "2025-10-26T12:14:25.513+0000",
+    "status": {
+      "self": "https://jira.bz91.ir/rest/api/2/status/10000",
+      "description": "The issue is ready for the assignee to start work on it.",
+      "iconUrl": "https://jira.bz91.ir/",
+      "name": "To Do",
+      "id": "10000",
+      "statusCategory": {
+        "self": "https://jira.bz91.ir/rest/api/2/statuscategory/2",
+        "id": 2,
+        "key": "new",
+        "colorName": "default",
+        "name": "To Do"
+      }
+    },
+    "components": [],
+    "timeoriginalestimate": null,
+    "description": "<h3 dir=\"auto\"><b>Description</b></h3>\r\n\r\n<p dir=\"auto\">This task focuses on validating and finalizing the <b>SSE Model.</b><br>\r\nThe analyzer identifies files marked with specific statuses (e.g., <i>“suspicious”</i>), using sse, see, and asr models to analyze sse model.</p>\r\n\r\n<p dir=\"auto\"><b>Definition of Ready (DoR)</b></p>\r\n\r\n<ul class=\"contains-task-list\" dir=\"auto\">\r\n\t<li class=\"task-list-item\">\r\n\t<p dir=\"auto\"><input id=\"XzmzkxCH\" type=\"checkbox\"> <b>Models Ready:</b> The SEE/SSE/ASR models are available and ready.</p>\r\n\t</li>\r\n\t<li class=\"task-list-item\">\r\n\t<p dir=\"auto\"><input id=\"QPfgySBT\" type=\"checkbox\"> <b>Benchmark Dataset Ready:</b> Benchmark dataset is organized, preprocessed, and accessible for analysis.</p>\r\n\t</li>\r\n\t<li class=\"task-list-item\">\r\n\t<p dir=\"auto\"><input id=\"BzyNBfGc\" type=\"checkbox\"> <b>SSE Model Analyzer Ready:</b> Analyzer modules are implemented and integrated.</p>\r\n\t</li>\r\n</ul>\r\n\r\n<p dir=\"auto\"><b>Definition of Done (DoD)</b></p>\r\n\r\n<ul class=\"contains-task-list\" dir=\"auto\">\r\n\t<li class=\"task-list-item\">\r\n\t<p dir=\"auto\"><input id=\"KQbWseaO\" type=\"checkbox\"> <b>SSE Model Analysis Report:</b> The analyzer successfully produces an analysis report summarizing embeddings, clustering metrics, and visual outputs. (on youtube dataset (short and long))</p>\r\n\t</li>\r\n\t<li class=\"task-list-item\">\r\n\t<p dir=\"auto\"><input id=\"bXfvVetA\" type=\"checkbox\"> <b>Visualization and Details of Outputs Verified:</b> Clustering plots, embeddings, and outputs are generated in the designated output directory.&nbsp;(on youtube dataset (short and long))</p>\r\n\t</li>\r\n</ul>\r\n\r\n<h3 data-end=\"132\" data-start=\"100\" dir=\"auto\"><b data-end=\"132\" data-start=\"104\">Acceptance Criteria (AC)</b></h3>\r\n\r\n<ol data-end=\"962\" data-start=\"134\" dir=\"auto\">\r\n\t<li data-end=\"264\" data-start=\"134\">\r\n\t<p data-end=\"264\" data-start=\"137\" dir=\"auto\">The SSE model analysis uses <b data-end=\"193\" data-start=\"165\">SSE, SEE, and ASR models</b> to process files marked with specific statuses (e.g., “suspicious”).</p>\r\n\t</li>\r\n\t<li data-end=\"457\" data-start=\"265\">\r\n\t<p data-end=\"457\" data-start=\"268\" dir=\"auto\">The <b data-end=\"330\" data-start=\"272\">analyzer successfully generates a comprehensive report</b> summarizing embeddings, clustering metrics, and other relevant outputs for the YouTube dataset (both short and long videos).</p>\r\n\t</li>\r\n\t<li data-end=\"604\" data-start=\"458\">\r\n\t<p data-end=\"604\" data-start=\"461\" dir=\"auto\">All <b data-end=\"502\" data-start=\"465\">visualizations and output details</b> (clustering plots, embeddings, etc.) are produced and saved in the <b data-end=\"601\" data-start=\"570\">designated output directory</b>.</p>\r\n\t</li>\r\n\t<li data-end=\"701\" data-start=\"605\">\r\n\t<p data-end=\"701\" data-start=\"608\" dir=\"auto\">The analysis report is <b data-end=\"668\" data-start=\"631\">complete, accurate, and validated</b> against the benchmark dataset.</p>\r\n\t</li>\r\n\t<li data-end=\"838\" data-start=\"702\">\r\n\t<p data-end=\"838\" data-start=\"705\" dir=\"auto\">The outputs are <b data-end=\"752\" data-start=\"721\">consistent and reproducible</b>, ensuring that rerunning the analyzer with the same data produces the same results.</p>\r\n\t</li>\r\n\t<li data-end=\"962\" data-start=\"839\">\r\n\t<p data-end=\"962\" data-start=\"842\" dir=\"auto\">The task is considered done once the <b data-end=\"931\" data-start=\"879\">SSE Model Analysis Report and all visualizations</b> are verified and accessible.</p>\r\n\t</li>\r\n</ol>\r\n",
+    "timetracking": {},
+    "archiveddate": null,
+    "customfield_10600": [
+      {
+        "self": "https://jira.bz91.ir/rest/api/2/user?username=m.rodbari",
+        "name": "m.rodbari",
+        "key": "JIRAUSER10900",
+        "emailAddress": "m.rodbari@mail.paya-local.net",
+        "avatarUrls": {
+          "48x48": "https://jira.bz91.ir/secure/useravatar?avatarId=10334",
+          "24x24": "https://jira.bz91.ir/secure/useravatar?size=small&avatarId=10334",
+          "16x16": "https://jira.bz91.ir/secure/useravatar?size=xsmall&avatarId=10334",
+          "32x32": "https://jira.bz91.ir/secure/useravatar?size=medium&avatarId=10334"
+        },
+        "displayName": "Mohammad Roodbari",
+        "active": true,
+        "timeZone": "Asia/Tehran"
+      },
+      {
+        "self": "https://jira.bz91.ir/rest/api/2/user?username=samiei",
+        "name": "samiei",
+        "key": "JIRAUSER10401",
+        "emailAddress": "s.samiee@paya-local.net",
+        "avatarUrls": {
+          "48x48": "https://jira.bz91.ir/secure/useravatar?avatarId=10506",
+          "24x24": "https://jira.bz91.ir/secure/useravatar?size=small&avatarId=10506",
+          "16x16": "https://jira.bz91.ir/secure/useravatar?size=xsmall&avatarId=10506",
+          "32x32": "https://jira.bz91.ir/secure/useravatar?size=medium&avatarId=10506"
+        },
+        "displayName": "Saeed Samiei",
+        "active": true,
+        "timeZone": "Asia/Tehran"
+      }
+    ],
+    "attachment": [],
+    "aggregatetimeestimate": null,
+    "summary": "Split - As Sajjad data scientist, I want to read the model analysis for SSE model so that I can understand where the model performs well and where it has weaknesses",
+    "creator": {
+      "self": "https://jira.bz91.ir/rest/api/2/user?username=p.absavaran",
+      "name": "p.absavaran",
+      "key": "JIRAUSER11503",
+      "emailAddress": "p.absavaran@paya-local.net",
+      "avatarUrls": {
+        "48x48": "https://jira.bz91.ir/secure/useravatar?avatarId=10508",
+        "24x24": "https://jira.bz91.ir/secure/useravatar?size=small&avatarId=10508",
+        "16x16": "https://jira.bz91.ir/secure/useravatar?size=xsmall&avatarId=10508",
+        "32x32": "https://jira.bz91.ir/secure/useravatar?size=medium&avatarId=10508"
+      },
+      "displayName": "Parisa Absavaran",
+      "active": true,
+      "timeZone": "Asia/Tehran"
+    },
+    "subtasks": [],
+    "reporter": {
+      "self": "https://jira.bz91.ir/rest/api/2/user?username=p.absavaran",
+      "name": "p.absavaran",
+      "key": "JIRAUSER11503",
+      "emailAddress": "p.absavaran@paya-local.net",
+      "avatarUrls": {
+        "48x48": "https://jira.bz91.ir/secure/useravatar?avatarId=10508",
+        "24x24": "https://jira.bz91.ir/secure/useravatar?size=small&avatarId=10508",
+        "16x16": "https://jira.bz91.ir/secure/useravatar?size=xsmall&avatarId=10508",
+        "32x32": "https://jira.bz91.ir/secure/useravatar?size=medium&avatarId=10508"
+      },
+      "displayName": "Parisa Absavaran",
+      "active": true,
+      "timeZone": "Asia/Tehran"
+    },
+    "customfield_10000": "{summaryBean=com.atlassian.jira.plugin.devstatus.rest.SummaryBean@446cb5a7[summary={pullrequest=com.atlassian.jira.plugin.devstatus.rest.SummaryItemBean@181e5dcb[byInstanceType={},overall=PullRequestOverallBean{stateCount=0, state='OPEN', details=PullRequestOverallDetails{openCount=0, mergedCount=0, declinedCount=0}}], build=com.atlassian.jira.plugin.devstatus.rest.SummaryItemBean@4452819a[byInstanceType={},overall=com.atlassian.jira.plugin.devstatus.summary.beans.BuildOverallBean@2ec86cde[failedBuildCount=0,successfulBuildCount=0,unknownBuildCount=0,count=0,lastUpdated=<null>,lastUpdatedTimestamp=<null>]], review=com.atlassian.jira.plugin.devstatus.rest.SummaryItemBean@6bd79ac3[byInstanceType={},overall=com.atlassian.jira.plugin.devstatus.summary.beans.ReviewsOverallBean@181edcde[dueDate=<null>,overDue=false,state=<null>,stateCount=0,count=0,lastUpdated=<null>,lastUpdatedTimestamp=<null>]], deployment-environment=com.atlassian.jira.plugin.devstatus.rest.SummaryItemBean@4810c016[byInstanceType={},overall=com.atlassian.jira.plugin.devstatus.summary.beans.DeploymentOverallBean@2553eb56[showProjects=false,successfulCount=0,topEnvironments=[],count=0,lastUpdated=<null>,lastUpdatedTimestamp=<null>]], repository=com.atlassian.jira.plugin.devstatus.rest.SummaryItemBean@72856cbd[byInstanceType={},overall=com.atlassian.jira.plugin.devstatus.summary.beans.CommitOverallBean@1c13a61f[count=0,lastUpdated=<null>,lastUpdatedTimestamp=<null>]], branch=com.atlassian.jira.plugin.devstatus.rest.SummaryItemBean@524dd5fb[byInstanceType={},overall=com.atlassian.jira.plugin.devstatus.summary.beans.BranchOverallBean@68fe9dbf[count=0,lastUpdated=<null>,lastUpdatedTimestamp=<null>]]},configErrors=[],errors=[]], devSummaryJson={\"cachedValue\":{\"errors\":[],\"configErrors\":[],\"summary\":{\"pullrequest\":{\"overall\":{\"count\":0,\"lastUpdated\":null,\"stateCount\":0,\"state\":\"OPEN\",\"details\":{\"openCount\":0,\"mergedCount\":0,\"declinedCount\":0,\"total\":0},\"open\":true},\"byInstanceType\":{}},\"build\":{\"overall\":{\"count\":0,\"lastUpdated\":null,\"failedBuildCount\":0,\"successfulBuildCount\":0,\"unknownBuildCount\":0},\"byInstanceType\":{}},\"review\":{\"overall\":{\"count\":0,\"lastUpdated\":null,\"stateCount\":0,\"state\":null,\"dueDate\":null,\"overDue\":false,\"completed\":false},\"byInstanceType\":{}},\"deployment-environment\":{\"overall\":{\"count\":0,\"lastUpdated\":null,\"topEnvironments\":[],\"showProjects\":false,\"successfulCount\":0},\"byInstanceType\":{}},\"repository\":{\"overall\":{\"count\":0,\"lastUpdated\":null},\"byInstanceType\":{}},\"branch\":{\"overall\":{\"count\":0,\"lastUpdated\":null},\"byInstanceType\":{}}}},\"isStale\":false}}",
+    "aggregateprogress": {
+      "progress": 0,
+      "total": 0
+    },
+    "customfield_10200": null,
+    "customfield_10400": {
+      "self": "https://jira.bz91.ir/rest/api/2/user?username=a.masoum",
+      "name": "a.masoum",
+      "key": "JIRAUSER10301",
+      "emailAddress": "a.masoum@paya-local.net",
+      "avatarUrls": {
+        "48x48": "https://jira.bz91.ir/secure/useravatar?avatarId=10341",
+        "24x24": "https://jira.bz91.ir/secure/useravatar?size=small&avatarId=10341",
+        "16x16": "https://jira.bz91.ir/secure/useravatar?size=xsmall&avatarId=10341",
+        "32x32": "https://jira.bz91.ir/secure/useravatar?size=medium&avatarId=10341"
+      },
+      "displayName": "Amir Hossein Masoum",
+      "active": true,
+      "timeZone": "Asia/Tehran"
+    },
+    "environment": null,
+    "duedate": null,
+    "progress": {
+      "progress": 0,
+      "total": 0
+    },
+    "comment": {
+      "comments": [
+        {
+          "self": "https://jira.bz91.ir/rest/api/2/issue/19784/comment/20491",
+          "id": "20491",
+          "author": {
+            "self": "https://jira.bz91.ir/rest/api/2/user?username=ps",
+            "name": "ps",
+            "key": "JIRAUSER10605",
+            "emailAddress": "p.saemi@paya-local.net",
+            "avatarUrls": {
+              "48x48": "https://jira.bz91.ir/secure/useravatar?avatarId=10346",
+              "24x24": "https://jira.bz91.ir/secure/useravatar?size=small&avatarId=10346",
+              "16x16": "https://jira.bz91.ir/secure/useravatar?size=xsmall&avatarId=10346",
+              "32x32": "https://jira.bz91.ir/secure/useravatar?size=medium&avatarId=10346"
+            },
+            "displayName": "Payam Saemi",
+            "active": true,
+            "timeZone": "Asia/Tehran"
+          },
+          "body": "<p dir=\"auto\">بنظر بنده خروجی تسک قبلی که دی او ار این تسک را تعریف میکند از استاندارد های کافی برای شروع برخوردار نیست&nbsp;<br>\r\nمگر اینکه با خانم آبسواران جلسه ای برگزار بشه که ابهام های پیش آمده شفاف سازی شود</p>\r\n",
+          "updateAuthor": {
+            "self": "https://jira.bz91.ir/rest/api/2/user?username=ps",
+            "name": "ps",
+            "key": "JIRAUSER10605",
+            "emailAddress": "p.saemi@paya-local.net",
+            "avatarUrls": {
+              "48x48": "https://jira.bz91.ir/secure/useravatar?avatarId=10346",
+              "24x24": "https://jira.bz91.ir/secure/useravatar?size=small&avatarId=10346",
+              "16x16": "https://jira.bz91.ir/secure/useravatar?size=xsmall&avatarId=10346",
+              "32x32": "https://jira.bz91.ir/secure/useravatar?size=medium&avatarId=10346"
+            },
+            "displayName": "Payam Saemi",
+            "active": true,
+            "timeZone": "Asia/Tehran"
+          },
+          "created": "2025-10-20T12:25:27.347+0000",
+          "updated": "2025-10-20T12:25:27.347+0000"
+        },
+        {
+          "self": "https://jira.bz91.ir/rest/api/2/issue/19784/comment/20582",
+          "id": "20582",
+          "author": {
+            "self": "https://jira.bz91.ir/rest/api/2/user?username=ps",
+            "name": "ps",
+            "key": "JIRAUSER10605",
+            "emailAddress": "p.saemi@paya-local.net",
+            "avatarUrls": {
+              "48x48": "https://jira.bz91.ir/secure/useravatar?avatarId=10346",
+              "24x24": "https://jira.bz91.ir/secure/useravatar?size=small&avatarId=10346",
+              "16x16": "https://jira.bz91.ir/secure/useravatar?size=xsmall&avatarId=10346",
+              "32x32": "https://jira.bz91.ir/secure/useravatar?size=medium&avatarId=10346"
+            },
+            "displayName": "Payam Saemi",
+            "active": true,
+            "timeZone": "Asia/Tehran"
+          },
+          "body": "<p dir=\"auto\">DOR به علت لوکال بودن آدرس ها در جیسون قابل پاس نشده است</p>\r\n",
+          "updateAuthor": {
+            "self": "https://jira.bz91.ir/rest/api/2/user?username=ps",
+            "name": "ps",
+            "key": "JIRAUSER10605",
+            "emailAddress": "p.saemi@paya-local.net",
+            "avatarUrls": {
+              "48x48": "https://jira.bz91.ir/secure/useravatar?avatarId=10346",
+              "24x24": "https://jira.bz91.ir/secure/useravatar?size=small&avatarId=10346",
+              "16x16": "https://jira.bz91.ir/secure/useravatar?size=xsmall&avatarId=10346",
+              "32x32": "https://jira.bz91.ir/secure/useravatar?size=medium&avatarId=10346"
+            },
+            "displayName": "Payam Saemi",
+            "active": true,
+            "timeZone": "Asia/Tehran"
+          },
+          "created": "2025-10-25T05:50:26.103+0000",
+          "updated": "2025-10-25T05:50:26.103+0000"
+        }
+      ],
+      "maxResults": 2,
+      "total": 2,
+      "startAt": 0
+    },
+    "votes": {
+      "self": "https://jira.bz91.ir/rest/api/2/issue/DS-980/votes",
+      "votes": 0,
+      "hasVoted": false
+    },
+    "worklog": {
+      "startAt": 0,
+      "maxResults": 20,
+      "total": 0,
+      "worklogs": []
+    },
+    "archivedby": null
+  },
+  "renderedFields": {
+    "issuetype": null,
+    "timespent": null,
+    "project": null,
+    "fixVersions": null,
+    "customfield_10110": null,
+    "customfield_10111": null,
+    "aggregatetimespent": null,
+    "resolution": null,
+    "customfield_10112": null,
+    "customfield_10500": "",
+    "customfield_10501": "",
+    "customfield_10107": null,
+    "customfield_10108": null,
+    "customfield_10109": null,
+    "resolutiondate": null,
+    "workratio": null,
+    "lastViewed": null,
+    "watches": null,
+    "created": "1 week ago 3:22 PM",
+    "priority": null,
+    "customfield_10100": null,
+    "customfield_10101": null,
+    "customfield_10102": null,
+    "labels": null,
+    "customfield_10103": null,
+    "customfield_10301": null,
+    "timeestimate": null,
+    "aggregatetimeoriginalestimate": null,
+    "versions": null,
+    "issuelinks": null,
+    "assignee": null,
+    "updated": "3 minutes ago",
+    "status": null,
+    "components": null,
+    "timeoriginalestimate": null,
+    "description": "<div class='je_rdata_container je_html' style='text-align:start'><div class='je_preview'><h3 dir=\"auto\"><b>Description</b></h3>\r\n\r\n<p dir=\"auto\">This task focuses on validating and finalizing the <b>SSE Model.</b><br>\r\nThe analyzer identifies files marked with specific statuses (e.g., <i>“suspicious”</i>), using sse, see, and asr models to analyze sse model.</p>\r\n\r\n<p dir=\"auto\"><b>Definition of Ready (DoR)</b></p>\r\n\r\n<ul class=\"contains-task-list\" dir=\"auto\">\r\n\t<li class=\"task-list-item\">\r\n\t<p dir=\"auto\"><input type=\"checkbox\" disabled> <b>Models Ready:</b> The SEE/SSE/ASR models are available and ready.</p>\r\n\t</li>\r\n\t<li class=\"task-list-item\">\r\n\t<p dir=\"auto\"><input type=\"checkbox\" disabled> <b>Benchmark Dataset Ready:</b> Benchmark dataset is organized, preprocessed, and accessible for analysis.</p>\r\n\t</li>\r\n\t<li class=\"task-list-item\">\r\n\t<p dir=\"auto\"><input type=\"checkbox\" disabled> <b>SSE Model Analyzer Ready:</b> Analyzer modules are implemented and integrated.</p>\r\n\t</li>\r\n</ul>\r\n\r\n<p dir=\"auto\"><b>Definition of Done (DoD)</b></p>\r\n\r\n<ul class=\"contains-task-list\" dir=\"auto\">\r\n\t<li class=\"task-list-item\">\r\n\t<p dir=\"auto\"><input type=\"checkbox\" disabled> <b>SSE Model Analysis Report:</b> The analyzer successfully produces an analysis report summarizing embeddings, clustering metrics, and visual outputs. (on youtube dataset (short and long))</p>\r\n\t</li>\r\n\t<li class=\"task-list-item\">\r\n\t<p dir=\"auto\"><input type=\"checkbox\" disabled> <b>Visualization and Details of Outputs Verified:</b> Clustering plots, embeddings, and outputs are generated in the designated output directory.&nbsp;(on youtube dataset (short and long))</p>\r\n\t</li>\r\n</ul>\r\n\r\n<h3 dir=\"auto\"><b>Acceptance Criteria (AC)</b></h3>\r\n\r\n<ol dir=\"auto\">\r\n\t<li>\r\n\t<p dir=\"auto\">The SSE model analysis uses <b>SSE, SEE, and ASR models</b> to process files marked with specific statuses (e.g., “suspicious”).</p>\r\n\t</li>\r\n\t<li>\r\n\t<p dir=\"auto\">The <b>analyzer successfully generates a comprehensive report</b> summarizing embeddings, clustering metrics, and other relevant outputs for the YouTube dataset (both short and long videos).</p>\r\n\t</li>\r\n\t<li>\r\n\t<p dir=\"auto\">All <b>visualizations and output details</b> (clustering plots, embeddings, etc.) are produced and saved in the <b>designated output directory</b>.</p>\r\n\t</li>\r\n\t<li>\r\n\t<p dir=\"auto\">The analysis report is <b>complete, accurate, and validated</b> against the benchmark dataset.</p>\r\n\t</li>\r\n\t<li>\r\n\t<p dir=\"auto\">The outputs are <b>consistent and reproducible</b>, ensuring that rerunning the analyzer with the same data produces the same results.</p>\r\n\t</li>\r\n\t<li>\r\n\t<p dir=\"auto\">The task is considered done once the <b>SSE Model Analysis Report and all visualizations</b> are verified and accessible.</p>\r\n\t</li>\r\n</ol></div><div class='je_sep' style='display:none'>&nbsp;&zwnj;</div><div class='je_cdata' style='display:none'><!--&lt;h3 dir=\"auto\"&gt;&lt;b&gt;Description&lt;/b&gt;&lt;/h3&gt;\r\n\r\n&lt;p dir=\"auto\"&gt;This task focuses on validating and finalizing the &lt;b&gt;SSE Model.&lt;/b&gt;&lt;br&gt;\r\nThe analyzer identifies files marked with specific statuses (e.g., &lt;i&gt;“suspicious”&lt;/i&gt;), using sse, see, and asr models to analyze sse model.&lt;/p&gt;\r\n\r\n&lt;p dir=\"auto\"&gt;&lt;b&gt;Definition of Ready (DoR)&lt;/b&gt;&lt;/p&gt;\r\n\r\n&lt;ul class=\"contains-task-list\" dir=\"auto\"&gt;\r\n\t&lt;li class=\"task-list-item\"&gt;\r\n\t&lt;p dir=\"auto\"&gt;&lt;input id=\"XzmzkxCH\" type=\"checkbox\"&gt; &lt;b&gt;Models Ready:&lt;/b&gt; The SEE/SSE/ASR models are available and ready.&lt;/p&gt;\r\n\t&lt;/li&gt;\r\n\t&lt;li class=\"task-list-item\"&gt;\r\n\t&lt;p dir=\"auto\"&gt;&lt;input id=\"QPfgySBT\" type=\"checkbox\"&gt; &lt;b&gt;Benchmark Dataset Ready:&lt;/b&gt; Benchmark dataset is organized, preprocessed, and accessible for analysis.&lt;/p&gt;\r\n\t&lt;/li&gt;\r\n\t&lt;li class=\"task-list-item\"&gt;\r\n\t&lt;p dir=\"auto\"&gt;&lt;input id=\"BzyNBfGc\" type=\"checkbox\"&gt; &lt;b&gt;SSE Model Analyzer Ready:&lt;/b&gt; Analyzer modules are implemented and integrated.&lt;/p&gt;\r\n\t&lt;/li&gt;\r\n&lt;/ul&gt;\r\n\r\n&lt;p dir=\"auto\"&gt;&lt;b&gt;Definition of Done (DoD)&lt;/b&gt;&lt;/p&gt;\r\n\r\n&lt;ul class=\"contains-task-list\" dir=\"auto\"&gt;\r\n\t&lt;li class=\"task-list-item\"&gt;\r\n\t&lt;p dir=\"auto\"&gt;&lt;input id=\"KQbWseaO\" type=\"checkbox\"&gt; &lt;b&gt;SSE Model Analysis Report:&lt;/b&gt; The analyzer successfully produces an analysis report summarizing embeddings, clustering metrics, and visual outputs. (on youtube dataset (short and long))&lt;/p&gt;\r\n\t&lt;/li&gt;\r\n\t&lt;li class=\"task-list-item\"&gt;\r\n\t&lt;p dir=\"auto\"&gt;&lt;input id=\"bXfvVetA\" type=\"checkbox\"&gt; &lt;b&gt;Visualization and Details of Outputs Verified:&lt;/b&gt; Clustering plots, embeddings, and outputs are generated in the designated output directory.&amp;nbsp;(on youtube dataset (short and long))&lt;/p&gt;\r\n\t&lt;/li&gt;\r\n&lt;/ul&gt;\r\n\r\n&lt;h3 data-end=\"132\" data-start=\"100\" dir=\"auto\"&gt;&lt;b data-end=\"132\" data-start=\"104\"&gt;Acceptance Criteria (AC)&lt;/b&gt;&lt;/h3&gt;\r\n\r\n&lt;ol data-end=\"962\" data-start=\"134\" dir=\"auto\"&gt;\r\n\t&lt;li data-end=\"264\" data-start=\"134\"&gt;\r\n\t&lt;p data-end=\"264\" data-start=\"137\" dir=\"auto\"&gt;The SSE model analysis uses &lt;b data-end=\"193\" data-start=\"165\"&gt;SSE, SEE, and ASR models&lt;/b&gt; to process files marked with specific statuses (e.g., “suspicious”).&lt;/p&gt;\r\n\t&lt;/li&gt;\r\n\t&lt;li data-end=\"457\" data-start=\"265\"&gt;\r\n\t&lt;p data-end=\"457\" data-start=\"268\" dir=\"auto\"&gt;The &lt;b data-end=\"330\" data-start=\"272\"&gt;analyzer successfully generates a comprehensive report&lt;/b&gt; summarizing embeddings, clustering metrics, and other relevant outputs for the YouTube dataset (both short and long videos).&lt;/p&gt;\r\n\t&lt;/li&gt;\r\n\t&lt;li data-end=\"604\" data-start=\"458\"&gt;\r\n\t&lt;p data-end=\"604\" data-start=\"461\" dir=\"auto\"&gt;All &lt;b data-end=\"502\" data-start=\"465\"&gt;visualizations and output details&lt;/b&gt; (clustering plots, embeddings, etc.) are produced and saved in the &lt;b data-end=\"601\" data-start=\"570\"&gt;designated output directory&lt;/b&gt;.&lt;/p&gt;\r\n\t&lt;/li&gt;\r\n\t&lt;li data-end=\"701\" data-start=\"605\"&gt;\r\n\t&lt;p data-end=\"701\" data-start=\"608\" dir=\"auto\"&gt;The analysis report is &lt;b data-end=\"668\" data-start=\"631\"&gt;complete, accurate, and validated&lt;/b&gt; against the benchmark dataset.&lt;/p&gt;\r\n\t&lt;/li&gt;\r\n\t&lt;li data-end=\"838\" data-start=\"702\"&gt;\r\n\t&lt;p data-end=\"838\" data-start=\"705\" dir=\"auto\"&gt;The outputs are &lt;b data-end=\"752\" data-start=\"721\"&gt;consistent and reproducible&lt;/b&gt;, ensuring that rerunning the analyzer with the same data produces the same results.&lt;/p&gt;\r\n\t&lt;/li&gt;\r\n\t&lt;li data-end=\"962\" data-start=\"839\"&gt;\r\n\t&lt;p data-end=\"962\" data-start=\"842\" dir=\"auto\"&gt;The task is considered done once the &lt;b data-end=\"931\" data-start=\"879\"&gt;SSE Model Analysis Report and all visualizations&lt;/b&gt; are verified and accessible.&lt;/p&gt;\r\n\t&lt;/li&gt;\r\n&lt;/ol&gt;\r\n--></div><div class='je_cdata_js je_cgt' style='display:none'><!----></div><div class='je_cdata_styles je_cgt' style='display:none'><!----></div><div class='je_pr_rrj je_cgt' style='display:none'><!--[]--></div><div class='je_pr_ssj je_cgt' style='display:none'><!--{\"sf\":true,\"dir_auto\":true}--></div><div class='je_pr_atj je_cgt' style='display:none'><!--[]--></div><span class='jeditor_renderer' renderer='html' key='DS-980' name='8800329c2f0ac92042f4ffe503581efa' style='display:none'></span></div>",
+    "timetracking": {},
+    "archiveddate": null,
+    "customfield_10600": null,
+    "attachment": [],
+    "aggregatetimeestimate": null,
+    "summary": null,
+    "creator": null,
+    "subtasks": null,
+    "reporter": null,
+    "customfield_10000": null,
+    "aggregateprogress": null,
+    "customfield_10200": null,
+    "customfield_10400": null,
+    "environment": "",
+    "duedate": null,
+    "progress": null,
+    "comment": {
+      "comments": [
+        {
+          "self": "https://jira.bz91.ir/rest/api/2/issue/19784/comment/20491",
+          "id": "20491",
+          "author": {
+            "self": "https://jira.bz91.ir/rest/api/2/user?username=ps",
+            "name": "ps",
+            "key": "JIRAUSER10605",
+            "emailAddress": "p.saemi@paya-local.net",
+            "avatarUrls": {
+              "48x48": "https://jira.bz91.ir/secure/useravatar?avatarId=10346",
+              "24x24": "https://jira.bz91.ir/secure/useravatar?size=small&avatarId=10346",
+              "16x16": "https://jira.bz91.ir/secure/useravatar?size=xsmall&avatarId=10346",
+              "32x32": "https://jira.bz91.ir/secure/useravatar?size=medium&avatarId=10346"
+            },
+            "displayName": "Payam Saemi",
+            "active": true,
+            "timeZone": "Asia/Tehran"
+          },
+          "body": "<div class='je_rdata_container je_html' style='text-align:start'><div class='je_preview'><p dir=\"auto\">بنظر بنده خروجی تسک قبلی که دی او ار این تسک را تعریف میکند از استاندارد های کافی برای شروع برخوردار نیست&nbsp;<br>\r\nمگر اینکه با خانم آبسواران جلسه ای برگزار بشه که ابهام های پیش آمده شفاف سازی شود</p></div><div class='je_sep' style='display:none'>&nbsp;&zwnj;</div><div class='je_cdata' style='display:none'><!--&lt;p dir=\"auto\"&gt;بنظر بنده خروجی تسک قبلی که دی او ار این تسک را تعریف میکند از استاندارد های کافی برای شروع برخوردار نیست&amp;nbsp;&lt;br&gt;\r\nمگر اینکه با خانم آبسواران جلسه ای برگزار بشه که ابهام های پیش آمده شفاف سازی شود&lt;/p&gt;\r\n--></div><div class='je_cdata_js je_cgt' style='display:none'><!----></div><div class='je_cdata_styles je_cgt' style='display:none'><!----></div><div class='je_pr_rrj je_cgt' style='display:none'><!--[]--></div><div class='je_pr_ssj je_cgt' style='display:none'><!--{\"sf\":true,\"dir_auto\":true}--></div><div class='je_pr_atj je_cgt' style='display:none'><!--[]--></div><span class='jeditor_renderer' renderer='html' key='DS-980' name='8800329c2f0ac92042f4ffe503581efa' style='display:none'></span></div>",
+          "updateAuthor": {
+            "self": "https://jira.bz91.ir/rest/api/2/user?username=ps",
+            "name": "ps",
+            "key": "JIRAUSER10605",
+            "emailAddress": "p.saemi@paya-local.net",
+            "avatarUrls": {
+              "48x48": "https://jira.bz91.ir/secure/useravatar?avatarId=10346",
+              "24x24": "https://jira.bz91.ir/secure/useravatar?size=small&avatarId=10346",
+              "16x16": "https://jira.bz91.ir/secure/useravatar?size=xsmall&avatarId=10346",
+              "32x32": "https://jira.bz91.ir/secure/useravatar?size=medium&avatarId=10346"
+            },
+            "displayName": "Payam Saemi",
+            "active": true,
+            "timeZone": "Asia/Tehran"
+          },
+          "created": "6 days ago 3:55 PM",
+          "updated": "6 days ago 3:55 PM"
+        },
+        {
+          "self": "https://jira.bz91.ir/rest/api/2/issue/19784/comment/20582",
+          "id": "20582",
+          "author": {
+            "self": "https://jira.bz91.ir/rest/api/2/user?username=ps",
+            "name": "ps",
+            "key": "JIRAUSER10605",
+            "emailAddress": "p.saemi@paya-local.net",
+            "avatarUrls": {
+              "48x48": "https://jira.bz91.ir/secure/useravatar?avatarId=10346",
+              "24x24": "https://jira.bz91.ir/secure/useravatar?size=small&avatarId=10346",
+              "16x16": "https://jira.bz91.ir/secure/useravatar?size=xsmall&avatarId=10346",
+              "32x32": "https://jira.bz91.ir/secure/useravatar?size=medium&avatarId=10346"
+            },
+            "displayName": "Payam Saemi",
+            "active": true,
+            "timeZone": "Asia/Tehran"
+          },
+          "body": "<div class='je_rdata_container je_html' style='text-align:start'><div class='je_preview'><p dir=\"auto\">DOR به علت لوکال بودن آدرس ها در جیسون قابل پاس نشده است</p></div><div class='je_sep' style='display:none'>&nbsp;&zwnj;</div><div class='je_cdata' style='display:none'><!--&lt;p dir=\"auto\"&gt;DOR به علت لوکال بودن آدرس ها در جیسون قابل پاس نشده است&lt;/p&gt;\r\n--></div><div class='je_cdata_js je_cgt' style='display:none'><!----></div><div class='je_cdata_styles je_cgt' style='display:none'><!----></div><div class='je_pr_rrj je_cgt' style='display:none'><!--[]--></div><div class='je_pr_ssj je_cgt' style='display:none'><!--{\"sf\":true,\"dir_auto\":true}--></div><div class='je_pr_atj je_cgt' style='display:none'><!--[]--></div><span class='jeditor_renderer' renderer='html' key='DS-980' name='8800329c2f0ac92042f4ffe503581efa' style='display:none'></span></div>",
+          "updateAuthor": {
+            "self": "https://jira.bz91.ir/rest/api/2/user?username=ps",
+            "name": "ps",
+            "key": "JIRAUSER10605",
+            "emailAddress": "p.saemi@paya-local.net",
+            "avatarUrls": {
+              "48x48": "https://jira.bz91.ir/secure/useravatar?avatarId=10346",
+              "24x24": "https://jira.bz91.ir/secure/useravatar?size=small&avatarId=10346",
+              "16x16": "https://jira.bz91.ir/secure/useravatar?size=xsmall&avatarId=10346",
+              "32x32": "https://jira.bz91.ir/secure/useravatar?size=medium&avatarId=10346"
+            },
+            "displayName": "Payam Saemi",
+            "active": true,
+            "timeZone": "Asia/Tehran"
+          },
+          "created": "Yesterday 9:20 AM",
+          "updated": "Yesterday 9:20 AM"
+        }
+      ],
+      "maxResults": 2,
+      "total": 2,
+      "startAt": 0
+    },
+    "votes": null,
+    "worklog": {
+      "startAt": 0,
+      "maxResults": 20,
+      "total": 0,
+      "worklogs": []
+    },
+    "archivedby": null
+  },
+  "names": {
+    "issuetype": "Issue Type",
+    "timespent": "Time Spent",
+    "project": "Project",
+    "fixVersions": "Fix Version/s",
+    "customfield_10110": "Story Points",
+    "customfield_10111": "Team",
+    "aggregatetimespent": "Σ Time Spent",
+    "resolution": "Resolution",
+    "customfield_10112": "issueFunction",
+    "customfield_10500": "GtmhubObjectID",
+    "customfield_10501": "GtmhubTaskParentType",
+    "customfield_10107": "Sprint",
+    "customfield_10108": "Epic Link",
+    "customfield_10109": "Rank",
+    "resolutiondate": "Resolved",
+    "workratio": "Work Ratio",
+    "lastViewed": "Last Viewed",
+    "watches": "Watchers",
+    "created": "Created",
+    "priority": "Priority",
+    "customfield_10100": "Parent Link",
+    "customfield_10101": "Target start",
+    "customfield_10102": "Target end",
+    "labels": "Labels",
+    "customfield_10103": "Original story points",
+    "customfield_10301": "Collaborators",
+    "timeestimate": "Remaining Estimate",
+    "aggregatetimeoriginalestimate": "Σ Original Estimate",
+    "versions": "Affects Version/s",
+    "issuelinks": "Linked Issues",
+    "assignee": "Assignee",
+    "updated": "Updated",
+    "status": "Status",
+    "components": "Component/s",
+    "timeoriginalestimate": "Original Estimate",
+    "description": "Description",
+    "timetracking": "Time Tracking",
+    "archiveddate": "Archived",
+    "customfield_10600": "Reviewer",
+    "attachment": "Attachment",
+    "aggregatetimeestimate": "Σ Remaining Estimate",
+    "summary": "Summary",
+    "creator": "Creator",
+    "subtasks": "Sub-Tasks",
+    "reporter": "Reporter",
+    "customfield_10000": "Development",
+    "aggregateprogress": "Σ Progress",
+    "customfield_10200": "Flagged",
+    "customfield_10400": "Reviewer",
+    "environment": "Environment",
+    "duedate": "Due Date",
+    "progress": "Progress",
+    "comment": "Comment",
+    "votes": "Votes",
+    "worklog": "Log Work",
+    "archivedby": "Archiver"
+  },
+  "schema": {
+    "issuetype": {
+      "type": "issuetype",
+      "system": "issuetype"
+    },
+    "timespent": {
+      "type": "number",
+      "system": "timespent"
+    },
+    "project": {
+      "type": "project",
+      "system": "project"
+    },
+    "fixVersions": {
+      "type": "array",
+      "items": "version",
+      "system": "fixVersions"
+    },
+    "customfield_10110": {
+      "type": "number",
+      "custom": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+      "customId": 10110
+    },
+    "customfield_10111": {
+      "type": "any",
+      "custom": "com.atlassian.teams:rm-teams-custom-field-team",
+      "customId": 10111
+    },
+    "aggregatetimespent": {
+      "type": "number",
+      "system": "aggregatetimespent"
+    },
+    "resolution": {
+      "type": "resolution",
+      "system": "resolution"
+    },
+    "customfield_10112": {
+      "type": "any",
+      "custom": "com.onresolve.jira.groovy.groovyrunner:jqlFunctionsCustomFieldType",
+      "customId": 10112
+    },
+    "customfield_10500": {
+      "type": "string",
+      "custom": "com.atlassian.jira.plugin.system.customfieldtypes:textfield",
+      "customId": 10500
+    },
+    "customfield_10501": {
+      "type": "string",
+      "custom": "com.atlassian.jira.plugin.system.customfieldtypes:textfield",
+      "customId": 10501
+    },
+    "customfield_10107": {
+      "type": "array",
+      "items": "string",
+      "custom": "com.pyxis.greenhopper.jira:gh-sprint",
+      "customId": 10107
+    },
+    "customfield_10108": {
+      "type": "any",
+      "custom": "com.pyxis.greenhopper.jira:gh-epic-link",
+      "customId": 10108
+    },
+    "customfield_10109": {
+      "type": "any",
+      "custom": "com.pyxis.greenhopper.jira:gh-lexo-rank",
+      "customId": 10109
+    },
+    "resolutiondate": {
+      "type": "datetime",
+      "system": "resolutiondate"
+    },
+    "workratio": {
+      "type": "number",
+      "system": "workratio"
+    },
+    "lastViewed": {
+      "type": "datetime",
+      "system": "lastViewed"
+    },
+    "watches": {
+      "type": "watches",
+      "system": "watches"
+    },
+    "created": {
+      "type": "datetime",
+      "system": "created"
+    },
+    "priority": {
+      "type": "priority",
+      "system": "priority"
+    },
+    "customfield_10100": {
+      "type": "any",
+      "custom": "com.atlassian.jpo:jpo-custom-field-parent",
+      "customId": 10100
+    },
+    "customfield_10101": {
+      "type": "date",
+      "custom": "com.atlassian.jpo:jpo-custom-field-baseline-start",
+      "customId": 10101
+    },
+    "customfield_10102": {
+      "type": "date",
+      "custom": "com.atlassian.jpo:jpo-custom-field-baseline-end",
+      "customId": 10102
+    },
+    "labels": {
+      "type": "array",
+      "items": "string",
+      "system": "labels"
+    },
+    "customfield_10103": {
+      "type": "number",
+      "custom": "com.atlassian.jpo:jpo-custom-field-original-story-points",
+      "customId": 10103
+    },
+    "customfield_10301": {
+      "type": "array",
+      "items": "user",
+      "custom": "com.atlassian.jira.plugin.system.customfieldtypes:multiuserpicker",
+      "customId": 10301
+    },
+    "timeestimate": {
+      "type": "number",
+      "system": "timeestimate"
+    },
+    "aggregatetimeoriginalestimate": {
+      "type": "number",
+      "system": "aggregatetimeoriginalestimate"
+    },
+    "versions": {
+      "type": "array",
+      "items": "version",
+      "system": "versions"
+    },
+    "issuelinks": {
+      "type": "array",
+      "items": "issuelinks",
+      "system": "issuelinks"
+    },
+    "assignee": {
+      "type": "user",
+      "system": "assignee"
+    },
+    "updated": {
+      "type": "datetime",
+      "system": "updated"
+    },
+    "status": {
+      "type": "status",
+      "system": "status"
+    },
+    "components": {
+      "type": "array",
+      "items": "component",
+      "system": "components"
+    },
+    "timeoriginalestimate": {
+      "type": "number",
+      "system": "timeoriginalestimate"
+    },
+    "description": {
+      "type": "string",
+      "system": "description"
+    },
+    "timetracking": {
+      "type": "timetracking",
+      "system": "timetracking"
+    },
+    "archiveddate": {
+      "type": "datetime",
+      "system": "archiveddate"
+    },
+    "customfield_10600": {
+      "type": "array",
+      "items": "user",
+      "custom": "com.atlassian.jira.plugin.system.customfieldtypes:multiuserpicker",
+      "customId": 10600
+    },
+    "attachment": {
+      "type": "array",
+      "items": "attachment",
+      "system": "attachment"
+    },
+    "aggregatetimeestimate": {
+      "type": "number",
+      "system": "aggregatetimeestimate"
+    },
+    "summary": {
+      "type": "string",
+      "system": "summary"
+    },
+    "creator": {
+      "type": "user",
+      "system": "creator"
+    },
+    "subtasks": {
+      "type": "array",
+      "items": "issuelinks",
+      "system": "subtasks"
+    },
+    "reporter": {
+      "type": "user",
+      "system": "reporter"
+    },
+    "customfield_10000": {
+      "type": "any",
+      "custom": "com.atlassian.jira.plugins.jira-development-integration-plugin:devsummary",
+      "customId": 10000
+    },
+    "aggregateprogress": {
+      "type": "progress",
+      "system": "aggregateprogress"
+    },
+    "customfield_10200": {
+      "type": "array",
+      "items": "option",
+      "custom": "com.atlassian.jira.plugin.system.customfieldtypes:multicheckboxes",
+      "customId": 10200
+    },
+    "customfield_10400": {
+      "type": "user",
+      "custom": "com.atlassian.jira.plugin.system.customfieldtypes:userpicker",
+      "customId": 10400
+    },
+    "environment": {
+      "type": "string",
+      "system": "environment"
+    },
+    "duedate": {
+      "type": "date",
+      "system": "duedate"
+    },
+    "progress": {
+      "type": "progress",
+      "system": "progress"
+    },
+    "comment": {
+      "type": "comments-page",
+      "system": "comment"
+    },
+    "votes": {
+      "type": "votes",
+      "system": "votes"
+    },
+    "worklog": {
+      "type": "array",
+      "items": "worklog",
+      "system": "worklog"
+    },
+    "archivedby": {
+      "type": "user",
+      "system": "archivedby"
+    }
+  }
+}

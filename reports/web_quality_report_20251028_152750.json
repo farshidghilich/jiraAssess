@@ -1,0 +1,619 @@
+{
+  "metadata": {
+    "timestamp": "20251028_152750",
+    "project": "DS",
+    "sprint": "50279",
+    "user": "Amir Hossein Masoum",
+    "total_issues": 6,
+    "issues_with_problems": 6
+  },
+  "user_reports": [
+    {
+      "username": "Amir Hossein Masoum",
+      "email": null,
+      "total_issues": 6,
+      "issues_with_problems": 6,
+      "quality_issues": [
+        {
+          "issue_key": "DS-998",
+          "issue_summary": "solve problem of asr module version 1.10.1",
+          "assignee": "Amir Hossein Masoum",
+          "reporter": "Amir Hossein Masoum",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-26 06:50:55.377000+00:00",
+          "updated": "2025-10-28 05:42:40.910000+00:00",
+          "worklogs": [
+            {
+              "author": "Amir Hossein Masoum",
+              "time_spent": "7h",
+              "time_spent_seconds": 25200,
+              "started": "2025-10-25 06:56:00+00:00",
+              "comment": "<p dir=\"auto\">موضوع باگ پیدا شد. در بخش پیش پردازش یک مرحله داریم برای کلین کردن صوت.&nbsp;</p>\r\n\r\n<p dir=\"auto\">لذا یک کلینر جدید توسعه دادم</p>\r\n\r\n<p dir=\"auto\">سپس یک پروسه زمان بر برای تست تعداد زیاد نمونه انجام دادم</p>\r\n\r\n<p dir=\"auto\">مرحله بعدی لازم است تست ها را با این تغییر همگام کنم</p>\r\n"
+            },
+            {
+              "author": "Amir Hossein Masoum",
+              "time_spent": "6h",
+              "time_spent_seconds": 21600,
+              "started": "2025-10-26 13:11:00+00:00",
+              "comment": "<p dir=\"auto\">با توجه به مشکل&nbsp;نکسوس&nbsp; و سرتیفیکیت با سختی بسیار و اتلاف وقت بسیار تست های ماژول را تکمیل کردیم. همچنین در کنار ماژول زنجیره مکالمه هم تست شد و مشکل برطرف شده بود</p>\r\n\r\n<p dir=\"auto\">تست ها هم بی مشکل طی شدند. فقط مشکل تست integration باقی مانده تا کار تمام شود.</p>\r\n"
+            },
+            {
+              "author": "Amir Hossein Masoum",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-27 05:41:00+00:00",
+              "comment": "<p dir=\"auto\">کار تمام شد و بر روی گیت قرار دادم</p>\r\n\r\n<p dir=\"auto\">در حال ریوو و مرج شدن است</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Amir Hossein Masoum:\n<p dir=\"auto\">موضوع باگ پیدا شد. در بخش پیش پردازش یک مرحله داریم برای کلین کردن صوت.&nbsp;</p>\r\n\r\n<p dir=\"auto\">لذا یک کلینر جدید توسعه دادم</p>\r\n\r\n<p dir=\"auto\">سپس یک پروسه زمان بر برای تست تعداد زیاد نمونه انجام دادم</p>\r\n\r\n<p dir=\"auto\">مرحله بعدی لازم است تست ها را با این تغییر همگام کنم</p>\r\n",
+              "created": "2025-10-26 07:07:19.603000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Amir Hossein Masoum:\n<p dir=\"auto\">با توجه به مشکل&nbsp;نکسوس&nbsp; و سرتیفیکیت با سختی بسیار و اتلاف وقت بسیار تست های ماژول را تکمیل کردیم. همچنین در کنار ماژول زنجیره مکالمه هم تست شد و مشکل برطرف شده بود</p>\r\n\r\n<p dir=\"auto\">تست ها هم بی مشکل طی شدند. فقط مشکل تست integration باقی مانده تا کار تمام شود.</p>\r\n",
+              "created": "2025-10-26 13:14:52.430000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Amir Hossein Masoum:\n<p dir=\"auto\">کار تمام شد و بر روی گیت قرار دادم</p>\r\n\r\n<p dir=\"auto\">در حال ریوو و مرج شدن است</p>\r\n",
+              "created": "2025-10-28 05:42:23.517000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 50400,
+          "total_time_spent_formatted": "14h"
+        },
+        {
+          "issue_key": "DS-988",
+          "issue_summary": "Backlog Grooming - masoum",
+          "assignee": "Amir Hossein Masoum",
+          "reporter": "Arefeh Khaleghi",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 40.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-20 10:23:48.763000+00:00",
+          "updated": "2025-10-26 06:36:17.320000+00:00",
+          "worklogs": [],
+          "comments": [
+            {
+              "author": "Amir Hossein Masoum",
+              "body": "<p dir=\"auto\">شرکت در جلسه و آپدیت پلن ها</p>\r\n",
+              "created": "2025-10-26 06:35:45.110000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "DS-984",
+          "issue_summary": "research about improvment of sct service and find new applicable",
+          "assignee": "Amir Hossein Masoum",
+          "reporter": "Amir Hossein Masoum",
+          "status": "To Do",
+          "priority": "Low",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-20 04:48:18.827000+00:00",
+          "updated": "2025-10-26 06:40:47.377000+00:00",
+          "worklogs": [],
+          "comments": [
+            {
+              "author": "Mostafa Bazzaz",
+              "body": "<p dir=\"auto\">Where is the description?</p>\r\n",
+              "created": "2025-10-24 20:27:37.697000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "DS-983",
+          "issue_summary": "daily study",
+          "assignee": "Amir Hossein Masoum",
+          "reporter": "Amir Hossein Masoum",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-20 04:46:26.450000+00:00",
+          "updated": "2025-10-26 05:51:51.197000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "DS-982",
+          "issue_summary": "as a sajad data scientist i want to implement new version of  sct module, so that i can get meeting minutes from speech files",
+          "assignee": "Amir Hossein Masoum",
+          "reporter": "Amir Hossein Masoum",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-20 04:46:10.760000+00:00",
+          "updated": "2025-10-26 06:37:55.743000+00:00",
+          "worklogs": [],
+          "comments": [
+            {
+              "author": "Mostafa Bazzaz",
+              "body": "<p dir=\"auto\">Where is the description?</p>\r\n",
+              "created": "2025-10-24 20:55:16.180000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "DS-967",
+          "issue_summary": "as a sajad data scientist i want to implement minutes extractor module, so that i can get the informations of my meeting",
+          "assignee": "Amir Hossein Masoum",
+          "reporter": "Amir Hossein Masoum",
+          "status": "In Progress",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 70.0,
+          "issues_found": [
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14 12:58:04.117000+00:00",
+          "updated": "2025-10-28 06:28:58.073000+00:00",
+          "worklogs": [
+            {
+              "author": "Amir Hossein Masoum",
+              "time_spent": "7h",
+              "time_spent_seconds": 25200,
+              "started": "2025-10-14 12:59:00+00:00",
+              "comment": "<p dir=\"auto\">امروز ابعاد مختلف پروژه استخراج صورت جلسه را بررسی کردم.</p>\r\n\r\n<p dir=\"auto\">چالش هایی که باید در پرامپت در نظر گرفته شود را یافتم</p>\r\n\r\n<p dir=\"auto\">و چند سمپل از این عمل را اجرا کردم و پاسخ مناسب گرفتیم</p>\r\n\r\n<p dir=\"auto\">اما مرحله باید محدودیت توکن بررسی و رفع شود</p>\r\n\r\n<p dir=\"auto\">همچنین ماژول در غالب استاندارد نوشته شود</p>\r\n"
+            },
+            {
+              "author": "Amir Hossein Masoum",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-10-18 12:31:00+00:00",
+              "comment": "<p dir=\"auto\">بررسی های انجام شده نشان داد که مشکل محدودیت چانک دردساز خواهد بود<br>\r\nامروز&nbsp;یکی از روش های چانک کردن و گرفتن خروجی را تست کردم . یک روش دیگر هم وجود دارد که بهتر است بررسی شود و بعد پیاده سازی نهایی انجام شود. فردا انجام میشود.</p>\r\n"
+            },
+            {
+              "author": "Amir Hossein Masoum",
+              "time_spent": "6h",
+              "time_spent_seconds": 21600,
+              "started": "2025-10-19 04:33:00+00:00",
+              "comment": "<p dir=\"auto\">دو تا تکنیک chunking رو با هم مقایسه و تست کردم</p>\r\n\r\n<p dir=\"auto\">یکی از تکنیک ها انتخاب شد</p>\r\n\r\n<p dir=\"auto\">روی دقت پرامپت خیلی تست شده و به پرامپت خوبی رسیدم</p>\r\n\r\n<p dir=\"auto\">پیاده سازی شروع شده اما همچنان ادامه دارد</p>\r\n"
+            },
+            {
+              "author": "Amir Hossein Masoum",
+              "time_spent": "5h",
+              "time_spent_seconds": 18000,
+              "started": "2025-10-27 05:43:00+00:00",
+              "comment": "<p dir=\"auto\">در ادامه ی روند پیاده سازی باز هم به برخی از چالش های ممکن در فایل های طولانی مثل chunking, aggrigare, prompt, ... بر خوردم</p>\r\n\r\n<p dir=\"auto\">طراحی ساختار ماژول رو بهبود دادم و برای مشورت با دوستان به اشتراک گذاشتم.&nbsp;</p>\r\n\r\n<p dir=\"auto\">مرحله بعدی لازم است پیاده سازی تکمیل شود. و کاور تست ها تکمیل شود.</p>\r\n"
+            },
+            {
+              "author": "Amir Hossein Masoum",
+              "time_spent": "1m",
+              "time_spent_seconds": 60,
+              "started": "2025-10-28 06:28:00+00:00",
+              "comment": "<p dir=\"auto\">مشکل certificate از داخل شرکت و بلاک</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Amir Hossein Masoum:\n<p dir=\"auto\">امروز ابعاد مختلف پروژه استخراج صورت جلسه را بررسی کردم.</p>\r\n\r\n<p dir=\"auto\">چالش هایی که باید در پرامپت در نظر گرفته شود را یافتم</p>\r\n\r\n<p dir=\"auto\">و چند سمپل از این عمل را اجرا کردم و پاسخ مناسب گرفتیم</p>\r\n\r\n<p dir=\"auto\">اما مرحله باید محدودیت توکن بررسی و رفع شود</p>\r\n\r\n<p dir=\"auto\">همچنین ماژول در غالب استاندارد نوشته شود</p>\r\n",
+              "created": "2025-10-14 13:01:25.723000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Amir Hossein Masoum:\n<p dir=\"auto\">بررسی های انجام شده نشان داد که مشکل محدودیت چانک دردساز خواهد بود<br>\r\nامروز&nbsp;یکی از روش های چانک کردن و گرفتن خروجی را تست کردم . یک روش دیگر هم وجود دارد که بهتر است بررسی شود و بعد پیاده سازی نهایی انجام شود. فردا انجام میشود.</p>\r\n",
+              "created": "2025-10-18 12:33:50.350000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Amir Hossein Masoum:\n<p dir=\"auto\">دو تا تکنیک chunking رو با هم مقایسه و تست کردم</p>\r\n\r\n<p dir=\"auto\">یکی از تکنیک ها انتخاب شد</p>\r\n\r\n<p dir=\"auto\">روی دقت پرامپت خیلی تست شده و به پرامپت خوبی رسیدم</p>\r\n\r\n<p dir=\"auto\">پیاده سازی شروع شده اما همچنان ادامه دارد</p>\r\n",
+              "created": "2025-10-20 04:35:12.607000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Saeed Samiei",
+              "body": "<p dir=\"auto\">This task is added in the middle of the Sprint 41</p>\r\n",
+              "created": "2025-10-20 06:29:28.600000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Amir Hossein Masoum:\n<p dir=\"auto\">در ادامه ی روند پیاده سازی باز هم به برخی از چالش های ممکن در فایل های طولانی مثل chunking, aggrigare, prompt, ... بر خوردم</p>\r\n\r\n<p dir=\"auto\">طراحی ساختار ماژول رو بهبود دادم و برای مشورت با دوستان به اشتراک گذاشتم.&nbsp;</p>\r\n\r\n<p dir=\"auto\">مرحله بعدی لازم است پیاده سازی تکمیل شود. و کاور تست ها تکمیل شود.</p>\r\n",
+              "created": "2025-10-28 05:47:25.380000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Amir Hossein Masoum:\n<p dir=\"auto\">مشکل certificate از داخل شرکت و بلاک</p>\r\n",
+              "created": "2025-10-28 06:28:58.073000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 79260,
+          "total_time_spent_formatted": "22h 1m"
+        }
+      ],
+      "all_issues": [
+        {
+          "issue_key": "DS-998",
+          "issue_summary": "solve problem of asr module version 1.10.1",
+          "assignee": "Amir Hossein Masoum",
+          "reporter": "Amir Hossein Masoum",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-26T06:50:55.377000+00:00",
+          "updated": "2025-10-28T05:42:40.910000+00:00",
+          "worklogs": [
+            {
+              "author": "Amir Hossein Masoum",
+              "time_spent": "7h",
+              "time_spent_seconds": 25200,
+              "started": "2025-10-25T06:56:00+00:00",
+              "comment": "<p dir=\"auto\">موضوع باگ پیدا شد. در بخش پیش پردازش یک مرحله داریم برای کلین کردن صوت.&nbsp;</p>\r\n\r\n<p dir=\"auto\">لذا یک کلینر جدید توسعه دادم</p>\r\n\r\n<p dir=\"auto\">سپس یک پروسه زمان بر برای تست تعداد زیاد نمونه انجام دادم</p>\r\n\r\n<p dir=\"auto\">مرحله بعدی لازم است تست ها را با این تغییر همگام کنم</p>\r\n"
+            },
+            {
+              "author": "Amir Hossein Masoum",
+              "time_spent": "6h",
+              "time_spent_seconds": 21600,
+              "started": "2025-10-26T13:11:00+00:00",
+              "comment": "<p dir=\"auto\">با توجه به مشکل&nbsp;نکسوس&nbsp; و سرتیفیکیت با سختی بسیار و اتلاف وقت بسیار تست های ماژول را تکمیل کردیم. همچنین در کنار ماژول زنجیره مکالمه هم تست شد و مشکل برطرف شده بود</p>\r\n\r\n<p dir=\"auto\">تست ها هم بی مشکل طی شدند. فقط مشکل تست integration باقی مانده تا کار تمام شود.</p>\r\n"
+            },
+            {
+              "author": "Amir Hossein Masoum",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-27T05:41:00+00:00",
+              "comment": "<p dir=\"auto\">کار تمام شد و بر روی گیت قرار دادم</p>\r\n\r\n<p dir=\"auto\">در حال ریوو و مرج شدن است</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Amir Hossein Masoum:\n<p dir=\"auto\">موضوع باگ پیدا شد. در بخش پیش پردازش یک مرحله داریم برای کلین کردن صوت.&nbsp;</p>\r\n\r\n<p dir=\"auto\">لذا یک کلینر جدید توسعه دادم</p>\r\n\r\n<p dir=\"auto\">سپس یک پروسه زمان بر برای تست تعداد زیاد نمونه انجام دادم</p>\r\n\r\n<p dir=\"auto\">مرحله بعدی لازم است تست ها را با این تغییر همگام کنم</p>\r\n",
+              "created": "2025-10-26T07:07:19.603000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Amir Hossein Masoum:\n<p dir=\"auto\">با توجه به مشکل&nbsp;نکسوس&nbsp; و سرتیفیکیت با سختی بسیار و اتلاف وقت بسیار تست های ماژول را تکمیل کردیم. همچنین در کنار ماژول زنجیره مکالمه هم تست شد و مشکل برطرف شده بود</p>\r\n\r\n<p dir=\"auto\">تست ها هم بی مشکل طی شدند. فقط مشکل تست integration باقی مانده تا کار تمام شود.</p>\r\n",
+              "created": "2025-10-26T13:14:52.430000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Amir Hossein Masoum:\n<p dir=\"auto\">کار تمام شد و بر روی گیت قرار دادم</p>\r\n\r\n<p dir=\"auto\">در حال ریوو و مرج شدن است</p>\r\n",
+              "created": "2025-10-28T05:42:23.517000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 50400,
+          "total_time_spent_formatted": "14h"
+        },
+        {
+          "issue_key": "DS-988",
+          "issue_summary": "Backlog Grooming - masoum",
+          "assignee": "Amir Hossein Masoum",
+          "reporter": "Arefeh Khaleghi",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 40.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-20T10:23:48.763000+00:00",
+          "updated": "2025-10-26T06:36:17.320000+00:00",
+          "worklogs": [],
+          "comments": [
+            {
+              "author": "Amir Hossein Masoum",
+              "body": "<p dir=\"auto\">شرکت در جلسه و آپدیت پلن ها</p>\r\n",
+              "created": "2025-10-26T06:35:45.110000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "DS-984",
+          "issue_summary": "research about improvment of sct service and find new applicable",
+          "assignee": "Amir Hossein Masoum",
+          "reporter": "Amir Hossein Masoum",
+          "status": "To Do",
+          "priority": "Low",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-20T04:48:18.827000+00:00",
+          "updated": "2025-10-26T06:40:47.377000+00:00",
+          "worklogs": [],
+          "comments": [
+            {
+              "author": "Mostafa Bazzaz",
+              "body": "<p dir=\"auto\">Where is the description?</p>\r\n",
+              "created": "2025-10-24T20:27:37.697000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "DS-983",
+          "issue_summary": "daily study",
+          "assignee": "Amir Hossein Masoum",
+          "reporter": "Amir Hossein Masoum",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-20T04:46:26.450000+00:00",
+          "updated": "2025-10-26T05:51:51.197000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "DS-982",
+          "issue_summary": "as a sajad data scientist i want to implement new version of  sct module, so that i can get meeting minutes from speech files",
+          "assignee": "Amir Hossein Masoum",
+          "reporter": "Amir Hossein Masoum",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-20T04:46:10.760000+00:00",
+          "updated": "2025-10-26T06:37:55.743000+00:00",
+          "worklogs": [],
+          "comments": [
+            {
+              "author": "Mostafa Bazzaz",
+              "body": "<p dir=\"auto\">Where is the description?</p>\r\n",
+              "created": "2025-10-24T20:55:16.180000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "DS-967",
+          "issue_summary": "as a sajad data scientist i want to implement minutes extractor module, so that i can get the informations of my meeting",
+          "assignee": "Amir Hossein Masoum",
+          "reporter": "Amir Hossein Masoum",
+          "status": "In Progress",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 70.0,
+          "issues_found": [
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14T12:58:04.117000+00:00",
+          "updated": "2025-10-28T06:28:58.073000+00:00",
+          "worklogs": [
+            {
+              "author": "Amir Hossein Masoum",
+              "time_spent": "7h",
+              "time_spent_seconds": 25200,
+              "started": "2025-10-14T12:59:00+00:00",
+              "comment": "<p dir=\"auto\">امروز ابعاد مختلف پروژه استخراج صورت جلسه را بررسی کردم.</p>\r\n\r\n<p dir=\"auto\">چالش هایی که باید در پرامپت در نظر گرفته شود را یافتم</p>\r\n\r\n<p dir=\"auto\">و چند سمپل از این عمل را اجرا کردم و پاسخ مناسب گرفتیم</p>\r\n\r\n<p dir=\"auto\">اما مرحله باید محدودیت توکن بررسی و رفع شود</p>\r\n\r\n<p dir=\"auto\">همچنین ماژول در غالب استاندارد نوشته شود</p>\r\n"
+            },
+            {
+              "author": "Amir Hossein Masoum",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-10-18T12:31:00+00:00",
+              "comment": "<p dir=\"auto\">بررسی های انجام شده نشان داد که مشکل محدودیت چانک دردساز خواهد بود<br>\r\nامروز&nbsp;یکی از روش های چانک کردن و گرفتن خروجی را تست کردم . یک روش دیگر هم وجود دارد که بهتر است بررسی شود و بعد پیاده سازی نهایی انجام شود. فردا انجام میشود.</p>\r\n"
+            },
+            {
+              "author": "Amir Hossein Masoum",
+              "time_spent": "6h",
+              "time_spent_seconds": 21600,
+              "started": "2025-10-19T04:33:00+00:00",
+              "comment": "<p dir=\"auto\">دو تا تکنیک chunking رو با هم مقایسه و تست کردم</p>\r\n\r\n<p dir=\"auto\">یکی از تکنیک ها انتخاب شد</p>\r\n\r\n<p dir=\"auto\">روی دقت پرامپت خیلی تست شده و به پرامپت خوبی رسیدم</p>\r\n\r\n<p dir=\"auto\">پیاده سازی شروع شده اما همچنان ادامه دارد</p>\r\n"
+            },
+            {
+              "author": "Amir Hossein Masoum",
+              "time_spent": "5h",
+              "time_spent_seconds": 18000,
+              "started": "2025-10-27T05:43:00+00:00",
+              "comment": "<p dir=\"auto\">در ادامه ی روند پیاده سازی باز هم به برخی از چالش های ممکن در فایل های طولانی مثل chunking, aggrigare, prompt, ... بر خوردم</p>\r\n\r\n<p dir=\"auto\">طراحی ساختار ماژول رو بهبود دادم و برای مشورت با دوستان به اشتراک گذاشتم.&nbsp;</p>\r\n\r\n<p dir=\"auto\">مرحله بعدی لازم است پیاده سازی تکمیل شود. و کاور تست ها تکمیل شود.</p>\r\n"
+            },
+            {
+              "author": "Amir Hossein Masoum",
+              "time_spent": "1m",
+              "time_spent_seconds": 60,
+              "started": "2025-10-28T06:28:00+00:00",
+              "comment": "<p dir=\"auto\">مشکل certificate از داخل شرکت و بلاک</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Amir Hossein Masoum:\n<p dir=\"auto\">امروز ابعاد مختلف پروژه استخراج صورت جلسه را بررسی کردم.</p>\r\n\r\n<p dir=\"auto\">چالش هایی که باید در پرامپت در نظر گرفته شود را یافتم</p>\r\n\r\n<p dir=\"auto\">و چند سمپل از این عمل را اجرا کردم و پاسخ مناسب گرفتیم</p>\r\n\r\n<p dir=\"auto\">اما مرحله باید محدودیت توکن بررسی و رفع شود</p>\r\n\r\n<p dir=\"auto\">همچنین ماژول در غالب استاندارد نوشته شود</p>\r\n",
+              "created": "2025-10-14T13:01:25.723000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Amir Hossein Masoum:\n<p dir=\"auto\">بررسی های انجام شده نشان داد که مشکل محدودیت چانک دردساز خواهد بود<br>\r\nامروز&nbsp;یکی از روش های چانک کردن و گرفتن خروجی را تست کردم . یک روش دیگر هم وجود دارد که بهتر است بررسی شود و بعد پیاده سازی نهایی انجام شود. فردا انجام میشود.</p>\r\n",
+              "created": "2025-10-18T12:33:50.350000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Amir Hossein Masoum:\n<p dir=\"auto\">دو تا تکنیک chunking رو با هم مقایسه و تست کردم</p>\r\n\r\n<p dir=\"auto\">یکی از تکنیک ها انتخاب شد</p>\r\n\r\n<p dir=\"auto\">روی دقت پرامپت خیلی تست شده و به پرامپت خوبی رسیدم</p>\r\n\r\n<p dir=\"auto\">پیاده سازی شروع شده اما همچنان ادامه دارد</p>\r\n",
+              "created": "2025-10-20T04:35:12.607000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Saeed Samiei",
+              "body": "<p dir=\"auto\">This task is added in the middle of the Sprint 41</p>\r\n",
+              "created": "2025-10-20T06:29:28.600000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Amir Hossein Masoum:\n<p dir=\"auto\">در ادامه ی روند پیاده سازی باز هم به برخی از چالش های ممکن در فایل های طولانی مثل chunking, aggrigare, prompt, ... بر خوردم</p>\r\n\r\n<p dir=\"auto\">طراحی ساختار ماژول رو بهبود دادم و برای مشورت با دوستان به اشتراک گذاشتم.&nbsp;</p>\r\n\r\n<p dir=\"auto\">مرحله بعدی لازم است پیاده سازی تکمیل شود. و کاور تست ها تکمیل شود.</p>\r\n",
+              "created": "2025-10-28T05:47:25.380000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Amir Hossein Masoum:\n<p dir=\"auto\">مشکل certificate از داخل شرکت و بلاک</p>\r\n",
+              "created": "2025-10-28T06:28:58.073000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 79260,
+          "total_time_spent_formatted": "22h 1m"
+        }
+      ],
+      "overall_quality_score": 63.333333333333336,
+      "total_time_spent": 129660,
+      "total_time_spent_formatted": "36h 1m"
+    }
+  ]
+}

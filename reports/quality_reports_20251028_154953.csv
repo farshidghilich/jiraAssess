@@ -1,0 +1,21 @@
+﻿کاربر,کلید تسک,عنوان تسک,وضعیت,اولویت,امتیاز کیفیت,توضیحات دارد,DoD دارد,Reviewer دارد,Acceptance Criteria دارد,فیلدهای گمشده,مشکلات
+Farshid GhelichKhani,PLT-1057,Implement Refresh Token Handling in Frontend ,In Progress,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Farshid GhelichKhani,PLT-1055,"Inference ATS Output for Mr. Sayyadi's Word File at Three Levels (Low, Medium, High)",In Progress,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Mohammad Farahani,PLT-1056,deploy portal backend and gateway,In Progress,Very High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Mohammad Farahani,PLT-1039,Deploying microservices on Amin Server,In Progress,Very High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Shervin Saeedi,PLT-1054,Write documentation for AIModule Mock,To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Fatemeh Samadi,PLT-1053,"As a data analyst, I want to test the SCT service (version 3)",To Do,High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Fatemeh Samadi,PLT-1051,Design Test Scenarios for CTS Service — Software &amp; Data Analysis Perspectives,To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Fatemeh Samadi,PLT-1050,"As a data analyst, I want to test the CTS service",To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Fatemeh Samadi,PLT-1049,Design Test Scenarios for ATS Service — Software &amp; Data Analysis Perspectives,To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Fatemeh Samadi,PLT-1048,"As a data analyst, I want to test the ATS service",To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Sina AllahKaram,PLT-1052,Direct and Coordinate the Production of Product Demo Video,In Progress,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Sina AllahKaram,PLT-1047,Document Addressed Threats,To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Sina AllahKaram,PLT-1046,Prepare Security Gaps Document,To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Sina AllahKaram,PLT-1045,Review Backend portal,To Do,Low,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Sina AllahKaram,PLT-1044,Review Gateway Implementation,To Do,Low,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Sina AllahKaram,PLT-1043,Study Security Threat Documents,To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Sina AllahKaram,PLT-1042,Document Security Architecture and Threat Response for Sajad System,To Do,Medium,80.0,بله,بله,خیر,بله,Reviewer,Reviewer is not assigned
+Isar Afzali,PLT-1041,Establish monitoring for services and platforms,To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Isar Afzali,PLT-1040,Assess and plan improvements for current infrastructure,To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Isar Afzali,PLT-1038,"Compare AI service execution across different platforms (Kubernetes, Swarm, Docker)",To Do,Low,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified

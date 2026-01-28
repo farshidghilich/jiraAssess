@@ -1,0 +1,11 @@
+﻿کاربر,کلید تسک,عنوان تسک,وضعیت,اولویت,امتیاز کیفیت,توضیحات دارد,DoD دارد,Reviewer دارد,Acceptance Criteria دارد,فیلدهای گمشده,مشکلات
+MRM,DS-986,Prepare Presentation for AI Module implementation using LLMs,To Do,High,90.0,بله,بله,بله,خیر,Acceptance Criteria,معیارهای پذیرش (Acceptance Criteria) مشخص نشده است
+MRM,DS-956,Merge Swinface and FaceXFormer in FAR AI Module,In Review,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,معیارهای پذیرش (Acceptance Criteria) مشخص نشده است
+MRM,DS-955,Update Sajjad Documents based on reports from Dr Bazzaz,In Review,Very High,90.0,بله,بله,بله,خیر,Acceptance Criteria,معیارهای پذیرش (Acceptance Criteria) مشخص نشده است
+MRM,DS-930,Add a document to Confluence,To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,معیارهای پذیرش (Acceptance Criteria) مشخص نشده است
+MRM,DS-921,Personal Study - Sprint 42,To Do,Medium,0.0,خیر,خیر,خیر,خیر,"Description, Definition of Done, Reviewer, Acceptance Criteria",توضیحات (Description) وجود ندارد یا بسیار کوتاه است | تعریف انجام شده (DoD) مشخص نشده است | بازبین (Reviewer) تعیین نشده است | معیارهای پذیرش (Acceptance Criteria) مشخص نشده است
+MRM,DS-915,Prepare AI Module Documents for Sharif,In Review,High,90.0,بله,بله,بله,خیر,Acceptance Criteria,معیارهای پذیرش (Acceptance Criteria) مشخص نشده است
+MRM,DS-894,Sajjad Design Meeting - Sprint 42,To Do,Medium,70.0,بله,بله,خیر,خیر,"Reviewer, Acceptance Criteria",بازبین (Reviewer) تعیین نشده است | معیارهای پذیرش (Acceptance Criteria) مشخص نشده است
+MRM,DS-874,Review Tasks and Codes - Spring 42,In Progress,Medium,70.0,بله,بله,خیر,خیر,"Reviewer, Acceptance Criteria",بازبین (Reviewer) تعیین نشده است | معیارهای پذیرش (Acceptance Criteria) مشخص نشده است
+MRM,DS-867,Backlog Grooming - Sprint 42,Done,Medium,70.0,بله,بله,خیر,خیر,"Reviewer, Acceptance Criteria",بازبین (Reviewer) تعیین نشده است | معیارهای پذیرش (Acceptance Criteria) مشخص نشده است
+MRM,DS-830,Research on new features that could be used in Sajjad Platform,In Review,High,90.0,بله,بله,بله,خیر,Acceptance Criteria,معیارهای پذیرش (Acceptance Criteria) مشخص نشده است

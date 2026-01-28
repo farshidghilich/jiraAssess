@@ -1,0 +1,13 @@
+﻿کاربر,کلید تسک,عنوان تسک,وضعیت,اولویت,امتیاز کیفیت,توضیحات دارد,DoD دارد,Reviewer دارد,Acceptance Criteria دارد,فیلدهای گمشده,مشکلات
+Fatemeh Samadi,PLT-1053,"As a data analyst, I want to test the SCT service (version 3)",To Do,High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Fatemeh Samadi,PLT-1049,Design Test Scenarios for ATS Service — Software &amp; Data Analysis Perspectives,To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Fatemeh Samadi,PLT-1048,"As a data analyst, I want to test the ATS service",To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Fatemeh Samadi,PLT-990,QA Team Sync Meeting – SCT Service,Done,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Fatemeh Samadi,PLT-989,QA Team Sync Meeting,In Review,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Fatemeh Samadi,PLT-987,Design Test Scenarios for ASR Service — Software &Data Analysis Perspectives,To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Fatemeh Samadi,PLT-986,"As a data analyst, I want to test the ASR service (version 3)",To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Fatemeh Samadi,PLT-985,Design Test Scenarios for ALSR Service — Software &Data Analysis Perspectives,In Review,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Fatemeh Samadi,PLT-984,"As a data analyst, I want to test the ALSR service (version 3)",In Progress,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Fatemeh Samadi,PLT-979,Design Test Scenarios for SCT Service — Software &Data Analysis Perspectives,In Review,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Fatemeh Samadi,PLT-978,Understanding Data Analyst Responsibilities and Framework within QA Role,To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Fatemeh Samadi,PLT-977,"As a data analyst, I want to test the SCT service (version 2)",In Review,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified

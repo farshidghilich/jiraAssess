@@ -1,0 +1,8 @@
+﻿کاربر,کلید تسک,عنوان تسک,وضعیت,اولویت,امتیاز کیفیت,توضیحات دارد,DoD دارد,Reviewer دارد,Acceptance Criteria دارد,فیلدهای گمشده,مشکلات
+Fatemeh Samadi,PLT-990,QA Team Sync Meeting – SCT Service,Done,Medium,20.0,خیر,خیر,بله,خیر,"Description, Definition of Done, Acceptance Criteria",Description is missing or too short | Definition of Done (DoD) is not specified | Acceptance Criteria is not specified
+Fatemeh Samadi,PLT-989,QA Team Sync Meeting,In Review,Medium,20.0,خیر,خیر,بله,خیر,"Description, Definition of Done, Acceptance Criteria",Description is missing or too short | Definition of Done (DoD) is not specified | Acceptance Criteria is not specified
+Fatemeh Samadi,PLT-985,Design Test Scenarios for ALSR Service — Software &amp; Data Analysis Perspectives,In Review,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Fatemeh Samadi,PLT-984,"As a data analyst, I want to test the ALSR service",To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Fatemeh Samadi,PLT-979,Design Test Scenarios for SCT Service — Software &amp; Data Analysis Perspectives,In Review,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Fatemeh Samadi,PLT-978,Understanding Data Analyst Responsibilities and Framework within QA Role,To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Fatemeh Samadi,PLT-977,"As a data analyst, I want to test the SCT service",To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified

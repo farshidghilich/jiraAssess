@@ -1,0 +1,1293 @@
+{
+  "metadata": {
+    "timestamp": "20260128_071404",
+    "project": "APP",
+    "sprint": "50291",
+    "user": "Mamad",
+    "total_issues": 20,
+    "issues_with_problems": 20
+  },
+  "user_reports": [
+    {
+      "username": "Mamad",
+      "email": null,
+      "total_issues": 20,
+      "issues_with_problems": 20,
+      "quality_issues": [
+        {
+          "issue_key": "APP-208",
+          "issue_summary": "برگزاری جلسه Grooming (Refinement) بک‌لاگ در روز شنبه",
+          "assignee": "Mamad",
+          "reporter": "Mamad",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-26 13:30:14.490000+00:00",
+          "updated": "2026-01-26 13:30:31.907000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-184",
+          "issue_summary": "Remove Depricated \"Users\" pages",
+          "assignee": "Mamad",
+          "reporter": "Mamad",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-06 07:05:15.547000+00:00",
+          "updated": "2026-01-06 10:47:52.027000+00:00",
+          "worklogs": [],
+          "comments": [
+            {
+              "author": "Mamad",
+              "body": "<p dir=\"auto\">/users route which was depricated got removed from the source codes, + other depricated pages / codes,&nbsp;<br>\r\ne.g. login page -&gt; moved to keycloak<br>\r\n&nbsp;</p>\r\n",
+              "created": "2026-01-06 10:47:52.027000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-183",
+          "issue_summary": "Stage Deployment",
+          "assignee": "Mamad",
+          "reporter": "Mamad",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-06 06:52:16.397000+00:00",
+          "updated": "2026-01-06 06:54:05.653000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-182",
+          "issue_summary": "push built images with correct tags to Nexus Container Registery ",
+          "assignee": "Mamad",
+          "reporter": "Mamad",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-06 06:51:10.483000+00:00",
+          "updated": "2026-01-06 06:51:10.483000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-181",
+          "issue_summary": "Build Docker images with caching",
+          "assignee": "Mamad",
+          "reporter": "Mamad",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-06 06:50:39.827000+00:00",
+          "updated": "2026-01-06 06:50:39.827000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-180",
+          "issue_summary": "Frontend, CI: code linting in pipeline",
+          "assignee": "Mamad",
+          "reporter": "Mamad",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-06 06:50:25.403000+00:00",
+          "updated": "2026-01-06 06:50:25.403000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-179",
+          "issue_summary": "Backend, CI: code linting in pipeline",
+          "assignee": "Mamad",
+          "reporter": "Mamad",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-06 06:50:12.633000+00:00",
+          "updated": "2026-01-06 06:50:12.633000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-178",
+          "issue_summary": "Dockkerization ",
+          "assignee": "Mamad",
+          "reporter": "Mamad",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-06 06:46:24.243000+00:00",
+          "updated": "2026-01-26 11:33:50.927000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-177",
+          "issue_summary": "Error Handling for endpoints",
+          "assignee": "Mamad",
+          "reporter": "Mamad",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-06 06:46:02.390000+00:00",
+          "updated": "2026-01-06 07:03:26.823000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-176",
+          "issue_summary": "Fully Remove SEE impl",
+          "assignee": "Mamad",
+          "reporter": "Mamad",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-06 06:45:44.383000+00:00",
+          "updated": "2026-01-26 11:30:09.927000+00:00",
+          "worklogs": [
+            {
+              "author": "Mamad",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2026-01-26 11:29:00+00:00",
+              "comment": null
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mamad:\n",
+              "created": "2026-01-26 11:30:09.927000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 14400,
+          "total_time_spent_formatted": "4h"
+        },
+        {
+          "issue_key": "APP-175",
+          "issue_summary": "Endpoint: SCT Task Initialization ",
+          "assignee": "Mamad",
+          "reporter": "Mamad",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-06 06:45:24.857000+00:00",
+          "updated": "2026-01-26 11:45:05.737000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-174",
+          "issue_summary": "Endpoint: SCT Task Status",
+          "assignee": "Mamad",
+          "reporter": "Mamad",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-06 06:45:09.060000+00:00",
+          "updated": "2026-01-26 11:45:11.613000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-173",
+          "issue_summary": "Endpoint: SCT Results",
+          "assignee": "Mamad",
+          "reporter": "Mamad",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-06 06:44:57.887000+00:00",
+          "updated": "2026-01-26 11:45:15.440000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-172",
+          "issue_summary": "SCT API Service Implementation ",
+          "assignee": "Mamad",
+          "reporter": "Mamad",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-06 06:44:23.397000+00:00",
+          "updated": "2026-01-06 07:03:01.543000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-171",
+          "issue_summary": "API RateLimits",
+          "assignee": "Mamad",
+          "reporter": "Mamad",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-06 06:44:02.167000+00:00",
+          "updated": "2026-01-06 07:03:05.163000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-170",
+          "issue_summary": "Keycloak APISix Routes",
+          "assignee": "Mamad",
+          "reporter": "Mamad",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-06 06:43:54.963000+00:00",
+          "updated": "2026-01-26 11:45:25.467000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-169",
+          "issue_summary": "APISix Routes for SCT",
+          "assignee": "Mamad",
+          "reporter": "Mamad",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-06 06:43:39.717000+00:00",
+          "updated": "2026-01-06 07:03:09.957000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-168",
+          "issue_summary": "Onboarding",
+          "assignee": "Mamad",
+          "reporter": "Mamad",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-06 06:40:33.250000+00:00",
+          "updated": "2026-01-26 13:38:55.590000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-167",
+          "issue_summary": "CI/CD - Gitlab, Docker Deployment",
+          "assignee": "Mamad",
+          "reporter": "Mamad",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-06 06:40:18.783000+00:00",
+          "updated": "2026-01-26 11:56:00.433000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-165",
+          "issue_summary": "Testing: Backend, Frontend",
+          "assignee": "Mamad",
+          "reporter": "Mamad",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 40.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-06 06:36:27.880000+00:00",
+          "updated": "2026-01-26 11:56:00.350000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        }
+      ],
+      "all_issues": [
+        {
+          "issue_key": "APP-208",
+          "issue_summary": "برگزاری جلسه Grooming (Refinement) بک‌لاگ در روز شنبه",
+          "assignee": "Mamad",
+          "reporter": "Mamad",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-26T13:30:14.490000+00:00",
+          "updated": "2026-01-26T13:30:31.907000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-184",
+          "issue_summary": "Remove Depricated \"Users\" pages",
+          "assignee": "Mamad",
+          "reporter": "Mamad",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-06T07:05:15.547000+00:00",
+          "updated": "2026-01-06T10:47:52.027000+00:00",
+          "worklogs": [],
+          "comments": [
+            {
+              "author": "Mamad",
+              "body": "<p dir=\"auto\">/users route which was depricated got removed from the source codes, + other depricated pages / codes,&nbsp;<br>\r\ne.g. login page -&gt; moved to keycloak<br>\r\n&nbsp;</p>\r\n",
+              "created": "2026-01-06T10:47:52.027000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-183",
+          "issue_summary": "Stage Deployment",
+          "assignee": "Mamad",
+          "reporter": "Mamad",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-06T06:52:16.397000+00:00",
+          "updated": "2026-01-06T06:54:05.653000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-182",
+          "issue_summary": "push built images with correct tags to Nexus Container Registery ",
+          "assignee": "Mamad",
+          "reporter": "Mamad",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-06T06:51:10.483000+00:00",
+          "updated": "2026-01-06T06:51:10.483000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-181",
+          "issue_summary": "Build Docker images with caching",
+          "assignee": "Mamad",
+          "reporter": "Mamad",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-06T06:50:39.827000+00:00",
+          "updated": "2026-01-06T06:50:39.827000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-180",
+          "issue_summary": "Frontend, CI: code linting in pipeline",
+          "assignee": "Mamad",
+          "reporter": "Mamad",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-06T06:50:25.403000+00:00",
+          "updated": "2026-01-06T06:50:25.403000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-179",
+          "issue_summary": "Backend, CI: code linting in pipeline",
+          "assignee": "Mamad",
+          "reporter": "Mamad",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-06T06:50:12.633000+00:00",
+          "updated": "2026-01-06T06:50:12.633000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-178",
+          "issue_summary": "Dockkerization ",
+          "assignee": "Mamad",
+          "reporter": "Mamad",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-06T06:46:24.243000+00:00",
+          "updated": "2026-01-26T11:33:50.927000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-177",
+          "issue_summary": "Error Handling for endpoints",
+          "assignee": "Mamad",
+          "reporter": "Mamad",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-06T06:46:02.390000+00:00",
+          "updated": "2026-01-06T07:03:26.823000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-176",
+          "issue_summary": "Fully Remove SEE impl",
+          "assignee": "Mamad",
+          "reporter": "Mamad",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-06T06:45:44.383000+00:00",
+          "updated": "2026-01-26T11:30:09.927000+00:00",
+          "worklogs": [
+            {
+              "author": "Mamad",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2026-01-26T11:29:00+00:00",
+              "comment": null
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mamad:\n",
+              "created": "2026-01-26T11:30:09.927000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 14400,
+          "total_time_spent_formatted": "4h"
+        },
+        {
+          "issue_key": "APP-175",
+          "issue_summary": "Endpoint: SCT Task Initialization ",
+          "assignee": "Mamad",
+          "reporter": "Mamad",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-06T06:45:24.857000+00:00",
+          "updated": "2026-01-26T11:45:05.737000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-174",
+          "issue_summary": "Endpoint: SCT Task Status",
+          "assignee": "Mamad",
+          "reporter": "Mamad",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-06T06:45:09.060000+00:00",
+          "updated": "2026-01-26T11:45:11.613000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-173",
+          "issue_summary": "Endpoint: SCT Results",
+          "assignee": "Mamad",
+          "reporter": "Mamad",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-06T06:44:57.887000+00:00",
+          "updated": "2026-01-26T11:45:15.440000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-172",
+          "issue_summary": "SCT API Service Implementation ",
+          "assignee": "Mamad",
+          "reporter": "Mamad",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-06T06:44:23.397000+00:00",
+          "updated": "2026-01-06T07:03:01.543000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-171",
+          "issue_summary": "API RateLimits",
+          "assignee": "Mamad",
+          "reporter": "Mamad",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-06T06:44:02.167000+00:00",
+          "updated": "2026-01-06T07:03:05.163000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-170",
+          "issue_summary": "Keycloak APISix Routes",
+          "assignee": "Mamad",
+          "reporter": "Mamad",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-06T06:43:54.963000+00:00",
+          "updated": "2026-01-26T11:45:25.467000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-169",
+          "issue_summary": "APISix Routes for SCT",
+          "assignee": "Mamad",
+          "reporter": "Mamad",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-06T06:43:39.717000+00:00",
+          "updated": "2026-01-06T07:03:09.957000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-168",
+          "issue_summary": "Onboarding",
+          "assignee": "Mamad",
+          "reporter": "Mamad",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-06T06:40:33.250000+00:00",
+          "updated": "2026-01-26T13:38:55.590000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-167",
+          "issue_summary": "CI/CD - Gitlab, Docker Deployment",
+          "assignee": "Mamad",
+          "reporter": "Mamad",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-06T06:40:18.783000+00:00",
+          "updated": "2026-01-26T11:56:00.433000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-165",
+          "issue_summary": "Testing: Backend, Frontend",
+          "assignee": "Mamad",
+          "reporter": "Mamad",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 40.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-06T06:36:27.880000+00:00",
+          "updated": "2026-01-26T11:56:00.350000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        }
+      ],
+      "overall_quality_score": 6.5,
+      "total_time_spent": 14400,
+      "total_time_spent_formatted": "4h"
+    }
+  ]
+}

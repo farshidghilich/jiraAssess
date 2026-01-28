@@ -1,0 +1,687 @@
+{
+  "metadata": {
+    "timestamp": "20251028_153641",
+    "project": "PLT",
+    "sprint": "50272",
+    "user": "Mohammad Farahani",
+    "total_issues": 9,
+    "issues_with_problems": 9
+  },
+  "user_reports": [
+    {
+      "username": "Mohammad Farahani",
+      "email": null,
+      "total_issues": 9,
+      "issues_with_problems": 9,
+      "quality_issues": [
+        {
+          "issue_key": "PLT-1056",
+          "issue_summary": "deploy portal backend and gateway",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "In Progress",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-28 11:05:58.687000+00:00",
+          "updated": "2025-10-28 11:06:05.790000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1039",
+          "issue_summary": "Deploying microservices on Amin Server",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "In Progress",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27 11:06:54.587000+00:00",
+          "updated": "2025-10-28 11:03:19.493000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1034",
+          "issue_summary": "Delivering the portal application to stakeholders in the form of Dockerize",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27 10:57:13.507000+00:00",
+          "updated": "2025-10-27 12:10:46.733000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1031",
+          "issue_summary": "MLOps maintenance - Sprint 42",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27 10:38:31.400000+00:00",
+          "updated": "2025-10-27 11:19:42.950000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1030",
+          "issue_summary": "Making a video on how to set up Platform Sajjad services",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27 10:34:51.450000+00:00",
+          "updated": "2025-10-27 12:14:02.267000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1029",
+          "issue_summary": "Preparing packages to be executable selectively",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27 10:30:04.707000+00:00",
+          "updated": "2025-10-27 12:11:42.600000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1025",
+          "issue_summary": "Completing documentation related to the delivery of services to stakeholders",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27 10:18:44.950000+00:00",
+          "updated": "2025-10-28 09:48:30.800000+00:00",
+          "worklogs": [
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-28 18:30:00+00:00",
+              "comment": "<p dir=\"auto\">Make the requested changes to the documents related to the installation and deployment guide for services.</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">Make the requested changes to the documents related to the installation and deployment guide for services.</p>\r\n",
+              "created": "2025-10-28 09:47:42+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mohammad Farahani",
+              "body": "<p dir=\"auto\"><a href=\"https://kb.bz91.ir/books/how-to-setup/page/introduction\">https://kb.bz91.ir/books/how-to-setup/page/introduction</a>&nbsp;<br>\r\n<a href=\"https://kb.bz91.ir/books/how-to-setup/page/installing-prerequisites\">https://kb.bz91.ir/books/how-to-setup/page/installing-prerequisites</a>&nbsp;<br>\r\n<a href=\"https://kb.bz91.ir/books/how-to-setup/page/installation-and-deployment-of-services\">https://kb.bz91.ir/books/how-to-setup/page/installation-and-deployment-of-services</a>&nbsp;<br>\r\n<a href=\"https://kb.bz91.ir/books/how-to-setup/page/configuration\">https://kb.bz91.ir/books/how-to-setup/page/configuration</a>&nbsp;</p>\r\n",
+              "created": "2025-10-28 09:48:25.450000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 10800,
+          "total_time_spent_formatted": "3h"
+        },
+        {
+          "issue_key": "PLT-960",
+          "issue_summary": "Deploy ATC, ATT and IFC modules on nlp stage",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "To Do",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14 06:44:36.823000+00:00",
+          "updated": "2025-10-27 12:16:24.963000+00:00",
+          "worklogs": [],
+          "comments": [
+            {
+              "author": "Mostafa Bazzaz",
+              "body": "<p dir=\"auto\">Where is the description?</p>\r\n",
+              "created": "2025-10-24 20:23:27.770000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mohammad Farahani",
+              "body": "<img class='emoticon' src='https://jira.bz91.ir/images/icons/emoticons/flag.png' height='16' width='16' align='absmiddle' alt='' border='0'> Flag added\n\n<p dir=\"auto\">This task is blocked because the modules are not ready.</p>",
+              "created": "2025-10-25 05:38:45.407000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-900",
+          "issue_summary": "Service deployment communication & issues report",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "In Review",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-09-29 08:12:08.387000+00:00",
+          "updated": "2025-10-27 11:18:27.243000+00:00",
+          "worklogs": [
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-01 05:30:00+00:00",
+              "comment": "<p dir=\"auto\">write section 1 and 2</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "2h 15m",
+              "time_spent_seconds": 8100,
+              "started": "2025-10-05 05:15:00+00:00",
+              "comment": "<p dir=\"auto\">write section 3</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-10-06 05:15:00+00:00",
+              "comment": "<p dir=\"auto\">complete section 3</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-26 12:30:00+00:00",
+              "comment": "<p dir=\"auto\">Apply the requested changes.</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">write section 1 and 2</p>\r\n",
+              "created": "2025-10-01 09:54:44.710000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">write section 3</p>\r\n",
+              "created": "2025-10-06 05:55:50.843000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">complete section 3</p>\r\n",
+              "created": "2025-10-06 06:44:39.950000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mostafa Bazzaz",
+              "body": "<p dir=\"auto\">Please also include the time of the events. For example, what time exactly was this call made?</p>\r\n\r\n<p dir=\"auto\">This will help us get a sense of the amount of&nbsp;time we were waiting for each customer to do something.</p>\r\n\r\n<p dir=\"auto\">Also, add a table that shows the total time you spent on each client (use Jira for help).</p>\r\n",
+              "created": "2025-10-08 07:44:07.510000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mohammad Farahani",
+              "body": "<p dir=\"auto\"><a class=\"user-hover\" data-context=\"\" data-issue=\"19566\" data-mention=\"momqGziv\" data-wiki=\"[~m.bazzaz]\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=m.bazzaz\" rel=\"m.bazzaz\">Mostafa Bazzaz</a>&nbsp;<br>\r\n<br>\r\nUnfortunately, because the names of some of the stakeholders were not known at the time of the tasks, there is no reliable report in this regard at this time.<br>\r\nWe can take the requested item into account from now on in relation to operators who contact us.</p>\r\n",
+              "created": "2025-10-13 09:02:07.570000+00:00",
+              "updated": "2025-10-13 09:03:36.310000+00:00"
+            },
+            {
+              "author": "Mostafa Bazzaz",
+              "body": "<p dir=\"auto\">Where is the description?</p>\r\n",
+              "created": "2025-10-24 20:04:55.073000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">Apply the requested changes.</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-10-27 05:35:34.797000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 24300,
+          "total_time_spent_formatted": "6h 45m"
+        }
+      ],
+      "all_issues": [
+        {
+          "issue_key": "PLT-1056",
+          "issue_summary": "deploy portal backend and gateway",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "In Progress",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-28T11:05:58.687000+00:00",
+          "updated": "2025-10-28T11:06:05.790000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1039",
+          "issue_summary": "Deploying microservices on Amin Server",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "In Progress",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27T11:06:54.587000+00:00",
+          "updated": "2025-10-28T11:03:19.493000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1034",
+          "issue_summary": "Delivering the portal application to stakeholders in the form of Dockerize",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27T10:57:13.507000+00:00",
+          "updated": "2025-10-27T12:10:46.733000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1031",
+          "issue_summary": "MLOps maintenance - Sprint 42",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27T10:38:31.400000+00:00",
+          "updated": "2025-10-27T11:19:42.950000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1030",
+          "issue_summary": "Making a video on how to set up Platform Sajjad services",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27T10:34:51.450000+00:00",
+          "updated": "2025-10-27T12:14:02.267000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1029",
+          "issue_summary": "Preparing packages to be executable selectively",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27T10:30:04.707000+00:00",
+          "updated": "2025-10-27T12:11:42.600000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1025",
+          "issue_summary": "Completing documentation related to the delivery of services to stakeholders",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27T10:18:44.950000+00:00",
+          "updated": "2025-10-28T09:48:30.800000+00:00",
+          "worklogs": [
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-28T18:30:00+00:00",
+              "comment": "<p dir=\"auto\">Make the requested changes to the documents related to the installation and deployment guide for services.</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">Make the requested changes to the documents related to the installation and deployment guide for services.</p>\r\n",
+              "created": "2025-10-28T09:47:42+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mohammad Farahani",
+              "body": "<p dir=\"auto\"><a href=\"https://kb.bz91.ir/books/how-to-setup/page/introduction\">https://kb.bz91.ir/books/how-to-setup/page/introduction</a>&nbsp;<br>\r\n<a href=\"https://kb.bz91.ir/books/how-to-setup/page/installing-prerequisites\">https://kb.bz91.ir/books/how-to-setup/page/installing-prerequisites</a>&nbsp;<br>\r\n<a href=\"https://kb.bz91.ir/books/how-to-setup/page/installation-and-deployment-of-services\">https://kb.bz91.ir/books/how-to-setup/page/installation-and-deployment-of-services</a>&nbsp;<br>\r\n<a href=\"https://kb.bz91.ir/books/how-to-setup/page/configuration\">https://kb.bz91.ir/books/how-to-setup/page/configuration</a>&nbsp;</p>\r\n",
+              "created": "2025-10-28T09:48:25.450000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 10800,
+          "total_time_spent_formatted": "3h"
+        },
+        {
+          "issue_key": "PLT-960",
+          "issue_summary": "Deploy ATC, ATT and IFC modules on nlp stage",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "To Do",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14T06:44:36.823000+00:00",
+          "updated": "2025-10-27T12:16:24.963000+00:00",
+          "worklogs": [],
+          "comments": [
+            {
+              "author": "Mostafa Bazzaz",
+              "body": "<p dir=\"auto\">Where is the description?</p>\r\n",
+              "created": "2025-10-24T20:23:27.770000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mohammad Farahani",
+              "body": "<img class='emoticon' src='https://jira.bz91.ir/images/icons/emoticons/flag.png' height='16' width='16' align='absmiddle' alt='' border='0'> Flag added\n\n<p dir=\"auto\">This task is blocked because the modules are not ready.</p>",
+              "created": "2025-10-25T05:38:45.407000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-900",
+          "issue_summary": "Service deployment communication & issues report",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "In Review",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-09-29T08:12:08.387000+00:00",
+          "updated": "2025-10-27T11:18:27.243000+00:00",
+          "worklogs": [
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-01T05:30:00+00:00",
+              "comment": "<p dir=\"auto\">write section 1 and 2</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "2h 15m",
+              "time_spent_seconds": 8100,
+              "started": "2025-10-05T05:15:00+00:00",
+              "comment": "<p dir=\"auto\">write section 3</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-10-06T05:15:00+00:00",
+              "comment": "<p dir=\"auto\">complete section 3</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-26T12:30:00+00:00",
+              "comment": "<p dir=\"auto\">Apply the requested changes.</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">write section 1 and 2</p>\r\n",
+              "created": "2025-10-01T09:54:44.710000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">write section 3</p>\r\n",
+              "created": "2025-10-06T05:55:50.843000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">complete section 3</p>\r\n",
+              "created": "2025-10-06T06:44:39.950000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mostafa Bazzaz",
+              "body": "<p dir=\"auto\">Please also include the time of the events. For example, what time exactly was this call made?</p>\r\n\r\n<p dir=\"auto\">This will help us get a sense of the amount of&nbsp;time we were waiting for each customer to do something.</p>\r\n\r\n<p dir=\"auto\">Also, add a table that shows the total time you spent on each client (use Jira for help).</p>\r\n",
+              "created": "2025-10-08T07:44:07.510000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mohammad Farahani",
+              "body": "<p dir=\"auto\"><a class=\"user-hover\" data-context=\"\" data-issue=\"19566\" data-mention=\"momqGziv\" data-wiki=\"[~m.bazzaz]\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=m.bazzaz\" rel=\"m.bazzaz\">Mostafa Bazzaz</a>&nbsp;<br>\r\n<br>\r\nUnfortunately, because the names of some of the stakeholders were not known at the time of the tasks, there is no reliable report in this regard at this time.<br>\r\nWe can take the requested item into account from now on in relation to operators who contact us.</p>\r\n",
+              "created": "2025-10-13T09:02:07.570000+00:00",
+              "updated": "2025-10-13T09:03:36.310000+00:00"
+            },
+            {
+              "author": "Mostafa Bazzaz",
+              "body": "<p dir=\"auto\">Where is the description?</p>\r\n",
+              "created": "2025-10-24T20:04:55.073000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">Apply the requested changes.</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-10-27T05:35:34.797000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 24300,
+          "total_time_spent_formatted": "6h 45m"
+        }
+      ],
+      "overall_quality_score": 90.0,
+      "total_time_spent": 35100,
+      "total_time_spent_formatted": "9h 45m"
+    }
+  ]
+}

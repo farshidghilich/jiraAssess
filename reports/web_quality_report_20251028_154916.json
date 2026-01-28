@@ -1,0 +1,329 @@
+{
+  "metadata": {
+    "timestamp": "20251028_154916",
+    "project": "DS",
+    "sprint": "50279",
+    "user": "Mohammad Roodbari",
+    "total_issues": 4,
+    "issues_with_problems": 4
+  },
+  "user_reports": [
+    {
+      "username": "Mohammad Roodbari",
+      "email": null,
+      "total_issues": 4,
+      "issues_with_problems": 4,
+      "quality_issues": [
+        {
+          "issue_key": "DS-995",
+          "issue_summary": "Follow up sse training",
+          "assignee": "Mohammad Roodbari",
+          "reporter": "Mohammad Roodbari",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 20.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-21 11:24:03.203000+00:00",
+          "updated": "2025-10-24 20:42:36.173000+00:00",
+          "worklogs": [
+            {
+              "author": "Mohammad Roodbari",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-21 11:24:00+00:00",
+              "comment": "<p dir=\"auto\">۱- چند نمونه بدون overlap به مدل sse دادم و نتیجه مناسب نبود.</p>\r\n\r\n<p dir=\"auto\">۲- به همین دلیل یک دیتای ۴۰ ساعته با گپ های مختلف بدون همپوشانی اماده کردم و مدل را روی ان trainگذاشتم.</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n\r\n<p dir=\"auto\">باید بعد از چند روز&nbsp; نتیجه train بررسی شود که ایا مدل sse می تواند سمپل های بدون overlap را به درستی خروجی دهد یا خیر؟</p>\r\n\r\n<p dir=\"auto\">اگر خروجی خوب باشد train اصلی را ادامه می دهم&nbsp;</p>\r\n\r\n<p dir=\"auto\">گر خروجی خوب نباشد باید با اقای معصوم جلسه گذاشته و روش های دیگر را بررسی کنیم.</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Roodbari:\n<p dir=\"auto\">۱- چند نمونه بدون overlap به مدل sse دادم و نتیجه مناسب نبود.</p>\r\n\r\n<p dir=\"auto\">۲- به همین دلیل یک دیتای ۴۰ ساعته با گپ های مختلف بدون همپوشانی اماده کردم و مدل را روی ان trainگذاشتم.</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n\r\n<p dir=\"auto\">باید بعد از چند روز&nbsp; نتیجه train بررسی شود که ایا مدل sse می تواند سمپل های بدون overlap را به درستی خروجی دهد یا خیر؟</p>\r\n\r\n<p dir=\"auto\">اگر خروجی خوب باشد train اصلی را ادامه می دهم&nbsp;</p>\r\n\r\n<p dir=\"auto\">گر خروجی خوب نباشد باید با اقای معصوم جلسه گذاشته و روش های دیگر را بررسی کنیم.</p>\r\n",
+              "created": "2025-10-21 11:28:04.813000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mostafa Bazzaz",
+              "body": "<p dir=\"auto\">Where is the description?</p>\r\n",
+              "created": "2025-10-24 20:42:36.173000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 3600,
+          "total_time_spent_formatted": "1h"
+        },
+        {
+          "issue_key": "DS-990",
+          "issue_summary": "review another developer tasks",
+          "assignee": "Mohammad Roodbari",
+          "reporter": "Mohammad Roodbari",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-21 03:59:36.447000+00:00",
+          "updated": "2025-10-21 11:23:49.150000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "DS-989",
+          "issue_summary": "daily study",
+          "assignee": "Mohammad Roodbari",
+          "reporter": "Mohammad Roodbari",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-21 03:57:52.357000+00:00",
+          "updated": "2025-10-21 11:23:36.360000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "DS-974",
+          "issue_summary": "As a Sajjad data scientist, I want to add a compression rate parameter to every request to CTS, so that the user can determine compression rate in each request",
+          "assignee": "Mohammad Roodbari",
+          "reporter": "Mohammad Roodbari",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-19 11:19:59.233000+00:00",
+          "updated": "2025-10-21 11:22:31.053000+00:00",
+          "worklogs": [
+            {
+              "author": "Mohammad Roodbari",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-10-21 11:13:00+00:00",
+              "comment": "<p dir=\"auto\">اقدامات زیر امروز انجام شد:<br>\r\n۱- چندین جلسه کوچک با اقای فتحی در راستای این تسک و بررسی موانع و مشکلات و راه حل</p>\r\n\r\n<p dir=\"auto\">۲- تست&nbsp; ورودی های مکالمه با استفاده از ماژول ats و cts و مقایسه نتایج</p>\r\n\r\n<p dir=\"auto\">۳- تست ماژول ats , cts با استفاده از سمپل هایی که در ان از&nbsp;افعال محاوره ای استفاده شده است.</p>\r\n\r\n<p dir=\"auto\">۴- بررسی روش های ترکیب ماژول cts با ماژول ats</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n\r\n<p dir=\"auto\">نتیجه این شد که میتوان به جای ماژول cts از ats استفاده کرد و خروجی مناسب خواهد بود / تنها چالش این روش &nbsp;ورودی هایی است که افعال محاوره ای دارند&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Roodbari:\n<p dir=\"auto\">اقدامات زیر امروز انجام شد:<br>\r\n۱- چندین جلسه کوچک با اقای فتحی در راستای این تسک و بررسی موانع و مشکلات و راه حل</p>\r\n\r\n<p dir=\"auto\">۲- تست&nbsp; ورودی های مکالمه با استفاده از ماژول ats و cts و مقایسه نتایج</p>\r\n\r\n<p dir=\"auto\">۳- تست ماژول ats , cts با استفاده از سمپل هایی که در ان از&nbsp;افعال محاوره ای استفاده شده است.</p>\r\n\r\n<p dir=\"auto\">۴- بررسی روش های ترکیب ماژول cts با ماژول ats</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n\r\n<p dir=\"auto\">نتیجه این شد که میتوان به جای ماژول cts از ats استفاده کرد و خروجی مناسب خواهد بود / تنها چالش این روش &nbsp;ورودی هایی است که افعال محاوره ای دارند&nbsp;</p>\r\n",
+              "created": "2025-10-21 11:22:31.053000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 14400,
+          "total_time_spent_formatted": "4h"
+        }
+      ],
+      "all_issues": [
+        {
+          "issue_key": "DS-995",
+          "issue_summary": "Follow up sse training",
+          "assignee": "Mohammad Roodbari",
+          "reporter": "Mohammad Roodbari",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 20.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-21T11:24:03.203000+00:00",
+          "updated": "2025-10-24T20:42:36.173000+00:00",
+          "worklogs": [
+            {
+              "author": "Mohammad Roodbari",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-21T11:24:00+00:00",
+              "comment": "<p dir=\"auto\">۱- چند نمونه بدون overlap به مدل sse دادم و نتیجه مناسب نبود.</p>\r\n\r\n<p dir=\"auto\">۲- به همین دلیل یک دیتای ۴۰ ساعته با گپ های مختلف بدون همپوشانی اماده کردم و مدل را روی ان trainگذاشتم.</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n\r\n<p dir=\"auto\">باید بعد از چند روز&nbsp; نتیجه train بررسی شود که ایا مدل sse می تواند سمپل های بدون overlap را به درستی خروجی دهد یا خیر؟</p>\r\n\r\n<p dir=\"auto\">اگر خروجی خوب باشد train اصلی را ادامه می دهم&nbsp;</p>\r\n\r\n<p dir=\"auto\">گر خروجی خوب نباشد باید با اقای معصوم جلسه گذاشته و روش های دیگر را بررسی کنیم.</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Roodbari:\n<p dir=\"auto\">۱- چند نمونه بدون overlap به مدل sse دادم و نتیجه مناسب نبود.</p>\r\n\r\n<p dir=\"auto\">۲- به همین دلیل یک دیتای ۴۰ ساعته با گپ های مختلف بدون همپوشانی اماده کردم و مدل را روی ان trainگذاشتم.</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n\r\n<p dir=\"auto\">باید بعد از چند روز&nbsp; نتیجه train بررسی شود که ایا مدل sse می تواند سمپل های بدون overlap را به درستی خروجی دهد یا خیر؟</p>\r\n\r\n<p dir=\"auto\">اگر خروجی خوب باشد train اصلی را ادامه می دهم&nbsp;</p>\r\n\r\n<p dir=\"auto\">گر خروجی خوب نباشد باید با اقای معصوم جلسه گذاشته و روش های دیگر را بررسی کنیم.</p>\r\n",
+              "created": "2025-10-21T11:28:04.813000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mostafa Bazzaz",
+              "body": "<p dir=\"auto\">Where is the description?</p>\r\n",
+              "created": "2025-10-24T20:42:36.173000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 3600,
+          "total_time_spent_formatted": "1h"
+        },
+        {
+          "issue_key": "DS-990",
+          "issue_summary": "review another developer tasks",
+          "assignee": "Mohammad Roodbari",
+          "reporter": "Mohammad Roodbari",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-21T03:59:36.447000+00:00",
+          "updated": "2025-10-21T11:23:49.150000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "DS-989",
+          "issue_summary": "daily study",
+          "assignee": "Mohammad Roodbari",
+          "reporter": "Mohammad Roodbari",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-21T03:57:52.357000+00:00",
+          "updated": "2025-10-21T11:23:36.360000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "DS-974",
+          "issue_summary": "As a Sajjad data scientist, I want to add a compression rate parameter to every request to CTS, so that the user can determine compression rate in each request",
+          "assignee": "Mohammad Roodbari",
+          "reporter": "Mohammad Roodbari",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-19T11:19:59.233000+00:00",
+          "updated": "2025-10-21T11:22:31.053000+00:00",
+          "worklogs": [
+            {
+              "author": "Mohammad Roodbari",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-10-21T11:13:00+00:00",
+              "comment": "<p dir=\"auto\">اقدامات زیر امروز انجام شد:<br>\r\n۱- چندین جلسه کوچک با اقای فتحی در راستای این تسک و بررسی موانع و مشکلات و راه حل</p>\r\n\r\n<p dir=\"auto\">۲- تست&nbsp; ورودی های مکالمه با استفاده از ماژول ats و cts و مقایسه نتایج</p>\r\n\r\n<p dir=\"auto\">۳- تست ماژول ats , cts با استفاده از سمپل هایی که در ان از&nbsp;افعال محاوره ای استفاده شده است.</p>\r\n\r\n<p dir=\"auto\">۴- بررسی روش های ترکیب ماژول cts با ماژول ats</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n\r\n<p dir=\"auto\">نتیجه این شد که میتوان به جای ماژول cts از ats استفاده کرد و خروجی مناسب خواهد بود / تنها چالش این روش &nbsp;ورودی هایی است که افعال محاوره ای دارند&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Roodbari:\n<p dir=\"auto\">اقدامات زیر امروز انجام شد:<br>\r\n۱- چندین جلسه کوچک با اقای فتحی در راستای این تسک و بررسی موانع و مشکلات و راه حل</p>\r\n\r\n<p dir=\"auto\">۲- تست&nbsp; ورودی های مکالمه با استفاده از ماژول ats و cts و مقایسه نتایج</p>\r\n\r\n<p dir=\"auto\">۳- تست ماژول ats , cts با استفاده از سمپل هایی که در ان از&nbsp;افعال محاوره ای استفاده شده است.</p>\r\n\r\n<p dir=\"auto\">۴- بررسی روش های ترکیب ماژول cts با ماژول ats</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n\r\n<p dir=\"auto\">نتیجه این شد که میتوان به جای ماژول cts از ats استفاده کرد و خروجی مناسب خواهد بود / تنها چالش این روش &nbsp;ورودی هایی است که افعال محاوره ای دارند&nbsp;</p>\r\n",
+              "created": "2025-10-21T11:22:31.053000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 14400,
+          "total_time_spent_formatted": "4h"
+        }
+      ],
+      "overall_quality_score": 27.5,
+      "total_time_spent": 18000,
+      "total_time_spent_formatted": "5h"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+﻿کاربر,کلید تسک,عنوان تسک,وضعیت,اولویت,امتیاز کیفیت,توضیحات دارد,DoD دارد,Reviewer دارد,Acceptance Criteria دارد,فیلدهای گمشده,مشکلات
+mohsen khorasani,APP-152,جلسه گرومینگ,To Do,Medium,40.0,بله,خیر,خیر,خیر,"Definition of Done, Reviewer, Acceptance Criteria",Definition of Done (DoD) is not specified | Reviewer is not assigned | Acceptance Criteria is not specified
+mohsen khorasani,APP-149,پیاده‌سازی قابلیت لغو پردازش (Cancel) در موبایل,In Progress,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+mohsen khorasani,APP-147,ریسپانسیو کردن لیست کارت‌های سرویس در موبایل,In Review,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+mohsen khorasani,APP-134,"بازنویسی سرویس های SSR, SLI,TFP,SEC با کامپوننت جامع",In Review,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+mohsen khorasani,APP-132,"بازنویسی سرویس های SSE, SEN,SRE,VAD با کامپوننت جامع",In Review,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+mohsen khorasani,APP-131,"بازنویسی سرویس های OSOD, OCR,SCC,SEN با کامپوننت جامع",In Review,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+mohsen khorasani,APP-130,"بازنویسی سرویس های MCE, NER,NSFW,ODE با کامپوننت جامع",In Review,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+mohsen khorasani,APP-129,"بازنویسی سرویس های FSR, FAR,GRE,LPR با کامپوننت جامع",Done,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+mohsen khorasani,APP-128,"بازنویسی سرویس های DRZ, FDE,FRE,ATT با کامپوننت جامع",In Review,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+mohsen khorasani,APP-127,"بازنویسی سرویس های ATC, ATS,CTS,SCT با کامپوننت جامع",In Review,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+mohsen khorasani,APP-125,ساخت کامپوننت جامع برای سرویس ها,In Review,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+mohsen khorasani,APP-124,بررسی ریسپانسیو تر کردن صفحه لیست سرویس ها برای ابعاد موبایل,In Review,High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+mohsen khorasani,APP-119,بررسی صفحات لاگین و صفحه اصلی ,Done,High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+mohsen khorasani,APP-118,اضافه کردن i18nبه سرویس ats,In Review,Low,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+mohsen khorasani,APP-116,تغییر سمپل ها در stage,In Review,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+mohsen khorasani,APP-92,ریفاکتور صفحه اصلی و کامپوننت محور کردن این صفحه,In Review,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+mohsen khorasani,APP-91,افزودن دپندنسی های مورد نیاز پروژه,In Review,Low,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+mohsen khorasani,APP-90,یکی کردن تمام کامپوننت های exampleModal,In Review,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+mohsen khorasani,APP-88,اضافه کردن ورژن پورتال به dropdown پروفایل,In Review,Medium,20.0,خیر,خیر,بله,خیر,"Description, Definition of Done, Acceptance Criteria",Description is missing or too short | Definition of Done (DoD) is not specified | Acceptance Criteria is not specified
+mohsen khorasani,APP-87,رفع باگ های Minor گروه دوم ,In Review,High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified

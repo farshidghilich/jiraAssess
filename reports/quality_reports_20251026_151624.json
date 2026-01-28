@@ -1,0 +1,95 @@
+[
+  {
+    "username": "Payam Saemi",
+    "email": null,
+    "total_issues": 4,
+    "issues_with_problems": 4,
+    "quality_issues": [
+      {
+        "issue_key": "DS-980",
+        "issue_summary": "Split - As Sajjad data scientist, I want to read the model analysis for SSE model so that I can understand where the model performs well and where it has weaknesses",
+        "assignee": "Payam Saemi",
+        "reporter": "Parisa Absavaran",
+        "status": "To Do",
+        "priority": "High",
+        "has_description": true,
+        "has_dod": true,
+        "has_reviewer": false,
+        "has_acceptance_criteria": true,
+        "missing_fields": [
+          "Reviewer"
+        ],
+        "quality_score": 80.0,
+        "issues_found": [
+          "بازبین (Reviewer) تعیین نشده است"
+        ],
+        "created": "2025-10-19T11:52:49.137000+00:00",
+        "updated": "2025-10-26T12:14:25.513000+00:00"
+      },
+      {
+        "issue_key": "DS-976",
+        "issue_summary": "Correction of Persian documents of Sajjad",
+        "assignee": "Payam Saemi",
+        "reporter": "Payam Saemi",
+        "status": "In Progress",
+        "priority": "Very High",
+        "has_description": true,
+        "has_dod": true,
+        "has_reviewer": false,
+        "has_acceptance_criteria": true,
+        "missing_fields": [
+          "Reviewer"
+        ],
+        "quality_score": 80.0,
+        "issues_found": [
+          "بازبین (Reviewer) تعیین نشده است"
+        ],
+        "created": "2025-10-19T11:22:50.577000+00:00",
+        "updated": "2025-10-26T12:13:40.793000+00:00"
+      },
+      {
+        "issue_key": "DS-761",
+        "issue_summary": "Writing a document on how to name Minio datasets",
+        "assignee": "Payam Saemi",
+        "reporter": "Payam Saemi",
+        "status": "In Review",
+        "priority": "Medium",
+        "has_description": true,
+        "has_dod": true,
+        "has_reviewer": false,
+        "has_acceptance_criteria": true,
+        "missing_fields": [
+          "Reviewer"
+        ],
+        "quality_score": 80.0,
+        "issues_found": [
+          "بازبین (Reviewer) تعیین نشده است"
+        ],
+        "created": "2025-08-11T07:13:18.893000+00:00",
+        "updated": "2025-10-26T12:11:48.657000+00:00"
+      },
+      {
+        "issue_key": "DS-580",
+        "issue_summary": "As Sajad Data Scientist I want to evaluate model using SSE dataset so that prepare SSE model report ",
+        "assignee": "Payam Saemi",
+        "reporter": "Payam Saemi",
+        "status": "In Progress",
+        "priority": "Very High",
+        "has_description": true,
+        "has_dod": true,
+        "has_reviewer": false,
+        "has_acceptance_criteria": true,
+        "missing_fields": [
+          "Reviewer"
+        ],
+        "quality_score": 80.0,
+        "issues_found": [
+          "بازبین (Reviewer) تعیین نشده است"
+        ],
+        "created": "2025-04-26T08:52:58.710000+00:00",
+        "updated": "2025-10-26T12:12:54.613000+00:00"
+      }
+    ],
+    "overall_quality_score": 80.0
+  }
+]

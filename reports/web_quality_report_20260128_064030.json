@@ -1,0 +1,2247 @@
+{
+  "metadata": {
+    "timestamp": "20260128_064030",
+    "project": "DS",
+    "sprint": "50292",
+    "user": "Payam Saemi",
+    "total_issues": 12,
+    "issues_with_problems": 11
+  },
+  "user_reports": [
+    {
+      "username": "Payam Saemi",
+      "email": null,
+      "total_issues": 12,
+      "issues_with_problems": 11,
+      "quality_issues": [
+        {
+          "issue_key": "DS-1241",
+          "issue_summary": "جمع آوری نمونه داده مناسب برای تست سرویس ها",
+          "assignee": "Payam Saemi",
+          "reporter": "Mostafa Bazzaz",
+          "status": "In Progress",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-19 12:14:02.187000+00:00",
+          "updated": "2026-01-24 07:11:39.927000+00:00",
+          "worklogs": [
+            {
+              "author": "Payam Saemi",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2026-01-21 07:10:00+00:00",
+              "comment": "<p dir=\"auto\">سندهای نوشته شده درباره تست سرویس ها مطالعه شد.<br>\r\nقدم بعدی صحبت و هماهنگی با خانم خالقی هست.</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\">سندهای نوشته شده درباره تست سرویس ها مطالعه شد.<br>\r\nقدم بعدی صحبت و هماهنگی با خانم خالقی هست.</p>\r\n",
+              "created": "2026-01-24 07:11:39.927000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 7200,
+          "total_time_spent_formatted": "2h"
+        },
+        {
+          "issue_key": "DS-1172",
+          "issue_summary": "As Sajad Data Scientist I want to evaluate model using ASR dataset so that prepare ASR model report ",
+          "assignee": "Payam Saemi",
+          "reporter": "Payam Saemi",
+          "status": "In Review",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-10 13:28:12.830000+00:00",
+          "updated": "2026-01-27 09:14:51.547000+00:00",
+          "worklogs": [
+            {
+              "author": "Payam Saemi",
+              "time_spent": "7h",
+              "time_spent_seconds": 25200,
+              "started": "2025-12-10 13:32:00+00:00",
+              "comment": "<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: آماده سازی اسکریپت ها و کد های مورد نیاز جهت فیلتر سازی و آماده سازی داده های صوتی برای برچسب زنی&nbsp;<br>\r\nبررسی روند آقای رمضانی و ریویوی داده های جمع آوری شده از سمت ایشون&nbsp;<br>\r\nمقداری هم خودم دیتا تهیه کردم&nbsp;<br>\r\nقدم بعدی: ارسال برای تگر و برچسب زنی<br>\r\nزمان صرف شده: 7 ساعت&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Payam Saemi",
+              "time_spent": "2h 30m",
+              "time_spent_seconds": 9000,
+              "started": "2025-12-16 17:54:00+00:00",
+              "comment": "<p dir=\"auto\">پیگیری و ریویوی داده هایی که تا اینجا لیبل زده شدند</p>\r\n"
+            },
+            {
+              "author": "Payam Saemi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-12-20 08:02:00+00:00",
+              "comment": "<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: نوشتن سند دیتاست&nbsp;<br>\r\nقدم بعدی: منتظر فیدبک ریویور برای سند خواهم ماند و بعد از آن به بررسی دیتاست میپردازم<br>\r\nزمان صرف شده: 3 ساعت</p>\r\n"
+            },
+            {
+              "author": "Payam Saemi",
+              "time_spent": "6h",
+              "time_spent_seconds": 21600,
+              "started": "2025-12-24 06:39:00+00:00",
+              "comment": "<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: بررسی داده ها و تحویل دیتا به تگر برای لیبل زنی مجدد</p>\r\n"
+            },
+            {
+              "author": "Payam Saemi",
+              "time_spent": "5h",
+              "time_spent_seconds": 18000,
+              "started": "2025-12-23 06:44:00+00:00",
+              "comment": "<p dir=\"auto\" style=\"text-align:right\">بررسی داد ها و پیگیری از تگر برای برچسب زنی مازندرانی</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: آماده سازی اسکریپت ها و کد های مورد نیاز جهت فیلتر سازی و آماده سازی داده های صوتی برای برچسب زنی&nbsp;<br>\r\nبررسی روند آقای رمضانی و ریویوی داده های جمع آوری شده از سمت ایشون&nbsp;<br>\r\nمقداری هم خودم دیتا تهیه کردم&nbsp;<br>\r\nقدم بعدی: ارسال برای تگر و برچسب زنی<br>\r\nزمان صرف شده: 7 ساعت&nbsp;</p>\r\n",
+              "created": "2025-12-10 13:34:21.837000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<div class=\"jePanel_warning\" style=\"border:1px solid #d4a19e; padding:.5em 1em .5em 2.5em\">\r\n<p dir=\"auto\">این کار استوری پوینت ندارد</p>\r\n</div>\r\n",
+              "created": "2025-12-10 13:34:46.157000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "The linked issue - DS-1170 has been resolved",
+              "created": "2025-12-15 11:56:25.523000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\">پیگیری و ریویوی داده هایی که تا اینجا لیبل زده شدند</p>\r\n",
+              "created": "2025-12-16 17:55:04.983000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: نوشتن سند دیتاست&nbsp;<br>\r\nقدم بعدی: منتظر فیدبک ریویور برای سند خواهم ماند و بعد از آن به بررسی دیتاست میپردازم<br>\r\nزمان صرف شده: 3 ساعت</p>\r\n",
+              "created": "2025-12-20 08:04:08.353000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\" style=\"text-align:right\">داده ها به تگر دوم برای اصلاحات لازم تحویل داده شد&nbsp;</p>\r\n",
+              "created": "2025-12-27 06:39:49.857000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: بررسی داده ها و تحویل دیتا به تگر برای لیبل زنی مجدد</p>\r\n",
+              "created": "2025-12-27 06:40:34.883000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\" style=\"text-align:right\">بررسی داد ها و پیگیری از تگر برای برچسب زنی مازندرانی</p>\r\n",
+              "created": "2025-12-27 06:46:06.447000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Arefeh Khaleghi",
+              "body": "<p dir=\"auto\">ریویور این تسک رو تغییر بدید لطفا <a class=\"user-hover\" data-context=\"\" data-issue=\"20197\" data-mention=\"4TrzrCdz\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=ps\" rel=\"ps\" data-wiki=\"[~ps]\">Payam Saemi</a>&nbsp;</p>\r\n",
+              "created": "2026-01-21 07:56:35.063000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Arefeh Khaleghi",
+              "body": "<p dir=\"auto\">داکیومنت ریویو شد و مورد تایید است.</p>\r\n",
+              "created": "2026-01-27 09:14:51.547000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 84600,
+          "total_time_spent_formatted": "23h 30m"
+        },
+        {
+          "issue_key": "DS-1170",
+          "issue_summary": "ریویو داده های صوتی لیبل خورده لهجه دار",
+          "assignee": "Payam Saemi",
+          "reporter": "Payam Saemi",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-07 12:43:27.843000+00:00",
+          "updated": "2025-12-15 11:56:24.783000+00:00",
+          "worklogs": [
+            {
+              "author": "Payam Saemi",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-07 12:43:00+00:00",
+              "comment": "<p dir=\"auto\">بررسی داده های لیبل خورده اونم دوبار</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\">بررسی داده های لیبل خورده اونم دوبار</p>\r\n",
+              "created": "2025-12-07 12:43:53.473000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Amir Hossein Masoum",
+              "body": "<p dir=\"auto\">قرار شد مقدارش به ۱ ساعت برسد</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-12-09 05:28:47.570000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">این تسک باید تعیین تکلیف شود&nbsp;</p>\r\n",
+              "created": "2025-12-15 11:38:56.097000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">به دلیل گذشتن از زمان ددلاین و زدن <a href=\"https://jira.bz91.ir/browse/DS-1172\">استوری جدید</a> برای تهیه دیتاست کامل و دقیق طبق سفارش&nbsp;<br>\r\nاین تسک بصورت موقت ساخته شد به دلیل فورس بودن&nbsp;<br>\r\nتسک انجام نخواهد شد&nbsp;</p>\r\n",
+              "created": "2025-12-15 11:40:43.217000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Parisa Absavaran",
+              "body": "<p dir=\"auto\">به دلیل گذشتن از زمان ددلاین و در نظر گرفتن زدن <a href=\"https://jira.bz91.ir/browse/DS-1172\" rel=\"noopener\">استوری جدید</a>&nbsp;(DS-1172) برای تهیه دیتاست کامل و دقیق طبق <a href=\"https://mm.bz91.ir/paya/pl/dn4p9p3hbtfotxii7gbx94ch9w\">سفارش نوشته شده&nbsp; در مترموست</a>&nbsp;این تسک نیازی به اصلاح مجدد ندارد و&nbsp; تسک انجام نخواهد شد</p>\r\n",
+              "created": "2025-12-15 11:56:24.780000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 7200,
+          "total_time_spent_formatted": "2h"
+        },
+        {
+          "issue_key": "DS-1155",
+          "issue_summary": "documenting FRE dataset",
+          "assignee": "Payam Saemi",
+          "reporter": "Payam Saemi",
+          "status": "In Review",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-01 19:49:33.753000+00:00",
+          "updated": "2026-01-19 11:41:11.923000+00:00",
+          "worklogs": [
+            {
+              "author": "Payam Saemi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-12-06 17:08:00+00:00",
+              "comment": "<p dir=\"auto\">کاری که کردم: نوشتن سند دیتاست تشخیص چهره -- متن اولیه نوشته شد برای ادامه باید با اقای محمدزاده مشورت هایی صورت&nbsp; بگیرد.</p>\r\n\r\n<p dir=\"auto\">قدم بعدی جلسه با آقای محمدزاده و نوشتن ادامه سند</p>\r\n"
+            },
+            {
+              "author": "Payam Saemi",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-07 12:41:00+00:00",
+              "comment": "<p dir=\"auto\" style=\"text-align:right\">کاری که کردم:&nbsp;بررسی مجدد متن ها&nbsp; و مشورت با محمدزاده</p>\r\n"
+            },
+            {
+              "author": "Payam Saemi",
+              "time_spent": "1h 45m",
+              "time_spent_seconds": 6300,
+              "started": "2025-12-08 06:20:00+00:00",
+              "comment": "<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: مطالعه مجدد سند نوشته شده و اصلاح<br>\r\nزمان صرف شده: 1 ساعت 45 دقیقه&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">&nbsp;</p>\r\n\r\n<div class=\"jePanel_warning\" style=\"border:1px solid #d4a19e; padding:.5em 1em .5em 2.5em\">\r\n<p dir=\"auto\">شرایط شروع تسک آماده نیست<br>\r\nدر جلسه پلنینگ مطرح شد آقای محمدزاده گفتن من دیتاست رو دارم درخواست در مترموست برای ایشون ارسال شد</p>\r\n</div>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-12-02 08:29:04.773000+00:00",
+              "updated": "2025-12-03 13:55:13.030000+00:00"
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<div class=\"jePanel_info\" style=\"border:1px solid #9eb6d4; padding:.5em 1em .5em 2.5em\">\r\n<p dir=\"auto\">دیتاست ها تحویل گرفته شد</p>\r\n</div>\r\n",
+              "created": "2025-12-03 13:55:35.020000+00:00",
+              "updated": "2025-12-03 13:56:18.443000+00:00"
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\">کاری که کردم: نوشتن سند دیتاست تشخیص چهره -- متن اولیه نوشته شد برای ادامه باید با اقای محمدزاده مشورت هایی صورت&nbsp; بگیرد.</p>\r\n\r\n<p dir=\"auto\">قدم بعدی جلسه با آقای محمدزاده و نوشتن ادامه سند</p>\r\n",
+              "created": "2025-12-06 17:09:58.367000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\" style=\"text-align:right\">کاری که کردم:&nbsp;بررسی مجدد متن ها&nbsp; و مشورت با محمدزاده</p>\r\n",
+              "created": "2025-12-07 12:41:53.247000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: مطالعه مجدد سند نوشته شده و اصلاح<br>\r\nزمان صرف شده: 1 ساعت 45 دقیقه&nbsp;</p>\r\n",
+              "created": "2025-12-10 06:20:56.823000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: مطالعه مجدد سند نوشته شده و اصلاح<br>\r\nزمان صرف شده: 1 ساعت 45 دقیقه&nbsp;</p>\r\n",
+              "created": "2025-12-10 06:21:17.117000+00:00",
+              "updated": null
+            },
+            {
+              "author": "MRM",
+              "body": "<p dir=\"auto\">بررسی شد و کامنت‌ها در مترموست ارسال شد.</p>\r\n",
+              "created": "2025-12-14 10:21:18.170000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">فیدبک ها اعمال شد</p>\r\n",
+              "created": "2025-12-15 11:38:39.480000+00:00",
+              "updated": null
+            },
+            {
+              "author": "MRM",
+              "body": "<p dir=\"auto\">دونمونه از مقالات نوشته شده در زمینه دیتاست چهره:<br>\r\n<a href=\"https://arxiv.org/abs/1710.08092\">[1710.08092] VGGFace2: A dataset for recognising faces across pose and age</a>&nbsp;<br>\r\n<a href=\"https://arxiv.org/abs/1908.04913\">[1908.04913] FairFace: Face Attribute Dataset for Balanced Race, Gender, and Age</a>&nbsp;<br>\r\n<br>\r\nنمونه‌های تصویری را بیشتر کرده و برای مثال به ازای چند شخص تصادفی، چند تصویر نمایش داده شود.</p>\r\n\r\n<p dir=\"auto\">در بخش‌های زیر از واژه سلبریتی به عنوان واحد شمارش افراد استفاده شده است. این مورد درصورتی که در بخش‌های دیگر تکرار شده است نیز، اصلاح شود:<br>\r\n<a href=\"https://kb.bz91.ir/books/fre-dataset/page/hgm-dadh\">حجم داده | SAJJAD Knowledge Base</a>&nbsp;<br>\r\n<a href=\"https://kb.bz91.ir/books/fre-dataset/page/sakhtar-dytast\">ساختار دیتاست | SAJJAD Knowledge Base</a>&nbsp;<br>\r\n<a href=\"https://kb.bz91.ir/books/fre-dataset/page/ntyghgyry\">نتیجه‌گیری | SAJJAD Knowledge Base</a>&nbsp;</p>\r\n\r\n<p dir=\"auto\">دیتاست شامل افراد سیاسی، ورزشکار و ... نیز هست، آیا واژه سلبریتی تمامی این موارد را پوشش می‌دهد؟</p>\r\n\r\n<p dir=\"auto\">در بخش زیر جمله‌بندی اشتباه و ادعا نادرست است. امکان رسیدن به خطای 0 بسیار دشوار است:<br>\r\n<a href=\"https://kb.bz91.ir/link/967#bkmrk-%D8%A7%DB%8C%D9%86-%D8%AF%DB%8C%D8%AA%D8%A7%D8%B3%D8%AA-%D8%AF%D8%B1-%DA%86%D9%86%D8%AF-%D9%85%D8%B1\">https://kb.bz91.ir/link/967#bkmrk-%D8%A7%DB%8C%D9%86-%D8%AF%DB%8C%D8%AA%D8%A7%D8%B3%D8%AA-%D8%AF%D8%B1-%DA%86%D9%86%D8%AF-%D9%85%D8%B1</a>&nbsp;</p>\r\n",
+              "created": "2026-01-04 11:15:46.427000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">واحد افراد به نفرات تغییر کرد&nbsp;<br>\r\nعلاوه بر کلمه سلبریتی کلمه اشخاص معروف و شناخته شده استفاده شد&nbsp;<br>\r\nنمونه تصاویر از سند&nbsp;<a href=\"https://kb.bz91.ir/books/face-detection/page/systm-tshkhys-chhrh-dr-tsaoyr/edit\">https://kb.bz91.ir/books/face-detection/page/systm-tshkhys-chhrh-dr-tsaoyr/edit</a>&nbsp; برداشته شد</p>\r\n",
+              "created": "2026-01-07 15:58:08.760000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">داده های تصویری را ارسال کنید<a class=\"user-hover\" data-context=\"\" data-issue=\"20117\" data-mention=\"MODmT9LN\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=m.mohammadzade\" rel=\"m.mohammadzade\" data-wiki=\"[~m.mohammadzade]\">MRM</a>&nbsp;</p>\r\n",
+              "created": "2026-01-14 05:55:06.390000+00:00",
+              "updated": "2026-01-14 05:55:59.683000+00:00"
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">تصاویر اضافه شد&nbsp;</p>\r\n",
+              "created": "2026-01-14 07:58:07.080000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 24300,
+          "total_time_spent_formatted": "6h 45m"
+        },
+        {
+          "issue_key": "DS-1154",
+          "issue_summary": "documenting LPR dataset",
+          "assignee": "Payam Saemi",
+          "reporter": "Payam Saemi",
+          "status": "To Do",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-01 19:43:34.747000+00:00",
+          "updated": "2026-01-19 11:47:40.887000+00:00",
+          "worklogs": [
+            {
+              "author": "Payam Saemi",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-12-02 06:48:00+00:00",
+              "comment": "<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: نوشتن سند تشخص پلاک خودرو&nbsp; (اضافه کردن استانداردهای دیتاست - ساختاردیتاست - حجم دیتاست و ....) ولی در بخش کیفیت هنوز چیزی اضافه نشده به این دلیل که برای دیتاست تشخیص پلاک سندی نداریم در نتیجه این بخش همچنان خالیه<br>\r\nقدم بعدی: صحبت با اقای محمدزاده راجب تحلیل دیتاست</p>\r\n\r\n<p dir=\"auto\" style=\"text-align:right\">چالش: نداشتم<br>\r\nبلاکی: ندارم</p>\r\n"
+            },
+            {
+              "author": "Payam Saemi",
+              "time_spent": "5h",
+              "time_spent_seconds": 18000,
+              "started": "2025-12-03 11:26:00+00:00",
+              "comment": "<p dir=\"auto\">کاری که کردم: با توجه به صحبت‌های اقای محمدزاده تعداد هرکاراکتر اضافه شد - روش تهیه دیتاست کامل نوشته شد - سیاست های جمع آوری نوشته شد - تصاویر پلاک های مختلف و متنوع نیز اضافه شد.<br>\r\nقدم بعدی منتظر فیدبک‌های اقای محمدزاده<br>\r\nبلاک: نداشتم&nbsp;<br>\r\nچالش: نداشتم<br>\r\nدر دسترس بودن&nbsp; و پاسخگویی اقای محمدزاده خیلی کمک کننده بود</p>\r\n"
+            },
+            {
+              "author": "Payam Saemi",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-12-08 06:18:00+00:00",
+              "comment": "<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: اصلاح سند طبق فیدبک آقای محمدزاده و رفت و برگشت و اصلاح<br>\r\nزمان صرف شده: 1.5 ساعت</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">شرایط شروع تسک آماده نیست<br>\r\nدر جلسه پلنینگ مطرح شد آقای محمدزاده گفتن من دیتاست رو دارم درخواست در مترموست برای ایشون ارسال شد</p>\r\n",
+              "created": "2025-12-02 08:29:01.673000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: نوشتن سند تشخص پلاک خودرو&nbsp; (اضافه کردن استانداردهای دیتاست - ساختاردیتاست - حجم دیتاست و ....) ولی در بخش کیفیت هنوز چیزی اضافه نشده به این دلیل که برای دیتاست تشخیص پلاک سندی نداریم در نتیجه این بخش همچنان خالیه<br>\r\nقدم بعدی: صحبت با اقای محمدزاده راجب تحلیل دیتاست</p>\r\n\r\n<p dir=\"auto\" style=\"text-align:right\">چالش: نداشتم<br>\r\nبلاکی: ندارم</p>\r\n",
+              "created": "2025-12-03 06:52:55.767000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\">کاری که کردم: با توجه به صحبت‌های اقای محمدزاده تعداد هرکاراکتر اضافه شد - روش تهیه دیتاست کامل نوشته شد - سیاست های جمع آوری نوشته شد - تصاویر پلاک های مختلف و متنوع نیز اضافه شد.<br>\r\nقدم بعدی منتظر فیدبک‌های اقای محمدزاده<br>\r\nبلاک: نداشتم&nbsp;<br>\r\nچالش: نداشتم<br>\r\nدر دسترس بودن&nbsp; و پاسخگویی اقای محمدزاده خیلی کمک کننده بود</p>\r\n",
+              "created": "2025-12-03 11:28:42.990000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: نوشتن سند تشخص پلاک خودرو&nbsp; (اضافه کردن استانداردهای دیتاست - ساختاردیتاست - حجم دیتاست و ....) ولی در بخش کیفیت هنوز چیزی اضافه نشده به این دلیل که برای دیتاست تشخیص پلاک سندی نداریم در نتیجه این بخش همچنان خالیه<br>\r\nقدم بعدی: صحبت با اقای محمدزاده راجب تحلیل دیتاست</p>\r\n\r\n<p dir=\"auto\" style=\"text-align:right\">چالش: نداشتم<br>\r\nبلاکی: ندارم</p>\r\n",
+              "created": "2025-12-06 06:01:07.463000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: اصلاح سند طبق فیدبک آقای محمدزاده و رفت و برگشت و اصلاح<br>\r\nزمان صرف شده: 1.5 ساعت</p>\r\n",
+              "created": "2025-12-10 06:19:52.617000+00:00",
+              "updated": null
+            },
+            {
+              "author": "MRM",
+              "body": "<p dir=\"auto\">بررسی شد و کامنت‌ها در مترموست ارسال شد.</p>\r\n",
+              "created": "2025-12-14 10:21:43.357000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">فیدبک ها اعمال شد</p>\r\n",
+              "created": "2025-12-15 11:38:32.407000+00:00",
+              "updated": null
+            },
+            {
+              "author": "MRM",
+              "body": "<ul dir=\"rtl\">\r\n\t<li style=\"text-align: right;\">درمورد متحرک بودن خودروها و تار شدن بعضی از پلاک ها چیزی گفته نشده</li>\r\n\t<li style=\"text-align: right;\">تعداد پلاک‌های کامل(تمام کاراکترها مشخص باشند) و ناقص به گزارش اصافه شود.</li>\r\n</ul>\r\n",
+              "created": "2026-01-04 10:44:17.697000+00:00",
+              "updated": "2026-01-04 10:44:55.327000+00:00"
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">از پلاک های کامل و تعدادشون داده ای نداریم که چند تاست&nbsp;</p>\r\n",
+              "created": "2026-01-07 06:50:49.647000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">درباره تعداد پلاک هایی که تمام کاراکترهای آن مشخص است دیتایی در دسترس نداریم ولی درباره کیفیت&nbsp; درشب - سرعت - شرایط نوری خاص مطالب اضافه شدند&nbsp;</p>\r\n",
+              "created": "2026-01-07 15:24:13.303000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">داده های تصویری را ارسال کنید&nbsp;<a class=\"user-hover\" data-context=\"\" data-issue=\"20116\" data-mention=\"HXBOcbRE\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=m.mohammadzade\" rel=\"m.mohammadzade\" data-wiki=\"[~m.mohammadzade]\">MRM</a>&nbsp;</p>\r\n",
+              "created": "2026-01-14 05:55:02.400000+00:00",
+              "updated": "2026-01-14 05:55:45.420000+00:00"
+            }
+          ],
+          "total_time_spent": 37800,
+          "total_time_spent_formatted": "10h 30m"
+        },
+        {
+          "issue_key": "DS-1143",
+          "issue_summary": "One on One  - payam",
+          "assignee": "Payam Saemi",
+          "reporter": "Payam Saemi",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 40.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-01 08:01:43.970000+00:00",
+          "updated": "2025-12-15 05:58:43.867000+00:00",
+          "worklogs": [],
+          "comments": [
+            {
+              "author": "Payam Saemi",
+              "body": "<div class=\"jePanel_info\" style=\"border:1px solid #9eb6d4; padding:.5em 1em .5em 2.5em\">\r\n<p dir=\"auto\">14 Nov, Sunday at 13 - 14:30</p>\r\n</div>\r\n",
+              "created": "2025-12-14 06:42:58.197000+00:00",
+              "updated": "2025-12-14 06:43:06.980000+00:00"
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">جلسه برگزار شد.</p>\r\n",
+              "created": "2025-12-15 05:58:43.863000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "DS-1080",
+          "issue_summary": "Stress Testing ALSR AI Service",
+          "assignee": "Payam Saemi",
+          "reporter": "Payam Saemi",
+          "status": "In Review",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-11-18 07:03:48.153000+00:00",
+          "updated": "2026-01-19 11:53:26.850000+00:00",
+          "worklogs": [],
+          "comments": [
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">شرایط آماده بودن تسک آماده نیست به دلیل عوض شدن کیس استرس تست(یوزرنیم و پسوورد و اطلاعات&nbsp; کافی برای متصل شدن به کیس رو ندارم)<br>\r\nبه آقای فرهانی منتقل کردم گفتن از آقای سمیعی بگیرم و در خواست نیازمندی در مترموست برای آقای سمیعی ارسال شد</p>\r\n",
+              "created": "2025-12-02 08:28:22.910000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">درخواست برای ایثار ارسال شد</p>\r\n",
+              "created": "2025-12-02 09:47:22.470000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<div class=\"jePanel_warning\" style=\"border:1px solid #d4a19e; padding:.5em 1em .5em 2.5em\">\r\n<p dir=\"auto\">مشکل در نمایش دیتای جی پی یو مشاهده شد</p>\r\n</div>\r\n",
+              "created": "2025-12-03 13:53:51.827000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<img class='emoticon' src='https://jira.bz91.ir/images/icons/emoticons/flag.png' height='16' width='16' align='absmiddle' alt='' border='0'> Flag added\n\n<div class=\"jePanel_warning\" style=\"border:1px solid #d4a19e; padding:.5em 1em .5em 2.5em\">\n<p dir=\"auto\">داده هایی که نمایش داده میشوند مورد تایید دکتر بزاز نبود</p>\n</div>",
+              "created": "2025-12-07 08:06:53.310000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<div class=\"AutoHeight\" style=\"height:auto; max-height:600px; overflow:visible; transition-duration:250ms; transition-property:height; transition-timing-function:ease; width:100%\">\r\n<div>\r\n<div class=\"post-message post-message--collapsed\">\r\n<div class=\"post-message__text-container\">\r\n<div class=\"post-message__text\" dir=\"auto\" tabindex=\"0\">\r\n<div class=\"jePanel_warning\" style=\"border:1px solid #d4a19e; padding:.5em 1em .5em 2.5em\"><span id=\"cke_bm_762S\" style=\"display:none\">&nbsp;</span>10.17.111.17 is DOWN!<span id=\"cke_bm_762E\" style=\"display:none\">&nbsp;</span></div>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n</div>\r\n</div>\r\n</div>\r\n</div>\r\n</div>\r\n",
+              "created": "2025-12-13 07:25:31.037000+00:00",
+              "updated": "2025-12-13 07:25:44.703000+00:00"
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">کیس بالا اومد</p>\r\n",
+              "created": "2025-12-13 08:24:14.077000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">استرس تست اجرا شد</p>\r\n",
+              "created": "2025-12-29 05:20:32.007000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<div class=\"jePanel_warning\" style=\"border:1px solid #d4a19e; padding:0.5em 1em 0.5em 2.5em; text-align:right\">استرس تست بعد از اجرا شدن به دلایل نامشخص پایین اومد مجددا تلاش خواهد شد&nbsp;</div>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-12-30 07:45:08.683000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">مشکل برطرف شد</p>\r\n",
+              "created": "2025-12-30 09:31:45.170000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "DS-1075",
+          "issue_summary": "Stress Testing SSE AI Service",
+          "assignee": "Payam Saemi",
+          "reporter": "Payam Saemi",
+          "status": "To Do",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-11-18 06:57:45.477000+00:00",
+          "updated": "2026-01-19 11:58:45.217000+00:00",
+          "worklogs": [],
+          "comments": [
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">برای اجرای sse به ارور خوردم. ظاهرا سرویس را پیدا نمیکند&nbsp;<br>\r\n<br>\r\n&nbsp;</p>\r\n\r\n<p dir=\"auto\">RuntimeError: Failed to install package 'paya-sse-module==1.2.0.dev4'</p>\r\n\r\n<p dir=\"auto\">The above exception was the direct cause of the following exception:</p>\r\n\r\n<p dir=\"auto\">Traceback (most recent call last):<br>\r\n&nbsp; File \"/tmp/stress_test/.venv/lib/python3.10/site-packages/dynamic_packaging/main.py\", line 74, in make_package<br>\r\n&nbsp; &nbsp; dynamic_packager = DynamicPackager(input_config=config)<br>\r\n&nbsp; File \"/tmp/stress_test/.venv/lib/python3.10/site-packages/dynamic_packaging/dynamic_packager.py\", line 44, in __init__<br>\r\n&nbsp; &nbsp; self.__ai_package_manager = AIPackageManager(input_config.get(\"ai_packages\", []))<br>\r\n&nbsp; File \"/tmp/stress_test/.venv/lib/python3.10/site-packages/dynamic_packaging/manager/ai_package_manager.py\", line 31, in __init__<br>\r\n&nbsp; &nbsp; raise RuntimeError(\"Error when initializing AIPackageManager\") from e<br>\r\nRuntimeError: Error when initializing AIPackageManager<br>\r\nError: Error when initializing AIPackageManager<br>\r\nno configuration file provided: not found</p>\r\n",
+              "created": "2025-12-28 16:03:04.497000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "The linked issue - DS-696 has been resolved",
+              "created": "2026-01-14 07:00:48.223000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">WARNING: Retrying (Retry(total=4, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ReadTimeoutError(\"HTTPSConnectionPool(host='nexus.bz91.ir', port=443): Read timed out. (read timeout=15)\")': /repository/pip/simple/paya-dynamic-packaging/</p>\r\n",
+              "created": "2026-01-18 08:33:17.110000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "DS-1074",
+          "issue_summary": "Stress Testing DRZ AI Service",
+          "assignee": "Payam Saemi",
+          "reporter": "Payam Saemi",
+          "status": "To Do",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-11-18 06:55:23.197000+00:00",
+          "updated": "2026-01-24 07:15:19.937000+00:00",
+          "worklogs": [
+            {
+              "author": "Payam Saemi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2026-01-20 07:14:00+00:00",
+              "comment": "<p dir=\"auto\">نمودار های استرس تست بررسی شد و برای توجیه رفتارهای نمودارهای استرس تست با اشخاص مربوطه صحبت کردم و نوت برداری کردم</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">بعد از اجرا حدودا با گذشت 5 دقیقه از اسرتس تست بصورت کامل gpu رو ول میکنه و مصرف سی پی یو 100 میشه.<br>\r\nفقط اول استرس تست مقداری از gpu استفاده میکنه&nbsp;</p>\r\n",
+              "created": "2026-01-07 06:48:11.493000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">WARNING: Retrying (Retry(total=4, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ReadTimeoutError(\"HTTPSConnectionPool(host='nexus.bz91.ir', port=443): Read timed out. (read timeout=15)\")': /repository/pip/simple/paya-dynamic-packaging/</p>\r\n",
+              "created": "2026-01-18 08:33:14.290000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\">نمودار های استرس تست بررسی شد و برای توجیه رفتارهای نمودارهای استرس تست با اشخاص مربوطه صحبت کردم و نوت برداری کردم</p>\r\n",
+              "created": "2026-01-24 07:15:19.937000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 10800,
+          "total_time_spent_formatted": "3h"
+        },
+        {
+          "issue_key": "DS-1073",
+          "issue_summary": "Stress Testing ASR AI Service",
+          "assignee": "Payam Saemi",
+          "reporter": "Payam Saemi",
+          "status": "In Progress",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-11-18 06:53:21.323000+00:00",
+          "updated": "2026-01-28 06:30:42.103000+00:00",
+          "worklogs": [
+            {
+              "author": "Payam Saemi",
+              "time_spent": "6h",
+              "time_spent_seconds": 21600,
+              "started": "2025-11-23 15:16:00+00:00",
+              "comment": "<p dir=\"auto\">کاری که کردیم: با سینا در حال اجرا و توسعه و دیباگ اسکریپت استرس بودیم و جلسه گذاشتیم&nbsp;<br>\r\nبا امیرحسین هم جلسه گذاشتیم و صحبت کردیم&nbsp;<br>\r\nنتیجه نهایی: در داشبورد مانیتورینگ منابع دیتا مصرف جی چی یو به داشبورد ارسال نمیشود<br>\r\nبه ایثار مشکل رو ریپورت کردم.<br>\r\nزمان صرف شده 6 ساعت&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Payam Saemi",
+              "time_spent": "1d",
+              "time_spent_seconds": 28800,
+              "started": "2025-11-26 14:07:00+00:00",
+              "comment": "<p dir=\"auto\">کاری که کردم: داکیومنت و جلسه با سینا و محمد رضا<br>\r\nقدم بعدی: ادامه سند</p>\r\n"
+            },
+            {
+              "author": "Payam Saemi",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-11-29 04:27:00+00:00",
+              "comment": "<p dir=\"auto\">کاری که کردم: کامل کردن سند استرس تست&nbsp;<br>\r\nدر انتظار ریویو</p>\r\n"
+            },
+            {
+              "author": "Payam Saemi",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-02 13:48:00+00:00",
+              "comment": "<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: بررسی علت نشون ندادن دیتای جی پی یو در داشبورد</p>\r\n"
+            },
+            {
+              "author": "Payam Saemi",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-06 17:10:00+00:00",
+              "comment": "<p dir=\"auto\">کاری که کردم: بررسی ارتباط داشبورد و کیس</p>\r\n"
+            },
+            {
+              "author": "Payam Saemi",
+              "time_spent": "5h",
+              "time_spent_seconds": 18000,
+              "started": "2025-12-13 14:41:00+00:00",
+              "comment": "<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: ران کردن و بررسی سند استرس تست&nbsp;</p>\r\n\r\n<p dir=\"auto\" style=\"text-align:right\">داده های بدست آمده قابل ارزیابی نبود و هنوز باید تکمیل بشه&nbsp;&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Payam Saemi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-12-17 05:32:00+00:00",
+              "comment": "<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: تحلیل و بررسی اسکریپت استرس تست برای رفع نیاز های استرس تست</p>\r\n"
+            },
+            {
+              "author": "Payam Saemi",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-12-28 15:41:00+00:00",
+              "comment": "<p dir=\"auto\">سند بروزرسانی شد</p>\r\n"
+            },
+            {
+              "author": "Payam Saemi",
+              "time_spent": "2h 30m",
+              "time_spent_seconds": 9000,
+              "started": "2026-01-21 07:12:00+00:00",
+              "comment": "<p dir=\"auto\">فیدبک های خانم خالقی اصلاح شدند و بخش هایی از سند نیز اصلاح شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\">کاری که کردیم: با سینا در حال اجرا و توسعه و دیباگ اسکریپت استرس بودیم و جلسه گذاشتیم&nbsp;<br>\r\nبا امیرحسین هم جلسه گذاشتیم و صحبت کردیم&nbsp;<br>\r\nنتیجه نهایی: در داشبورد مانیتورینگ منابع دیتا مصرف جی چی یو به داشبورد ارسال نمیشود<br>\r\nبه ایثار مشکل رو ریپورت کردم.<br>\r\nزمان صرف شده 6 ساعت&nbsp;</p>\r\n",
+              "created": "2025-11-23 15:18:30.817000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">به دلیل آماده نشدن اسکریپت تست، تسک&nbsp;بلاک میماند</p>\r\n\r\n<p dir=\"auto\">مشکل به آقای الله کرم و آقای سمیعی گزارش شد.<br>\r\nمشکل: مانیتور نکردن دیتای gpu</p>\r\n",
+              "created": "2025-11-25 06:45:32.870000+00:00",
+              "updated": "2025-11-25 06:46:21.523000+00:00"
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">استرس تست شروع شد.</p>\r\n",
+              "created": "2025-11-25 08:15:43.237000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">قالب گزارش تهیه شد</p>\r\n",
+              "created": "2025-11-25 08:15:52.590000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\">کاری که کردم: داکیومنت و جلسه با سینا و محمد رضا<br>\r\nقدم بعدی: ادامه سند</p>\r\n",
+              "created": "2025-11-26 14:07:43.653000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\">کاری که کردم: کامل کردن سند استرس تست&nbsp;<br>\r\nدر انتظار ریویو</p>\r\n",
+              "created": "2025-11-29 04:28:01.253000+00:00",
+              "updated": null
+            },
+            {
+              "author": "MRM",
+              "body": "<p dir=\"auto\">با توجه به DoD، این تسک کامل نیست.</p>\r\n",
+              "created": "2025-11-30 12:03:53.080000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">سند در کانفولوئنس اضافه شد</p>\r\n",
+              "created": "2025-12-01 05:44:03.697000+00:00",
+              "updated": "2025-12-01 05:44:18.017000+00:00"
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<div class=\"jePanel_warning\" style=\"border:1px solid #d4a19e; padding:.5em 1em .5em 2.5em\">\r\n<p dir=\"auto\">شرایط آماده بودن تسک آماده نیست به دلیل عوض شدن کیس استرس تست(یوزرنیم و پسوورد و اطلاعات&nbsp; کافی برای متصل شدن به کیس رو ندارم)<br>\r\nبه آقای فرهانی منتقل کردم گفتن از آقای سمیعی بگیرم و در خواست نیازمندی در مترموست برای آقای سمیعی ارسال شد</p>\r\n</div>\r\n",
+              "created": "2025-12-02 08:28:19.407000+00:00",
+              "updated": "2025-12-03 13:54:42.897000+00:00"
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">درخواست برای ایثار ارسال شد</p>\r\n",
+              "created": "2025-12-02 09:47:17.357000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<div class=\"jePanel_warning\" style=\"border:1px solid #d4a19e; padding:.5em 1em .5em 2.5em\">\r\n<p dir=\"auto\">این تسک انجام شده بودو ولی به دلیل عوض شدن سناریو تست و زیادتر شدن مدت زمان تست مجددا باید انجام شود</p>\r\n</div>\r\n",
+              "created": "2025-12-03 06:53:40.887000+00:00",
+              "updated": "2025-12-03 13:54:25.333000+00:00"
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<div class=\"jePanel_warning\" style=\"border:1px solid #d4a19e; padding:.5em 1em .5em 2.5em\">\r\n<p dir=\"auto\">مانیتورنگ gpu بصورت کامل انجام نمیشود برای سینا ارسال شد</p>\r\n</div>\r\n",
+              "created": "2025-12-03 08:23:16.007000+00:00",
+              "updated": "2025-12-03 13:54:05.183000+00:00"
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: بررسی علت نشون ندادن دیتای جی پی یو در داشبورد</p>\r\n",
+              "created": "2025-12-03 13:48:31.493000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: بررسی علت نشون ندادن دیتای جی پی یو در داشبورد</p>\r\n",
+              "created": "2025-12-06 06:01:44.187000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\">کاری که کردم: بررسی ارتباط داشبورد و کیس</p>\r\n",
+              "created": "2025-12-06 17:10:41.033000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<div class=\"jePanel_warning\" style=\"border:1px solid #d4a19e; padding:.5em 1em .5em 2.5em\">\r\n<p dir=\"auto\">با توجه به مانیتورینگ جی پی یو درگیر نمیشود. فردا با سینا بررسی میشود</p>\r\n</div>\r\n",
+              "created": "2025-12-06 17:26:39.670000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<img class='emoticon' src='https://jira.bz91.ir/images/icons/emoticons/flag.png' height='16' width='16' align='absmiddle' alt='' border='0'> Flag added\n\n<div class=\"jePanel_warning\" style=\"border:1px solid #d4a19e; padding:.5em 1em .5em 2.5em\">\n<p dir=\"auto\">داده هایی که نمایش داده میشوند مورد تایید دکتر بزاز نبود</p>\n</div>",
+              "created": "2025-12-07 08:06:44.857000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">دسترسی به کیس استرس تست قطع شده است&nbsp;</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-12-13 07:11:16.607000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<div class=\"AutoHeight\" style=\"height:auto; max-height:600px; overflow:visible; transition-duration:250ms; transition-property:height; transition-timing-function:ease; width:100%\">\r\n<div>\r\n<div class=\"post-message post-message--collapsed\">\r\n<div class=\"post-message__text-container\">\r\n<div class=\"post-message__text\" dir=\"auto\" tabindex=\"0\">\r\n<div class=\"jePanel_warning\" style=\"border:1px solid #d4a19e; padding:.5em 1em .5em 2.5em\">\r\n<p dir=\"auto\">&nbsp;10.17.111.17 is DOWN!</p>\r\n</div>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n</div>\r\n</div>\r\n</div>\r\n</div>\r\n</div>\r\n",
+              "created": "2025-12-13 07:25:28.483000+00:00",
+              "updated": "2025-12-13 07:25:56.677000+00:00"
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">کیس بالا اومد</p>\r\n",
+              "created": "2025-12-13 08:24:04.100000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: ران کردن و بررسی سند استرس تست&nbsp;</p>\r\n\r\n<p dir=\"auto\" style=\"text-align:right\">داده های بدست آمده قابل ارزیابی نبود و هنوز باید تکمیل بشه&nbsp;&nbsp;</p>\r\n",
+              "created": "2025-12-13 14:42:59.147000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: تحلیل و بررسی اسکریپت استرس تست برای رفع نیاز های استرس تست</p>\r\n",
+              "created": "2025-12-20 05:33:22.260000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\">سند بروزرسانی شد</p>\r\n",
+              "created": "2025-12-28 15:41:42.643000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Arefeh Khaleghi",
+              "body": "<p dir=\"auto\">تسک ریویو شد. کامنت هایی داخل داکیومنت گذاشته شد و در مترموست ارسال شد.</p>\r\n",
+              "created": "2026-01-20 14:20:08.173000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">سند آپدیت شد</p>\r\n",
+              "created": "2026-01-21 17:14:14.923000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\">فیدبک های خانم خالقی اصلاح شدند و بخش هایی از سند نیز اصلاح شد</p>\r\n",
+              "created": "2026-01-24 07:12:51.657000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Arefeh Khaleghi",
+              "body": "<p dir=\"auto\">ریویو شد لطفا کامنت ها را بررسی کنید</p>\r\n\r\n<p dir=\"auto\"><a class=\"user-hover\" data-context=\"\" data-issue=\"19984\" data-mention=\"6XmgNm6o\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=ps\" rel=\"ps\" data-wiki=\"[~ps]\">Payam Saemi</a>&nbsp;</p>\r\n",
+              "created": "2026-01-25 09:37:11.610000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 117000,
+          "total_time_spent_formatted": "32h 30m"
+        },
+        {
+          "issue_key": "DS-976",
+          "issue_summary": "Correction of Persian documents of Sajjad",
+          "assignee": "Payam Saemi",
+          "reporter": "Payam Saemi",
+          "status": "In Review",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-19 11:22:50.577000+00:00",
+          "updated": "2026-01-19 11:41:12.003000+00:00",
+          "worklogs": [
+            {
+              "author": "Payam Saemi",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-10-22 08:22:00+00:00",
+              "comment": "<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: تا حد امکان تمام کلمات هوش مصنوعی را به یادگیری ماشین تبدیل کردم (یه سری هاش به دلایلی انجام نشد به علت md بودن متن ها)</p>\r\n\r\n<p dir=\"auto\" style=\"text-align:right\">زمان صرف شد: 4 h</p>\r\n"
+            },
+            {
+              "author": "Payam Saemi",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-10-25 10:38:00+00:00",
+              "comment": "<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: نوشتن ترجمه مناسب برای کلمات، نوشتن و اصلاح ایرادها<br>\r\nتبدیل کلمه پلتفرم به سکو</p>\r\n"
+            },
+            {
+              "author": "Payam Saemi",
+              "time_spent": "1h 15m",
+              "time_spent_seconds": 4500,
+              "started": "2025-10-26 06:16:00+00:00",
+              "comment": "<p dir=\"auto\">کاری که کردم: تمام کلمه های پلتفرم به سکو تبدیل شد</p>\r\n"
+            },
+            {
+              "author": "Payam Saemi",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-10-26 06:27:00+00:00",
+              "comment": "<p dir=\"auto\">کاری که کردم: اصلاح و تکمیل تعریف سکو و سامانه سجاد</p>\r\n"
+            },
+            {
+              "author": "Payam Saemi",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-10-28 08:54:00+00:00",
+              "comment": "<p dir=\"auto\">کاری که کردم: بررسی صوت های لانگ و شورت بصورت کامل و نوشتن سند تحلیل داده<br>\r\nقدم بعدی: نوشتن بخش خای باقی مانده از داکیومنت&nbsp;<br>\r\nزمان صرف شده: 4 ساعت&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Payam Saemi",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-11-01 11:03:00+00:00",
+              "comment": "<p dir=\"auto\">بررسی نهایی سند&nbsp;<br>\r\nنتیجه: بنظر اشکال های اولیه برطرف شده اند</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">در انتظار تایید یا رد فیدبک های داده شده</p>\r\n",
+              "created": "2025-10-20 12:25:43.860000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: تا حد امکان تمام کلمات هوش مصنوعی را به یادگیری ماشین تبدیل کردم (یه سری هاش به دلایلی انجام نشد به علت md بودن متن ها)</p>\r\n\r\n<p dir=\"auto\" style=\"text-align:right\">زمان صرف شد: 4 h</p>\r\n",
+              "created": "2025-10-22 08:23:41.127000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: نوشتن ترجمه مناسب برای کلمات، نوشتن و اصلاح ایرادها<br>\r\nتبدیل کلمه پلتفرم به سکو</p>\r\n",
+              "created": "2025-10-25 10:38:55.137000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\">کاری که کردم: تمام کلمه های پلتفرم به سکو تبدیل شد</p>\r\n",
+              "created": "2025-10-26 06:16:36.580000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\">کاری که کردم: اصلاح و تکمیل تعریف سکو و سامانه سجاد</p>\r\n",
+              "created": "2025-10-26 06:28:10.507000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\">کاری که کردم: بررسی صوت های لانگ و شورت بصورت کامل و نوشتن سند تحلیل داده<br>\r\nقدم بعدی: نوشتن بخش خای باقی مانده از داکیومنت&nbsp;<br>\r\nزمان صرف شده: 4 ساعت&nbsp;</p>\r\n",
+              "created": "2025-10-28 08:56:59.640000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\">بررسی نهایی&nbsp;</p>\r\n",
+              "created": "2025-11-01 11:03:41.947000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\">بررسی نهایی سند&nbsp;<br>\r\nنتیجه: بنظر اشکال های اولیه برطرف شده اند</p>\r\n",
+              "created": "2025-11-01 11:04:14.527000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Saeed Samiei",
+              "body": "<p dir=\"auto\">توضیحات تسک DoD و لینک تغییرات اصلاح شود</p>\r\n",
+              "created": "2025-11-03 06:50:53.867000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">لینک تغییرات اصلاح شده در kb موجود است</p>\r\n",
+              "created": "2025-11-10 08:38:36.370000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Yaser Fathi",
+              "body": "<p dir=\"auto\">این تسک بین سه نفر (من، سینا و سید محمد) تقسیم شده اونا رو هم به عنوان ریویور اضافه کن</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2026-01-06 07:05:36.657000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Yaser Fathi",
+              "body": "<p dir=\"auto\">از سمت من، بخش مراجع و واژه‌نامه بررسی و ویرایش شده و در حال حاضر مورد تایید است</p>\r\n",
+              "created": "2026-01-06 07:06:08.447000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">انجام شد&nbsp;</p>\r\n",
+              "created": "2026-01-06 13:13:39.583000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 56700,
+          "total_time_spent_formatted": "15h 45m"
+        }
+      ],
+      "all_issues": [
+        {
+          "issue_key": "DS-1241",
+          "issue_summary": "جمع آوری نمونه داده مناسب برای تست سرویس ها",
+          "assignee": "Payam Saemi",
+          "reporter": "Mostafa Bazzaz",
+          "status": "In Progress",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-19T12:14:02.187000+00:00",
+          "updated": "2026-01-24T07:11:39.927000+00:00",
+          "worklogs": [
+            {
+              "author": "Payam Saemi",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2026-01-21T07:10:00+00:00",
+              "comment": "<p dir=\"auto\">سندهای نوشته شده درباره تست سرویس ها مطالعه شد.<br>\r\nقدم بعدی صحبت و هماهنگی با خانم خالقی هست.</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\">سندهای نوشته شده درباره تست سرویس ها مطالعه شد.<br>\r\nقدم بعدی صحبت و هماهنگی با خانم خالقی هست.</p>\r\n",
+              "created": "2026-01-24T07:11:39.927000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 7200,
+          "total_time_spent_formatted": "2h"
+        },
+        {
+          "issue_key": "DS-1198",
+          "issue_summary": "Daily study - sprint 46",
+          "assignee": "Payam Saemi",
+          "reporter": "Payam Saemi",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": true,
+          "missing_fields": [],
+          "quality_score": 100.0,
+          "issues_found": [],
+          "created": "2025-12-15T12:27:21.883000+00:00",
+          "updated": "2026-01-19T11:45:36.713000+00:00",
+          "worklogs": [
+            {
+              "author": "Payam Saemi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-12-16T17:53:00+00:00",
+              "comment": "<p dir=\"auto\" style=\"text-align:right\">مطالعه انجام شد</p>\r\n"
+            },
+            {
+              "author": "Payam Saemi",
+              "time_spent": "4h 30m",
+              "time_spent_seconds": 16200,
+              "started": "2025-12-27T06:29:00+00:00",
+              "comment": "<p dir=\"auto\">مطالعه راجب دیزاین پترن ها</p>\r\n"
+            },
+            {
+              "author": "Payam Saemi",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-12-21T04:34:00+00:00",
+              "comment": null
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\" style=\"text-align:right\">مطالعه انجام شد</p>\r\n",
+              "created": "2025-12-16T17:54:22.123000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\">مطالعه راجب دیزاین پترن ها</p>\r\n",
+              "created": "2025-12-28T06:30:38.137000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">مطالعه انجام شد</p>\r\n",
+              "created": "2025-12-28T15:44:57.077000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n",
+              "created": "2025-12-29T04:34:22.157000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 41400,
+          "total_time_spent_formatted": "11h 30m"
+        },
+        {
+          "issue_key": "DS-1172",
+          "issue_summary": "As Sajad Data Scientist I want to evaluate model using ASR dataset so that prepare ASR model report ",
+          "assignee": "Payam Saemi",
+          "reporter": "Payam Saemi",
+          "status": "In Review",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-10T13:28:12.830000+00:00",
+          "updated": "2026-01-27T09:14:51.547000+00:00",
+          "worklogs": [
+            {
+              "author": "Payam Saemi",
+              "time_spent": "7h",
+              "time_spent_seconds": 25200,
+              "started": "2025-12-10T13:32:00+00:00",
+              "comment": "<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: آماده سازی اسکریپت ها و کد های مورد نیاز جهت فیلتر سازی و آماده سازی داده های صوتی برای برچسب زنی&nbsp;<br>\r\nبررسی روند آقای رمضانی و ریویوی داده های جمع آوری شده از سمت ایشون&nbsp;<br>\r\nمقداری هم خودم دیتا تهیه کردم&nbsp;<br>\r\nقدم بعدی: ارسال برای تگر و برچسب زنی<br>\r\nزمان صرف شده: 7 ساعت&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Payam Saemi",
+              "time_spent": "2h 30m",
+              "time_spent_seconds": 9000,
+              "started": "2025-12-16T17:54:00+00:00",
+              "comment": "<p dir=\"auto\">پیگیری و ریویوی داده هایی که تا اینجا لیبل زده شدند</p>\r\n"
+            },
+            {
+              "author": "Payam Saemi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-12-20T08:02:00+00:00",
+              "comment": "<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: نوشتن سند دیتاست&nbsp;<br>\r\nقدم بعدی: منتظر فیدبک ریویور برای سند خواهم ماند و بعد از آن به بررسی دیتاست میپردازم<br>\r\nزمان صرف شده: 3 ساعت</p>\r\n"
+            },
+            {
+              "author": "Payam Saemi",
+              "time_spent": "6h",
+              "time_spent_seconds": 21600,
+              "started": "2025-12-24T06:39:00+00:00",
+              "comment": "<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: بررسی داده ها و تحویل دیتا به تگر برای لیبل زنی مجدد</p>\r\n"
+            },
+            {
+              "author": "Payam Saemi",
+              "time_spent": "5h",
+              "time_spent_seconds": 18000,
+              "started": "2025-12-23T06:44:00+00:00",
+              "comment": "<p dir=\"auto\" style=\"text-align:right\">بررسی داد ها و پیگیری از تگر برای برچسب زنی مازندرانی</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: آماده سازی اسکریپت ها و کد های مورد نیاز جهت فیلتر سازی و آماده سازی داده های صوتی برای برچسب زنی&nbsp;<br>\r\nبررسی روند آقای رمضانی و ریویوی داده های جمع آوری شده از سمت ایشون&nbsp;<br>\r\nمقداری هم خودم دیتا تهیه کردم&nbsp;<br>\r\nقدم بعدی: ارسال برای تگر و برچسب زنی<br>\r\nزمان صرف شده: 7 ساعت&nbsp;</p>\r\n",
+              "created": "2025-12-10T13:34:21.837000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<div class=\"jePanel_warning\" style=\"border:1px solid #d4a19e; padding:.5em 1em .5em 2.5em\">\r\n<p dir=\"auto\">این کار استوری پوینت ندارد</p>\r\n</div>\r\n",
+              "created": "2025-12-10T13:34:46.157000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "The linked issue - DS-1170 has been resolved",
+              "created": "2025-12-15T11:56:25.523000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\">پیگیری و ریویوی داده هایی که تا اینجا لیبل زده شدند</p>\r\n",
+              "created": "2025-12-16T17:55:04.983000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: نوشتن سند دیتاست&nbsp;<br>\r\nقدم بعدی: منتظر فیدبک ریویور برای سند خواهم ماند و بعد از آن به بررسی دیتاست میپردازم<br>\r\nزمان صرف شده: 3 ساعت</p>\r\n",
+              "created": "2025-12-20T08:04:08.353000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\" style=\"text-align:right\">داده ها به تگر دوم برای اصلاحات لازم تحویل داده شد&nbsp;</p>\r\n",
+              "created": "2025-12-27T06:39:49.857000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: بررسی داده ها و تحویل دیتا به تگر برای لیبل زنی مجدد</p>\r\n",
+              "created": "2025-12-27T06:40:34.883000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\" style=\"text-align:right\">بررسی داد ها و پیگیری از تگر برای برچسب زنی مازندرانی</p>\r\n",
+              "created": "2025-12-27T06:46:06.447000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Arefeh Khaleghi",
+              "body": "<p dir=\"auto\">ریویور این تسک رو تغییر بدید لطفا <a class=\"user-hover\" data-context=\"\" data-issue=\"20197\" data-mention=\"4TrzrCdz\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=ps\" rel=\"ps\" data-wiki=\"[~ps]\">Payam Saemi</a>&nbsp;</p>\r\n",
+              "created": "2026-01-21T07:56:35.063000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Arefeh Khaleghi",
+              "body": "<p dir=\"auto\">داکیومنت ریویو شد و مورد تایید است.</p>\r\n",
+              "created": "2026-01-27T09:14:51.547000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 84600,
+          "total_time_spent_formatted": "23h 30m"
+        },
+        {
+          "issue_key": "DS-1170",
+          "issue_summary": "ریویو داده های صوتی لیبل خورده لهجه دار",
+          "assignee": "Payam Saemi",
+          "reporter": "Payam Saemi",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-07T12:43:27.843000+00:00",
+          "updated": "2025-12-15T11:56:24.783000+00:00",
+          "worklogs": [
+            {
+              "author": "Payam Saemi",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-07T12:43:00+00:00",
+              "comment": "<p dir=\"auto\">بررسی داده های لیبل خورده اونم دوبار</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\">بررسی داده های لیبل خورده اونم دوبار</p>\r\n",
+              "created": "2025-12-07T12:43:53.473000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Amir Hossein Masoum",
+              "body": "<p dir=\"auto\">قرار شد مقدارش به ۱ ساعت برسد</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-12-09T05:28:47.570000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">این تسک باید تعیین تکلیف شود&nbsp;</p>\r\n",
+              "created": "2025-12-15T11:38:56.097000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">به دلیل گذشتن از زمان ددلاین و زدن <a href=\"https://jira.bz91.ir/browse/DS-1172\">استوری جدید</a> برای تهیه دیتاست کامل و دقیق طبق سفارش&nbsp;<br>\r\nاین تسک بصورت موقت ساخته شد به دلیل فورس بودن&nbsp;<br>\r\nتسک انجام نخواهد شد&nbsp;</p>\r\n",
+              "created": "2025-12-15T11:40:43.217000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Parisa Absavaran",
+              "body": "<p dir=\"auto\">به دلیل گذشتن از زمان ددلاین و در نظر گرفتن زدن <a href=\"https://jira.bz91.ir/browse/DS-1172\" rel=\"noopener\">استوری جدید</a>&nbsp;(DS-1172) برای تهیه دیتاست کامل و دقیق طبق <a href=\"https://mm.bz91.ir/paya/pl/dn4p9p3hbtfotxii7gbx94ch9w\">سفارش نوشته شده&nbsp; در مترموست</a>&nbsp;این تسک نیازی به اصلاح مجدد ندارد و&nbsp; تسک انجام نخواهد شد</p>\r\n",
+              "created": "2025-12-15T11:56:24.780000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 7200,
+          "total_time_spent_formatted": "2h"
+        },
+        {
+          "issue_key": "DS-1155",
+          "issue_summary": "documenting FRE dataset",
+          "assignee": "Payam Saemi",
+          "reporter": "Payam Saemi",
+          "status": "In Review",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-01T19:49:33.753000+00:00",
+          "updated": "2026-01-19T11:41:11.923000+00:00",
+          "worklogs": [
+            {
+              "author": "Payam Saemi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-12-06T17:08:00+00:00",
+              "comment": "<p dir=\"auto\">کاری که کردم: نوشتن سند دیتاست تشخیص چهره -- متن اولیه نوشته شد برای ادامه باید با اقای محمدزاده مشورت هایی صورت&nbsp; بگیرد.</p>\r\n\r\n<p dir=\"auto\">قدم بعدی جلسه با آقای محمدزاده و نوشتن ادامه سند</p>\r\n"
+            },
+            {
+              "author": "Payam Saemi",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-07T12:41:00+00:00",
+              "comment": "<p dir=\"auto\" style=\"text-align:right\">کاری که کردم:&nbsp;بررسی مجدد متن ها&nbsp; و مشورت با محمدزاده</p>\r\n"
+            },
+            {
+              "author": "Payam Saemi",
+              "time_spent": "1h 45m",
+              "time_spent_seconds": 6300,
+              "started": "2025-12-08T06:20:00+00:00",
+              "comment": "<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: مطالعه مجدد سند نوشته شده و اصلاح<br>\r\nزمان صرف شده: 1 ساعت 45 دقیقه&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">&nbsp;</p>\r\n\r\n<div class=\"jePanel_warning\" style=\"border:1px solid #d4a19e; padding:.5em 1em .5em 2.5em\">\r\n<p dir=\"auto\">شرایط شروع تسک آماده نیست<br>\r\nدر جلسه پلنینگ مطرح شد آقای محمدزاده گفتن من دیتاست رو دارم درخواست در مترموست برای ایشون ارسال شد</p>\r\n</div>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-12-02T08:29:04.773000+00:00",
+              "updated": "2025-12-03T13:55:13.030000+00:00"
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<div class=\"jePanel_info\" style=\"border:1px solid #9eb6d4; padding:.5em 1em .5em 2.5em\">\r\n<p dir=\"auto\">دیتاست ها تحویل گرفته شد</p>\r\n</div>\r\n",
+              "created": "2025-12-03T13:55:35.020000+00:00",
+              "updated": "2025-12-03T13:56:18.443000+00:00"
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\">کاری که کردم: نوشتن سند دیتاست تشخیص چهره -- متن اولیه نوشته شد برای ادامه باید با اقای محمدزاده مشورت هایی صورت&nbsp; بگیرد.</p>\r\n\r\n<p dir=\"auto\">قدم بعدی جلسه با آقای محمدزاده و نوشتن ادامه سند</p>\r\n",
+              "created": "2025-12-06T17:09:58.367000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\" style=\"text-align:right\">کاری که کردم:&nbsp;بررسی مجدد متن ها&nbsp; و مشورت با محمدزاده</p>\r\n",
+              "created": "2025-12-07T12:41:53.247000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: مطالعه مجدد سند نوشته شده و اصلاح<br>\r\nزمان صرف شده: 1 ساعت 45 دقیقه&nbsp;</p>\r\n",
+              "created": "2025-12-10T06:20:56.823000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: مطالعه مجدد سند نوشته شده و اصلاح<br>\r\nزمان صرف شده: 1 ساعت 45 دقیقه&nbsp;</p>\r\n",
+              "created": "2025-12-10T06:21:17.117000+00:00",
+              "updated": null
+            },
+            {
+              "author": "MRM",
+              "body": "<p dir=\"auto\">بررسی شد و کامنت‌ها در مترموست ارسال شد.</p>\r\n",
+              "created": "2025-12-14T10:21:18.170000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">فیدبک ها اعمال شد</p>\r\n",
+              "created": "2025-12-15T11:38:39.480000+00:00",
+              "updated": null
+            },
+            {
+              "author": "MRM",
+              "body": "<p dir=\"auto\">دونمونه از مقالات نوشته شده در زمینه دیتاست چهره:<br>\r\n<a href=\"https://arxiv.org/abs/1710.08092\">[1710.08092] VGGFace2: A dataset for recognising faces across pose and age</a>&nbsp;<br>\r\n<a href=\"https://arxiv.org/abs/1908.04913\">[1908.04913] FairFace: Face Attribute Dataset for Balanced Race, Gender, and Age</a>&nbsp;<br>\r\n<br>\r\nنمونه‌های تصویری را بیشتر کرده و برای مثال به ازای چند شخص تصادفی، چند تصویر نمایش داده شود.</p>\r\n\r\n<p dir=\"auto\">در بخش‌های زیر از واژه سلبریتی به عنوان واحد شمارش افراد استفاده شده است. این مورد درصورتی که در بخش‌های دیگر تکرار شده است نیز، اصلاح شود:<br>\r\n<a href=\"https://kb.bz91.ir/books/fre-dataset/page/hgm-dadh\">حجم داده | SAJJAD Knowledge Base</a>&nbsp;<br>\r\n<a href=\"https://kb.bz91.ir/books/fre-dataset/page/sakhtar-dytast\">ساختار دیتاست | SAJJAD Knowledge Base</a>&nbsp;<br>\r\n<a href=\"https://kb.bz91.ir/books/fre-dataset/page/ntyghgyry\">نتیجه‌گیری | SAJJAD Knowledge Base</a>&nbsp;</p>\r\n\r\n<p dir=\"auto\">دیتاست شامل افراد سیاسی، ورزشکار و ... نیز هست، آیا واژه سلبریتی تمامی این موارد را پوشش می‌دهد؟</p>\r\n\r\n<p dir=\"auto\">در بخش زیر جمله‌بندی اشتباه و ادعا نادرست است. امکان رسیدن به خطای 0 بسیار دشوار است:<br>\r\n<a href=\"https://kb.bz91.ir/link/967#bkmrk-%D8%A7%DB%8C%D9%86-%D8%AF%DB%8C%D8%AA%D8%A7%D8%B3%D8%AA-%D8%AF%D8%B1-%DA%86%D9%86%D8%AF-%D9%85%D8%B1\">https://kb.bz91.ir/link/967#bkmrk-%D8%A7%DB%8C%D9%86-%D8%AF%DB%8C%D8%AA%D8%A7%D8%B3%D8%AA-%D8%AF%D8%B1-%DA%86%D9%86%D8%AF-%D9%85%D8%B1</a>&nbsp;</p>\r\n",
+              "created": "2026-01-04T11:15:46.427000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">واحد افراد به نفرات تغییر کرد&nbsp;<br>\r\nعلاوه بر کلمه سلبریتی کلمه اشخاص معروف و شناخته شده استفاده شد&nbsp;<br>\r\nنمونه تصاویر از سند&nbsp;<a href=\"https://kb.bz91.ir/books/face-detection/page/systm-tshkhys-chhrh-dr-tsaoyr/edit\">https://kb.bz91.ir/books/face-detection/page/systm-tshkhys-chhrh-dr-tsaoyr/edit</a>&nbsp; برداشته شد</p>\r\n",
+              "created": "2026-01-07T15:58:08.760000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">داده های تصویری را ارسال کنید<a class=\"user-hover\" data-context=\"\" data-issue=\"20117\" data-mention=\"MODmT9LN\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=m.mohammadzade\" rel=\"m.mohammadzade\" data-wiki=\"[~m.mohammadzade]\">MRM</a>&nbsp;</p>\r\n",
+              "created": "2026-01-14T05:55:06.390000+00:00",
+              "updated": "2026-01-14T05:55:59.683000+00:00"
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">تصاویر اضافه شد&nbsp;</p>\r\n",
+              "created": "2026-01-14T07:58:07.080000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 24300,
+          "total_time_spent_formatted": "6h 45m"
+        },
+        {
+          "issue_key": "DS-1154",
+          "issue_summary": "documenting LPR dataset",
+          "assignee": "Payam Saemi",
+          "reporter": "Payam Saemi",
+          "status": "To Do",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-01T19:43:34.747000+00:00",
+          "updated": "2026-01-19T11:47:40.887000+00:00",
+          "worklogs": [
+            {
+              "author": "Payam Saemi",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-12-02T06:48:00+00:00",
+              "comment": "<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: نوشتن سند تشخص پلاک خودرو&nbsp; (اضافه کردن استانداردهای دیتاست - ساختاردیتاست - حجم دیتاست و ....) ولی در بخش کیفیت هنوز چیزی اضافه نشده به این دلیل که برای دیتاست تشخیص پلاک سندی نداریم در نتیجه این بخش همچنان خالیه<br>\r\nقدم بعدی: صحبت با اقای محمدزاده راجب تحلیل دیتاست</p>\r\n\r\n<p dir=\"auto\" style=\"text-align:right\">چالش: نداشتم<br>\r\nبلاکی: ندارم</p>\r\n"
+            },
+            {
+              "author": "Payam Saemi",
+              "time_spent": "5h",
+              "time_spent_seconds": 18000,
+              "started": "2025-12-03T11:26:00+00:00",
+              "comment": "<p dir=\"auto\">کاری که کردم: با توجه به صحبت‌های اقای محمدزاده تعداد هرکاراکتر اضافه شد - روش تهیه دیتاست کامل نوشته شد - سیاست های جمع آوری نوشته شد - تصاویر پلاک های مختلف و متنوع نیز اضافه شد.<br>\r\nقدم بعدی منتظر فیدبک‌های اقای محمدزاده<br>\r\nبلاک: نداشتم&nbsp;<br>\r\nچالش: نداشتم<br>\r\nدر دسترس بودن&nbsp; و پاسخگویی اقای محمدزاده خیلی کمک کننده بود</p>\r\n"
+            },
+            {
+              "author": "Payam Saemi",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-12-08T06:18:00+00:00",
+              "comment": "<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: اصلاح سند طبق فیدبک آقای محمدزاده و رفت و برگشت و اصلاح<br>\r\nزمان صرف شده: 1.5 ساعت</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">شرایط شروع تسک آماده نیست<br>\r\nدر جلسه پلنینگ مطرح شد آقای محمدزاده گفتن من دیتاست رو دارم درخواست در مترموست برای ایشون ارسال شد</p>\r\n",
+              "created": "2025-12-02T08:29:01.673000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: نوشتن سند تشخص پلاک خودرو&nbsp; (اضافه کردن استانداردهای دیتاست - ساختاردیتاست - حجم دیتاست و ....) ولی در بخش کیفیت هنوز چیزی اضافه نشده به این دلیل که برای دیتاست تشخیص پلاک سندی نداریم در نتیجه این بخش همچنان خالیه<br>\r\nقدم بعدی: صحبت با اقای محمدزاده راجب تحلیل دیتاست</p>\r\n\r\n<p dir=\"auto\" style=\"text-align:right\">چالش: نداشتم<br>\r\nبلاکی: ندارم</p>\r\n",
+              "created": "2025-12-03T06:52:55.767000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\">کاری که کردم: با توجه به صحبت‌های اقای محمدزاده تعداد هرکاراکتر اضافه شد - روش تهیه دیتاست کامل نوشته شد - سیاست های جمع آوری نوشته شد - تصاویر پلاک های مختلف و متنوع نیز اضافه شد.<br>\r\nقدم بعدی منتظر فیدبک‌های اقای محمدزاده<br>\r\nبلاک: نداشتم&nbsp;<br>\r\nچالش: نداشتم<br>\r\nدر دسترس بودن&nbsp; و پاسخگویی اقای محمدزاده خیلی کمک کننده بود</p>\r\n",
+              "created": "2025-12-03T11:28:42.990000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: نوشتن سند تشخص پلاک خودرو&nbsp; (اضافه کردن استانداردهای دیتاست - ساختاردیتاست - حجم دیتاست و ....) ولی در بخش کیفیت هنوز چیزی اضافه نشده به این دلیل که برای دیتاست تشخیص پلاک سندی نداریم در نتیجه این بخش همچنان خالیه<br>\r\nقدم بعدی: صحبت با اقای محمدزاده راجب تحلیل دیتاست</p>\r\n\r\n<p dir=\"auto\" style=\"text-align:right\">چالش: نداشتم<br>\r\nبلاکی: ندارم</p>\r\n",
+              "created": "2025-12-06T06:01:07.463000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: اصلاح سند طبق فیدبک آقای محمدزاده و رفت و برگشت و اصلاح<br>\r\nزمان صرف شده: 1.5 ساعت</p>\r\n",
+              "created": "2025-12-10T06:19:52.617000+00:00",
+              "updated": null
+            },
+            {
+              "author": "MRM",
+              "body": "<p dir=\"auto\">بررسی شد و کامنت‌ها در مترموست ارسال شد.</p>\r\n",
+              "created": "2025-12-14T10:21:43.357000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">فیدبک ها اعمال شد</p>\r\n",
+              "created": "2025-12-15T11:38:32.407000+00:00",
+              "updated": null
+            },
+            {
+              "author": "MRM",
+              "body": "<ul dir=\"rtl\">\r\n\t<li style=\"text-align: right;\">درمورد متحرک بودن خودروها و تار شدن بعضی از پلاک ها چیزی گفته نشده</li>\r\n\t<li style=\"text-align: right;\">تعداد پلاک‌های کامل(تمام کاراکترها مشخص باشند) و ناقص به گزارش اصافه شود.</li>\r\n</ul>\r\n",
+              "created": "2026-01-04T10:44:17.697000+00:00",
+              "updated": "2026-01-04T10:44:55.327000+00:00"
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">از پلاک های کامل و تعدادشون داده ای نداریم که چند تاست&nbsp;</p>\r\n",
+              "created": "2026-01-07T06:50:49.647000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">درباره تعداد پلاک هایی که تمام کاراکترهای آن مشخص است دیتایی در دسترس نداریم ولی درباره کیفیت&nbsp; درشب - سرعت - شرایط نوری خاص مطالب اضافه شدند&nbsp;</p>\r\n",
+              "created": "2026-01-07T15:24:13.303000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">داده های تصویری را ارسال کنید&nbsp;<a class=\"user-hover\" data-context=\"\" data-issue=\"20116\" data-mention=\"HXBOcbRE\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=m.mohammadzade\" rel=\"m.mohammadzade\" data-wiki=\"[~m.mohammadzade]\">MRM</a>&nbsp;</p>\r\n",
+              "created": "2026-01-14T05:55:02.400000+00:00",
+              "updated": "2026-01-14T05:55:45.420000+00:00"
+            }
+          ],
+          "total_time_spent": 37800,
+          "total_time_spent_formatted": "10h 30m"
+        },
+        {
+          "issue_key": "DS-1143",
+          "issue_summary": "One on One  - payam",
+          "assignee": "Payam Saemi",
+          "reporter": "Payam Saemi",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 40.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-01T08:01:43.970000+00:00",
+          "updated": "2025-12-15T05:58:43.867000+00:00",
+          "worklogs": [],
+          "comments": [
+            {
+              "author": "Payam Saemi",
+              "body": "<div class=\"jePanel_info\" style=\"border:1px solid #9eb6d4; padding:.5em 1em .5em 2.5em\">\r\n<p dir=\"auto\">14 Nov, Sunday at 13 - 14:30</p>\r\n</div>\r\n",
+              "created": "2025-12-14T06:42:58.197000+00:00",
+              "updated": "2025-12-14T06:43:06.980000+00:00"
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">جلسه برگزار شد.</p>\r\n",
+              "created": "2025-12-15T05:58:43.863000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "DS-1080",
+          "issue_summary": "Stress Testing ALSR AI Service",
+          "assignee": "Payam Saemi",
+          "reporter": "Payam Saemi",
+          "status": "In Review",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-11-18T07:03:48.153000+00:00",
+          "updated": "2026-01-19T11:53:26.850000+00:00",
+          "worklogs": [],
+          "comments": [
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">شرایط آماده بودن تسک آماده نیست به دلیل عوض شدن کیس استرس تست(یوزرنیم و پسوورد و اطلاعات&nbsp; کافی برای متصل شدن به کیس رو ندارم)<br>\r\nبه آقای فرهانی منتقل کردم گفتن از آقای سمیعی بگیرم و در خواست نیازمندی در مترموست برای آقای سمیعی ارسال شد</p>\r\n",
+              "created": "2025-12-02T08:28:22.910000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">درخواست برای ایثار ارسال شد</p>\r\n",
+              "created": "2025-12-02T09:47:22.470000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<div class=\"jePanel_warning\" style=\"border:1px solid #d4a19e; padding:.5em 1em .5em 2.5em\">\r\n<p dir=\"auto\">مشکل در نمایش دیتای جی پی یو مشاهده شد</p>\r\n</div>\r\n",
+              "created": "2025-12-03T13:53:51.827000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<img class='emoticon' src='https://jira.bz91.ir/images/icons/emoticons/flag.png' height='16' width='16' align='absmiddle' alt='' border='0'> Flag added\n\n<div class=\"jePanel_warning\" style=\"border:1px solid #d4a19e; padding:.5em 1em .5em 2.5em\">\n<p dir=\"auto\">داده هایی که نمایش داده میشوند مورد تایید دکتر بزاز نبود</p>\n</div>",
+              "created": "2025-12-07T08:06:53.310000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<div class=\"AutoHeight\" style=\"height:auto; max-height:600px; overflow:visible; transition-duration:250ms; transition-property:height; transition-timing-function:ease; width:100%\">\r\n<div>\r\n<div class=\"post-message post-message--collapsed\">\r\n<div class=\"post-message__text-container\">\r\n<div class=\"post-message__text\" dir=\"auto\" tabindex=\"0\">\r\n<div class=\"jePanel_warning\" style=\"border:1px solid #d4a19e; padding:.5em 1em .5em 2.5em\"><span id=\"cke_bm_762S\" style=\"display:none\">&nbsp;</span>10.17.111.17 is DOWN!<span id=\"cke_bm_762E\" style=\"display:none\">&nbsp;</span></div>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n</div>\r\n</div>\r\n</div>\r\n</div>\r\n</div>\r\n",
+              "created": "2025-12-13T07:25:31.037000+00:00",
+              "updated": "2025-12-13T07:25:44.703000+00:00"
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">کیس بالا اومد</p>\r\n",
+              "created": "2025-12-13T08:24:14.077000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">استرس تست اجرا شد</p>\r\n",
+              "created": "2025-12-29T05:20:32.007000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<div class=\"jePanel_warning\" style=\"border:1px solid #d4a19e; padding:0.5em 1em 0.5em 2.5em; text-align:right\">استرس تست بعد از اجرا شدن به دلایل نامشخص پایین اومد مجددا تلاش خواهد شد&nbsp;</div>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-12-30T07:45:08.683000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">مشکل برطرف شد</p>\r\n",
+              "created": "2025-12-30T09:31:45.170000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "DS-1075",
+          "issue_summary": "Stress Testing SSE AI Service",
+          "assignee": "Payam Saemi",
+          "reporter": "Payam Saemi",
+          "status": "To Do",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-11-18T06:57:45.477000+00:00",
+          "updated": "2026-01-19T11:58:45.217000+00:00",
+          "worklogs": [],
+          "comments": [
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">برای اجرای sse به ارور خوردم. ظاهرا سرویس را پیدا نمیکند&nbsp;<br>\r\n<br>\r\n&nbsp;</p>\r\n\r\n<p dir=\"auto\">RuntimeError: Failed to install package 'paya-sse-module==1.2.0.dev4'</p>\r\n\r\n<p dir=\"auto\">The above exception was the direct cause of the following exception:</p>\r\n\r\n<p dir=\"auto\">Traceback (most recent call last):<br>\r\n&nbsp; File \"/tmp/stress_test/.venv/lib/python3.10/site-packages/dynamic_packaging/main.py\", line 74, in make_package<br>\r\n&nbsp; &nbsp; dynamic_packager = DynamicPackager(input_config=config)<br>\r\n&nbsp; File \"/tmp/stress_test/.venv/lib/python3.10/site-packages/dynamic_packaging/dynamic_packager.py\", line 44, in __init__<br>\r\n&nbsp; &nbsp; self.__ai_package_manager = AIPackageManager(input_config.get(\"ai_packages\", []))<br>\r\n&nbsp; File \"/tmp/stress_test/.venv/lib/python3.10/site-packages/dynamic_packaging/manager/ai_package_manager.py\", line 31, in __init__<br>\r\n&nbsp; &nbsp; raise RuntimeError(\"Error when initializing AIPackageManager\") from e<br>\r\nRuntimeError: Error when initializing AIPackageManager<br>\r\nError: Error when initializing AIPackageManager<br>\r\nno configuration file provided: not found</p>\r\n",
+              "created": "2025-12-28T16:03:04.497000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "The linked issue - DS-696 has been resolved",
+              "created": "2026-01-14T07:00:48.223000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">WARNING: Retrying (Retry(total=4, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ReadTimeoutError(\"HTTPSConnectionPool(host='nexus.bz91.ir', port=443): Read timed out. (read timeout=15)\")': /repository/pip/simple/paya-dynamic-packaging/</p>\r\n",
+              "created": "2026-01-18T08:33:17.110000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "DS-1074",
+          "issue_summary": "Stress Testing DRZ AI Service",
+          "assignee": "Payam Saemi",
+          "reporter": "Payam Saemi",
+          "status": "To Do",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-11-18T06:55:23.197000+00:00",
+          "updated": "2026-01-24T07:15:19.937000+00:00",
+          "worklogs": [
+            {
+              "author": "Payam Saemi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2026-01-20T07:14:00+00:00",
+              "comment": "<p dir=\"auto\">نمودار های استرس تست بررسی شد و برای توجیه رفتارهای نمودارهای استرس تست با اشخاص مربوطه صحبت کردم و نوت برداری کردم</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">بعد از اجرا حدودا با گذشت 5 دقیقه از اسرتس تست بصورت کامل gpu رو ول میکنه و مصرف سی پی یو 100 میشه.<br>\r\nفقط اول استرس تست مقداری از gpu استفاده میکنه&nbsp;</p>\r\n",
+              "created": "2026-01-07T06:48:11.493000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">WARNING: Retrying (Retry(total=4, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ReadTimeoutError(\"HTTPSConnectionPool(host='nexus.bz91.ir', port=443): Read timed out. (read timeout=15)\")': /repository/pip/simple/paya-dynamic-packaging/</p>\r\n",
+              "created": "2026-01-18T08:33:14.290000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\">نمودار های استرس تست بررسی شد و برای توجیه رفتارهای نمودارهای استرس تست با اشخاص مربوطه صحبت کردم و نوت برداری کردم</p>\r\n",
+              "created": "2026-01-24T07:15:19.937000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 10800,
+          "total_time_spent_formatted": "3h"
+        },
+        {
+          "issue_key": "DS-1073",
+          "issue_summary": "Stress Testing ASR AI Service",
+          "assignee": "Payam Saemi",
+          "reporter": "Payam Saemi",
+          "status": "In Progress",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-11-18T06:53:21.323000+00:00",
+          "updated": "2026-01-28T06:30:42.103000+00:00",
+          "worklogs": [
+            {
+              "author": "Payam Saemi",
+              "time_spent": "6h",
+              "time_spent_seconds": 21600,
+              "started": "2025-11-23T15:16:00+00:00",
+              "comment": "<p dir=\"auto\">کاری که کردیم: با سینا در حال اجرا و توسعه و دیباگ اسکریپت استرس بودیم و جلسه گذاشتیم&nbsp;<br>\r\nبا امیرحسین هم جلسه گذاشتیم و صحبت کردیم&nbsp;<br>\r\nنتیجه نهایی: در داشبورد مانیتورینگ منابع دیتا مصرف جی چی یو به داشبورد ارسال نمیشود<br>\r\nبه ایثار مشکل رو ریپورت کردم.<br>\r\nزمان صرف شده 6 ساعت&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Payam Saemi",
+              "time_spent": "1d",
+              "time_spent_seconds": 28800,
+              "started": "2025-11-26T14:07:00+00:00",
+              "comment": "<p dir=\"auto\">کاری که کردم: داکیومنت و جلسه با سینا و محمد رضا<br>\r\nقدم بعدی: ادامه سند</p>\r\n"
+            },
+            {
+              "author": "Payam Saemi",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-11-29T04:27:00+00:00",
+              "comment": "<p dir=\"auto\">کاری که کردم: کامل کردن سند استرس تست&nbsp;<br>\r\nدر انتظار ریویو</p>\r\n"
+            },
+            {
+              "author": "Payam Saemi",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-02T13:48:00+00:00",
+              "comment": "<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: بررسی علت نشون ندادن دیتای جی پی یو در داشبورد</p>\r\n"
+            },
+            {
+              "author": "Payam Saemi",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-06T17:10:00+00:00",
+              "comment": "<p dir=\"auto\">کاری که کردم: بررسی ارتباط داشبورد و کیس</p>\r\n"
+            },
+            {
+              "author": "Payam Saemi",
+              "time_spent": "5h",
+              "time_spent_seconds": 18000,
+              "started": "2025-12-13T14:41:00+00:00",
+              "comment": "<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: ران کردن و بررسی سند استرس تست&nbsp;</p>\r\n\r\n<p dir=\"auto\" style=\"text-align:right\">داده های بدست آمده قابل ارزیابی نبود و هنوز باید تکمیل بشه&nbsp;&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Payam Saemi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-12-17T05:32:00+00:00",
+              "comment": "<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: تحلیل و بررسی اسکریپت استرس تست برای رفع نیاز های استرس تست</p>\r\n"
+            },
+            {
+              "author": "Payam Saemi",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-12-28T15:41:00+00:00",
+              "comment": "<p dir=\"auto\">سند بروزرسانی شد</p>\r\n"
+            },
+            {
+              "author": "Payam Saemi",
+              "time_spent": "2h 30m",
+              "time_spent_seconds": 9000,
+              "started": "2026-01-21T07:12:00+00:00",
+              "comment": "<p dir=\"auto\">فیدبک های خانم خالقی اصلاح شدند و بخش هایی از سند نیز اصلاح شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\">کاری که کردیم: با سینا در حال اجرا و توسعه و دیباگ اسکریپت استرس بودیم و جلسه گذاشتیم&nbsp;<br>\r\nبا امیرحسین هم جلسه گذاشتیم و صحبت کردیم&nbsp;<br>\r\nنتیجه نهایی: در داشبورد مانیتورینگ منابع دیتا مصرف جی چی یو به داشبورد ارسال نمیشود<br>\r\nبه ایثار مشکل رو ریپورت کردم.<br>\r\nزمان صرف شده 6 ساعت&nbsp;</p>\r\n",
+              "created": "2025-11-23T15:18:30.817000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">به دلیل آماده نشدن اسکریپت تست، تسک&nbsp;بلاک میماند</p>\r\n\r\n<p dir=\"auto\">مشکل به آقای الله کرم و آقای سمیعی گزارش شد.<br>\r\nمشکل: مانیتور نکردن دیتای gpu</p>\r\n",
+              "created": "2025-11-25T06:45:32.870000+00:00",
+              "updated": "2025-11-25T06:46:21.523000+00:00"
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">استرس تست شروع شد.</p>\r\n",
+              "created": "2025-11-25T08:15:43.237000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">قالب گزارش تهیه شد</p>\r\n",
+              "created": "2025-11-25T08:15:52.590000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\">کاری که کردم: داکیومنت و جلسه با سینا و محمد رضا<br>\r\nقدم بعدی: ادامه سند</p>\r\n",
+              "created": "2025-11-26T14:07:43.653000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\">کاری که کردم: کامل کردن سند استرس تست&nbsp;<br>\r\nدر انتظار ریویو</p>\r\n",
+              "created": "2025-11-29T04:28:01.253000+00:00",
+              "updated": null
+            },
+            {
+              "author": "MRM",
+              "body": "<p dir=\"auto\">با توجه به DoD، این تسک کامل نیست.</p>\r\n",
+              "created": "2025-11-30T12:03:53.080000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">سند در کانفولوئنس اضافه شد</p>\r\n",
+              "created": "2025-12-01T05:44:03.697000+00:00",
+              "updated": "2025-12-01T05:44:18.017000+00:00"
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<div class=\"jePanel_warning\" style=\"border:1px solid #d4a19e; padding:.5em 1em .5em 2.5em\">\r\n<p dir=\"auto\">شرایط آماده بودن تسک آماده نیست به دلیل عوض شدن کیس استرس تست(یوزرنیم و پسوورد و اطلاعات&nbsp; کافی برای متصل شدن به کیس رو ندارم)<br>\r\nبه آقای فرهانی منتقل کردم گفتن از آقای سمیعی بگیرم و در خواست نیازمندی در مترموست برای آقای سمیعی ارسال شد</p>\r\n</div>\r\n",
+              "created": "2025-12-02T08:28:19.407000+00:00",
+              "updated": "2025-12-03T13:54:42.897000+00:00"
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">درخواست برای ایثار ارسال شد</p>\r\n",
+              "created": "2025-12-02T09:47:17.357000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<div class=\"jePanel_warning\" style=\"border:1px solid #d4a19e; padding:.5em 1em .5em 2.5em\">\r\n<p dir=\"auto\">این تسک انجام شده بودو ولی به دلیل عوض شدن سناریو تست و زیادتر شدن مدت زمان تست مجددا باید انجام شود</p>\r\n</div>\r\n",
+              "created": "2025-12-03T06:53:40.887000+00:00",
+              "updated": "2025-12-03T13:54:25.333000+00:00"
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<div class=\"jePanel_warning\" style=\"border:1px solid #d4a19e; padding:.5em 1em .5em 2.5em\">\r\n<p dir=\"auto\">مانیتورنگ gpu بصورت کامل انجام نمیشود برای سینا ارسال شد</p>\r\n</div>\r\n",
+              "created": "2025-12-03T08:23:16.007000+00:00",
+              "updated": "2025-12-03T13:54:05.183000+00:00"
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: بررسی علت نشون ندادن دیتای جی پی یو در داشبورد</p>\r\n",
+              "created": "2025-12-03T13:48:31.493000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: بررسی علت نشون ندادن دیتای جی پی یو در داشبورد</p>\r\n",
+              "created": "2025-12-06T06:01:44.187000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\">کاری که کردم: بررسی ارتباط داشبورد و کیس</p>\r\n",
+              "created": "2025-12-06T17:10:41.033000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<div class=\"jePanel_warning\" style=\"border:1px solid #d4a19e; padding:.5em 1em .5em 2.5em\">\r\n<p dir=\"auto\">با توجه به مانیتورینگ جی پی یو درگیر نمیشود. فردا با سینا بررسی میشود</p>\r\n</div>\r\n",
+              "created": "2025-12-06T17:26:39.670000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<img class='emoticon' src='https://jira.bz91.ir/images/icons/emoticons/flag.png' height='16' width='16' align='absmiddle' alt='' border='0'> Flag added\n\n<div class=\"jePanel_warning\" style=\"border:1px solid #d4a19e; padding:.5em 1em .5em 2.5em\">\n<p dir=\"auto\">داده هایی که نمایش داده میشوند مورد تایید دکتر بزاز نبود</p>\n</div>",
+              "created": "2025-12-07T08:06:44.857000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">دسترسی به کیس استرس تست قطع شده است&nbsp;</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-12-13T07:11:16.607000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<div class=\"AutoHeight\" style=\"height:auto; max-height:600px; overflow:visible; transition-duration:250ms; transition-property:height; transition-timing-function:ease; width:100%\">\r\n<div>\r\n<div class=\"post-message post-message--collapsed\">\r\n<div class=\"post-message__text-container\">\r\n<div class=\"post-message__text\" dir=\"auto\" tabindex=\"0\">\r\n<div class=\"jePanel_warning\" style=\"border:1px solid #d4a19e; padding:.5em 1em .5em 2.5em\">\r\n<p dir=\"auto\">&nbsp;10.17.111.17 is DOWN!</p>\r\n</div>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n</div>\r\n</div>\r\n</div>\r\n</div>\r\n</div>\r\n",
+              "created": "2025-12-13T07:25:28.483000+00:00",
+              "updated": "2025-12-13T07:25:56.677000+00:00"
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">کیس بالا اومد</p>\r\n",
+              "created": "2025-12-13T08:24:04.100000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: ران کردن و بررسی سند استرس تست&nbsp;</p>\r\n\r\n<p dir=\"auto\" style=\"text-align:right\">داده های بدست آمده قابل ارزیابی نبود و هنوز باید تکمیل بشه&nbsp;&nbsp;</p>\r\n",
+              "created": "2025-12-13T14:42:59.147000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: تحلیل و بررسی اسکریپت استرس تست برای رفع نیاز های استرس تست</p>\r\n",
+              "created": "2025-12-20T05:33:22.260000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\">سند بروزرسانی شد</p>\r\n",
+              "created": "2025-12-28T15:41:42.643000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Arefeh Khaleghi",
+              "body": "<p dir=\"auto\">تسک ریویو شد. کامنت هایی داخل داکیومنت گذاشته شد و در مترموست ارسال شد.</p>\r\n",
+              "created": "2026-01-20T14:20:08.173000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">سند آپدیت شد</p>\r\n",
+              "created": "2026-01-21T17:14:14.923000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\">فیدبک های خانم خالقی اصلاح شدند و بخش هایی از سند نیز اصلاح شد</p>\r\n",
+              "created": "2026-01-24T07:12:51.657000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Arefeh Khaleghi",
+              "body": "<p dir=\"auto\">ریویو شد لطفا کامنت ها را بررسی کنید</p>\r\n\r\n<p dir=\"auto\"><a class=\"user-hover\" data-context=\"\" data-issue=\"19984\" data-mention=\"6XmgNm6o\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=ps\" rel=\"ps\" data-wiki=\"[~ps]\">Payam Saemi</a>&nbsp;</p>\r\n",
+              "created": "2026-01-25T09:37:11.610000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 117000,
+          "total_time_spent_formatted": "32h 30m"
+        },
+        {
+          "issue_key": "DS-976",
+          "issue_summary": "Correction of Persian documents of Sajjad",
+          "assignee": "Payam Saemi",
+          "reporter": "Payam Saemi",
+          "status": "In Review",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-19T11:22:50.577000+00:00",
+          "updated": "2026-01-19T11:41:12.003000+00:00",
+          "worklogs": [
+            {
+              "author": "Payam Saemi",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-10-22T08:22:00+00:00",
+              "comment": "<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: تا حد امکان تمام کلمات هوش مصنوعی را به یادگیری ماشین تبدیل کردم (یه سری هاش به دلایلی انجام نشد به علت md بودن متن ها)</p>\r\n\r\n<p dir=\"auto\" style=\"text-align:right\">زمان صرف شد: 4 h</p>\r\n"
+            },
+            {
+              "author": "Payam Saemi",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-10-25T10:38:00+00:00",
+              "comment": "<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: نوشتن ترجمه مناسب برای کلمات، نوشتن و اصلاح ایرادها<br>\r\nتبدیل کلمه پلتفرم به سکو</p>\r\n"
+            },
+            {
+              "author": "Payam Saemi",
+              "time_spent": "1h 15m",
+              "time_spent_seconds": 4500,
+              "started": "2025-10-26T06:16:00+00:00",
+              "comment": "<p dir=\"auto\">کاری که کردم: تمام کلمه های پلتفرم به سکو تبدیل شد</p>\r\n"
+            },
+            {
+              "author": "Payam Saemi",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-10-26T06:27:00+00:00",
+              "comment": "<p dir=\"auto\">کاری که کردم: اصلاح و تکمیل تعریف سکو و سامانه سجاد</p>\r\n"
+            },
+            {
+              "author": "Payam Saemi",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-10-28T08:54:00+00:00",
+              "comment": "<p dir=\"auto\">کاری که کردم: بررسی صوت های لانگ و شورت بصورت کامل و نوشتن سند تحلیل داده<br>\r\nقدم بعدی: نوشتن بخش خای باقی مانده از داکیومنت&nbsp;<br>\r\nزمان صرف شده: 4 ساعت&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Payam Saemi",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-11-01T11:03:00+00:00",
+              "comment": "<p dir=\"auto\">بررسی نهایی سند&nbsp;<br>\r\nنتیجه: بنظر اشکال های اولیه برطرف شده اند</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">در انتظار تایید یا رد فیدبک های داده شده</p>\r\n",
+              "created": "2025-10-20T12:25:43.860000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: تا حد امکان تمام کلمات هوش مصنوعی را به یادگیری ماشین تبدیل کردم (یه سری هاش به دلایلی انجام نشد به علت md بودن متن ها)</p>\r\n\r\n<p dir=\"auto\" style=\"text-align:right\">زمان صرف شد: 4 h</p>\r\n",
+              "created": "2025-10-22T08:23:41.127000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: نوشتن ترجمه مناسب برای کلمات، نوشتن و اصلاح ایرادها<br>\r\nتبدیل کلمه پلتفرم به سکو</p>\r\n",
+              "created": "2025-10-25T10:38:55.137000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\">کاری که کردم: تمام کلمه های پلتفرم به سکو تبدیل شد</p>\r\n",
+              "created": "2025-10-26T06:16:36.580000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\">کاری که کردم: اصلاح و تکمیل تعریف سکو و سامانه سجاد</p>\r\n",
+              "created": "2025-10-26T06:28:10.507000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\">کاری که کردم: بررسی صوت های لانگ و شورت بصورت کامل و نوشتن سند تحلیل داده<br>\r\nقدم بعدی: نوشتن بخش خای باقی مانده از داکیومنت&nbsp;<br>\r\nزمان صرف شده: 4 ساعت&nbsp;</p>\r\n",
+              "created": "2025-10-28T08:56:59.640000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\">بررسی نهایی&nbsp;</p>\r\n",
+              "created": "2025-11-01T11:03:41.947000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\">بررسی نهایی سند&nbsp;<br>\r\nنتیجه: بنظر اشکال های اولیه برطرف شده اند</p>\r\n",
+              "created": "2025-11-01T11:04:14.527000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Saeed Samiei",
+              "body": "<p dir=\"auto\">توضیحات تسک DoD و لینک تغییرات اصلاح شود</p>\r\n",
+              "created": "2025-11-03T06:50:53.867000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">لینک تغییرات اصلاح شده در kb موجود است</p>\r\n",
+              "created": "2025-11-10T08:38:36.370000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Yaser Fathi",
+              "body": "<p dir=\"auto\">این تسک بین سه نفر (من، سینا و سید محمد) تقسیم شده اونا رو هم به عنوان ریویور اضافه کن</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2026-01-06T07:05:36.657000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Yaser Fathi",
+              "body": "<p dir=\"auto\">از سمت من، بخش مراجع و واژه‌نامه بررسی و ویرایش شده و در حال حاضر مورد تایید است</p>\r\n",
+              "created": "2026-01-06T07:06:08.447000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">انجام شد&nbsp;</p>\r\n",
+              "created": "2026-01-06T13:13:39.583000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 56700,
+          "total_time_spent_formatted": "15h 45m"
+        }
+      ],
+      "overall_quality_score": 86.66666666666667,
+      "total_time_spent": 387000,
+      "total_time_spent_formatted": "107h 30m"
+    }
+  ]
+}

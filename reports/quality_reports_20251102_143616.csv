@@ -1,0 +1,3 @@
+﻿کاربر,کلید تسک,عنوان تسک,وضعیت,اولویت,امتیاز کیفیت,توضیحات دارد,DoD دارد,Reviewer دارد,Acceptance Criteria دارد,فیلدهای گمشده,مشکلات
+Parisa Absavaran,DS-979,"Split - As Sajjad data scientist, I want to read the model analysis for SSE model so that I can understand where the model performs well and where it has weaknesses",To Do,High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Parisa Absavaran,DS-818,"As Sajjad data scientist, I want to read the model analysis report for ATS model so that I can understand where the model performs well and where it has weaknesses",To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified

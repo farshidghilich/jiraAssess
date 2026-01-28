@@ -1,0 +1,18 @@
+﻿کاربر,کلید تسک,عنوان تسک,وضعیت,اولویت,امتیاز کیفیت,توضیحات دارد,DoD دارد,Reviewer دارد,Acceptance Criteria دارد,فیلدهای گمشده,مشکلات
+Farshid GhelichKhani,APP-166,بهبود صفحه لیست سرویس ها (responsive),In Review,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Farshid GhelichKhani,APP-150,ریسپانسیو کردن نمایش خروجی سرویس و اکشن‌ها در موبایل,In Progress,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Farshid GhelichKhani,APP-148,پیاده‌سازی فیلتر و جستجو به‌صورت Bottom Sheet در موبایل,In Review,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Farshid GhelichKhani,APP-146,ریسپانسیو کردن Layout صفحه لاگین در موبایل,In Progress,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Farshid GhelichKhani,APP-123,بررسی و مطالعه راجب keycloak ,To Do,Medium,70.0,بله,بله,خیر,خیر,"Reviewer, Acceptance Criteria",Reviewer is not assigned | Acceptance Criteria is not specified
+Farshid GhelichKhani,APP-117,برسی و رفع مشکلات پرفورمنسی ATS,Done,Very High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Farshid GhelichKhani,APP-89,تهیه لیست کارهای موردنیاز برای ریسپانسیو کردن اپلیکیشن,Done,High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Farshid GhelichKhani,APP-81,رفع باگ نمایش درصد اشتباه خلاصه شده در ATS,In Review,High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Farshid GhelichKhani,APP-73,رفع باگ قبول نکردن فایل doc در CTS,Done,High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Farshid GhelichKhani,APP-71,بررسی و رفع باگ های دیاریزیشن در پرتال,Done,High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Farshid GhelichKhani,APP-70,رفع باگ نمایش دو ورودی متفاوت در یک خروجی,In Review,High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Farshid GhelichKhani,APP-55,بررسی و فیکس کردن ایشو های MINOR ,In Review,High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Farshid GhelichKhani,APP-54,تدوین ویدیوهای ضبط شده ی اقای پیام ,In Review,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Farshid GhelichKhani,APP-53,تدوین ویدیو های ضبط شده اقای فراهانی,In Review,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Farshid GhelichKhani,APP-34,ابدیت توضیحات یا دیسکریپشن سرویس های صوتی,In Progress,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Farshid GhelichKhani,APP-32,برسی و رفع باگ های major,In Review,Very High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Farshid GhelichKhani,APP-31,تدوین ویدیوهای ماژول‌های هوش مصنوعی,In Review,Very High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified

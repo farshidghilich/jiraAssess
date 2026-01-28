@@ -1,0 +1,1329 @@
+{
+  "metadata": {
+    "timestamp": "20251027_141014",
+    "project": "PLT",
+    "sprint": "50271",
+    "user": "mohammad baybordi",
+    "total_issues": 10,
+    "issues_with_problems": 5
+  },
+  "user_reports": [
+    {
+      "username": "mohammad baybordi",
+      "email": null,
+      "total_issues": 10,
+      "issues_with_problems": 5,
+      "quality_issues": [
+        {
+          "issue_key": "PLT-991",
+          "issue_summary": "QA Team Sync Meeting – SCT Service",
+          "assignee": "mohammad baybordi",
+          "reporter": "Fatemeh Samadi",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 20.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18 08:02:08.937000+00:00",
+          "updated": "2025-10-25 05:39:39.607000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-983",
+          "issue_summary": "Meeting with Sina",
+          "assignee": "mohammad baybordi",
+          "reporter": "mohammad baybordi",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 40.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18 07:13:38.747000+00:00",
+          "updated": "2025-10-25 09:37:47.623000+00:00",
+          "worklogs": [
+            {
+              "author": "mohammad baybordi",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-18 07:13:00+00:00",
+              "comment": null
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohammad baybordi:\n",
+              "created": "2025-10-18 07:14:33.810000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 3600,
+          "total_time_spent_formatted": "1h"
+        },
+        {
+          "issue_key": "PLT-971",
+          "issue_summary": "Research and Define Bug Severity Levels",
+          "assignee": "mohammad baybordi",
+          "reporter": "mohammad baybordi",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14 08:32:22.677000+00:00",
+          "updated": "2025-10-27 04:59:26.060000+00:00",
+          "worklogs": [
+            {
+              "author": "mohammad baybordi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-18 06:22:00+00:00",
+              "comment": "<p dir=\"auto\">Research about all kind of bugs on AI Services and its Severity level and prepare document for it.</p>\r\n"
+            },
+            {
+              "author": "mohammad baybordi",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-10-25 04:58:00+00:00",
+              "comment": "<p dir=\"auto\">Edit base on Review's Comment</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohammad baybordi:\n<p dir=\"auto\">Research about all kind of bugs on AI Services and its Severity level and prepare document for it.</p>\r\n",
+              "created": "2025-10-18 06:30:57.537000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohammad baybordi",
+              "body": "<p dir=\"auto\">reported on KB</p>\r\n\r\n<p dir=\"auto\">KB's Link:&nbsp;<a href=\"https://kb.bz91.ir/books/bug-severity-levels\">https://kb.bz91.ir/books/bug-severity-levels</a>&nbsp;</p>\r\n",
+              "created": "2025-10-20 04:34:05.760000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "body": "<p dir=\"auto\">عنوان \"باگ در پلتفرم هوش مصنوعی\" دو بار تکرار شده است. یکی از آن‌ها می‌تواند حذف شود.</p>\r\n",
+              "created": "2025-10-25 06:14:53.607000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "body": "<p data-end=\"2542\" data-start=\"2426\" dir=\"auto\">در توضیحات تسک نوشته شده داده‌های واقعی از باگ‌های گذشته بررسی شوند تا مشخص شود تعریف‌های فعلی منسجم هستند یا خیر.</p>\r\n\r\n<p data-end=\"2748\" data-start=\"2548\" dir=\"auto\">در داکیومنتی که روی KB قرار داده شده، تعریف‌ها ارائه شده‌اند ولی هیچ بخش تحلیلی از داده‌های واقعی وجود ندارد.</p>\r\n",
+              "created": "2025-10-25 06:17:13.947000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "body": "<p dir=\"auto\">در DoD تسک نوشته شده:<br>\r\nAny inconsistencies or ambiguities in how severity levels are used are identified and documented.<br>\r\n<br>\r\nاما&nbsp;هیچ موردی از ناهماهنگی در استفاده از سطوح Severity گزارش نشده است.</p>\r\n",
+              "created": "2025-10-25 06:19:53.147000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "body": "<p dir=\"auto\">این خط از گزارش&nbsp;<a href=\"https://kb.bz91.ir/link/810#bkmrk-%D8%A8%D8%A7%DA%AF-%28bug%29-%D8%A8%D9%87-%D9%87%D8%B1-%D8%B1%D9%81%D8%AA%D8%A7\">https://kb.bz91.ir/link/810#bkmrk-%D8%A8%D8%A7%DA%AF-%28bug%29-%D8%A8%D9%87-%D9%87%D8%B1-%D8%B1%D9%81%D8%AA%D8%A7</a>&nbsp;<br>\r\nبعد از کلمات انگلیسی که داخل پرانتز هستند اسپیس اضافه وجود دارد</p>\r\n",
+              "created": "2025-10-25 06:23:07.587000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "body": "<p dir=\"auto\">این خط از گزارش&nbsp;<a href=\"https://kb.bz91.ir/link/811#bkmrk-%D8%AF%D8%B1-%DB%8C%DA%A9-%D9%BE%D9%84%D8%AA%D9%81%D8%B1%D9%85-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86\">https://kb.bz91.ir/link/811#bkmrk-%D8%AF%D8%B1-%DB%8C%DA%A9-%D9%BE%D9%84%D8%AA%D9%81%D8%B1%D9%85-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86</a>&nbsp;<br>\r\nهمون مسئله بین کلمات انگلیسی و فارسی وجود دارد</p>\r\n",
+              "created": "2025-10-25 06:25:29.623000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "body": "<p dir=\"auto\">متن گزارش یک سیر هدفمند را دنبال کند بهتر است.&nbsp;یعنی از \"هدف\" به \"روش\" و بعد \"خروجی\" برود.</p>\r\n",
+              "created": "2025-10-25 06:29:11.113000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohammad baybordi",
+              "body": "<p data-end=\"424\" data-start=\"69\" dir=\"auto\">با توجه به اینکه داده‌ای از باگ‌های قبلی برای تحلیل وجود نداشته، در گزارش به این موضوع اشاره نشده است. همچنین ناسازگاری‌ها معمولاً از روی داده‌های قبلی به دست می‌آیند که در حال حاضر در دسترس نیستند. با این حال، چند مورد احتمالی که ممکن است در این زمینه پیش بیاید را خودم یادداشت کرده‌ام، اما چون نیاز به داده‌های جدید دارد، در صورت نیاز در مراحل بعدی تکمیل خواهد شد.</p>\r\n",
+              "created": "2025-10-25 09:26:30.233000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohammad baybordi:\n<p dir=\"auto\">Edit base on Review's Comment</p>\r\n",
+              "created": "2025-10-27 04:59:26.060000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 16200,
+          "total_time_spent_formatted": "4h 30m"
+        },
+        {
+          "issue_key": "PLT-969",
+          "issue_summary": "Comprehensive Testing for ALSR and SCT Services",
+          "assignee": "mohammad baybordi",
+          "reporter": "mohammad baybordi",
+          "status": "In Progress",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14 08:29:14.170000+00:00",
+          "updated": "2025-10-25 10:20:46.413000+00:00",
+          "worklogs": [
+            {
+              "author": "mohammad baybordi",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-18 05:01:00+00:00",
+              "comment": "<p dir=\"auto\">after design ALSR test scenario on PLT-952, I tested ALSR on Portal.</p>\r\n"
+            },
+            {
+              "author": "mohammad baybordi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-20 11:21:00+00:00",
+              "comment": "<p dir=\"auto\"><b>ALSR comprehensive test on portal: 1 h</b></p>\r\n\r\n<p dir=\"auto\"><b data-end=\"106\" data-start=\"70\">Data Collection for ALSR Testing: 2 h</b></p>\r\n\r\n<p data-end=\"178\" data-start=\"110\" dir=\"auto\">&nbsp;</p>\r\n"
+            },
+            {
+              "author": "mohammad baybordi",
+              "time_spent": "5h 30m",
+              "time_spent_seconds": 19800,
+              "started": "2025-10-21 11:24:00+00:00",
+              "comment": "<p dir=\"auto\">R&amp;D for security test: 1.5 h</p>\r\n\r\n<p dir=\"auto\">comprehensive test on ALSR: 2 h</p>\r\n\r\n<p dir=\"auto\">comprehensive test on ASR: 2 h</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "mohammad baybordi",
+              "body": "<img class='emoticon' src='https://jira.bz91.ir/images/icons/emoticons/flag.png' height='16' width='16' align='absmiddle' alt='' border='0'> Flag added\n\n<p dir=\"auto\">For compliting this Task we should design all test senarios for each AI Services. (PLT-952)</p>",
+              "created": "2025-10-18 06:15:50.217000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohammad baybordi",
+              "body": "<p dir=\"auto\">Blocked by merge request of latest version of ALSR and SCT</p>\r\n",
+              "created": "2025-10-20 04:50:42.130000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohammad baybordi:\n<p dir=\"auto\">after design ALSR test scenario on PLT-952, I tested ALSR on Portal.</p>\r\n",
+              "created": "2025-10-20 05:03:13.683000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohammad baybordi:\n<p dir=\"auto\"><b>ALSR comprehensive test on portal: 1 h</b></p>\r\n\r\n<p dir=\"auto\"><b data-end=\"106\" data-start=\"70\">Data Collection for ALSR Testing: 2 h</b></p>\r\n\r\n<p data-end=\"178\" data-start=\"110\" dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-10-21 11:23:37.857000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohammad baybordi:\n<p dir=\"auto\">R&amp;D for security test: 1.5 h</p>\r\n\r\n<p dir=\"auto\">comprehensive test on ALSR: 2 h</p>\r\n\r\n<p dir=\"auto\">comprehensive test on ASR: 2 h</p>\r\n",
+              "created": "2025-10-21 11:26:26.570000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 37800,
+          "total_time_spent_formatted": "10h 30m"
+        },
+        {
+          "issue_key": "PLT-962",
+          "issue_summary": "R&D for Stress Testing AI Service",
+          "assignee": "mohammad baybordi",
+          "reporter": "mohammad baybordi",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14 07:26:41.830000+00:00",
+          "updated": "2025-10-27 05:01:01.007000+00:00",
+          "worklogs": [
+            {
+              "author": "mohammad baybordi",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-21 11:26:00+00:00",
+              "comment": "<p dir=\"auto\">meeting with Saeed and Seyed for requirment of stress test</p>\r\n"
+            },
+            {
+              "author": "mohammad baybordi",
+              "time_spent": "1d 4h",
+              "time_spent_seconds": 43200,
+              "started": "2025-10-22 04:33:00+00:00",
+              "comment": "<p dir=\"auto\">Research about strees test: 2 h<br>\r\nJmeter totrial: 3 h<br>\r\nlearning Jmeter Gui: 1 h<br>\r\nCoding Jmeter with java: 2 h<br>\r\nmeeting with Saeed and Sina about Jmeter Bug fix: 4 h</p>\r\n"
+            },
+            {
+              "author": "mohammad baybordi",
+              "time_spent": "1d 3h",
+              "time_spent_seconds": 39600,
+              "started": "2025-10-23 04:40:00+00:00",
+              "comment": "<p dir=\"auto\">Debuging HttpSampler, TestPlan and StandardJMeterEngine: 4 h<br>\r\nTesting simple API Post Method without Json: 2 h<br>\r\nReview other Programmer code on github: 3 h<br>\r\nReview other Programmer problem with Jmeter on StackOverFlow and redegin my code based on thier recomandation: 2&nbsp;h</p>\r\n"
+            },
+            {
+              "author": "mohammad baybordi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-24 04:47:00+00:00",
+              "comment": "<p dir=\"auto\">Implement interfaces on Jmeter to see if it helps to solve my problem (unfortunatlly it won't work): 3 h</p>\r\n"
+            },
+            {
+              "author": "mohammad baybordi",
+              "time_spent": "2h 30m",
+              "time_spent_seconds": 9000,
+              "started": "2025-10-25 04:59:00+00:00",
+              "comment": "<p dir=\"auto\">Research about&nbsp;Locust</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohammad baybordi:\n<p dir=\"auto\">meeting with Saeed and Seyed for requirment of stress test</p>\r\n",
+              "created": "2025-10-21 11:27:22.790000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohammad baybordi:\n<p dir=\"auto\">Research about strees test: 2 h<br>\r\nJmeter totrial: 3 h<br>\r\nlearning Jmeter Gui: 1 h<br>\r\nCoding Jmeter with java: 2 h<br>\r\nmeeting with Saeed and Sina about Jmeter Bug fix: 4 h</p>\r\n",
+              "created": "2025-10-25 04:37:45.253000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohammad baybordi:\n<p dir=\"auto\">Research about strees test: 2 h<br>\r\nJmeter totrial: 3 h<br>\r\nlearning Jmeter Gui: 1 h<br>\r\nCoding Jmeter with java: 2 h<br>\r\nmeeting with Saeed and Sina about Jmeter Bug fix: 4 h</p>\r\n",
+              "created": "2025-10-25 04:40:13.743000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohammad baybordi:\n<p dir=\"auto\">Debuging HttpSampler, TestPlan and StandardJMeterEngine: 4 h<br>\r\nTesting simple API Post Method without Json: 2 h<br>\r\nReview other Programmer code on github: 3 h<br>\r\nReview other Programmer problem with Jmeter on StackOverFlow and redegin my code based on thier recomandation: 2&nbsp;h</p>\r\n",
+              "created": "2025-10-25 04:46:24.567000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohammad baybordi:\n<p dir=\"auto\">Implement interfaces on Jmeter to see if it helps to solve my problem (unfortunatlly it won't work): 3 h</p>\r\n",
+              "created": "2025-10-25 04:49:19.543000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohammad baybordi:\n<p dir=\"auto\">Research about&nbsp;Locust</p>\r\n",
+              "created": "2025-10-27 05:01:01.007000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 106200,
+          "total_time_spent_formatted": "29h 30m"
+        }
+      ],
+      "all_issues": [
+        {
+          "issue_key": "PLT-991",
+          "issue_summary": "QA Team Sync Meeting – SCT Service",
+          "assignee": "mohammad baybordi",
+          "reporter": "Fatemeh Samadi",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 20.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18T08:02:08.937000+00:00",
+          "updated": "2025-10-25T05:39:39.607000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-983",
+          "issue_summary": "Meeting with Sina",
+          "assignee": "mohammad baybordi",
+          "reporter": "mohammad baybordi",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 40.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18T07:13:38.747000+00:00",
+          "updated": "2025-10-25T09:37:47.623000+00:00",
+          "worklogs": [
+            {
+              "author": "mohammad baybordi",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-18T07:13:00+00:00",
+              "comment": null
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohammad baybordi:\n",
+              "created": "2025-10-18T07:14:33.810000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 3600,
+          "total_time_spent_formatted": "1h"
+        },
+        {
+          "issue_key": "PLT-971",
+          "issue_summary": "Research and Define Bug Severity Levels",
+          "assignee": "mohammad baybordi",
+          "reporter": "mohammad baybordi",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14T08:32:22.677000+00:00",
+          "updated": "2025-10-27T04:59:26.060000+00:00",
+          "worklogs": [
+            {
+              "author": "mohammad baybordi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-18T06:22:00+00:00",
+              "comment": "<p dir=\"auto\">Research about all kind of bugs on AI Services and its Severity level and prepare document for it.</p>\r\n"
+            },
+            {
+              "author": "mohammad baybordi",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-10-25T04:58:00+00:00",
+              "comment": "<p dir=\"auto\">Edit base on Review's Comment</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohammad baybordi:\n<p dir=\"auto\">Research about all kind of bugs on AI Services and its Severity level and prepare document for it.</p>\r\n",
+              "created": "2025-10-18T06:30:57.537000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohammad baybordi",
+              "body": "<p dir=\"auto\">reported on KB</p>\r\n\r\n<p dir=\"auto\">KB's Link:&nbsp;<a href=\"https://kb.bz91.ir/books/bug-severity-levels\">https://kb.bz91.ir/books/bug-severity-levels</a>&nbsp;</p>\r\n",
+              "created": "2025-10-20T04:34:05.760000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "body": "<p dir=\"auto\">عنوان \"باگ در پلتفرم هوش مصنوعی\" دو بار تکرار شده است. یکی از آن‌ها می‌تواند حذف شود.</p>\r\n",
+              "created": "2025-10-25T06:14:53.607000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "body": "<p data-end=\"2542\" data-start=\"2426\" dir=\"auto\">در توضیحات تسک نوشته شده داده‌های واقعی از باگ‌های گذشته بررسی شوند تا مشخص شود تعریف‌های فعلی منسجم هستند یا خیر.</p>\r\n\r\n<p data-end=\"2748\" data-start=\"2548\" dir=\"auto\">در داکیومنتی که روی KB قرار داده شده، تعریف‌ها ارائه شده‌اند ولی هیچ بخش تحلیلی از داده‌های واقعی وجود ندارد.</p>\r\n",
+              "created": "2025-10-25T06:17:13.947000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "body": "<p dir=\"auto\">در DoD تسک نوشته شده:<br>\r\nAny inconsistencies or ambiguities in how severity levels are used are identified and documented.<br>\r\n<br>\r\nاما&nbsp;هیچ موردی از ناهماهنگی در استفاده از سطوح Severity گزارش نشده است.</p>\r\n",
+              "created": "2025-10-25T06:19:53.147000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "body": "<p dir=\"auto\">این خط از گزارش&nbsp;<a href=\"https://kb.bz91.ir/link/810#bkmrk-%D8%A8%D8%A7%DA%AF-%28bug%29-%D8%A8%D9%87-%D9%87%D8%B1-%D8%B1%D9%81%D8%AA%D8%A7\">https://kb.bz91.ir/link/810#bkmrk-%D8%A8%D8%A7%DA%AF-%28bug%29-%D8%A8%D9%87-%D9%87%D8%B1-%D8%B1%D9%81%D8%AA%D8%A7</a>&nbsp;<br>\r\nبعد از کلمات انگلیسی که داخل پرانتز هستند اسپیس اضافه وجود دارد</p>\r\n",
+              "created": "2025-10-25T06:23:07.587000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "body": "<p dir=\"auto\">این خط از گزارش&nbsp;<a href=\"https://kb.bz91.ir/link/811#bkmrk-%D8%AF%D8%B1-%DB%8C%DA%A9-%D9%BE%D9%84%D8%AA%D9%81%D8%B1%D9%85-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86\">https://kb.bz91.ir/link/811#bkmrk-%D8%AF%D8%B1-%DB%8C%DA%A9-%D9%BE%D9%84%D8%AA%D9%81%D8%B1%D9%85-%D9%87%D9%88%D8%B4-%D9%85%D8%B5%D9%86</a>&nbsp;<br>\r\nهمون مسئله بین کلمات انگلیسی و فارسی وجود دارد</p>\r\n",
+              "created": "2025-10-25T06:25:29.623000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "body": "<p dir=\"auto\">متن گزارش یک سیر هدفمند را دنبال کند بهتر است.&nbsp;یعنی از \"هدف\" به \"روش\" و بعد \"خروجی\" برود.</p>\r\n",
+              "created": "2025-10-25T06:29:11.113000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohammad baybordi",
+              "body": "<p data-end=\"424\" data-start=\"69\" dir=\"auto\">با توجه به اینکه داده‌ای از باگ‌های قبلی برای تحلیل وجود نداشته، در گزارش به این موضوع اشاره نشده است. همچنین ناسازگاری‌ها معمولاً از روی داده‌های قبلی به دست می‌آیند که در حال حاضر در دسترس نیستند. با این حال، چند مورد احتمالی که ممکن است در این زمینه پیش بیاید را خودم یادداشت کرده‌ام، اما چون نیاز به داده‌های جدید دارد، در صورت نیاز در مراحل بعدی تکمیل خواهد شد.</p>\r\n",
+              "created": "2025-10-25T09:26:30.233000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohammad baybordi:\n<p dir=\"auto\">Edit base on Review's Comment</p>\r\n",
+              "created": "2025-10-27T04:59:26.060000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 16200,
+          "total_time_spent_formatted": "4h 30m"
+        },
+        {
+          "issue_key": "PLT-969",
+          "issue_summary": "Comprehensive Testing for ALSR and SCT Services",
+          "assignee": "mohammad baybordi",
+          "reporter": "mohammad baybordi",
+          "status": "In Progress",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14T08:29:14.170000+00:00",
+          "updated": "2025-10-25T10:20:46.413000+00:00",
+          "worklogs": [
+            {
+              "author": "mohammad baybordi",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-18T05:01:00+00:00",
+              "comment": "<p dir=\"auto\">after design ALSR test scenario on PLT-952, I tested ALSR on Portal.</p>\r\n"
+            },
+            {
+              "author": "mohammad baybordi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-20T11:21:00+00:00",
+              "comment": "<p dir=\"auto\"><b>ALSR comprehensive test on portal: 1 h</b></p>\r\n\r\n<p dir=\"auto\"><b data-end=\"106\" data-start=\"70\">Data Collection for ALSR Testing: 2 h</b></p>\r\n\r\n<p data-end=\"178\" data-start=\"110\" dir=\"auto\">&nbsp;</p>\r\n"
+            },
+            {
+              "author": "mohammad baybordi",
+              "time_spent": "5h 30m",
+              "time_spent_seconds": 19800,
+              "started": "2025-10-21T11:24:00+00:00",
+              "comment": "<p dir=\"auto\">R&amp;D for security test: 1.5 h</p>\r\n\r\n<p dir=\"auto\">comprehensive test on ALSR: 2 h</p>\r\n\r\n<p dir=\"auto\">comprehensive test on ASR: 2 h</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "mohammad baybordi",
+              "body": "<img class='emoticon' src='https://jira.bz91.ir/images/icons/emoticons/flag.png' height='16' width='16' align='absmiddle' alt='' border='0'> Flag added\n\n<p dir=\"auto\">For compliting this Task we should design all test senarios for each AI Services. (PLT-952)</p>",
+              "created": "2025-10-18T06:15:50.217000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohammad baybordi",
+              "body": "<p dir=\"auto\">Blocked by merge request of latest version of ALSR and SCT</p>\r\n",
+              "created": "2025-10-20T04:50:42.130000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohammad baybordi:\n<p dir=\"auto\">after design ALSR test scenario on PLT-952, I tested ALSR on Portal.</p>\r\n",
+              "created": "2025-10-20T05:03:13.683000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohammad baybordi:\n<p dir=\"auto\"><b>ALSR comprehensive test on portal: 1 h</b></p>\r\n\r\n<p dir=\"auto\"><b data-end=\"106\" data-start=\"70\">Data Collection for ALSR Testing: 2 h</b></p>\r\n\r\n<p data-end=\"178\" data-start=\"110\" dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-10-21T11:23:37.857000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohammad baybordi:\n<p dir=\"auto\">R&amp;D for security test: 1.5 h</p>\r\n\r\n<p dir=\"auto\">comprehensive test on ALSR: 2 h</p>\r\n\r\n<p dir=\"auto\">comprehensive test on ASR: 2 h</p>\r\n",
+              "created": "2025-10-21T11:26:26.570000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 37800,
+          "total_time_spent_formatted": "10h 30m"
+        },
+        {
+          "issue_key": "PLT-962",
+          "issue_summary": "R&D for Stress Testing AI Service",
+          "assignee": "mohammad baybordi",
+          "reporter": "mohammad baybordi",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14T07:26:41.830000+00:00",
+          "updated": "2025-10-27T05:01:01.007000+00:00",
+          "worklogs": [
+            {
+              "author": "mohammad baybordi",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-21T11:26:00+00:00",
+              "comment": "<p dir=\"auto\">meeting with Saeed and Seyed for requirment of stress test</p>\r\n"
+            },
+            {
+              "author": "mohammad baybordi",
+              "time_spent": "1d 4h",
+              "time_spent_seconds": 43200,
+              "started": "2025-10-22T04:33:00+00:00",
+              "comment": "<p dir=\"auto\">Research about strees test: 2 h<br>\r\nJmeter totrial: 3 h<br>\r\nlearning Jmeter Gui: 1 h<br>\r\nCoding Jmeter with java: 2 h<br>\r\nmeeting with Saeed and Sina about Jmeter Bug fix: 4 h</p>\r\n"
+            },
+            {
+              "author": "mohammad baybordi",
+              "time_spent": "1d 3h",
+              "time_spent_seconds": 39600,
+              "started": "2025-10-23T04:40:00+00:00",
+              "comment": "<p dir=\"auto\">Debuging HttpSampler, TestPlan and StandardJMeterEngine: 4 h<br>\r\nTesting simple API Post Method without Json: 2 h<br>\r\nReview other Programmer code on github: 3 h<br>\r\nReview other Programmer problem with Jmeter on StackOverFlow and redegin my code based on thier recomandation: 2&nbsp;h</p>\r\n"
+            },
+            {
+              "author": "mohammad baybordi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-24T04:47:00+00:00",
+              "comment": "<p dir=\"auto\">Implement interfaces on Jmeter to see if it helps to solve my problem (unfortunatlly it won't work): 3 h</p>\r\n"
+            },
+            {
+              "author": "mohammad baybordi",
+              "time_spent": "2h 30m",
+              "time_spent_seconds": 9000,
+              "started": "2025-10-25T04:59:00+00:00",
+              "comment": "<p dir=\"auto\">Research about&nbsp;Locust</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohammad baybordi:\n<p dir=\"auto\">meeting with Saeed and Seyed for requirment of stress test</p>\r\n",
+              "created": "2025-10-21T11:27:22.790000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohammad baybordi:\n<p dir=\"auto\">Research about strees test: 2 h<br>\r\nJmeter totrial: 3 h<br>\r\nlearning Jmeter Gui: 1 h<br>\r\nCoding Jmeter with java: 2 h<br>\r\nmeeting with Saeed and Sina about Jmeter Bug fix: 4 h</p>\r\n",
+              "created": "2025-10-25T04:37:45.253000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohammad baybordi:\n<p dir=\"auto\">Research about strees test: 2 h<br>\r\nJmeter totrial: 3 h<br>\r\nlearning Jmeter Gui: 1 h<br>\r\nCoding Jmeter with java: 2 h<br>\r\nmeeting with Saeed and Sina about Jmeter Bug fix: 4 h</p>\r\n",
+              "created": "2025-10-25T04:40:13.743000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohammad baybordi:\n<p dir=\"auto\">Debuging HttpSampler, TestPlan and StandardJMeterEngine: 4 h<br>\r\nTesting simple API Post Method without Json: 2 h<br>\r\nReview other Programmer code on github: 3 h<br>\r\nReview other Programmer problem with Jmeter on StackOverFlow and redegin my code based on thier recomandation: 2&nbsp;h</p>\r\n",
+              "created": "2025-10-25T04:46:24.567000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohammad baybordi:\n<p dir=\"auto\">Implement interfaces on Jmeter to see if it helps to solve my problem (unfortunatlly it won't work): 3 h</p>\r\n",
+              "created": "2025-10-25T04:49:19.543000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohammad baybordi:\n<p dir=\"auto\">Research about&nbsp;Locust</p>\r\n",
+              "created": "2025-10-27T05:01:01.007000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 106200,
+          "total_time_spent_formatted": "29h 30m"
+        },
+        {
+          "issue_key": "PLT-952",
+          "issue_summary": "Design and document reusable test scenarios for SCT, ALSR, ASR services",
+          "assignee": "mohammad baybordi",
+          "reporter": "mohammad baybordi",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": true,
+          "missing_fields": [],
+          "quality_score": 100.0,
+          "issues_found": [],
+          "created": "2025-10-14T05:03:29.343000+00:00",
+          "updated": "2025-10-26T11:21:27.870000+00:00",
+          "worklogs": [
+            {
+              "author": "mohammad baybordi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-15T06:32:00+00:00",
+              "comment": "<p dir=\"auto\">&nbsp;</p>\r\n\r\n<p dir=\"auto\">Design and document reusable test scenarios for ALSR</p>\r\n"
+            },
+            {
+              "author": "mohammad baybordi",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-19T04:56:00+00:00",
+              "comment": "<p dir=\"auto\">ALSR's scenarios&nbsp;added to KB report on:&nbsp;<a href=\"https://kb.bz91.ir/books/testing-scenario-samadi/page/snaryohay-samanh-mhor\" rel=\"noopener\" style=\"background-color: rgb(29, 33, 37); text-align: start; text-decoration: rgb(87, 157, 255); color: rgb(87, 157, 255);\"><span style=\"color:#ffffff\">https://kb.bz91.ir/books/testing-scenario-samadi/page/snaryohay-samanh-mhor</span></a><span style=\"color:#ffffff\">&nbsp;</span></p>\r\n"
+            },
+            {
+              "author": "mohammad baybordi",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-10-19T04:57:00+00:00",
+              "comment": "<p dir=\"auto\">R&amp;D for playwright automation test and prepare one test case with Playwright</p>\r\n"
+            },
+            {
+              "author": "mohammad baybordi",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-20T11:23:00+00:00",
+              "comment": "<p dir=\"auto\">Design ASR test scenorios&nbsp;</p>\r\n"
+            },
+            {
+              "author": "mohammad baybordi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-26T11:20:00+00:00",
+              "comment": "<p dir=\"auto\">Resarch and plan SCT scenarios<br>\r\nSCT scenarios added to KB</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohammad baybordi:\n<p dir=\"auto\">&nbsp;</p>\r\n\r\n<p dir=\"auto\">Design and document reusable test scenarios for ALSR</p>\r\n",
+              "created": "2025-10-18T06:32:38.273000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohammad baybordi:\n<p dir=\"auto\">ALSR's scenarios&nbsp;added to KB report on:&nbsp;<a href=\"https://kb.bz91.ir/books/testing-scenario-samadi/page/snaryohay-samanh-mhor\" rel=\"noopener\" style=\"background-color: rgb(29, 33, 37); text-align: start; text-decoration: rgb(87, 157, 255); color: rgb(87, 157, 255);\"><span style=\"color:#ffffff\">https://kb.bz91.ir/books/testing-scenario-samadi/page/snaryohay-samanh-mhor</span></a><span style=\"color:#ffffff\">&nbsp;</span></p>\r\n",
+              "created": "2025-10-20T04:56:53.067000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohammad baybordi:\n<p dir=\"auto\">R&amp;D for playwright automation test and prepare one test case with Playwright</p>\r\n",
+              "created": "2025-10-20T05:01:06.287000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohammad baybordi:\n<p dir=\"auto\">Design ASR test scenorios&nbsp;</p>\r\n",
+              "created": "2025-10-21T11:24:31.743000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohammad baybordi:\n<p dir=\"auto\">Resarch and plan SCT scenarios<br>\r\nSCT scenarios added to KB</p>\r\n",
+              "created": "2025-10-26T11:21:27.870000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 43200,
+          "total_time_spent_formatted": "12h"
+        },
+        {
+          "issue_key": "PLT-927",
+          "issue_summary": "Design Test Scenario Types for all Portal Service",
+          "assignee": "mohammad baybordi",
+          "reporter": "mohammad baybordi",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": true,
+          "missing_fields": [],
+          "quality_score": 100.0,
+          "issues_found": [],
+          "created": "2025-09-29T12:57:50.137000+00:00",
+          "updated": "2025-10-27T05:04:24.393000+00:00",
+          "worklogs": [
+            {
+              "author": "mohammad baybordi",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-10-04T11:04:00+00:00",
+              "comment": "<p dir=\"auto\">Creating the report in Word format</p>\r\n"
+            },
+            {
+              "author": "mohammad baybordi",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-25T05:03:00+00:00",
+              "comment": "<p dir=\"auto\">Edited based on review's comment</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohammad baybordi:\n<p dir=\"auto\">Creating the report in Word format</p>\r\n",
+              "created": "2025-10-04T11:05:03.693000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Saeed Samiei",
+              "body": "<p dir=\"auto\">Update based on feedback from the meeting.</p>\r\n",
+              "created": "2025-10-11T12:34:08.647000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "body": "<p dir=\"auto\">در فایل&nbsp;TestCase Senairo بعد از عنوان بخش 1 بلافاصله زیر بخش نوشته شده. بعد از مقدمه یک متن کوتاه به عنوان توضیحات آن بخش بیاید و بعد زیر بخش ها، بهتر است</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-10-25T06:52:40.313000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "body": "<p dir=\"auto\">در فایل&nbsp;QA R&amp;D هم بعد از عنوان بخش بلافاصله زیر بخش نوشته شده. بعد از هر بخش، یک متن کوتاه به عنوان توضیحات آن بخش بیاید و بعد زیر بخش ها، بهتر است</p>\r\n",
+              "created": "2025-10-25T06:58:26.273000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohammad baybordi",
+              "body": "<p dir=\"auto\">برای هر دو داکیومنت مقذمه لازم اضافه شد.</p>\r\n",
+              "created": "2025-10-25T09:58:03.200000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohammad baybordi:\n<p dir=\"auto\">Edited based on review's comment</p>\r\n",
+              "created": "2025-10-27T05:04:24.393000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 5400,
+          "total_time_spent_formatted": "1h 30m"
+        },
+        {
+          "issue_key": "PLT-912",
+          "issue_summary": "Compare our ALSR Service with Similar Services and Provide Report",
+          "assignee": "mohammad baybordi",
+          "reporter": "mohammad baybordi",
+          "status": "In Review",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": true,
+          "missing_fields": [],
+          "quality_score": 100.0,
+          "issues_found": [],
+          "created": "2025-09-29T11:26:45.203000+00:00",
+          "updated": "2025-10-27T06:12:29.810000+00:00",
+          "worklogs": [
+            {
+              "author": "mohammad baybordi",
+              "time_spent": "3h 30m",
+              "time_spent_seconds": 12600,
+              "started": "2025-09-30T06:26:00+00:00",
+              "comment": "<p data-end=\"87\" data-start=\"0\" dir=\"auto\">Meeting with Amirhossein to explain WER and CER and obtain sample input files: 1 hour</p>\r\n\r\n<p data-end=\"165\" data-start=\"89\" dir=\"auto\">Separating sample inputs and converting real audio files into JSON: 1 hour</p>\r\n\r\n<p data-end=\"221\" data-start=\"167\" dir=\"auto\">Running the sample on Arman Rayan company: 1.5 hours</p>\r\n\r\n<p data-end=\"259\" data-is-last-node=\"\" data-is-only-node=\"\" data-start=\"223\" dir=\"auto\">TIP: Internet was down until 11 o’clock</p>\r\n"
+            },
+            {
+              "author": "mohammad baybordi",
+              "time_spent": "5h",
+              "time_spent_seconds": 18000,
+              "started": "2025-10-01T06:33:00+00:00",
+              "comment": "<h6 class=\"sr-only\">&nbsp;</h6>\r\n\r\n<div class=\"[--thread-content-margin:--spacing(4)] mx-auto my-auto pb-10 px-(--thread-content-margin) text-base thread-lg:[--thread-content-margin:--spacing(16)] thread-sm:[--thread-content-margin:--spacing(6)]\">\r\n<div class=\"[--thread-content-max-width:40rem] agent-turn flex flex-1 flex-col focus-visible:outline-hidden group/turn-messages max-w-(--thread-content-max-width) min-w-0 mx-auto relative thread-lg:[--thread-content-max-width:48rem] w-full\" tabindex=\"-1\">\r\n<div class=\"flex flex-col grow max-w-full\">\r\n<div class=\"[.text-message+&amp;]:mt-5 break-words flex flex-col gap-2 items-end min-h-8 relative text-message text-start w-full whitespace-normal\" data-message-author-role=\"assistant\" data-message-id=\"dda72009-4c0f-4cb3-a0e3-522e1384137b\" data-message-model-slug=\"gpt-5\" dir=\"auto\">\r\n<div class=\"empty:hidden first:pt-[3px] flex flex-col gap-1 w-full\">\r\n<div class=\"break-words dark dark:prose-invert markdown markdown-new-styling prose w-full\">\r\n<p data-end=\"50\" data-start=\"0\" dir=\"auto\">Creating and formatting the Excel file: 0.5 hour</p>\r\n\r\n<p data-end=\"106\" data-start=\"52\" dir=\"auto\">Running sample data on Paya and Part models: 2 hours</p>\r\n\r\n<p data-end=\"163\" data-start=\"108\" dir=\"auto\">Writing a program to calculate WER and CER: 1.5 hours</p>\r\n\r\n<p data-end=\"193\" data-is-last-node=\"\" data-is-only-node=\"\" data-start=\"165\" dir=\"auto\">Meeting with Yaser: 1 hour</p>\r\n</div>\r\n</div>\r\n</div>\r\n</div>\r\n</div>\r\n</div>\r\n"
+            },
+            {
+              "author": "mohammad baybordi",
+              "time_spent": "5h 30m",
+              "time_spent_seconds": 19800,
+              "started": "2025-10-04T10:58:00+00:00",
+              "comment": "<p data-end=\"45\" data-start=\"0\" dir=\"auto\">Creating the report in Word format: 3 hours</p>\r\n\r\n<p data-end=\"118\" data-start=\"47\" dir=\"auto\">Testing response speed of Paya, Part, and Arman Rayan systems: 1 hour</p>\r\n\r\n<p data-end=\"149\" data-is-last-node=\"\" data-is-only-node=\"\" data-start=\"120\" dir=\"auto\">Normalizing data: 1.5 hours</p>\r\n"
+            },
+            {
+              "author": "mohammad baybordi",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-05T07:22:00+00:00",
+              "comment": "<p dir=\"auto\">Making PowerPoint silde from report of comparison of our ALSR service with Part and ArmanRayan</p>\r\n"
+            },
+            {
+              "author": "mohammad baybordi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-08T05:31:00+00:00",
+              "comment": "<p dir=\"auto\">The requested revisions have been applied to the Word report, including the comparison of the three texts and the separation of WER and CER.</p>\r\n"
+            },
+            {
+              "author": "mohammad baybordi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-12T07:03:00+00:00",
+              "comment": "<p dir=\"auto\">meeting with saeed: 1.5 h<br>\r\nedit word file: 1.5 h</p>\r\n"
+            },
+            {
+              "author": "mohammad baybordi",
+              "time_spent": "2h 30m",
+              "time_spent_seconds": 9000,
+              "started": "2025-10-08T09:01:00+00:00",
+              "comment": "<p dir=\"auto\">edit&nbsp;گزارش مقایسه سرویس تبدیل صوت به متن.docx based on Saeed's comments</p>\r\n"
+            },
+            {
+              "author": "mohammad baybordi",
+              "time_spent": "2h 30m",
+              "time_spent_seconds": 9000,
+              "started": "2025-10-26T11:18:00+00:00",
+              "comment": "<article class=\"text-token-text-primary w-full focus:outline-none [--shadow-height:45px] has-data-writing-block:pointer-events-none has-data-writing-block:-mt-(--shadow-height) has-data-writing-block:pt-(--shadow-height) [&amp;:has([data-writing-block])&gt;*]:pointer-events-auto [content-visibility:auto] supports-[content-visibility:auto]:[contain-intrinsic-size:auto_100lvh] scroll-mt-[calc(var(--header-height)+min(200px,max(70px,20svh)))]\" data-scroll-anchor=\"true\" data-testid=\"conversation-turn-6\" data-turn=\"assistant\" data-turn-id=\"request-WEB:e9fd8c39-86d5-4cfd-9706-16413587147c-9\" dir=\"auto\" tabindex=\"-1\">\r\n<div class=\"[--thread-content-margin:--spacing(4)] mx-auto my-auto pb-10 px-(--thread-content-margin) text-base thread-lg:[--thread-content-margin:--spacing(16)] thread-sm:[--thread-content-margin:--spacing(6)]\">\r\n<div class=\"[--thread-content-max-width:40rem] agent-turn flex flex-1 flex-col focus-visible:outline-hidden group/turn-messages max-w-(--thread-content-max-width) min-w-0 mx-auto relative thread-lg:[--thread-content-max-width:48rem] w-full\" tabindex=\"-1\">\r\n<div class=\"flex flex-col grow max-w-full\">\r\n<div class=\"[.text-message+&amp;]:mt-1 break-words flex flex-col gap-2 items-end min-h-8 relative text-message text-start w-full whitespace-normal\" data-message-author-role=\"assistant\" data-message-id=\"1260c928-7589-483a-a42d-7cde7225205b\" data-message-model-slug=\"gpt-5\" dir=\"auto\">\r\n<div class=\"empty:hidden first:pt-[1px] flex flex-col gap-1 w-full\">\r\n<div class=\"break-words dark dark:prose-invert markdown markdown-new-styling prose w-full\">\r\n<p data-end=\"97\" data-is-last-node=\"\" data-is-only-node=\"\" data-start=\"0\" dir=\"auto\">The mentioned revisions were made, and the average CER and WER chart was added to the conclusion.</p>\r\n</div>\r\n</div>\r\n</div>\r\n</div>\r\n\r\n<div class=\"flex justify-start min-h-[46px] z-0\">&nbsp;</div>\r\n\r\n<div class=\"empty:hidden mt-3 w-full\">\r\n<div class=\"text-center\">&nbsp;</div>\r\n</div>\r\n</div>\r\n</div>\r\n</article>\r\n\r\n<div aria-hidden=\"true\" class=\"h-px pointer-events-none w-px\" data-edge=\"true\">&nbsp;</div>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohammad baybordi:\n<p data-end=\"87\" data-start=\"0\" dir=\"auto\">Meeting with Amirhossein to explain WER and CER and obtain sample input files: 1 hour</p>\r\n\r\n<p data-end=\"165\" data-start=\"89\" dir=\"auto\">Separating sample inputs and converting real audio files into JSON: 1 hour</p>\r\n\r\n<p data-end=\"221\" data-start=\"167\" dir=\"auto\">Running the sample on Arman Rayan company: 1.5 hours</p>\r\n\r\n<p data-end=\"259\" data-is-last-node=\"\" data-is-only-node=\"\" data-start=\"223\" dir=\"auto\">TIP: Internet was down until 11 o’clock</p>\r\n",
+              "created": "2025-10-04T06:32:29.710000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohammad baybordi:\n<h6 class=\"sr-only\">&nbsp;</h6>\r\n\r\n<div class=\"[--thread-content-margin:--spacing(4)] mx-auto my-auto pb-10 px-(--thread-content-margin) text-base thread-lg:[--thread-content-margin:--spacing(16)] thread-sm:[--thread-content-margin:--spacing(6)]\">\r\n<div class=\"[--thread-content-max-width:40rem] agent-turn flex flex-1 flex-col focus-visible:outline-hidden group/turn-messages max-w-(--thread-content-max-width) min-w-0 mx-auto relative thread-lg:[--thread-content-max-width:48rem] w-full\" tabindex=\"-1\">\r\n<div class=\"flex flex-col grow max-w-full\">\r\n<div class=\"[.text-message+&amp;]:mt-5 break-words flex flex-col gap-2 items-end min-h-8 relative text-message text-start w-full whitespace-normal\" data-message-author-role=\"assistant\" data-message-id=\"dda72009-4c0f-4cb3-a0e3-522e1384137b\" data-message-model-slug=\"gpt-5\" dir=\"auto\">\r\n<div class=\"empty:hidden first:pt-[3px] flex flex-col gap-1 w-full\">\r\n<div class=\"break-words dark dark:prose-invert markdown markdown-new-styling prose w-full\">\r\n<p data-end=\"50\" data-start=\"0\" dir=\"auto\">Creating and formatting the Excel file: 0.5 hour</p>\r\n\r\n<p data-end=\"106\" data-start=\"52\" dir=\"auto\">Running sample data on Paya and Part models: 2 hours</p>\r\n\r\n<p data-end=\"163\" data-start=\"108\" dir=\"auto\">Writing a program to calculate WER and CER: 1.5 hours</p>\r\n\r\n<p data-end=\"193\" data-is-last-node=\"\" data-is-only-node=\"\" data-start=\"165\" dir=\"auto\">Meeting with Yaser: 1 hour</p>\r\n</div>\r\n</div>\r\n</div>\r\n</div>\r\n</div>\r\n</div>\r\n",
+              "created": "2025-10-04T06:39:36.267000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohammad baybordi:\n<p data-end=\"45\" data-start=\"0\" dir=\"auto\">Creating the report in Word format: 3 hours</p>\r\n\r\n<p data-end=\"118\" data-start=\"47\" dir=\"auto\">Testing response speed of Paya, Part, and Arman Rayan systems: 1 hour</p>\r\n\r\n<p data-end=\"149\" data-is-last-node=\"\" data-is-only-node=\"\" data-start=\"120\" dir=\"auto\">Normalizing data: 1.5 hours</p>\r\n",
+              "created": "2025-10-04T11:04:10.047000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohammad baybordi:\n<p dir=\"auto\">Making PowerPoint silde from report of comparison of our ALSR service with Part and ArmanRayan</p>\r\n",
+              "created": "2025-10-05T07:24:38.810000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Saeed Samiei",
+              "body": "<p dir=\"auto\">توی هر مثال بخش هایی که اشتباه دارن رو زیرش خط بکش!<br>\r\n&nbsp;</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-10-07T14:10:50.643000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Saeed Samiei",
+              "body": "<p dir=\"auto\">جدول مقابسه رو باید واضح تر کنیم. جدا کنیم WER و CER که به نظر نیاد داریم این دوتا metric&nbsp; رو باهم مقایسه میکنیم.</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-10-07T14:16:09.320000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Saeed Samiei",
+              "body": "<p dir=\"auto\">نمودار هایی که گذاشتی کیفیتش کمه&nbsp;</p>\r\n",
+              "created": "2025-10-07T14:16:40.110000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Saeed Samiei",
+              "body": "<p dir=\"auto\">بقیش خوبه&nbsp;</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-10-07T14:17:00.067000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohammad baybordi:\n<p dir=\"auto\">The requested revisions have been applied to the Word report, including the comparison of the three texts and the separation of WER and CER.</p>\r\n",
+              "created": "2025-10-11T05:33:00.350000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohammad baybordi:\n<p dir=\"auto\">meeting with saeed: 1.5 h<br>\r\nedit word file: 1.5 h</p>\r\n",
+              "created": "2025-10-12T07:04:39.820000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohammad baybordi:\n<p dir=\"auto\">edit&nbsp;گزارش مقایسه سرویس تبدیل صوت به متن.docx based on Saeed's comments</p>\r\n",
+              "created": "2025-10-13T09:03:17.830000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mostafa Bazzaz",
+              "body": "<p dir=\"auto\">Check the spelling</p>\r\n",
+              "created": "2025-10-14T07:33:55.843000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mostafa Bazzaz",
+              "body": "<p dir=\"auto\">Check the spelling. E.g., \"مثال نزدهم\"</p>\r\n",
+              "created": "2025-10-19T12:01:50.767000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mostafa Bazzaz",
+              "body": "<p dir=\"auto\">After \"مقایسه سرویس تبدیل متن به صوت در 21 نمونه\", add a new chart to compare average value of WER and CER for all companies.</p>\r\n\r\n<p dir=\"auto\">Compare the average value of WER and CER for all companies in \"Conclusion\" section of the word document.</p>\r\n",
+              "created": "2025-10-25T21:33:38.050000+00:00",
+              "updated": "2025-10-25T21:39:37.707000+00:00"
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohammad baybordi:\n<article class=\"text-token-text-primary w-full focus:outline-none [--shadow-height:45px] has-data-writing-block:pointer-events-none has-data-writing-block:-mt-(--shadow-height) has-data-writing-block:pt-(--shadow-height) [&amp;:has([data-writing-block])&gt;*]:pointer-events-auto [content-visibility:auto] supports-[content-visibility:auto]:[contain-intrinsic-size:auto_100lvh] scroll-mt-[calc(var(--header-height)+min(200px,max(70px,20svh)))]\" data-scroll-anchor=\"true\" data-testid=\"conversation-turn-6\" data-turn=\"assistant\" data-turn-id=\"request-WEB:e9fd8c39-86d5-4cfd-9706-16413587147c-9\" dir=\"auto\" tabindex=\"-1\">\r\n<div class=\"[--thread-content-margin:--spacing(4)] mx-auto my-auto pb-10 px-(--thread-content-margin) text-base thread-lg:[--thread-content-margin:--spacing(16)] thread-sm:[--thread-content-margin:--spacing(6)]\">\r\n<div class=\"[--thread-content-max-width:40rem] agent-turn flex flex-1 flex-col focus-visible:outline-hidden group/turn-messages max-w-(--thread-content-max-width) min-w-0 mx-auto relative thread-lg:[--thread-content-max-width:48rem] w-full\" tabindex=\"-1\">\r\n<div class=\"flex flex-col grow max-w-full\">\r\n<div class=\"[.text-message+&amp;]:mt-1 break-words flex flex-col gap-2 items-end min-h-8 relative text-message text-start w-full whitespace-normal\" data-message-author-role=\"assistant\" data-message-id=\"1260c928-7589-483a-a42d-7cde7225205b\" data-message-model-slug=\"gpt-5\" dir=\"auto\">\r\n<div class=\"empty:hidden first:pt-[1px] flex flex-col gap-1 w-full\">\r\n<div class=\"break-words dark dark:prose-invert markdown markdown-new-styling prose w-full\">\r\n<p data-end=\"97\" data-is-last-node=\"\" data-is-only-node=\"\" data-start=\"0\" dir=\"auto\">The mentioned revisions were made, and the average CER and WER chart was added to the conclusion.</p>\r\n</div>\r\n</div>\r\n</div>\r\n</div>\r\n\r\n<div class=\"flex justify-start min-h-[46px] z-0\">&nbsp;</div>\r\n\r\n<div class=\"empty:hidden mt-3 w-full\">\r\n<div class=\"text-center\">&nbsp;</div>\r\n</div>\r\n</div>\r\n</div>\r\n</article>\r\n\r\n<div aria-hidden=\"true\" class=\"h-px pointer-events-none w-px\" data-edge=\"true\">&nbsp;</div>\r\n",
+              "created": "2025-10-26T11:19:03.923000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 97200,
+          "total_time_spent_formatted": "27h"
+        },
+        {
+          "issue_key": "PLT-907",
+          "issue_summary": "Test and Validate AI Services on Portal ",
+          "assignee": "mohammad baybordi",
+          "reporter": "mohammad baybordi",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": true,
+          "missing_fields": [],
+          "quality_score": 100.0,
+          "issues_found": [],
+          "created": "2025-09-29T10:56:17.370000+00:00",
+          "updated": "2025-10-26T18:14:16.040000+00:00",
+          "worklogs": [
+            {
+              "author": "mohammad baybordi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-11T05:08:00+00:00",
+              "comment": "<p dir=\"auto\">testing 2 AI servises&nbsp;</p>\r\n\r\n<table border=\"1\" cellpadding=\"0\" cellspacing=\"0\" dir=\"RTL\" style=\"border-collapse:collapse; width:71pt\">\r\n\t<colgroup>\r\n\t\t<col style=\"width: 71pt;\" width=\"94\">\r\n\t</colgroup>\r\n\t<tbody>\r\n\t\t<tr height=\"40\">\r\n\t\t\t<td class=\"xl63\" dir=\"LTR\" height=\"40\" style=\"background-color:#ddebf7; background:#ddebf7; border-bottom:0.5pt solid #9bc2e6; border-image:initial; border-left:none; border-right:none; border-top:0.5pt solid #9bc2e6; color:black; font-family:Calibri,sans-serif; font-size:11pt; font-style:normal; font-weight:400; height:30pt; padding-left:1px; padding-right:1px; padding-top:1px; text-align:center; text-decoration:none; vertical-align:middle; white-space:normal; width:71pt\" width=\"94\">Speaker recognition</td>\r\n\t\t</tr>\r\n\t\t<tr height=\"40\">\r\n\t\t\t<td class=\"xl63\" dir=\"LTR\" height=\"40\" style=\"border-bottom:0.5pt solid #9bc2e6; border-image:initial; border-left:none; border-right:none; border-top:0.5pt solid #9bc2e6; color:black; font-family:Calibri,sans-serif; font-size:11pt; font-style:normal; font-weight:400; height:30pt; padding-left:1px; padding-right:1px; padding-top:1px; text-align:center; text-decoration:none; vertical-align:middle; white-space:normal; width:71pt\" width=\"94\">Speech Separation</td>\r\n\t\t</tr>\r\n\t</tbody>\r\n</table>\r\n"
+            },
+            {
+              "author": "mohammad baybordi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-07T05:28:00+00:00",
+              "comment": "<p dir=\"auto\">&nbsp;</p>\r\n\r\n<p dir=\"auto\" style=\"text-align:start\">testing 2 AI servises&nbsp;</p>\r\n\r\n<table border=\"1\" cellpadding=\"0\" cellspacing=\"0\" dir=\"RTL\" style=\"-webkit-text-stroke-width:0px; background-color:#1d2125; border-collapse:collapse; color:#b6c2cf; float:none !important; font-family:-apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,Roboto,Oxygen,Ubuntu,&quot;Fira Sans&quot;,&quot;Droid Sans&quot;,&quot;Helvetica Neue&quot;,sans-serif; font-size:14px; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; margin:1em 0px; orphans:2; text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-decoration-thickness:initial; text-transform:none; white-space:normal; widows:2; width:71pt; word-spacing:0px\">\r\n\t<colgroup>\r\n\t\t<col style=\"width: 71pt;\" width=\"94\">\r\n\t</colgroup>\r\n\t<tbody>\r\n\t\t<tr height=\"40\">\r\n\t\t\t<td class=\"xl63\" dir=\"LTR\" height=\"40\" style=\"background-color:#ddebf7; background:#ddebf7; border-bottom:0.5pt solid #9bc2e6; border-image:initial; border-left:none; border-right:none; border-top:0.5pt solid #9bc2e6; color:black; font-family:Calibri,sans-serif; font-size:11pt; font-style:normal; font-weight:400; height:30pt; padding-left:1px; padding-right:1px; padding-top:1px; text-align:center; text-decoration:none; vertical-align:middle; white-space:normal; width:71pt\" width=\"94\">Speaker recognition</td>\r\n\t\t</tr>\r\n\t\t<tr height=\"40\">\r\n\t\t\t<td class=\"xl63\" dir=\"LTR\" height=\"40\" style=\"border-bottom:0.5pt solid #9bc2e6; border-image:initial; border-left:none; border-right:none; border-top:0.5pt solid #9bc2e6; color:black; font-family:Calibri,sans-serif; font-size:11pt; font-style:normal; font-weight:400; height:30pt; padding-left:1px; padding-right:1px; padding-top:1px; text-align:center; text-decoration:none; vertical-align:middle; white-space:normal; width:71pt\" width=\"94\">Speech Separation</td>\r\n\t\t</tr>\r\n\t</tbody>\r\n</table>\r\n"
+            },
+            {
+              "author": "mohammad baybordi",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-10-12T07:09:00+00:00",
+              "comment": "<p dir=\"auto\">testing ai services: 4 h<br>\r\n&nbsp;</p>\r\n\r\n<table border=\"1\" cellpadding=\"0\" cellspacing=\"0\" dir=\"RTL\" style=\"border-collapse:collapse; width:71pt\">\r\n\t<colgroup>\r\n\t\t<col style=\"width: 71pt;\" width=\"94\">\r\n\t</colgroup>\r\n\t<tbody>\r\n\t\t<tr height=\"60\">\r\n\t\t\t<td class=\"xl65\" dir=\"LTR\" height=\"60\" style=\"border-bottom:0.5pt solid #9bc2e6; border-image:initial; border-left:none; border-right:none; border-top:0.5pt solid #9bc2e6; color:black; font-family:Calibri,sans-serif; font-size:11pt; font-style:normal; font-weight:400; height:45pt; padding-left:1px; padding-right:1px; padding-top:1px; text-align:center; text-decoration:none; vertical-align:middle; white-space:normal; width:71pt\" width=\"94\">Speech Emotion Classifier</td>\r\n\t\t</tr>\r\n\t\t<tr height=\"80\">\r\n\t\t\t<td class=\"xl65\" dir=\"LTR\" height=\"80\" style=\"border-bottom:0.5pt solid #9bc2e6; border-image:initial; border-left:none; border-right:none; border-top:0.5pt solid #9bc2e6; color:black; font-family:Calibri,sans-serif; font-size:11pt; font-style:normal; font-weight:400; height:60pt; padding-left:1px; padding-right:1px; padding-top:1px; text-align:center; text-decoration:none; vertical-align:middle; white-space:normal; width:71pt\" width=\"94\">Face Attribute Recognition</td>\r\n\t\t</tr>\r\n\t\t<tr height=\"340\">\r\n\t\t\t<td class=\"xl66\" dir=\"LTR\" height=\"340\" style=\"background-color:red; background:red; border-bottom:0.5pt solid #9bc2e6; border-image:initial; border-left:none; border-right:none; border-top:0.5pt solid #9bc2e6; color:black; font-family:Calibri,sans-serif; font-size:11pt; font-style:normal; font-weight:400; height:255pt; padding-left:1px; padding-right:1px; padding-top:1px; text-align:center; text-decoration:none; vertical-align:middle; white-space:normal; width:71pt\" width=\"94\">Face Super Resolution</td>\r\n\t\t</tr>\r\n\t\t<tr height=\"40\">\r\n\t\t\t<td class=\"xl65\" dir=\"LTR\" height=\"40\" style=\"border-bottom:0.5pt solid #9bc2e6; border-image:initial; border-left:none; border-right:none; border-top:0.5pt solid #9bc2e6; color:black; font-family:Calibri,sans-serif; font-size:11pt; font-style:normal; font-weight:400; height:30pt; padding-left:1px; padding-right:1px; padding-top:1px; text-align:center; text-decoration:none; vertical-align:middle; white-space:normal; width:71pt\" width=\"94\">ALSR&nbsp;</td>\r\n\t\t</tr>\r\n\t\t<tr height=\"60\">\r\n\t\t\t<td class=\"xl65\" dir=\"LTR\" height=\"60\" style=\"border-bottom:0.5pt solid #9bc2e6; border-image:initial; border-left:none; border-right:none; border-top:0.5pt solid #9bc2e6; color:black; font-family:Calibri,sans-serif; font-size:11pt; font-style:normal; font-weight:400; height:45pt; padding-left:1px; padding-right:1px; padding-top:1px; text-align:center; text-decoration:none; vertical-align:middle; white-space:normal; width:71pt\" width=\"94\">Speech Conversation Transcription</td>\r\n\t\t</tr>\r\n\t</tbody>\r\n</table>\r\n"
+            },
+            {
+              "author": "mohammad baybordi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-11T08:54:00+00:00",
+              "comment": "<p dir=\"auto\">testing 3 ai services</p>\r\n"
+            },
+            {
+              "author": "mohammad baybordi",
+              "time_spent": "4h 30m",
+              "time_spent_seconds": 16200,
+              "started": "2025-10-14T10:41:00+00:00",
+              "comment": "<p dir=\"auto\">testing following ai services ATC, ATS, NER.</p>\r\n"
+            },
+            {
+              "author": "mohammad baybordi",
+              "time_spent": "2h 30m",
+              "time_spent_seconds": 9000,
+              "started": "2025-10-15T06:19:00+00:00",
+              "comment": "<p dir=\"auto\">testing two remainig AI text services</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "mohammad baybordi",
+              "body": "<img class='emoticon' src='https://jira.bz91.ir/images/icons/emoticons/flag.png' height='16' width='16' align='absmiddle' alt='' border='0'> Flag added\n\n<article class=\"text-token-text-primary w-full focus:outline-none scroll-mt-[calc(var(--header-height)+min(200px,max(70px,20svh)))]\" data-scroll-anchor=\"true\" data-testid=\"conversation-turn-12\" data-turn=\"assistant\" data-turn-id=\"369adf2d-422d-46c9-bd90-5ac6a3f446bf\" dir=\"auto\" tabindex=\"-1\">\n<div class=\"[--thread-content-margin:--spacing(4)] mx-auto my-auto pb-10 px-(--thread-content-margin) text-base thread-lg:[--thread-content-margin:--spacing(16)] thread-sm:[--thread-content-margin:--spacing(6)]\">\n<div class=\"[--thread-content-max-width:40rem] agent-turn flex flex-1 flex-col focus-visible:outline-hidden group/turn-messages max-w-(--thread-content-max-width) min-w-0 mx-auto relative thread-lg:[--thread-content-max-width:48rem] w-full\" tabindex=\"-1\">\n<div class=\"flex flex-col grow max-w-full\">\n<div class=\"[.text-message+&amp;]:mt-5 break-words flex flex-col gap-2 items-end min-h-8 relative text-message text-start w-full whitespace-normal\" data-message-author-role=\"assistant\" data-message-id=\"4d37c073-3b0c-4d39-995b-632bb6bb747c\" data-message-model-slug=\"gpt-5\" dir=\"auto\">\n<div class=\"empty:hidden first:pt-[1px] flex flex-col gap-1 w-full\">\n<div class=\"break-words dark dark:prose-invert markdown markdown-new-styling prose w-full\">\n<p data-end=\"82\" data-is-last-node=\"\" data-is-only-node=\"\" data-start=\"0\" dir=\"auto\">Since yesterday, the portal has not been able to upload files due to closed ports.</p>\n</div>\n</div>\n</div>\n</div>\n\n<div class=\"flex justify-start min-h-[46px] z-0\">&nbsp;</div>\n\n<div class=\"empty:hidden mt-3 w-full\">\n<div class=\"text-center\">&nbsp;</div>\n</div>\n</div>\n</div>\n</article>\n\n<div aria-hidden=\"true\" class=\"h-px pointer-events-none w-px\" data-edge=\"true\">&nbsp;</div>",
+              "created": "2025-10-06T10:57:38.117000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohammad baybordi:\n<p dir=\"auto\">testing 2 AI servises&nbsp;</p>\r\n\r\n<table border=\"1\" cellpadding=\"0\" cellspacing=\"0\" dir=\"RTL\" style=\"border-collapse:collapse; width:71pt\">\r\n\t<colgroup>\r\n\t\t<col style=\"width: 71pt;\" width=\"94\">\r\n\t</colgroup>\r\n\t<tbody>\r\n\t\t<tr height=\"40\">\r\n\t\t\t<td class=\"xl63\" dir=\"LTR\" height=\"40\" style=\"background-color:#ddebf7; background:#ddebf7; border-bottom:0.5pt solid #9bc2e6; border-image:initial; border-left:none; border-right:none; border-top:0.5pt solid #9bc2e6; color:black; font-family:Calibri,sans-serif; font-size:11pt; font-style:normal; font-weight:400; height:30pt; padding-left:1px; padding-right:1px; padding-top:1px; text-align:center; text-decoration:none; vertical-align:middle; white-space:normal; width:71pt\" width=\"94\">Speaker recognition</td>\r\n\t\t</tr>\r\n\t\t<tr height=\"40\">\r\n\t\t\t<td class=\"xl63\" dir=\"LTR\" height=\"40\" style=\"border-bottom:0.5pt solid #9bc2e6; border-image:initial; border-left:none; border-right:none; border-top:0.5pt solid #9bc2e6; color:black; font-family:Calibri,sans-serif; font-size:11pt; font-style:normal; font-weight:400; height:30pt; padding-left:1px; padding-right:1px; padding-top:1px; text-align:center; text-decoration:none; vertical-align:middle; white-space:normal; width:71pt\" width=\"94\">Speech Separation</td>\r\n\t\t</tr>\r\n\t</tbody>\r\n</table>\r\n",
+              "created": "2025-10-11T05:27:01.250000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohammad baybordi:\n<p dir=\"auto\">&nbsp;</p>\r\n\r\n<p dir=\"auto\" style=\"text-align:start\">testing 2 AI servises&nbsp;</p>\r\n\r\n<table border=\"1\" cellpadding=\"0\" cellspacing=\"0\" dir=\"RTL\" style=\"-webkit-text-stroke-width:0px; background-color:#1d2125; border-collapse:collapse; color:#b6c2cf; float:none !important; font-family:-apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,Roboto,Oxygen,Ubuntu,&quot;Fira Sans&quot;,&quot;Droid Sans&quot;,&quot;Helvetica Neue&quot;,sans-serif; font-size:14px; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; margin:1em 0px; orphans:2; text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-decoration-thickness:initial; text-transform:none; white-space:normal; widows:2; width:71pt; word-spacing:0px\">\r\n\t<colgroup>\r\n\t\t<col style=\"width: 71pt;\" width=\"94\">\r\n\t</colgroup>\r\n\t<tbody>\r\n\t\t<tr height=\"40\">\r\n\t\t\t<td class=\"xl63\" dir=\"LTR\" height=\"40\" style=\"background-color:#ddebf7; background:#ddebf7; border-bottom:0.5pt solid #9bc2e6; border-image:initial; border-left:none; border-right:none; border-top:0.5pt solid #9bc2e6; color:black; font-family:Calibri,sans-serif; font-size:11pt; font-style:normal; font-weight:400; height:30pt; padding-left:1px; padding-right:1px; padding-top:1px; text-align:center; text-decoration:none; vertical-align:middle; white-space:normal; width:71pt\" width=\"94\">Speaker recognition</td>\r\n\t\t</tr>\r\n\t\t<tr height=\"40\">\r\n\t\t\t<td class=\"xl63\" dir=\"LTR\" height=\"40\" style=\"border-bottom:0.5pt solid #9bc2e6; border-image:initial; border-left:none; border-right:none; border-top:0.5pt solid #9bc2e6; color:black; font-family:Calibri,sans-serif; font-size:11pt; font-style:normal; font-weight:400; height:30pt; padding-left:1px; padding-right:1px; padding-top:1px; text-align:center; text-decoration:none; vertical-align:middle; white-space:normal; width:71pt\" width=\"94\">Speech Separation</td>\r\n\t\t</tr>\r\n\t</tbody>\r\n</table>\r\n",
+              "created": "2025-10-11T05:29:03.263000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohammad baybordi:\n<p dir=\"auto\">testing ai services: 4 h<br>\r\n&nbsp;</p>\r\n\r\n<table border=\"1\" cellpadding=\"0\" cellspacing=\"0\" dir=\"RTL\" style=\"border-collapse:collapse; width:71pt\">\r\n\t<colgroup>\r\n\t\t<col style=\"width: 71pt;\" width=\"94\">\r\n\t</colgroup>\r\n\t<tbody>\r\n\t\t<tr height=\"60\">\r\n\t\t\t<td class=\"xl65\" dir=\"LTR\" height=\"60\" style=\"border-bottom:0.5pt solid #9bc2e6; border-image:initial; border-left:none; border-right:none; border-top:0.5pt solid #9bc2e6; color:black; font-family:Calibri,sans-serif; font-size:11pt; font-style:normal; font-weight:400; height:45pt; padding-left:1px; padding-right:1px; padding-top:1px; text-align:center; text-decoration:none; vertical-align:middle; white-space:normal; width:71pt\" width=\"94\">Speech Emotion Classifier</td>\r\n\t\t</tr>\r\n\t\t<tr height=\"80\">\r\n\t\t\t<td class=\"xl65\" dir=\"LTR\" height=\"80\" style=\"border-bottom:0.5pt solid #9bc2e6; border-image:initial; border-left:none; border-right:none; border-top:0.5pt solid #9bc2e6; color:black; font-family:Calibri,sans-serif; font-size:11pt; font-style:normal; font-weight:400; height:60pt; padding-left:1px; padding-right:1px; padding-top:1px; text-align:center; text-decoration:none; vertical-align:middle; white-space:normal; width:71pt\" width=\"94\">Face Attribute Recognition</td>\r\n\t\t</tr>\r\n\t\t<tr height=\"340\">\r\n\t\t\t<td class=\"xl66\" dir=\"LTR\" height=\"340\" style=\"background-color:red; background:red; border-bottom:0.5pt solid #9bc2e6; border-image:initial; border-left:none; border-right:none; border-top:0.5pt solid #9bc2e6; color:black; font-family:Calibri,sans-serif; font-size:11pt; font-style:normal; font-weight:400; height:255pt; padding-left:1px; padding-right:1px; padding-top:1px; text-align:center; text-decoration:none; vertical-align:middle; white-space:normal; width:71pt\" width=\"94\">Face Super Resolution</td>\r\n\t\t</tr>\r\n\t\t<tr height=\"40\">\r\n\t\t\t<td class=\"xl65\" dir=\"LTR\" height=\"40\" style=\"border-bottom:0.5pt solid #9bc2e6; border-image:initial; border-left:none; border-right:none; border-top:0.5pt solid #9bc2e6; color:black; font-family:Calibri,sans-serif; font-size:11pt; font-style:normal; font-weight:400; height:30pt; padding-left:1px; padding-right:1px; padding-top:1px; text-align:center; text-decoration:none; vertical-align:middle; white-space:normal; width:71pt\" width=\"94\">ALSR&nbsp;</td>\r\n\t\t</tr>\r\n\t\t<tr height=\"60\">\r\n\t\t\t<td class=\"xl65\" dir=\"LTR\" height=\"60\" style=\"border-bottom:0.5pt solid #9bc2e6; border-image:initial; border-left:none; border-right:none; border-top:0.5pt solid #9bc2e6; color:black; font-family:Calibri,sans-serif; font-size:11pt; font-style:normal; font-weight:400; height:45pt; padding-left:1px; padding-right:1px; padding-top:1px; text-align:center; text-decoration:none; vertical-align:middle; white-space:normal; width:71pt\" width=\"94\">Speech Conversation Transcription</td>\r\n\t\t</tr>\r\n\t</tbody>\r\n</table>\r\n",
+              "created": "2025-10-12T07:11:41.670000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohammad baybordi:\n<p dir=\"auto\">testing 3 ai services</p>\r\n",
+              "created": "2025-10-13T08:55:42.243000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohammad baybordi:\n<p dir=\"auto\">testing following ai services ATC, ATS, NER.</p>\r\n",
+              "created": "2025-10-14T10:45:49.257000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohammad baybordi:\n<p dir=\"auto\">testing two remainig AI text services</p>\r\n",
+              "created": "2025-10-18T06:22:14.317000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Saeed Samiei",
+              "body": "<p dir=\"auto\">سند تست نهایی کجاست؟</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-10-19T15:56:38.107000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohammad baybordi",
+              "body": "<p dir=\"auto\">سند این تسک همین فایل اکسلی هست که داخلش پیوست شده و این تسک برای تست اولیه همه سرویس ها بود.<br>\r\nتست نهایی ALSR SCT&nbsp;تسک PLT-969 هست که هنوز done نشده.</p>\r\n",
+              "created": "2025-10-20T06:10:14.840000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohammad baybordi",
+              "body": "<p dir=\"auto\">همچنین ستد این تسک برای فرشید جهت انجام&nbsp;اصلاحات&nbsp;ارسال شده است.</p>\r\n",
+              "created": "2025-10-20T06:11:28.583000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 72000,
+          "total_time_spent_formatted": "20h"
+        },
+        {
+          "issue_key": "PLT-905",
+          "issue_summary": "R&D: Design and Planning of QA Unit and Testing System for AI Team",
+          "assignee": "mohammad baybordi",
+          "reporter": "mohammad baybordi",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": true,
+          "missing_fields": [],
+          "quality_score": 100.0,
+          "issues_found": [],
+          "created": "2025-09-29T10:45:04.730000+00:00",
+          "updated": "2025-10-27T05:03:15.210000+00:00",
+          "worklogs": [
+            {
+              "author": "mohammad baybordi",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-05T07:03:00+00:00",
+              "comment": "<article class=\"text-token-text-primary w-full focus:outline-none scroll-mt-[calc(var(--header-height)+min(200px,max(70px,20svh)))]\" data-scroll-anchor=\"true\" data-testid=\"conversation-turn-10\" data-turn=\"assistant\" data-turn-id=\"3b3c398d-ad97-41f8-b841-136d3e79e9fb\" dir=\"auto\" tabindex=\"-1\">\r\n<div class=\"[--thread-content-margin:--spacing(4)] mx-auto my-auto pb-10 px-(--thread-content-margin) text-base thread-lg:[--thread-content-margin:--spacing(16)] thread-sm:[--thread-content-margin:--spacing(6)]\">\r\n<div class=\"[--thread-content-max-width:40rem] agent-turn flex flex-1 flex-col focus-visible:outline-hidden group/turn-messages max-w-(--thread-content-max-width) min-w-0 mx-auto relative thread-lg:[--thread-content-max-width:48rem] w-full\" tabindex=\"-1\">\r\n<div class=\"flex flex-col grow max-w-full\">\r\n<div class=\"[.text-message+&amp;]:mt-5 break-words flex flex-col gap-2 items-end min-h-8 relative text-message text-start w-full whitespace-normal\" data-message-author-role=\"assistant\" data-message-id=\"c5a85807-c5fe-4417-a922-8b32984ddf28\" data-message-model-slug=\"gpt-5-mini\" dir=\"auto\">\r\n<div class=\"empty:hidden first:pt-[1px] flex flex-col gap-1 w-full\">\r\n<div class=\"break-words dark dark:prose-invert markdown markdown-new-styling prose w-full\">\r\n<p data-end=\"96\" data-is-last-node=\"\" data-is-only-node=\"\" data-start=\"0\" dir=\"auto\">Research on the QA department in a software company and preparing a manual report on it: 2 hours</p>\r\n</div>\r\n</div>\r\n</div>\r\n</div>\r\n\r\n<div class=\"flex justify-start min-h-[46px] z-0\">&nbsp;</div>\r\n\r\n<div class=\"empty:hidden mt-3 w-full\">\r\n<div class=\"text-center\">&nbsp;</div>\r\n</div>\r\n</div>\r\n</div>\r\n</article>\r\n\r\n<div aria-hidden=\"true\" class=\"h-px pointer-events-none w-px\" data-edge=\"true\">&nbsp;</div>\r\n"
+            },
+            {
+              "author": "mohammad baybordi",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-10-06T11:08:00+00:00",
+              "comment": "<article class=\"text-token-text-primary w-full focus:outline-none scroll-mt-[calc(var(--header-height)+min(200px,max(70px,20svh)))]\" data-scroll-anchor=\"false\" data-testid=\"conversation-turn-10\" data-turn=\"assistant\" data-turn-id=\"3b3c398d-ad97-41f8-b841-136d3e79e9fb\" dir=\"auto\" tabindex=\"-1\">\r\n<div class=\"[--thread-content-margin:--spacing(4)] mx-auto my-auto px-(--thread-content-margin) text-base thread-lg:[--thread-content-margin:--spacing(16)] thread-sm:[--thread-content-margin:--spacing(6)]\">\r\n<div class=\"[--thread-content-max-width:40rem] agent-turn flex flex-1 flex-col focus-visible:outline-hidden group/turn-messages max-w-(--thread-content-max-width) min-w-0 mx-auto relative thread-lg:[--thread-content-max-width:48rem] w-full\" tabindex=\"-1\">\r\n<div class=\"flex flex-col grow max-w-full\">\r\n<div class=\"[.text-message+&amp;]:mt-5 break-words flex flex-col gap-2 items-end min-h-8 relative text-message text-start w-full whitespace-normal\" data-message-author-role=\"assistant\" data-message-id=\"c5a85807-c5fe-4417-a922-8b32984ddf28\" data-message-model-slug=\"gpt-5-mini\" dir=\"auto\">\r\n<div class=\"empty:hidden first:pt-[1px] flex flex-col gap-1 w-full\">\r\n<div class=\"break-words dark dark:prose-invert markdown markdown-new-styling prose w-full\">\r\n<p data-end=\"96\" data-is-last-node=\"\" data-is-only-node=\"\" data-start=\"0\" dir=\"auto\">Research on the QA department in a software company and preparing a manual report on it: 4 hours</p>\r\n</div>\r\n</div>\r\n</div>\r\n</div>\r\n\r\n<div class=\"flex justify-start min-h-[46px] z-0\">&nbsp;</div>\r\n</div>\r\n</div>\r\n</article>\r\n\r\n<article class=\"text-token-text-primary w-full focus:outline-none scroll-mt-(--header-height)\" data-scroll-anchor=\"false\" data-testid=\"conversation-turn-11\" data-turn=\"user\" data-turn-id=\"8a7fca2c-db6a-46e3-8cc5-f5a40999c7e3\" dir=\"auto\" tabindex=\"-1\">\r\n<h5 class=\"sr-only\">&nbsp;</h5>\r\n</article>\r\n"
+            },
+            {
+              "author": "mohammad baybordi",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-10-06T06:38:00+00:00",
+              "comment": "<p dir=\"auto\"><br>\r\ncompare and get information from other company QA department: 1.5 H<br>\r\n&nbsp;</p>\r\n"
+            },
+            {
+              "author": "mohammad baybordi",
+              "time_spent": "3h 30m",
+              "time_spent_seconds": 12600,
+              "started": "2025-10-07T05:05:00+00:00",
+              "comment": "<p dir=\"auto\">preparing word for for QA system</p>\r\n"
+            },
+            {
+              "author": "mohammad baybordi",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-20T04:54:00+00:00",
+              "comment": "<p dir=\"auto\">report on KB:&nbsp;<a href=\"https://kb.bz91.ir/books/system-qa-engineer-position/page/system-qa-engineer-position\">https://kb.bz91.ir/books/system-qa-engineer-position/page/system-qa-engineer-position</a>&nbsp;</p>\r\n"
+            },
+            {
+              "author": "mohammad baybordi",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-25T05:01:00+00:00",
+              "comment": "<p dir=\"auto\">Edited based on review's comment</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohammad baybordi:\n<article class=\"text-token-text-primary w-full focus:outline-none scroll-mt-[calc(var(--header-height)+min(200px,max(70px,20svh)))]\" data-scroll-anchor=\"true\" data-testid=\"conversation-turn-10\" data-turn=\"assistant\" data-turn-id=\"3b3c398d-ad97-41f8-b841-136d3e79e9fb\" dir=\"auto\" tabindex=\"-1\">\r\n<div class=\"[--thread-content-margin:--spacing(4)] mx-auto my-auto pb-10 px-(--thread-content-margin) text-base thread-lg:[--thread-content-margin:--spacing(16)] thread-sm:[--thread-content-margin:--spacing(6)]\">\r\n<div class=\"[--thread-content-max-width:40rem] agent-turn flex flex-1 flex-col focus-visible:outline-hidden group/turn-messages max-w-(--thread-content-max-width) min-w-0 mx-auto relative thread-lg:[--thread-content-max-width:48rem] w-full\" tabindex=\"-1\">\r\n<div class=\"flex flex-col grow max-w-full\">\r\n<div class=\"[.text-message+&amp;]:mt-5 break-words flex flex-col gap-2 items-end min-h-8 relative text-message text-start w-full whitespace-normal\" data-message-author-role=\"assistant\" data-message-id=\"c5a85807-c5fe-4417-a922-8b32984ddf28\" data-message-model-slug=\"gpt-5-mini\" dir=\"auto\">\r\n<div class=\"empty:hidden first:pt-[1px] flex flex-col gap-1 w-full\">\r\n<div class=\"break-words dark dark:prose-invert markdown markdown-new-styling prose w-full\">\r\n<p data-end=\"96\" data-is-last-node=\"\" data-is-only-node=\"\" data-start=\"0\" dir=\"auto\">Research on the QA department in a software company and preparing a manual report on it: 2 hours</p>\r\n</div>\r\n</div>\r\n</div>\r\n</div>\r\n\r\n<div class=\"flex justify-start min-h-[46px] z-0\">&nbsp;</div>\r\n\r\n<div class=\"empty:hidden mt-3 w-full\">\r\n<div class=\"text-center\">&nbsp;</div>\r\n</div>\r\n</div>\r\n</div>\r\n</article>\r\n\r\n<div aria-hidden=\"true\" class=\"h-px pointer-events-none w-px\" data-edge=\"true\">&nbsp;</div>\r\n",
+              "created": "2025-10-06T07:05:37.433000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohammad baybordi:\n<article class=\"text-token-text-primary w-full focus:outline-none scroll-mt-[calc(var(--header-height)+min(200px,max(70px,20svh)))]\" data-scroll-anchor=\"false\" data-testid=\"conversation-turn-10\" data-turn=\"assistant\" data-turn-id=\"3b3c398d-ad97-41f8-b841-136d3e79e9fb\" dir=\"auto\" tabindex=\"-1\">\r\n<div class=\"[--thread-content-margin:--spacing(4)] mx-auto my-auto px-(--thread-content-margin) text-base thread-lg:[--thread-content-margin:--spacing(16)] thread-sm:[--thread-content-margin:--spacing(6)]\">\r\n<div class=\"[--thread-content-max-width:40rem] agent-turn flex flex-1 flex-col focus-visible:outline-hidden group/turn-messages max-w-(--thread-content-max-width) min-w-0 mx-auto relative thread-lg:[--thread-content-max-width:48rem] w-full\" tabindex=\"-1\">\r\n<div class=\"flex flex-col grow max-w-full\">\r\n<div class=\"[.text-message+&amp;]:mt-5 break-words flex flex-col gap-2 items-end min-h-8 relative text-message text-start w-full whitespace-normal\" data-message-author-role=\"assistant\" data-message-id=\"c5a85807-c5fe-4417-a922-8b32984ddf28\" data-message-model-slug=\"gpt-5-mini\" dir=\"auto\">\r\n<div class=\"empty:hidden first:pt-[1px] flex flex-col gap-1 w-full\">\r\n<div class=\"break-words dark dark:prose-invert markdown markdown-new-styling prose w-full\">\r\n<p data-end=\"96\" data-is-last-node=\"\" data-is-only-node=\"\" data-start=\"0\" dir=\"auto\">Research on the QA department in a software company and preparing a manual report on it: 4 hours</p>\r\n</div>\r\n</div>\r\n</div>\r\n</div>\r\n\r\n<div class=\"flex justify-start min-h-[46px] z-0\">&nbsp;</div>\r\n</div>\r\n</div>\r\n</article>\r\n\r\n<article class=\"text-token-text-primary w-full focus:outline-none scroll-mt-(--header-height)\" data-scroll-anchor=\"false\" data-testid=\"conversation-turn-11\" data-turn=\"user\" data-turn-id=\"8a7fca2c-db6a-46e3-8cc5-f5a40999c7e3\" dir=\"auto\" tabindex=\"-1\">\r\n<h5 class=\"sr-only\">&nbsp;</h5>\r\n</article>\r\n",
+              "created": "2025-10-06T11:09:24.373000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohammad baybordi:\n<p dir=\"auto\"><br>\r\ncompare and get information from other company QA department: 1.5 H<br>\r\n&nbsp;</p>\r\n",
+              "created": "2025-10-07T06:46:20.893000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohammad baybordi:\n<p dir=\"auto\">preparing word for for QA system</p>\r\n",
+              "created": "2025-10-11T05:07:55.020000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Saeed Samiei",
+              "body": "<p dir=\"auto\">Update based on feedback from the meeting.</p>\r\n",
+              "created": "2025-10-11T12:34:05.117000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mostafa Bazzaz",
+              "body": "<p dir=\"auto\">please revise the documents for matters like:</p>\r\n\r\n<p dir=\"auto\">- grading bug severity and ...</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-10-13T09:52:55.187000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohammad baybordi",
+              "body": "<p dir=\"auto\">Bug severity report on kb:&nbsp;<a href=\"https://kb.bz91.ir/books/bug-severity-levels\">https://kb.bz91.ir/books/bug-severity-levels</a>&nbsp;</p>\r\n",
+              "created": "2025-10-18T10:08:13.627000+00:00",
+              "updated": "2025-10-20T04:38:02.040000+00:00"
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohammad baybordi:\n<p dir=\"auto\">report on KB:&nbsp;<a href=\"https://kb.bz91.ir/books/system-qa-engineer-position/page/system-qa-engineer-position\">https://kb.bz91.ir/books/system-qa-engineer-position/page/system-qa-engineer-position</a>&nbsp;</p>\r\n",
+              "created": "2025-10-20T04:55:06.070000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "body": "<p dir=\"auto\">ابزارها در دو بخش <b data-end=\"1154\" data-start=\"1131\">Frontend Automation</b> و <b data-end=\"1179\" data-start=\"1157\">Backend Automation</b> معرفی شده‌اند اما تحلیل مزایا و معایب هر ابزار فقط در حد فهرست بوده و فاقد جدول مقایسه‌ای یا ارزیابی برای انتخاب است.<br data-end=\"1353\" data-start=\"1350\">\r\nاگر صلاح می دونید پیشنهاد بنده این هست جدول به صورت زیر آورده شود:</p>\r\n\r\n<table>\r\n\t<thead>\r\n\t\t<tr>\r\n\t\t\t<th dir=\"auto\">Tool</th>\r\n\t\t\t<th dir=\"auto\">Type</th>\r\n\t\t\t<th dir=\"auto\">Advantages</th>\r\n\t\t\t<th dir=\"auto\">Limitations</th>\r\n\t\t\t<th dir=\"auto\">Recommended Use</th>\r\n\t\t</tr>\r\n\t</thead>\r\n\t<tbody>\r\n\t\t<tr>\r\n\t\t\t<td dir=\"auto\">Selenium</td>\r\n\t\t\t<td dir=\"auto\">Frontend Automation</td>\r\n\t\t\t<td dir=\"auto\">Open source, flexible</td>\r\n\t\t\t<td dir=\"auto\">Needs maintenance</td>\r\n\t\t\t<td dir=\"auto\">Web UI testing</td>\r\n\t\t</tr>\r\n\t\t<tr>\r\n\t\t\t<td dir=\"auto\">JMeter</td>\r\n\t\t\t<td dir=\"auto\">Performance</td>\r\n\t\t\t<td dir=\"auto\">Scalable load test</td>\r\n\t\t\t<td dir=\"auto\">UI not intuitive</td>\r\n\t\t\t<td dir=\"auto\">API load testing</td>\r\n\t\t</tr>\r\n\t\t<tr>\r\n\t\t\t<td dir=\"auto\">Cypress</td>\r\n\t\t\t<td dir=\"auto\">UI testing</td>\r\n\t\t\t<td dir=\"auto\">Fast, real-time</td>\r\n\t\t\t<td dir=\"auto\">JS only</td>\r\n\t\t\t<td dir=\"auto\">Modern web UI</td>\r\n\t\t</tr>\r\n\t</tbody>\r\n</table>\r\n",
+              "created": "2025-10-25T07:27:57.807000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "body": "<p dir=\"auto\">در فایل&nbsp;QA R&amp;D موارد زیر وجود دارد:<br>\r\nاشتباه نگارشی: یه نسبت نیازمندی‌های کارفرما کار کند -&gt; به نسبت...<br>\r\nتکرار غیرضروری: به معنای این است که... بیانگر اطمینان از این است که -&gt; یکی از عبارت‌ها حذف شود</p>\r\n",
+              "created": "2025-10-25T07:32:48.083000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "body": "<p dir=\"auto\">در فایل&nbsp;موقعیت شغلی موارد زیر وجود دارد:<br>\r\nاشتباه تایپی:&nbsp;استفاده از «یه» به‌جای «به»<br>\r\nعلائم نگارشی: برخی&nbsp;جملات پشت سر هم بدون نقطه یا ویرگول کافی بودند که خوانایی را اندکی کاهش می داد</p>\r\n",
+              "created": "2025-10-25T07:35:10.690000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohammad baybordi",
+              "body": "<p dir=\"auto\">تغییرات لازم اعمال شد</p>\r\n",
+              "created": "2025-10-26T06:15:46.830000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohammad baybordi:\n<p dir=\"auto\">Edited based on review's comment</p>\r\n",
+              "created": "2025-10-27T05:02:46.713000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohammad baybordi:\n<p dir=\"auto\">Edited based on review's comment</p>\r\n",
+              "created": "2025-10-27T05:03:15.210000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 46800,
+          "total_time_spent_formatted": "13h"
+        }
+      ],
+      "overall_quality_score": 83.0,
+      "total_time_spent": 428400,
+      "total_time_spent_formatted": "119h"
+    }
+  ]
+}

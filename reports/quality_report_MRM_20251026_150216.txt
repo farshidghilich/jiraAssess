@@ -1,0 +1,100 @@
+================================================================================
+گزارش کیفیت تسک‌های جیرا - MRM
+تاریخ: 2025-10-26 15:02:16
+================================================================================
+
+امتیاز کلی کیفیت: 65.0%
+تعداد کل تسک‌ها: 10
+تسک‌های دارای مشکل: 10
+
+تسک‌های نیازمند بهبود:
+--------------------------------------------------------------------------------
+
+1. DS-986: Prepare Presentation for AI Module implementation using LLMs
+   امتیاز کیفیت: 70%
+   وضعیت: To Do
+   مشکلات:
+     • بازبین (Reviewer) تعیین نشده است
+     • معیارهای پذیرش (Acceptance Criteria) مشخص نشده است
+   فیلدهای گمشده: Reviewer, Acceptance Criteria
+
+2. DS-956: Merge Swinface and FaceXFormer in FAR AI Module
+   امتیاز کیفیت: 70%
+   وضعیت: In Review
+   مشکلات:
+     • بازبین (Reviewer) تعیین نشده است
+     • معیارهای پذیرش (Acceptance Criteria) مشخص نشده است
+   فیلدهای گمشده: Reviewer, Acceptance Criteria
+
+3. DS-955: Update Sajjad Documents based on reports from Dr Bazzaz
+   امتیاز کیفیت: 70%
+   وضعیت: In Review
+   مشکلات:
+     • بازبین (Reviewer) تعیین نشده است
+     • معیارهای پذیرش (Acceptance Criteria) مشخص نشده است
+   فیلدهای گمشده: Reviewer, Acceptance Criteria
+
+4. DS-930: Add a document to Confluence
+   امتیاز کیفیت: 90%
+   وضعیت: To Do
+   مشکلات:
+     • معیارهای پذیرش (Acceptance Criteria) مشخص نشده است
+   فیلدهای گمشده: Acceptance Criteria
+
+5. DS-921: Personal Study - Sprint 42
+   امتیاز کیفیت: 0%
+   وضعیت: To Do
+   مشکلات:
+     • توضیحات (Description) وجود ندارد یا بسیار کوتاه است
+     • تعریف انجام شده (DoD) مشخص نشده است
+     • بازبین (Reviewer) تعیین نشده است
+     • معیارهای پذیرش (Acceptance Criteria) مشخص نشده است
+   فیلدهای گمشده: Description, Definition of Done, Reviewer, Acceptance Criteria
+
+6. DS-915: Prepare AI Module Documents for Sharif
+   امتیاز کیفیت: 70%
+   وضعیت: In Review
+   مشکلات:
+     • بازبین (Reviewer) تعیین نشده است
+     • معیارهای پذیرش (Acceptance Criteria) مشخص نشده است
+   فیلدهای گمشده: Reviewer, Acceptance Criteria
+
+7. DS-894: Sajjad Design Meeting - Sprint 42
+   امتیاز کیفیت: 70%
+   وضعیت: To Do
+   مشکلات:
+     • بازبین (Reviewer) تعیین نشده است
+     • معیارهای پذیرش (Acceptance Criteria) مشخص نشده است
+   فیلدهای گمشده: Reviewer, Acceptance Criteria
+
+8. DS-874: Review Tasks and Codes - Spring 42
+   امتیاز کیفیت: 70%
+   وضعیت: In Progress
+   مشکلات:
+     • بازبین (Reviewer) تعیین نشده است
+     • معیارهای پذیرش (Acceptance Criteria) مشخص نشده است
+   فیلدهای گمشده: Reviewer, Acceptance Criteria
+
+9. DS-867: Backlog Grooming - Sprint 42
+   امتیاز کیفیت: 70%
+   وضعیت: Done
+   مشکلات:
+     • بازبین (Reviewer) تعیین نشده است
+     • معیارهای پذیرش (Acceptance Criteria) مشخص نشده است
+   فیلدهای گمشده: Reviewer, Acceptance Criteria
+
+10. DS-830: Research on new features that could be used in Sajjad Platform
+   امتیاز کیفیت: 70%
+   وضعیت: In Review
+   مشکلات:
+     • بازبین (Reviewer) تعیین نشده است
+     • معیارهای پذیرش (Acceptance Criteria) مشخص نشده است
+   فیلدهای گمشده: Reviewer, Acceptance Criteria
+
+================================================================================
+توصیه‌ها:
+1. برای هر تسک، توضیحات کامل و واضحی بنویسید
+2. تعریف انجام شده (DoD) را برای هر تسک مشخص کنید
+3. بازبین (Reviewer) را برای تسک‌ها تعیین کنید
+4. معیارهای پذیرش (Acceptance Criteria) را مشخص کنید
+================================================================================

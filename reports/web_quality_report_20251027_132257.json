@@ -1,0 +1,425 @@
+{
+  "metadata": {
+    "timestamp": "20251027_132257",
+    "project": "PLT",
+    "sprint": "50272",
+    "user": "Fatemeh Samadi",
+    "total_issues": 8,
+    "issues_with_problems": 8
+  },
+  "user_reports": [
+    {
+      "username": "Fatemeh Samadi",
+      "email": null,
+      "total_issues": 8,
+      "issues_with_problems": 8,
+      "quality_issues": [
+        {
+          "issue_key": "PLT-1028",
+          "issue_summary": "As a data analyst, I want to test the SS service (version 3)",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27 10:21:44.477000+00:00",
+          "updated": "2025-10-27 10:21:44.477000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1027",
+          "issue_summary": "Design Test Scenarios for SS Service — Software &amp; Data Analysis Perspectives",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27 10:20:50.680000+00:00",
+          "updated": "2025-10-27 10:20:50.680000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1026",
+          "issue_summary": "As a data analyst, I want to test the SEE service (version 3)",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27 10:19:41.090000+00:00",
+          "updated": "2025-10-27 10:19:41.090000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1024",
+          "issue_summary": "Design Test Scenarios for SEE Service — Software &amp; Data Analysis Perspectives",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27 10:18:34.427000+00:00",
+          "updated": "2025-10-27 10:18:34.427000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1023",
+          "issue_summary": "As a data analyst, I want to test the SD service (version 3)",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27 10:17:23.293000+00:00",
+          "updated": "2025-10-27 10:17:23.293000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1022",
+          "issue_summary": "Design Test Scenarios for SD Service — Software &amp; Data Analysis Perspectives",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27 10:15:22.950000+00:00",
+          "updated": "2025-10-27 10:15:22.950000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-987",
+          "issue_summary": "Design Test Scenarios for ASR Service — Software &amp; Data Analysis Perspectives",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18 07:54:12.737000+00:00",
+          "updated": "2025-10-27 10:13:56.813000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-986",
+          "issue_summary": "As a data analyst, I want to test the ASR service",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18 07:53:27.233000+00:00",
+          "updated": "2025-10-27 10:12:17.263000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        }
+      ],
+      "all_issues": [
+        {
+          "issue_key": "PLT-1028",
+          "issue_summary": "As a data analyst, I want to test the SS service (version 3)",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27T10:21:44.477000+00:00",
+          "updated": "2025-10-27T10:21:44.477000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1027",
+          "issue_summary": "Design Test Scenarios for SS Service — Software &amp; Data Analysis Perspectives",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27T10:20:50.680000+00:00",
+          "updated": "2025-10-27T10:20:50.680000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1026",
+          "issue_summary": "As a data analyst, I want to test the SEE service (version 3)",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27T10:19:41.090000+00:00",
+          "updated": "2025-10-27T10:19:41.090000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1024",
+          "issue_summary": "Design Test Scenarios for SEE Service — Software &amp; Data Analysis Perspectives",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27T10:18:34.427000+00:00",
+          "updated": "2025-10-27T10:18:34.427000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1023",
+          "issue_summary": "As a data analyst, I want to test the SD service (version 3)",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27T10:17:23.293000+00:00",
+          "updated": "2025-10-27T10:17:23.293000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1022",
+          "issue_summary": "Design Test Scenarios for SD Service — Software &amp; Data Analysis Perspectives",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27T10:15:22.950000+00:00",
+          "updated": "2025-10-27T10:15:22.950000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-987",
+          "issue_summary": "Design Test Scenarios for ASR Service — Software &amp; Data Analysis Perspectives",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18T07:54:12.737000+00:00",
+          "updated": "2025-10-27T10:13:56.813000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-986",
+          "issue_summary": "As a data analyst, I want to test the ASR service",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18T07:53:27.233000+00:00",
+          "updated": "2025-10-27T10:12:17.263000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        }
+      ],
+      "overall_quality_score": 90.0,
+      "total_time_spent": 0,
+      "total_time_spent_formatted": "0m"
+    }
+  ]
+}

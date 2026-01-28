@@ -1,0 +1,18 @@
+﻿کاربر,کلید تسک,عنوان تسک,وضعیت,اولویت,امتیاز کیفیت,توضیحات دارد,DoD دارد,Reviewer دارد,Acceptance Criteria دارد,فیلدهای گمشده,مشکلات
+Sina AllahKaram,PLT-1301,پیر شدن با محمد پروین برای انتقال دانش زیر ساخت کوبرنتیز فعلی,To Do,Medium,70.0,بله,بله,خیر,خیر,"Reviewer, Acceptance Criteria",Reviewer is not assigned | Acceptance Criteria is not specified
+Sina AllahKaram,PLT-1300,پیر شدن با حسین برای انتقال دانش مربوط استیت فعلی در زیر ساخت,To Do,Medium,20.0,خیر,خیر,بله,خیر,"Description, Definition of Done, Acceptance Criteria",Description is missing or too short | Definition of Done (DoD) is not specified | Acceptance Criteria is not specified
+Sina AllahKaram,PLT-1284,افزودن مقدمه به پوک های موجود در مستندات فارسی,In Review,Highest,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Sina AllahKaram,PLT-1277,اضافه کردن سند روند آنالیز داده به مستندات فارسی سجاد,In Review,Very High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Sina AllahKaram,PLT-1275,داکیومنت روند پیاده سازی روش های جلوگیری از تهدیدات امنیتی که در سجاد استفاده شده است,In Review,Very High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Sina AllahKaram,PLT-1273,داکیومنت روند توسعه سرویس ها ,In Review,Highest,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Sina AllahKaram,PLT-1244,بررسی و ریوی مستندات آماده شده توسط محمد,Done,Very High,70.0,بله,بله,خیر,خیر,"Reviewer, Acceptance Criteria",Reviewer is not assigned | Acceptance Criteria is not specified
+Sina AllahKaram,PLT-1215,بررسی داکبومنت ماک پیاده سازی شده توسط شروین,Done,Very High,0.0,خیر,خیر,خیر,خیر,"Description, Definition of Done, Reviewer, Acceptance Criteria",Description is missing or too short | Definition of Done (DoD) is not specified | Reviewer is not assigned | Acceptance Criteria is not specified
+Sina AllahKaram,PLT-1131,تهیه و نهایی‌سازی داکیومنت رسمی پلتفرم سجاد,In Review,High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Sina AllahKaram,PLT-1129,تدوین نقشه راه بهبود امنیتی پلتفرم بر اساس مستندات موجود,In Review,Very High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Sina AllahKaram,PLT-1128,اضافه کردن استرس تست فشار بالا به پایپلاین CI/CD,To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Sina AllahKaram,PLT-1054,Write documentation for AIModule Mock,In Review,Very High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Sina AllahKaram,PLT-1052,هدایت و هماهنگی تولید ویدئوی دمو محصول,To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Sina AllahKaram,PLT-965,Design a Solution for Managing Large Sample Files in Python Packages,In Review,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Sina AllahKaram,PLT-861,پیاده سازی باز سازی,To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Sina AllahKaram,PLT-860,Design Refactor Plan,In Review,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Sina AllahKaram,PLT-859,بازسازی (Refactor) ماژول هوش مصنوعی,To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified

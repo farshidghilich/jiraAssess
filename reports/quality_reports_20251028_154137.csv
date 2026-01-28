@@ -1,0 +1,9 @@
+﻿کاربر,کلید تسک,عنوان تسک,وضعیت,اولویت,امتیاز کیفیت,توضیحات دارد,DoD دارد,Reviewer دارد,Acceptance Criteria دارد,فیلدهای گمشده,مشکلات
+Arefeh Khaleghi,DS-996,follow up SCT deploy,In Review,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Arefeh Khaleghi,DS-987,Backlog Grooming - khaleghi,In Review,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Arefeh Khaleghi,DS-985,Preparing PowerPoint to present ASR customization capabilities,To Do,Low,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Arefeh Khaleghi,DS-981,review another developer tasks,To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Arefeh Khaleghi,DS-975,review sajad documents - sprint 42,In Progress,Very High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Arefeh Khaleghi,DS-973,daily study - sprint 42,To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Arefeh Khaleghi,DS-972,"As a Sajjad Data scientist i want a new version of  VAD module , so that speech and non-speech segments are identified more reliably and downstream modules (ASR in SCT) perform better.",In Review,High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Arefeh Khaleghi,DS-933,"As a Customer  data scientist I want a new version of SCT module, so that i can get the summarization of conversations",In Review,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified

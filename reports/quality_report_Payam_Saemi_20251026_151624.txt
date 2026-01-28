@@ -1,0 +1,47 @@
+================================================================================
+گزارش کیفیت تسک‌های جیرا - Payam Saemi
+تاریخ: 2025-10-26 15:16:24
+================================================================================
+
+امتیاز کلی کیفیت: 80.0%
+تعداد کل تسک‌ها: 4
+تسک‌های دارای مشکل: 4
+
+تسک‌های نیازمند بهبود:
+--------------------------------------------------------------------------------
+
+1. DS-980: Split - As Sajjad data scientist, I want to read the model analysis for SSE model so that I can understand where the model performs well and where it has weaknesses
+   امتیاز کیفیت: 80%
+   وضعیت: To Do
+   مشکلات:
+     • بازبین (Reviewer) تعیین نشده است
+   فیلدهای گمشده: Reviewer
+
+2. DS-976: Correction of Persian documents of Sajjad
+   امتیاز کیفیت: 80%
+   وضعیت: In Progress
+   مشکلات:
+     • بازبین (Reviewer) تعیین نشده است
+   فیلدهای گمشده: Reviewer
+
+3. DS-761: Writing a document on how to name Minio datasets
+   امتیاز کیفیت: 80%
+   وضعیت: In Review
+   مشکلات:
+     • بازبین (Reviewer) تعیین نشده است
+   فیلدهای گمشده: Reviewer
+
+4. DS-580: As Sajad Data Scientist I want to evaluate model using SSE dataset so that prepare SSE model report 
+   امتیاز کیفیت: 80%
+   وضعیت: In Progress
+   مشکلات:
+     • بازبین (Reviewer) تعیین نشده است
+   فیلدهای گمشده: Reviewer
+
+================================================================================
+توصیه‌ها:
+1. برای هر تسک، توضیحات کامل و واضحی بنویسید
+2. تعریف انجام شده (DoD) را برای هر تسک مشخص کنید
+3. بازبین (Reviewer) را برای تسک‌ها تعیین کنید
+4. معیارهای پذیرش (Acceptance Criteria) را مشخص کنید
+================================================================================

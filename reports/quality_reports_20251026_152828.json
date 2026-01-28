@@ -1,0 +1,233 @@
+[
+  {
+    "username": "MRM",
+    "email": null,
+    "total_issues": 10,
+    "issues_with_problems": 10,
+    "quality_issues": [
+      {
+        "issue_key": "DS-986",
+        "issue_summary": "Prepare Presentation for AI Module implementation using LLMs",
+        "assignee": "MRM",
+        "reporter": "MRM",
+        "status": "To Do",
+        "priority": "High",
+        "has_description": true,
+        "has_dod": true,
+        "has_reviewer": true,
+        "has_acceptance_criteria": false,
+        "missing_fields": [
+          "Acceptance Criteria"
+        ],
+        "quality_score": 90.0,
+        "issues_found": [
+          "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+        ],
+        "created": "2025-10-20T10:22:29.177000+00:00",
+        "updated": "2025-10-20T11:25:11.350000+00:00"
+      },
+      {
+        "issue_key": "DS-956",
+        "issue_summary": "Merge Swinface and FaceXFormer in FAR AI Module",
+        "assignee": "MRM",
+        "reporter": "MRM",
+        "status": "In Review",
+        "priority": "Medium",
+        "has_description": true,
+        "has_dod": true,
+        "has_reviewer": true,
+        "has_acceptance_criteria": false,
+        "missing_fields": [
+          "Acceptance Criteria"
+        ],
+        "quality_score": 90.0,
+        "issues_found": [
+          "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+        ],
+        "created": "2025-10-08T06:07:34.037000+00:00",
+        "updated": "2025-10-20T08:44:49.957000+00:00"
+      },
+      {
+        "issue_key": "DS-955",
+        "issue_summary": "Update Sajjad Documents based on reports from Dr Bazzaz",
+        "assignee": "MRM",
+        "reporter": "Mostafa Bazzaz",
+        "status": "In Review",
+        "priority": "Very High",
+        "has_description": true,
+        "has_dod": true,
+        "has_reviewer": true,
+        "has_acceptance_criteria": false,
+        "missing_fields": [
+          "Acceptance Criteria"
+        ],
+        "quality_score": 90.0,
+        "issues_found": [
+          "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+        ],
+        "created": "2025-10-06T14:08:13.743000+00:00",
+        "updated": "2025-10-26T10:17:15.570000+00:00"
+      },
+      {
+        "issue_key": "DS-930",
+        "issue_summary": "Add a document to Confluence",
+        "assignee": "MRM",
+        "reporter": "MRM",
+        "status": "To Do",
+        "priority": "Medium",
+        "has_description": true,
+        "has_dod": true,
+        "has_reviewer": true,
+        "has_acceptance_criteria": false,
+        "missing_fields": [
+          "Acceptance Criteria"
+        ],
+        "quality_score": 90.0,
+        "issues_found": [
+          "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+        ],
+        "created": "2025-10-06T10:56:54.473000+00:00",
+        "updated": "2025-10-25T06:51:12.263000+00:00"
+      },
+      {
+        "issue_key": "DS-921",
+        "issue_summary": "Personal Study - Sprint 42",
+        "assignee": "MRM",
+        "reporter": "MRM",
+        "status": "To Do",
+        "priority": "Medium",
+        "has_description": false,
+        "has_dod": false,
+        "has_reviewer": false,
+        "has_acceptance_criteria": false,
+        "missing_fields": [
+          "Description",
+          "Definition of Done",
+          "Reviewer",
+          "Acceptance Criteria"
+        ],
+        "quality_score": 0.0,
+        "issues_found": [
+          "توضیحات (Description) وجود ندارد یا بسیار کوتاه است",
+          "تعریف انجام شده (DoD) مشخص نشده است",
+          "بازبین (Reviewer) تعیین نشده است",
+          "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+        ],
+        "created": "2025-10-06T10:53:58.700000+00:00",
+        "updated": "2025-10-06T10:55:24.273000+00:00"
+      },
+      {
+        "issue_key": "DS-915",
+        "issue_summary": "Prepare AI Module Documents for Sharif",
+        "assignee": "MRM",
+        "reporter": "MRM",
+        "status": "In Review",
+        "priority": "High",
+        "has_description": true,
+        "has_dod": true,
+        "has_reviewer": true,
+        "has_acceptance_criteria": false,
+        "missing_fields": [
+          "Acceptance Criteria"
+        ],
+        "quality_score": 90.0,
+        "issues_found": [
+          "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+        ],
+        "created": "2025-10-01T12:07:32.060000+00:00",
+        "updated": "2025-10-24T20:30:31.693000+00:00"
+      },
+      {
+        "issue_key": "DS-894",
+        "issue_summary": "Sajjad Design Meeting - Sprint 42",
+        "assignee": "MRM",
+        "reporter": "MRM",
+        "status": "To Do",
+        "priority": "Medium",
+        "has_description": true,
+        "has_dod": true,
+        "has_reviewer": false,
+        "has_acceptance_criteria": false,
+        "missing_fields": [
+          "Reviewer",
+          "Acceptance Criteria"
+        ],
+        "quality_score": 70.0,
+        "issues_found": [
+          "بازبین (Reviewer) تعیین نشده است",
+          "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+        ],
+        "created": "2025-09-22T11:18:46.960000+00:00",
+        "updated": "2025-09-22T11:18:46.960000+00:00"
+      },
+      {
+        "issue_key": "DS-874",
+        "issue_summary": "Review Tasks and Codes - Spring 42",
+        "assignee": "MRM",
+        "reporter": "MRM",
+        "status": "In Progress",
+        "priority": "Medium",
+        "has_description": true,
+        "has_dod": true,
+        "has_reviewer": false,
+        "has_acceptance_criteria": false,
+        "missing_fields": [
+          "Reviewer",
+          "Acceptance Criteria"
+        ],
+        "quality_score": 70.0,
+        "issues_found": [
+          "بازبین (Reviewer) تعیین نشده است",
+          "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+        ],
+        "created": "2025-09-21T08:48:42.573000+00:00",
+        "updated": "2025-10-26T10:17:42.440000+00:00"
+      },
+      {
+        "issue_key": "DS-867",
+        "issue_summary": "Backlog Grooming - Sprint 42",
+        "assignee": "MRM",
+        "reporter": "MRM",
+        "status": "Done",
+        "priority": "Medium",
+        "has_description": true,
+        "has_dod": true,
+        "has_reviewer": false,
+        "has_acceptance_criteria": false,
+        "missing_fields": [
+          "Reviewer",
+          "Acceptance Criteria"
+        ],
+        "quality_score": 70.0,
+        "issues_found": [
+          "بازبین (Reviewer) تعیین نشده است",
+          "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+        ],
+        "created": "2025-09-21T08:46:09.313000+00:00",
+        "updated": "2025-10-26T10:17:35.560000+00:00"
+      },
+      {
+        "issue_key": "DS-830",
+        "issue_summary": "Research on new features that could be used in Sajjad Platform",
+        "assignee": "MRM",
+        "reporter": "MRM",
+        "status": "In Review",
+        "priority": "High",
+        "has_description": true,
+        "has_dod": true,
+        "has_reviewer": true,
+        "has_acceptance_criteria": false,
+        "missing_fields": [
+          "Acceptance Criteria"
+        ],
+        "quality_score": 90.0,
+        "issues_found": [
+          "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+        ],
+        "created": "2025-09-08T07:47:55.523000+00:00",
+        "updated": "2025-10-24T20:30:41.417000+00:00"
+      }
+    ],
+    "overall_quality_score": 75.0
+  }
+]

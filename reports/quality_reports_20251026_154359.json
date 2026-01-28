@@ -1,0 +1,33 @@
+[
+  {
+    "username": "Farshid GhelichKhani",
+    "email": null,
+    "total_issues": 18,
+    "issues_with_problems": 17,
+    "quality_issues": [
+      {
+        "issue_key": "PLT-1014",
+        "issue_summary": "remove captcha for stage and dev environment",
+        "assignee": "Farshid GhelichKhani",
+        "reporter": "Farshid GhelichKhani",
+        "status": "Done",
+        "priority": "High",
+        "has_description": true,
+        "has_dod": true,
+        "has_reviewer": true,
+        "has_acceptance_criteria": false,
+        "missing_fields": [
+          "Acceptance Criteria"
+        ],
+        "quality_score": 90.0,
+        "issues_found": [
+          "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+        ],
+        "created": "2025-10-20T12:16:40.233000+00:00",
+        "updated": "2025-10-21T12:51:21.300000+00:00",
+        "worklogs": [
+          {
+            "author": "Farshid GhelichKhani",
+            "time_spent": "1h",
+            "time_spent_seconds": 3600,
+            "started": 

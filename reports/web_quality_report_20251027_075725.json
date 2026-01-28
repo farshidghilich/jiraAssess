@@ -1,0 +1,1599 @@
+{
+  "metadata": {
+    "timestamp": "20251027_075725",
+    "project": "PLT",
+    "sprint": "50271",
+    "user": "Isar Afzali",
+    "total_issues": 11,
+    "issues_with_problems": 11
+  },
+  "user_reports": [
+    {
+      "username": "Isar Afzali",
+      "email": null,
+      "total_issues": 11,
+      "issues_with_problems": 11,
+      "quality_issues": [
+        {
+          "issue_key": "PLT-976",
+          "issue_summary": "Define evaluation task for new Devops ",
+          "assignee": "Isar Afzali",
+          "reporter": "Saeed Samiei",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 20.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14 11:18:29.183000+00:00",
+          "updated": "2025-10-24 20:04:07.413000+00:00",
+          "worklogs": [],
+          "comments": [
+            {
+              "author": "Mostafa Bazzaz",
+              "body": "<p dir=\"auto\">Where is the description?</p>\r\n",
+              "created": "2025-10-24 20:04:07.413000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-975",
+          "issue_summary": "repair-sp-41",
+          "assignee": "Isar Afzali",
+          "reporter": "Isar Afzali",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14 10:15:12.617000+00:00",
+          "updated": "2025-10-21 11:40:11.253000+00:00",
+          "worklogs": [
+            {
+              "author": "Isar Afzali",
+              "time_spent": "1d",
+              "time_spent_seconds": 28800,
+              "started": "2025-10-21 11:31:00+00:00",
+              "comment": "i add new dns server as secondry dns to in new vm to demo we can use [nexus.bz91.ir|http://nexus.bz91.ir] \nfor this goal needs to drain and cordon the nodes one by one \nin nexus configuration be set storage class : local path . thats mean only data accessible on the current node !!!! is unavailble !!!!! all data will be lost . this soooo bad configuration make me surprized !!!! \nI think if I configure the Kubernetes cluster from the beginning, it will take less effort for me than it does now.!!!!!"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Isar Afzali:\ni add new dns server as secondry dns to in new vm to demo we can use [nexus.bz91.ir|http://nexus.bz91.ir] \nfor this goal needs to drain and cordon the nodes one by one \nin nexus configuration be set storage class : local path . thats mean only data accessible on the current node !!!! is unavailble !!!!! all data will be lost . this soooo bad configuration make me surprized !!!! \nI think if I configure the Kubernetes cluster from the beginning, it will take less effort for me than it does now.!!!!!",
+              "created": "2025-10-21 11:40:11.253000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 28800,
+          "total_time_spent_formatted": "8h"
+        },
+        {
+          "issue_key": "PLT-974",
+          "issue_summary": "maintenace-sp-41",
+          "assignee": "Isar Afzali",
+          "reporter": "Isar Afzali",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 40.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14 10:14:44.043000+00:00",
+          "updated": "2025-10-19 10:49:01.310000+00:00",
+          "worklogs": [
+            {
+              "author": "Isar Afzali",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-18 10:30:00+00:00",
+              "comment": "<p dir=\"auto\">follow up with mr.afrad&nbsp;<br>\r\nissue:<br>\r\nbase on runner vms not reserved in dhcp server all ore most of them has conflict and must be reload to get new ip address.&nbsp;<br>\r\nthis issue reported to mr.afrad&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Isar Afzali",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-18 09:38:00+00:00",
+              "comment": "<p dir=\"auto\">base on gitlab runners wasnt resolved domain names i found that it had network issues&nbsp;<br>\r\nso check vms ...<br>\r\nfollow up with hossein to explain issue:<br>\r\ndhcp server probably dont reserved ip based mac addres so it resolved them and my guese was true</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Isar Afzali:\n<p dir=\"auto\">follow up with mr.afrad&nbsp;<br>\r\nissue:<br>\r\nbase on runner vms not reserved in dhcp server all ore most of them has conflict and must be reload to get new ip address.&nbsp;<br>\r\nthis issue reported to mr.afrad&nbsp;</p>\r\n",
+              "created": "2025-10-18 10:33:10.357000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Isar Afzali:\n<p dir=\"auto\">base on gitlab runners wasnt resolved domain names i found that it had network issues&nbsp;<br>\r\nso check vms ...<br>\r\nfollow up with hossein to explain issue:<br>\r\ndhcp server probably dont reserved ip based mac addres so it resolved them and my guese was true</p>\r\n",
+              "created": "2025-10-19 10:49:01.310000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 10800,
+          "total_time_spent_formatted": "3h"
+        },
+        {
+          "issue_key": "PLT-968",
+          "issue_summary": "buy or create new vm for revers proxy for new demo platform on Amin DS",
+          "assignee": "Isar Afzali",
+          "reporter": "Isar Afzali",
+          "status": "In Progress",
+          "priority": "Highest",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 20.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14 08:25:07.930000+00:00",
+          "updated": "2025-10-24 20:24:20.120000+00:00",
+          "worklogs": [
+            {
+              "author": "Isar Afzali",
+              "time_spent": "1m",
+              "time_spent_seconds": 60,
+              "started": "2025-10-19 12:01:00+00:00",
+              "comment": "<p dir=\"auto\">its blocked by <a class=\"user-hover\" data-context=\"\" data-issue=\"19721\" data-mention=\"9cjpnooF\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=m.hosseini\" rel=\"m.hosseini\" data-wiki=\"[~m.hosseini]\">Mohammad Mahdi Hosseini</a>&nbsp;to buy a vm as reversproxy</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Isar Afzali:\n<p dir=\"auto\">its blocked by <a class=\"user-hover\" data-context=\"\" data-issue=\"19721\" data-mention=\"9cjpnooF\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=m.hosseini\" rel=\"m.hosseini\" data-wiki=\"[~m.hosseini]\">Mohammad Mahdi Hosseini</a>&nbsp;to buy a vm as reversproxy</p>\r\n",
+              "created": "2025-10-19 12:11:11.763000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mostafa Bazzaz",
+              "body": "<p dir=\"auto\">Where is the description?</p>\r\n",
+              "created": "2025-10-24 20:24:20.120000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 60,
+          "total_time_spent_formatted": "1m"
+        },
+        {
+          "issue_key": "PLT-967",
+          "issue_summary": "replace one of worker nodes : l40s -> a100",
+          "assignee": "Isar Afzali",
+          "reporter": "Isar Afzali",
+          "status": "Done",
+          "priority": "Highest",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 60.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14 08:19:53.200000+00:00",
+          "updated": "2025-10-19 07:09:09.637000+00:00",
+          "worklogs": [
+            {
+              "author": "Isar Afzali",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-15 13:36:00+00:00",
+              "comment": "<p dir=\"auto\">Cleanup of unnecessary system packages and images; installed NVIDIA packages compatible with the current Kubernetes version.</p>\r\n"
+            },
+            {
+              "author": "Isar Afzali",
+              "time_spent": "1d 4h",
+              "time_spent_seconds": 43200,
+              "started": "2025-10-18 08:00:00+00:00",
+              "comment": "<p dir=\"auto\">write groupvars files /finde the version of k8s that compatible by k8s version /<br>\r\nedite non curectes files in kubespray ad vevnve and install requirements curect version of ansible and dependencies in it /test on k8s / in fact i reconfige a cluster and redeploy it&nbsp;<br>\r\nand is absolutly not a mistak its atrouble ((Sabotage))</p>\r\n"
+            },
+            {
+              "author": "Isar Afzali",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-10-17 08:26:00+00:00",
+              "comment": "its work loge about the previose loge worke that i had mistak in time and date "
+            },
+            {
+              "author": "Isar Afzali",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-10-19 06:54:00+00:00",
+              "comment": "<p dir=\"auto\">run scale remove file on playbook to dekelt worker node 2&nbsp;<br>\r\ncustomize pckages with ansible&nbsp;<br>\r\nadd user smf&nbsp;<br>\r\n<br>\r\nnote :<br>\r\nin most of time kubespray in each vm get bit errores begore completly applyed . so the spend time is more fore it</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Isar Afzali:\n<p dir=\"auto\">Cleanup of unnecessary system packages and images; installed NVIDIA packages compatible with the current Kubernetes version.</p>\r\n",
+              "created": "2025-10-15 13:38:41.733000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Isar Afzali",
+              "body": "<p dir=\"auto\">The task was delayed due to some unforeseen activities and was not completed within official working hours; it will be completed today.</p>\r\n",
+              "created": "2025-10-15 13:47:20.540000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Isar Afzali",
+              "body": "<p dir=\"auto\"><a href=\"https://gitlab.bz91.ir/platform/infra/-/tree/main/amindc/kubespray?ref_type=heads\">kubespray_infra</a></p>\r\n\r\n<p data-end=\"131\" data-start=\"0\" dir=\"auto\">Please note the following and refer to the Kubespray documentation:<br data-end=\"70\" data-start=\"67\">\r\nThe project that was pushed to GitLab is not usable at all.</p>\r\n\r\n<ul data-end=\"317\" data-start=\"132\" dir=\"auto\">\r\n\t<li data-end=\"173\" data-start=\"132\">\r\n\t<p data-end=\"173\" data-start=\"134\" dir=\"auto\">The directory structure is incorrect.</p>\r\n\t</li>\r\n\t<li data-end=\"246\" data-start=\"174\">\r\n\t<p data-end=\"246\" data-start=\"176\" dir=\"auto\">The Kubespray version is not compatible with the Kubernetes version.</p>\r\n\t</li>\r\n\t<li data-end=\"317\" data-start=\"247\">\r\n\t<p data-end=\"317\" data-start=\"249\" dir=\"auto\">The customization file named “paya” is not a valid or usable file.</p>\r\n\t</li>\r\n</ul>\r\n\r\n<p data-end=\"485\" data-start=\"319\" dir=\"auto\">This project is not the one actually deployed on our cluster.<br data-end=\"383\" data-start=\"380\">\r\nAdding or removing VMs from the cluster is done through Kubespray, which is the core of the project.</p>\r\n\r\n<p data-end=\"573\" data-is-last-node=\"\" data-is-only-node=\"\" data-start=\"487\" dir=\"auto\">I had to rebuild the cluster from scratch, test it, and fix the group variables files.</p>\r\n",
+              "created": "2025-10-18 08:00:09.373000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "<p dir=\"auto\">Worklog added by Isar Afzali:</p>\r\n\r\n<p dir=\"auto\">write groupvars files /finde the version of k8s that compatible by k8s version /<br>\r\nedite non curectes files in kubespray ad vevnve and install requirements curect version of ansible and dependencies in it /test on k8s / in fact i reconfige a cluster and redeploy it&nbsp;<br>\r\nand is absolutly not a mistak its atrouble ((Sabotage))<br>\r\n<br>\r\n<span style=\"background-color:#e74c3c\">I entered the task time incorrectly.</span><br data-end=\"39\" data-start=\"36\">\r\n<span style=\"background-color:#e74c3c\">The task is actually for Thursday and Friday, October 16th and 17th.</span><span style=\"background-color:#e67e22\">&nbsp;and time spented is 14 hourses</span></p>\r\n",
+              "created": "2025-10-18 08:21:53.993000+00:00",
+              "updated": "2025-10-18 08:26:25.393000+00:00"
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Isar Afzali:\nits work loge about the previose loge worke that i had mistak in time and date ",
+              "created": "2025-10-18 08:28:04.423000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Isar Afzali:\n<p dir=\"auto\">run scale remove file on playbook to dekelt worker node 2&nbsp;<br>\r\ncustomize pckages with ansible&nbsp;<br>\r\nadd user smf&nbsp;<br>\r\n<br>\r\nnote :<br>\r\nin most of time kubespray in each vm get bit errores begore completly applyed . so the spend time is more fore it</p>\r\n",
+              "created": "2025-10-19 07:01:21.303000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Isar Afzali",
+              "body": "<p dir=\"auto\">The VM has been delivered to Mohammad.</p>\r\n",
+              "created": "2025-10-19 07:09:09.637000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 79200,
+          "total_time_spent_formatted": "22h"
+        },
+        {
+          "issue_key": "PLT-966",
+          "issue_summary": "NFS stability issue",
+          "assignee": "Isar Afzali",
+          "reporter": "Saeed Samiei",
+          "status": "Done",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14 07:39:42.593000+00:00",
+          "updated": "2025-10-19 12:26:34.400000+00:00",
+          "worklogs": [
+            {
+              "author": "Isar Afzali",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-14 10:12:00+00:00",
+              "comment": "<div>\r\n<p dir=\"auto\" style=\"white-space:pre-wrap\">In summary, examinations were conducted from several aspects: NFS service log, the time the service was terminated and comparison with power outages or server power fluctuations. Ultimately, based on the dr.bazzaz recommendation, further efforts to solve this problem were not pursued.</p>\r\n</div>\r\n\r\n<section>&nbsp;</section>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Isar Afzali:\n<div>\r\n<p dir=\"auto\" style=\"white-space:pre-wrap\">In summary, examinations were conducted from several aspects: NFS service log, the time the service was terminated and comparison with power outages or server power fluctuations. Ultimately, based on the dr.bazzaz recommendation, further efforts to solve this problem were not pursued.</p>\r\n</div>\r\n\r\n<section>&nbsp;</section>\r\n",
+              "created": "2025-10-19 12:26:25.537000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 10800,
+          "total_time_spent_formatted": "3h"
+        },
+        {
+          "issue_key": "PLT-924",
+          "issue_summary": "create gitlab-runner  on paya-git for amin-k8s",
+          "assignee": "Isar Afzali",
+          "reporter": "Isar Afzali",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 40.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-09-29 12:40:13.407000+00:00",
+          "updated": "2025-10-20 08:01:45.607000+00:00",
+          "worklogs": [
+            {
+              "author": "Isar Afzali",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-19 10:49:00+00:00",
+              "comment": "<p dir=\"auto\">for create git lab runner first add dns server in kube vms to resolve internal paya domain names such as gitlab.bz.91.ir and ... so&nbsp;<br>\r\nfirst it done by kubespray and edite host.yaml to other vms on out of cluster , in amin.DC</p>\r\n"
+            },
+            {
+              "author": "Isar Afzali",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-20 08:00:00+00:00",
+              "comment": "add new file configuration to additional dns aplience in kubespy"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Isar Afzali:\n<p dir=\"auto\">for create git lab runner first add dns server in kube vms to resolve internal paya domain names such as gitlab.bz.91.ir and ... so&nbsp;<br>\r\nfirst it done by kubespray and edite host.yaml to other vms on out of cluster , in amin.DC</p>\r\n",
+              "created": "2025-10-19 10:53:43.643000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Isar Afzali:\nadd new file configuration to additional dns aplience in kubespy",
+              "created": "2025-10-20 08:01:45.607000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 18000,
+          "total_time_spent_formatted": "5h"
+        },
+        {
+          "issue_key": "PLT-920",
+          "issue_summary": "Demo Kubernetes scaling strategy for stakeholders",
+          "assignee": "Isar Afzali",
+          "reporter": "Isar Afzali",
+          "status": "Done",
+          "priority": "Highest",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 60.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-09-29 12:01:29.610000+00:00",
+          "updated": "2025-10-14 10:51:54.837000+00:00",
+          "worklogs": [
+            {
+              "author": "Isar Afzali",
+              "time_spent": "1d 1h",
+              "time_spent_seconds": 32400,
+              "started": "2025-10-12 09:08:00+00:00",
+              "comment": "<p dir=\"auto\">pairing with sina mohamad and amirhosein masum to edite &amp;add &amp; reconfig&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Isar Afzali",
+              "time_spent": "7h",
+              "time_spent_seconds": 25200,
+              "started": "2025-10-11 09:10:00+00:00",
+              "comment": "<p dir=\"auto\">working on k8s scalling ....<br>\r\nrepair gpu dashboards on grafana and resolve and debuging issues on prometheuse server&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Isar Afzali:\n<p dir=\"auto\">pairing with sina mohamad and amirhosein masum to edite &amp;add &amp; reconfig&nbsp;</p>\r\n",
+              "created": "2025-10-13 09:10:03.150000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Isar Afzali:\n<p dir=\"auto\">working on k8s scalling ....<br>\r\nrepair gpu dashboards on grafana and resolve and debuging issues on prometheuse server&nbsp;</p>\r\n",
+              "created": "2025-10-13 09:12:33.067000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 57600,
+          "total_time_spent_formatted": "16h"
+        },
+        {
+          "issue_key": "PLT-917",
+          "issue_summary": "edit and test latest edition of cicd file for deploy ai services on k8s",
+          "assignee": "Isar Afzali",
+          "reporter": "Isar Afzali",
+          "status": "In Progress",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 60.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-09-29 11:49:50.747000+00:00",
+          "updated": "2025-10-14 09:16:16.237000+00:00",
+          "worklogs": [
+            {
+              "author": "Isar Afzali",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-10-02 09:04:00+00:00",
+              "comment": "<p dir=\"auto\">edite and review cicd for deploy all service on k8s&nbsp;<br>\r\nnote it coulde be changed agian base on some new requirements<br>\r\ndesign new deployment strategy</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Isar Afzali:\n<p dir=\"auto\">edite and review cicd for deploy all service on k8s&nbsp;<br>\r\nnote it coulde be changed agian base on some new requirements<br>\r\ndesign new deployment strategy</p>\r\n",
+              "created": "2025-10-13 09:07:28.693000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 14400,
+          "total_time_spent_formatted": "4h"
+        },
+        {
+          "issue_key": "PLT-849",
+          "issue_summary": "Research on best practice network, infra and resource monitoring",
+          "assignee": "Isar Afzali",
+          "reporter": "Isar Afzali",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-09-16 10:17:13.800000+00:00",
+          "updated": "2025-10-14 11:50:06.427000+00:00",
+          "worklogs": [],
+          "comments": [
+            {
+              "author": "Isar Afzali",
+              "body": "<p dir=\"auto\">R&amp;D to best practice monitoring and metrics</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-10-14 08:12:45.667000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-286",
+          "issue_summary": "Design Infrastructure and service layer of K8s",
+          "assignee": "Isar Afzali",
+          "reporter": "Isar Afzali",
+          "status": "In Review",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2024-11-04 16:27:45.517000+00:00",
+          "updated": "2025-10-26 18:03:39.533000+00:00",
+          "worklogs": [
+            {
+              "author": "Isar Afzali",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2024-11-03 19:30:00+00:00",
+              "comment": "review and overall design of k8s project"
+            },
+            {
+              "author": "Isar Afzali",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2024-11-09 21:58:00+00:00",
+              "comment": "design and check out to performance and connection between serveres"
+            },
+            {
+              "author": "Isar Afzali",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2024-11-11 08:40:00+00:00",
+              "comment": "setup  the vms & checkout to good performance"
+            },
+            {
+              "author": "Isar Afzali",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2024-11-13 09:40:00+00:00",
+              "comment": "follow up about network issues with iranserver"
+            },
+            {
+              "author": "Isar Afzali",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2024-12-06 18:34:00+00:00",
+              "comment": "setup proxy server and relay to use in iranservers server to k8s ."
+            },
+            {
+              "author": "Isar Afzali",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2024-12-16 10:19:00+00:00",
+              "comment": "write document to how we design k8s"
+            },
+            {
+              "author": "Milad Heydari",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2024-12-17 01:47:00+00:00",
+              "comment": "Schematic Design"
+            },
+            {
+              "author": "Milad Heydari",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2024-12-17 13:36:00+00:00",
+              "comment": "Design Meeting"
+            },
+            {
+              "author": "Milad Heydari",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2024-12-17 19:34:00+00:00",
+              "comment": "Meet by Dr about storage"
+            },
+            {
+              "author": "Milad Heydari",
+              "time_spent": "7h",
+              "time_spent_seconds": 25200,
+              "started": "2024-12-30 08:23:00+00:00",
+              "comment": "Design in 3 layer"
+            },
+            {
+              "author": "Milad Heydari",
+              "time_spent": "2h 30m",
+              "time_spent_seconds": 9000,
+              "started": "2025-02-19 07:59:00+00:00",
+              "comment": "<p dir=\"auto\">Create general structure of document and indexing</p>\r\n"
+            },
+            {
+              "author": "Milad Heydari",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-03-01 09:14:00+00:00",
+              "comment": "<p dir=\"auto\">Write last section</p>\r\n"
+            },
+            {
+              "author": "Milad Heydari",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-03-03 10:06:00+00:00",
+              "comment": "<p dir=\"auto\">Transfer document from PDF to kb.bz91.ir</p>\r\n"
+            },
+            {
+              "author": "Isar Afzali",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-05-14 06:30:00+00:00",
+              "comment": "<p dir=\"auto\">write k8s cluster architecture</p>\r\n"
+            },
+            {
+              "author": "Isar Afzali",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-05-20 09:54:00+00:00",
+              "comment": "<p dir=\"auto\">write and edite</p>\r\n"
+            },
+            {
+              "author": "Isar Afzali",
+              "time_spent": "6h",
+              "time_spent_seconds": 21600,
+              "started": "2025-05-24 07:19:00+00:00",
+              "comment": "<p dir=\"auto\">write and complete the doc<br>\r\nand edit with <a class=\"user-hover\" data-context=\"\" data-issue=\"15480\" data-mention=\"4AvwCfe0\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=samiei\" rel=\"samiei\">Saeed Samiei</a>&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Isar Afzali",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-09-28 19:30:00+00:00",
+              "comment": "edit Documentation of Kubernetes\n\n[https://kb.bz91.ir/books/4trahy-sakhtary-samanh-sgad/chapter/trahy-skoy-mkyaspthyr-samanh-sgad|https://kb.bz91.ir/books/4trahy-sakhtary-samanh-sgad/chapter/trahy-skoy-mkyaspthyr-samanh-sgad]"
+            },
+            {
+              "author": "Isar Afzali",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-10-12 09:03:00+00:00",
+              "comment": "<p dir=\"auto\">eddite the document as sina mentioned</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Navid Nouri",
+              "body": "Please provide documentation for the design",
+              "created": "2024-11-16 11:20:27.947000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Milad Heydari:\nDesign in 3 layer",
+              "created": "2024-12-31 08:23:36.217000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Milad Heydari:\n<p dir=\"auto\">Create general structure of document and indexing</p>\r\n",
+              "created": "2025-02-23 08:00:15.463000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Milad Heydari:\n<p dir=\"auto\">Write last section</p>\r\n",
+              "created": "2025-03-01 09:14:41.167000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Milad Heydari",
+              "body": "<p dir=\"auto\">please read and review attach file<br>\r\n<a class=\"user-hover\" data-context=\"\" data-issue=\"15480\" data-mention=\"B0PtFh8G\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=samiei\" rel=\"samiei\" data-wiki=\"[~samiei]\">Saeed Samiei</a>&nbsp;</p>\r\n",
+              "created": "2025-03-03 07:54:06.087000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Milad Heydari:\n<p dir=\"auto\">Transfer document from PDF to kb.bz91.ir</p>\r\n",
+              "created": "2025-03-03 10:07:23.220000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Saeed Samiei",
+              "body": "<p dir=\"auto\">&nbsp;</p>\r\n\r\n<div style=\"direction:rtl\"><span style=\"font-size:10.5pt; letter-spacing:0px\">Pod design?</span></div>\r\n\r\n<div style=\"direction:rtl\"><span style=\"font-size:10.5pt; letter-spacing:0px\">چه چیزهایی را ما در یک pod&nbsp; در نظر گرفتید؟</span></div>\r\n",
+              "created": "2025-03-11 11:14:50.933000+00:00",
+              "updated": "2025-03-17 07:02:38.057000+00:00"
+            },
+            {
+              "author": "Milad Heydari",
+              "body": "<p dir=\"auto\">سعید عزیز متوجه منظور شما نشدم میشه درباره موردی که مطرح فرمودید توضیح بیشتری بدید لطفا؟</p>\r\n\r\n<p dir=\"auto\">ممنون</p>\r\n",
+              "created": "2025-03-12 05:57:08.347000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Navid Nouri",
+              "body": "<p dir=\"auto\"><a class=\"user-hover\" data-context=\"\" data-issue=\"15480\" data-mention=\"Jv6e6qfb\" data-wiki=\"[~samiei]\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=samiei\" rel=\"samiei\">Saeed Samiei</a>&nbsp;<br>\r\ntask moved to \"In Review\" and awaiting going back to \"To Do\" after clarification by you.</p>\r\n",
+              "created": "2025-03-17 07:02:54.307000+00:00",
+              "updated": "2025-03-17 07:03:43.503000+00:00"
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Isar Afzali:\n<p dir=\"auto\">write k8s cluster architecture</p>\r\n",
+              "created": "2025-05-14 07:42:47.240000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Isar Afzali:\n<p dir=\"auto\">write and edite</p>\r\n",
+              "created": "2025-05-20 09:54:40.480000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Isar Afzali:\n<p dir=\"auto\">write and complete the doc<br>\r\nand edit with <a class=\"user-hover\" data-context=\"\" data-issue=\"15480\" data-mention=\"4AvwCfe0\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=samiei\" rel=\"samiei\">Saeed Samiei</a>&nbsp;</p>\r\n",
+              "created": "2025-05-25 07:22:15.827000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Sina AllahKaram",
+              "body": "<p dir=\"auto\">I’ve reviewed the document and added comments focusing on architecture clarity, service layer abstraction, and alignment with K8s best practices, and sent it to Isar&nbsp;and&nbsp;put it in&nbsp;<a href=\"https://jira.bz91.ir/browse/PLT-753\">https://jira.bz91.ir/browse/PLT-753</a>.&nbsp;</p>\r\n",
+              "created": "2025-07-23 10:11:55.697000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "The linked issue - PLT-753 has been resolved",
+              "created": "2025-07-23 10:29:33.940000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Isar Afzali:\nedit Documentation of Kubernetes\n\n[https://kb.bz91.ir/books/4trahy-sakhtary-samanh-sgad/chapter/trahy-skoy-mkyaspthyr-samanh-sgad|https://kb.bz91.ir/books/4trahy-sakhtary-samanh-sgad/chapter/trahy-skoy-mkyaspthyr-samanh-sgad]",
+              "created": "2025-09-28 23:09:29.463000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Sina AllahKaram",
+              "body": "<p dir=\"auto\">Thank you for the updates you made. I really appreciate the changes. However, I noticed that a few updates are still missing. The pages that need to be addressed are: <b data-end=\"262\" data-start=\"234\">3, 5, 10, 11, 12, and 19</b>.</p>\r\n\r\n<p dir=\"auto\">see the attachment here<br>\r\n<a href=\"https://jira.bz91.ir/browse/PLT-753\" rel=\"noopener\" style=\"text-align: start; text-decoration: var(--aui-link-decoration); color: var(--jira-color-textLinkColour, #0c66e4);\">https://jira.bz91.ir/browse/PLT-753</a>.&nbsp;</p>\r\n",
+              "created": "2025-09-30 10:43:57.997000+00:00",
+              "updated": "2025-09-30 10:45:15.020000+00:00"
+            },
+            {
+              "author": "Isar Afzali",
+              "body": "<p dir=\"auto\">dear <a class=\"user-hover\" data-context=\"\" data-issue=\"15480\" data-mention=\"sAkJAGVL\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=allahkaram\" rel=\"allahkaram\" data-wiki=\"[~allahkaram]\">Sina AllahKaram</a>&nbsp;:<br>\r\n&nbsp;thanks for reviewing it again. I’ve made the corrections based on the changes you mentioned.<br>\r\nIf there’s anything else that could help improve our work, I’d appreciate it if you let me know again.<br>\r\nThanks again.</p>\r\n",
+              "created": "2025-10-12 09:03:00.677000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Isar Afzali:\n<p dir=\"auto\">eddite the document as sina mentioned</p>\r\n",
+              "created": "2025-10-12 09:03:51.647000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Sina AllahKaram",
+              "body": "<p dir=\"auto\">Thanks <a class=\"user-hover\" data-context=\"\" data-issue=\"15480\" data-mention=\"lKK4lEPN\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=i.afzali\" rel=\"i.afzali\" data-wiki=\"[~i.afzali]\">Isar Afzali</a>&nbsp;.<br>\r\n<br>\r\nThis task is Done.</p>\r\n",
+              "created": "2025-10-12 12:23:26.757000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Saeed Samiei",
+              "body": "<p dir=\"auto\"><span style=\"color:#3f4350; font-size:13.5px; white-space:pre-wrap\"><a class=\"user-hover\" data-context=\"\" data-issue=\"15480\" data-mention=\"Mw94BOJO\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=allahkaram\" rel=\"allahkaram\" data-wiki=\"[~allahkaram]\">Sina AllahKaram</a>&nbsp;آیا این تسک بر اساس استاندارد های ما نوشته شده؟ </span></p>\r\n",
+              "created": "2025-10-26 18:03:39.533000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 171000,
+          "total_time_spent_formatted": "47h 30m"
+        }
+      ],
+      "all_issues": [
+        {
+          "issue_key": "PLT-976",
+          "issue_summary": "Define evaluation task for new Devops ",
+          "assignee": "Isar Afzali",
+          "reporter": "Saeed Samiei",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 20.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14T11:18:29.183000+00:00",
+          "updated": "2025-10-24T20:04:07.413000+00:00",
+          "worklogs": [],
+          "comments": [
+            {
+              "author": "Mostafa Bazzaz",
+              "body": "<p dir=\"auto\">Where is the description?</p>\r\n",
+              "created": "2025-10-24T20:04:07.413000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-975",
+          "issue_summary": "repair-sp-41",
+          "assignee": "Isar Afzali",
+          "reporter": "Isar Afzali",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14T10:15:12.617000+00:00",
+          "updated": "2025-10-21T11:40:11.253000+00:00",
+          "worklogs": [
+            {
+              "author": "Isar Afzali",
+              "time_spent": "1d",
+              "time_spent_seconds": 28800,
+              "started": "2025-10-21T11:31:00+00:00",
+              "comment": "i add new dns server as secondry dns to in new vm to demo we can use [nexus.bz91.ir|http://nexus.bz91.ir] \nfor this goal needs to drain and cordon the nodes one by one \nin nexus configuration be set storage class : local path . thats mean only data accessible on the current node !!!! is unavailble !!!!! all data will be lost . this soooo bad configuration make me surprized !!!! \nI think if I configure the Kubernetes cluster from the beginning, it will take less effort for me than it does now.!!!!!"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Isar Afzali:\ni add new dns server as secondry dns to in new vm to demo we can use [nexus.bz91.ir|http://nexus.bz91.ir] \nfor this goal needs to drain and cordon the nodes one by one \nin nexus configuration be set storage class : local path . thats mean only data accessible on the current node !!!! is unavailble !!!!! all data will be lost . this soooo bad configuration make me surprized !!!! \nI think if I configure the Kubernetes cluster from the beginning, it will take less effort for me than it does now.!!!!!",
+              "created": "2025-10-21T11:40:11.253000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 28800,
+          "total_time_spent_formatted": "8h"
+        },
+        {
+          "issue_key": "PLT-974",
+          "issue_summary": "maintenace-sp-41",
+          "assignee": "Isar Afzali",
+          "reporter": "Isar Afzali",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 40.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14T10:14:44.043000+00:00",
+          "updated": "2025-10-19T10:49:01.310000+00:00",
+          "worklogs": [
+            {
+              "author": "Isar Afzali",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-18T10:30:00+00:00",
+              "comment": "<p dir=\"auto\">follow up with mr.afrad&nbsp;<br>\r\nissue:<br>\r\nbase on runner vms not reserved in dhcp server all ore most of them has conflict and must be reload to get new ip address.&nbsp;<br>\r\nthis issue reported to mr.afrad&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Isar Afzali",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-18T09:38:00+00:00",
+              "comment": "<p dir=\"auto\">base on gitlab runners wasnt resolved domain names i found that it had network issues&nbsp;<br>\r\nso check vms ...<br>\r\nfollow up with hossein to explain issue:<br>\r\ndhcp server probably dont reserved ip based mac addres so it resolved them and my guese was true</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Isar Afzali:\n<p dir=\"auto\">follow up with mr.afrad&nbsp;<br>\r\nissue:<br>\r\nbase on runner vms not reserved in dhcp server all ore most of them has conflict and must be reload to get new ip address.&nbsp;<br>\r\nthis issue reported to mr.afrad&nbsp;</p>\r\n",
+              "created": "2025-10-18T10:33:10.357000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Isar Afzali:\n<p dir=\"auto\">base on gitlab runners wasnt resolved domain names i found that it had network issues&nbsp;<br>\r\nso check vms ...<br>\r\nfollow up with hossein to explain issue:<br>\r\ndhcp server probably dont reserved ip based mac addres so it resolved them and my guese was true</p>\r\n",
+              "created": "2025-10-19T10:49:01.310000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 10800,
+          "total_time_spent_formatted": "3h"
+        },
+        {
+          "issue_key": "PLT-968",
+          "issue_summary": "buy or create new vm for revers proxy for new demo platform on Amin DS",
+          "assignee": "Isar Afzali",
+          "reporter": "Isar Afzali",
+          "status": "In Progress",
+          "priority": "Highest",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 20.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14T08:25:07.930000+00:00",
+          "updated": "2025-10-24T20:24:20.120000+00:00",
+          "worklogs": [
+            {
+              "author": "Isar Afzali",
+              "time_spent": "1m",
+              "time_spent_seconds": 60,
+              "started": "2025-10-19T12:01:00+00:00",
+              "comment": "<p dir=\"auto\">its blocked by <a class=\"user-hover\" data-context=\"\" data-issue=\"19721\" data-mention=\"9cjpnooF\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=m.hosseini\" rel=\"m.hosseini\" data-wiki=\"[~m.hosseini]\">Mohammad Mahdi Hosseini</a>&nbsp;to buy a vm as reversproxy</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Isar Afzali:\n<p dir=\"auto\">its blocked by <a class=\"user-hover\" data-context=\"\" data-issue=\"19721\" data-mention=\"9cjpnooF\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=m.hosseini\" rel=\"m.hosseini\" data-wiki=\"[~m.hosseini]\">Mohammad Mahdi Hosseini</a>&nbsp;to buy a vm as reversproxy</p>\r\n",
+              "created": "2025-10-19T12:11:11.763000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mostafa Bazzaz",
+              "body": "<p dir=\"auto\">Where is the description?</p>\r\n",
+              "created": "2025-10-24T20:24:20.120000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 60,
+          "total_time_spent_formatted": "1m"
+        },
+        {
+          "issue_key": "PLT-967",
+          "issue_summary": "replace one of worker nodes : l40s -> a100",
+          "assignee": "Isar Afzali",
+          "reporter": "Isar Afzali",
+          "status": "Done",
+          "priority": "Highest",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 60.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14T08:19:53.200000+00:00",
+          "updated": "2025-10-19T07:09:09.637000+00:00",
+          "worklogs": [
+            {
+              "author": "Isar Afzali",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-15T13:36:00+00:00",
+              "comment": "<p dir=\"auto\">Cleanup of unnecessary system packages and images; installed NVIDIA packages compatible with the current Kubernetes version.</p>\r\n"
+            },
+            {
+              "author": "Isar Afzali",
+              "time_spent": "1d 4h",
+              "time_spent_seconds": 43200,
+              "started": "2025-10-18T08:00:00+00:00",
+              "comment": "<p dir=\"auto\">write groupvars files /finde the version of k8s that compatible by k8s version /<br>\r\nedite non curectes files in kubespray ad vevnve and install requirements curect version of ansible and dependencies in it /test on k8s / in fact i reconfige a cluster and redeploy it&nbsp;<br>\r\nand is absolutly not a mistak its atrouble ((Sabotage))</p>\r\n"
+            },
+            {
+              "author": "Isar Afzali",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-10-17T08:26:00+00:00",
+              "comment": "its work loge about the previose loge worke that i had mistak in time and date "
+            },
+            {
+              "author": "Isar Afzali",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-10-19T06:54:00+00:00",
+              "comment": "<p dir=\"auto\">run scale remove file on playbook to dekelt worker node 2&nbsp;<br>\r\ncustomize pckages with ansible&nbsp;<br>\r\nadd user smf&nbsp;<br>\r\n<br>\r\nnote :<br>\r\nin most of time kubespray in each vm get bit errores begore completly applyed . so the spend time is more fore it</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Isar Afzali:\n<p dir=\"auto\">Cleanup of unnecessary system packages and images; installed NVIDIA packages compatible with the current Kubernetes version.</p>\r\n",
+              "created": "2025-10-15T13:38:41.733000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Isar Afzali",
+              "body": "<p dir=\"auto\">The task was delayed due to some unforeseen activities and was not completed within official working hours; it will be completed today.</p>\r\n",
+              "created": "2025-10-15T13:47:20.540000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Isar Afzali",
+              "body": "<p dir=\"auto\"><a href=\"https://gitlab.bz91.ir/platform/infra/-/tree/main/amindc/kubespray?ref_type=heads\">kubespray_infra</a></p>\r\n\r\n<p data-end=\"131\" data-start=\"0\" dir=\"auto\">Please note the following and refer to the Kubespray documentation:<br data-end=\"70\" data-start=\"67\">\r\nThe project that was pushed to GitLab is not usable at all.</p>\r\n\r\n<ul data-end=\"317\" data-start=\"132\" dir=\"auto\">\r\n\t<li data-end=\"173\" data-start=\"132\">\r\n\t<p data-end=\"173\" data-start=\"134\" dir=\"auto\">The directory structure is incorrect.</p>\r\n\t</li>\r\n\t<li data-end=\"246\" data-start=\"174\">\r\n\t<p data-end=\"246\" data-start=\"176\" dir=\"auto\">The Kubespray version is not compatible with the Kubernetes version.</p>\r\n\t</li>\r\n\t<li data-end=\"317\" data-start=\"247\">\r\n\t<p data-end=\"317\" data-start=\"249\" dir=\"auto\">The customization file named “paya” is not a valid or usable file.</p>\r\n\t</li>\r\n</ul>\r\n\r\n<p data-end=\"485\" data-start=\"319\" dir=\"auto\">This project is not the one actually deployed on our cluster.<br data-end=\"383\" data-start=\"380\">\r\nAdding or removing VMs from the cluster is done through Kubespray, which is the core of the project.</p>\r\n\r\n<p data-end=\"573\" data-is-last-node=\"\" data-is-only-node=\"\" data-start=\"487\" dir=\"auto\">I had to rebuild the cluster from scratch, test it, and fix the group variables files.</p>\r\n",
+              "created": "2025-10-18T08:00:09.373000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "<p dir=\"auto\">Worklog added by Isar Afzali:</p>\r\n\r\n<p dir=\"auto\">write groupvars files /finde the version of k8s that compatible by k8s version /<br>\r\nedite non curectes files in kubespray ad vevnve and install requirements curect version of ansible and dependencies in it /test on k8s / in fact i reconfige a cluster and redeploy it&nbsp;<br>\r\nand is absolutly not a mistak its atrouble ((Sabotage))<br>\r\n<br>\r\n<span style=\"background-color:#e74c3c\">I entered the task time incorrectly.</span><br data-end=\"39\" data-start=\"36\">\r\n<span style=\"background-color:#e74c3c\">The task is actually for Thursday and Friday, October 16th and 17th.</span><span style=\"background-color:#e67e22\">&nbsp;and time spented is 14 hourses</span></p>\r\n",
+              "created": "2025-10-18T08:21:53.993000+00:00",
+              "updated": "2025-10-18T08:26:25.393000+00:00"
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Isar Afzali:\nits work loge about the previose loge worke that i had mistak in time and date ",
+              "created": "2025-10-18T08:28:04.423000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Isar Afzali:\n<p dir=\"auto\">run scale remove file on playbook to dekelt worker node 2&nbsp;<br>\r\ncustomize pckages with ansible&nbsp;<br>\r\nadd user smf&nbsp;<br>\r\n<br>\r\nnote :<br>\r\nin most of time kubespray in each vm get bit errores begore completly applyed . so the spend time is more fore it</p>\r\n",
+              "created": "2025-10-19T07:01:21.303000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Isar Afzali",
+              "body": "<p dir=\"auto\">The VM has been delivered to Mohammad.</p>\r\n",
+              "created": "2025-10-19T07:09:09.637000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 79200,
+          "total_time_spent_formatted": "22h"
+        },
+        {
+          "issue_key": "PLT-966",
+          "issue_summary": "NFS stability issue",
+          "assignee": "Isar Afzali",
+          "reporter": "Saeed Samiei",
+          "status": "Done",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14T07:39:42.593000+00:00",
+          "updated": "2025-10-19T12:26:34.400000+00:00",
+          "worklogs": [
+            {
+              "author": "Isar Afzali",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-14T10:12:00+00:00",
+              "comment": "<div>\r\n<p dir=\"auto\" style=\"white-space:pre-wrap\">In summary, examinations were conducted from several aspects: NFS service log, the time the service was terminated and comparison with power outages or server power fluctuations. Ultimately, based on the dr.bazzaz recommendation, further efforts to solve this problem were not pursued.</p>\r\n</div>\r\n\r\n<section>&nbsp;</section>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Isar Afzali:\n<div>\r\n<p dir=\"auto\" style=\"white-space:pre-wrap\">In summary, examinations were conducted from several aspects: NFS service log, the time the service was terminated and comparison with power outages or server power fluctuations. Ultimately, based on the dr.bazzaz recommendation, further efforts to solve this problem were not pursued.</p>\r\n</div>\r\n\r\n<section>&nbsp;</section>\r\n",
+              "created": "2025-10-19T12:26:25.537000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 10800,
+          "total_time_spent_formatted": "3h"
+        },
+        {
+          "issue_key": "PLT-924",
+          "issue_summary": "create gitlab-runner  on paya-git for amin-k8s",
+          "assignee": "Isar Afzali",
+          "reporter": "Isar Afzali",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 40.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-09-29T12:40:13.407000+00:00",
+          "updated": "2025-10-20T08:01:45.607000+00:00",
+          "worklogs": [
+            {
+              "author": "Isar Afzali",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-19T10:49:00+00:00",
+              "comment": "<p dir=\"auto\">for create git lab runner first add dns server in kube vms to resolve internal paya domain names such as gitlab.bz.91.ir and ... so&nbsp;<br>\r\nfirst it done by kubespray and edite host.yaml to other vms on out of cluster , in amin.DC</p>\r\n"
+            },
+            {
+              "author": "Isar Afzali",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-20T08:00:00+00:00",
+              "comment": "add new file configuration to additional dns aplience in kubespy"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Isar Afzali:\n<p dir=\"auto\">for create git lab runner first add dns server in kube vms to resolve internal paya domain names such as gitlab.bz.91.ir and ... so&nbsp;<br>\r\nfirst it done by kubespray and edite host.yaml to other vms on out of cluster , in amin.DC</p>\r\n",
+              "created": "2025-10-19T10:53:43.643000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Isar Afzali:\nadd new file configuration to additional dns aplience in kubespy",
+              "created": "2025-10-20T08:01:45.607000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 18000,
+          "total_time_spent_formatted": "5h"
+        },
+        {
+          "issue_key": "PLT-920",
+          "issue_summary": "Demo Kubernetes scaling strategy for stakeholders",
+          "assignee": "Isar Afzali",
+          "reporter": "Isar Afzali",
+          "status": "Done",
+          "priority": "Highest",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 60.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-09-29T12:01:29.610000+00:00",
+          "updated": "2025-10-14T10:51:54.837000+00:00",
+          "worklogs": [
+            {
+              "author": "Isar Afzali",
+              "time_spent": "1d 1h",
+              "time_spent_seconds": 32400,
+              "started": "2025-10-12T09:08:00+00:00",
+              "comment": "<p dir=\"auto\">pairing with sina mohamad and amirhosein masum to edite &amp;add &amp; reconfig&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Isar Afzali",
+              "time_spent": "7h",
+              "time_spent_seconds": 25200,
+              "started": "2025-10-11T09:10:00+00:00",
+              "comment": "<p dir=\"auto\">working on k8s scalling ....<br>\r\nrepair gpu dashboards on grafana and resolve and debuging issues on prometheuse server&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Isar Afzali:\n<p dir=\"auto\">pairing with sina mohamad and amirhosein masum to edite &amp;add &amp; reconfig&nbsp;</p>\r\n",
+              "created": "2025-10-13T09:10:03.150000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Isar Afzali:\n<p dir=\"auto\">working on k8s scalling ....<br>\r\nrepair gpu dashboards on grafana and resolve and debuging issues on prometheuse server&nbsp;</p>\r\n",
+              "created": "2025-10-13T09:12:33.067000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 57600,
+          "total_time_spent_formatted": "16h"
+        },
+        {
+          "issue_key": "PLT-917",
+          "issue_summary": "edit and test latest edition of cicd file for deploy ai services on k8s",
+          "assignee": "Isar Afzali",
+          "reporter": "Isar Afzali",
+          "status": "In Progress",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 60.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-09-29T11:49:50.747000+00:00",
+          "updated": "2025-10-14T09:16:16.237000+00:00",
+          "worklogs": [
+            {
+              "author": "Isar Afzali",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-10-02T09:04:00+00:00",
+              "comment": "<p dir=\"auto\">edite and review cicd for deploy all service on k8s&nbsp;<br>\r\nnote it coulde be changed agian base on some new requirements<br>\r\ndesign new deployment strategy</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Isar Afzali:\n<p dir=\"auto\">edite and review cicd for deploy all service on k8s&nbsp;<br>\r\nnote it coulde be changed agian base on some new requirements<br>\r\ndesign new deployment strategy</p>\r\n",
+              "created": "2025-10-13T09:07:28.693000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 14400,
+          "total_time_spent_formatted": "4h"
+        },
+        {
+          "issue_key": "PLT-849",
+          "issue_summary": "Research on best practice network, infra and resource monitoring",
+          "assignee": "Isar Afzali",
+          "reporter": "Isar Afzali",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-09-16T10:17:13.800000+00:00",
+          "updated": "2025-10-14T11:50:06.427000+00:00",
+          "worklogs": [],
+          "comments": [
+            {
+              "author": "Isar Afzali",
+              "body": "<p dir=\"auto\">R&amp;D to best practice monitoring and metrics</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-10-14T08:12:45.667000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-286",
+          "issue_summary": "Design Infrastructure and service layer of K8s",
+          "assignee": "Isar Afzali",
+          "reporter": "Isar Afzali",
+          "status": "In Review",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2024-11-04T16:27:45.517000+00:00",
+          "updated": "2025-10-26T18:03:39.533000+00:00",
+          "worklogs": [
+            {
+              "author": "Isar Afzali",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2024-11-03T19:30:00+00:00",
+              "comment": "review and overall design of k8s project"
+            },
+            {
+              "author": "Isar Afzali",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2024-11-09T21:58:00+00:00",
+              "comment": "design and check out to performance and connection between serveres"
+            },
+            {
+              "author": "Isar Afzali",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2024-11-11T08:40:00+00:00",
+              "comment": "setup  the vms & checkout to good performance"
+            },
+            {
+              "author": "Isar Afzali",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2024-11-13T09:40:00+00:00",
+              "comment": "follow up about network issues with iranserver"
+            },
+            {
+              "author": "Isar Afzali",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2024-12-06T18:34:00+00:00",
+              "comment": "setup proxy server and relay to use in iranservers server to k8s ."
+            },
+            {
+              "author": "Isar Afzali",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2024-12-16T10:19:00+00:00",
+              "comment": "write document to how we design k8s"
+            },
+            {
+              "author": "Milad Heydari",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2024-12-17T01:47:00+00:00",
+              "comment": "Schematic Design"
+            },
+            {
+              "author": "Milad Heydari",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2024-12-17T13:36:00+00:00",
+              "comment": "Design Meeting"
+            },
+            {
+              "author": "Milad Heydari",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2024-12-17T19:34:00+00:00",
+              "comment": "Meet by Dr about storage"
+            },
+            {
+              "author": "Milad Heydari",
+              "time_spent": "7h",
+              "time_spent_seconds": 25200,
+              "started": "2024-12-30T08:23:00+00:00",
+              "comment": "Design in 3 layer"
+            },
+            {
+              "author": "Milad Heydari",
+              "time_spent": "2h 30m",
+              "time_spent_seconds": 9000,
+              "started": "2025-02-19T07:59:00+00:00",
+              "comment": "<p dir=\"auto\">Create general structure of document and indexing</p>\r\n"
+            },
+            {
+              "author": "Milad Heydari",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-03-01T09:14:00+00:00",
+              "comment": "<p dir=\"auto\">Write last section</p>\r\n"
+            },
+            {
+              "author": "Milad Heydari",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-03-03T10:06:00+00:00",
+              "comment": "<p dir=\"auto\">Transfer document from PDF to kb.bz91.ir</p>\r\n"
+            },
+            {
+              "author": "Isar Afzali",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-05-14T06:30:00+00:00",
+              "comment": "<p dir=\"auto\">write k8s cluster architecture</p>\r\n"
+            },
+            {
+              "author": "Isar Afzali",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-05-20T09:54:00+00:00",
+              "comment": "<p dir=\"auto\">write and edite</p>\r\n"
+            },
+            {
+              "author": "Isar Afzali",
+              "time_spent": "6h",
+              "time_spent_seconds": 21600,
+              "started": "2025-05-24T07:19:00+00:00",
+              "comment": "<p dir=\"auto\">write and complete the doc<br>\r\nand edit with <a class=\"user-hover\" data-context=\"\" data-issue=\"15480\" data-mention=\"4AvwCfe0\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=samiei\" rel=\"samiei\">Saeed Samiei</a>&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Isar Afzali",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-09-28T19:30:00+00:00",
+              "comment": "edit Documentation of Kubernetes\n\n[https://kb.bz91.ir/books/4trahy-sakhtary-samanh-sgad/chapter/trahy-skoy-mkyaspthyr-samanh-sgad|https://kb.bz91.ir/books/4trahy-sakhtary-samanh-sgad/chapter/trahy-skoy-mkyaspthyr-samanh-sgad]"
+            },
+            {
+              "author": "Isar Afzali",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-10-12T09:03:00+00:00",
+              "comment": "<p dir=\"auto\">eddite the document as sina mentioned</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Navid Nouri",
+              "body": "Please provide documentation for the design",
+              "created": "2024-11-16T11:20:27.947000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Milad Heydari:\nDesign in 3 layer",
+              "created": "2024-12-31T08:23:36.217000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Milad Heydari:\n<p dir=\"auto\">Create general structure of document and indexing</p>\r\n",
+              "created": "2025-02-23T08:00:15.463000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Milad Heydari:\n<p dir=\"auto\">Write last section</p>\r\n",
+              "created": "2025-03-01T09:14:41.167000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Milad Heydari",
+              "body": "<p dir=\"auto\">please read and review attach file<br>\r\n<a class=\"user-hover\" data-context=\"\" data-issue=\"15480\" data-mention=\"B0PtFh8G\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=samiei\" rel=\"samiei\" data-wiki=\"[~samiei]\">Saeed Samiei</a>&nbsp;</p>\r\n",
+              "created": "2025-03-03T07:54:06.087000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Milad Heydari:\n<p dir=\"auto\">Transfer document from PDF to kb.bz91.ir</p>\r\n",
+              "created": "2025-03-03T10:07:23.220000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Saeed Samiei",
+              "body": "<p dir=\"auto\">&nbsp;</p>\r\n\r\n<div style=\"direction:rtl\"><span style=\"font-size:10.5pt; letter-spacing:0px\">Pod design?</span></div>\r\n\r\n<div style=\"direction:rtl\"><span style=\"font-size:10.5pt; letter-spacing:0px\">چه چیزهایی را ما در یک pod&nbsp; در نظر گرفتید؟</span></div>\r\n",
+              "created": "2025-03-11T11:14:50.933000+00:00",
+              "updated": "2025-03-17T07:02:38.057000+00:00"
+            },
+            {
+              "author": "Milad Heydari",
+              "body": "<p dir=\"auto\">سعید عزیز متوجه منظور شما نشدم میشه درباره موردی که مطرح فرمودید توضیح بیشتری بدید لطفا؟</p>\r\n\r\n<p dir=\"auto\">ممنون</p>\r\n",
+              "created": "2025-03-12T05:57:08.347000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Navid Nouri",
+              "body": "<p dir=\"auto\"><a class=\"user-hover\" data-context=\"\" data-issue=\"15480\" data-mention=\"Jv6e6qfb\" data-wiki=\"[~samiei]\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=samiei\" rel=\"samiei\">Saeed Samiei</a>&nbsp;<br>\r\ntask moved to \"In Review\" and awaiting going back to \"To Do\" after clarification by you.</p>\r\n",
+              "created": "2025-03-17T07:02:54.307000+00:00",
+              "updated": "2025-03-17T07:03:43.503000+00:00"
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Isar Afzali:\n<p dir=\"auto\">write k8s cluster architecture</p>\r\n",
+              "created": "2025-05-14T07:42:47.240000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Isar Afzali:\n<p dir=\"auto\">write and edite</p>\r\n",
+              "created": "2025-05-20T09:54:40.480000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Isar Afzali:\n<p dir=\"auto\">write and complete the doc<br>\r\nand edit with <a class=\"user-hover\" data-context=\"\" data-issue=\"15480\" data-mention=\"4AvwCfe0\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=samiei\" rel=\"samiei\">Saeed Samiei</a>&nbsp;</p>\r\n",
+              "created": "2025-05-25T07:22:15.827000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Sina AllahKaram",
+              "body": "<p dir=\"auto\">I’ve reviewed the document and added comments focusing on architecture clarity, service layer abstraction, and alignment with K8s best practices, and sent it to Isar&nbsp;and&nbsp;put it in&nbsp;<a href=\"https://jira.bz91.ir/browse/PLT-753\">https://jira.bz91.ir/browse/PLT-753</a>.&nbsp;</p>\r\n",
+              "created": "2025-07-23T10:11:55.697000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "The linked issue - PLT-753 has been resolved",
+              "created": "2025-07-23T10:29:33.940000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Isar Afzali:\nedit Documentation of Kubernetes\n\n[https://kb.bz91.ir/books/4trahy-sakhtary-samanh-sgad/chapter/trahy-skoy-mkyaspthyr-samanh-sgad|https://kb.bz91.ir/books/4trahy-sakhtary-samanh-sgad/chapter/trahy-skoy-mkyaspthyr-samanh-sgad]",
+              "created": "2025-09-28T23:09:29.463000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Sina AllahKaram",
+              "body": "<p dir=\"auto\">Thank you for the updates you made. I really appreciate the changes. However, I noticed that a few updates are still missing. The pages that need to be addressed are: <b data-end=\"262\" data-start=\"234\">3, 5, 10, 11, 12, and 19</b>.</p>\r\n\r\n<p dir=\"auto\">see the attachment here<br>\r\n<a href=\"https://jira.bz91.ir/browse/PLT-753\" rel=\"noopener\" style=\"text-align: start; text-decoration: var(--aui-link-decoration); color: var(--jira-color-textLinkColour, #0c66e4);\">https://jira.bz91.ir/browse/PLT-753</a>.&nbsp;</p>\r\n",
+              "created": "2025-09-30T10:43:57.997000+00:00",
+              "updated": "2025-09-30T10:45:15.020000+00:00"
+            },
+            {
+              "author": "Isar Afzali",
+              "body": "<p dir=\"auto\">dear <a class=\"user-hover\" data-context=\"\" data-issue=\"15480\" data-mention=\"sAkJAGVL\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=allahkaram\" rel=\"allahkaram\" data-wiki=\"[~allahkaram]\">Sina AllahKaram</a>&nbsp;:<br>\r\n&nbsp;thanks for reviewing it again. I’ve made the corrections based on the changes you mentioned.<br>\r\nIf there’s anything else that could help improve our work, I’d appreciate it if you let me know again.<br>\r\nThanks again.</p>\r\n",
+              "created": "2025-10-12T09:03:00.677000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Isar Afzali:\n<p dir=\"auto\">eddite the document as sina mentioned</p>\r\n",
+              "created": "2025-10-12T09:03:51.647000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Sina AllahKaram",
+              "body": "<p dir=\"auto\">Thanks <a class=\"user-hover\" data-context=\"\" data-issue=\"15480\" data-mention=\"lKK4lEPN\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=i.afzali\" rel=\"i.afzali\" data-wiki=\"[~i.afzali]\">Isar Afzali</a>&nbsp;.<br>\r\n<br>\r\nThis task is Done.</p>\r\n",
+              "created": "2025-10-12T12:23:26.757000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Saeed Samiei",
+              "body": "<p dir=\"auto\"><span style=\"color:#3f4350; font-size:13.5px; white-space:pre-wrap\"><a class=\"user-hover\" data-context=\"\" data-issue=\"15480\" data-mention=\"Mw94BOJO\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=allahkaram\" rel=\"allahkaram\" data-wiki=\"[~allahkaram]\">Sina AllahKaram</a>&nbsp;آیا این تسک بر اساس استاندارد های ما نوشته شده؟ </span></p>\r\n",
+              "created": "2025-10-26T18:03:39.533000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 171000,
+          "total_time_spent_formatted": "47h 30m"
+        }
+      ],
+      "overall_quality_score": 51.81818181818182,
+      "total_time_spent": 390660,
+      "total_time_spent_formatted": "108h 31m"
+    }
+  ]
+}

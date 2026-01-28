@@ -1,0 +1,2138 @@
+{
+  "metadata": {
+    "timestamp": "20260124_125213",
+    "project": "APP",
+    "sprint": "50289",
+    "user": "Farshid GhelichKhani",
+    "total_issues": 20,
+    "issues_with_problems": 17
+  },
+  "user_reports": [
+    {
+      "username": "Farshid GhelichKhani",
+      "email": null,
+      "total_issues": 20,
+      "issues_with_problems": 17,
+      "quality_issues": [
+        {
+          "issue_key": "APP-166",
+          "issue_summary": "بهبود صفحه لیست سرویس ها (responsive)",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-06 06:40:01.223000+00:00",
+          "updated": "2026-01-19 08:24:04.817000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2026-01-19 08:23:00+00:00",
+              "comment": "<p dir=\"auto\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/233\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/233</a>&nbsp;<br>\r\nتغیرات صورت گرفته :</p>\r\n\r\n<ol dir=\"rtl\">\r\n\t<li>کارت ها در سایز موبایل به صورت افقی اسکرول میشوند</li>\r\n\t<li>&nbsp;کارت ها به صورت نوع سرویس ها دسته بندی شدند</li>\r\n\t<li>سایزینگ کارت ها با توجه به اندازه دستگاه ریسپانسیو هستند</li>\r\n\t<li>هدر و لوگو در سایز موبایل</li>\r\n</ol>\r\n\r\n<div aria-expanded=\"false\" class=\"notranslate\" id=\"mttContainer\" style=\"transform:translate(384px, 199px)\">&nbsp;</div>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Farshid GhelichKhani",
+              "body": "<p dir=\"auto\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/233\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/233</a>&nbsp;</p>\r\n",
+              "created": "2026-01-19 08:22:58.193000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/233\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/233</a>&nbsp;<br>\r\nتغیرات صورت گرفته :</p>\r\n\r\n<ol dir=\"rtl\">\r\n\t<li>کارت ها در سایز موبایل به صورت افقی اسکرول میشوند</li>\r\n\t<li>&nbsp;کارت ها به صورت نوع سرویس ها دسته بندی شدند</li>\r\n\t<li>سایزینگ کارت ها با توجه به اندازه دستگاه ریسپانسیو هستند</li>\r\n\t<li>هدر و لوگو در سایز موبایل</li>\r\n</ol>\r\n\r\n<div aria-expanded=\"false\" class=\"notranslate\" id=\"mttContainer\" style=\"transform:translate(384px, 199px)\">&nbsp;</div>\r\n",
+              "created": "2026-01-19 08:24:04.817000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 10800,
+          "total_time_spent_formatted": "3h"
+        },
+        {
+          "issue_key": "APP-150",
+          "issue_summary": "ریسپانسیو کردن نمایش خروجی سرویس و اکشن‌ها در موبایل",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "mohsen khorasani",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-05 08:35:34.613000+00:00",
+          "updated": "2026-01-19 08:38:36.390000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-148",
+          "issue_summary": "پیاده‌سازی فیلتر و جستجو به‌صورت Bottom Sheet در موبایل",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "mohsen khorasani",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-05 08:32:13.747000+00:00",
+          "updated": "2026-01-19 08:24:48.327000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-146",
+          "issue_summary": "ریسپانسیو کردن Layout صفحه لاگین در موبایل",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "mohsen khorasani",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-05 08:24:29.027000+00:00",
+          "updated": "2026-01-19 11:02:41.377000+00:00",
+          "worklogs": [],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n",
+              "created": "2026-01-05 12:37:12.280000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n",
+              "created": "2026-01-05 12:39:16.887000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-123",
+          "issue_summary": "بررسی و مطالعه راجب keycloak ",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 70.0,
+          "issues_found": [
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-28 12:10:00.280000+00:00",
+          "updated": "2026-01-05 10:31:22.797000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2026-01-02 12:41:00+00:00",
+              "comment": "<p dir=\"auto\"><a href=\"https://www.youtube.com/watch?v=fvxQ8bW0vO8\">https://www.youtube.com/watch?v=fvxQ8bW0vO8</a>&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\"><a href=\"https://www.youtube.com/watch?v=fvxQ8bW0vO8\">https://www.youtube.com/watch?v=fvxQ8bW0vO8</a>&nbsp;</p>\r\n",
+              "created": "2026-01-02 12:41:56.923000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 3600,
+          "total_time_spent_formatted": "1h"
+        },
+        {
+          "issue_key": "APP-117",
+          "issue_summary": "برسی و رفع مشکلات پرفورمنسی ATS",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "Done",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-27 11:07:37.477000+00:00",
+          "updated": "2026-01-05 06:20:34.427000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-27 12:00:00+00:00",
+              "comment": "<div class=\"md\">\r\n<p data-sourcepos=\"1:1-3:544\" dir=\"auto\">&nbsp; مشکل برطرف شده : اگر در داخل فایل word عکسی بود یا ویدیویی مشکل برای فرانت پیش می امد حالا کاری که من برای رفع این مشکل انجام دادم اینه که فایل اپلودی هر بار باز میشه و یک حلقه روی کاراکتر های اون زده میشه که اگر فایلی با پسوند png یا jpeg یا ویدیو یا هر پسوند عکس دیگه ای داشته باشه به کاربر خطا میده که فایل شما حاوی عکس میباشد<br>\r\n<br>\r\nلینک مرج رکوعست&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/227\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/227</a>&nbsp;</p>\r\n</div>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<div class=\"md\">\r\n<p data-sourcepos=\"1:1-3:544\" dir=\"auto\">&nbsp; مشکل برطرف شده : اگر در داخل فایل word عکسی بود یا ویدیویی مشکل برای فرانت پیش می امد حالا کاری که من برای رفع این مشکل انجام دادم اینه که فایل اپلودی هر بار باز میشه و یک حلقه روی کاراکتر های اون زده میشه که اگر فایلی با پسوند png یا jpeg یا ویدیو یا هر پسوند عکس دیگه ای داشته باشه به کاربر خطا میده که فایل شما حاوی عکس میباشد<br>\r\n<br>\r\nلینک مرج رکوعست&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/227\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/227</a>&nbsp;</p>\r\n</div>\r\n",
+              "created": "2025-12-27 12:01:21.793000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohsen khorasani",
+              "body": "<p dir=\"auto\">بررسی شد و مشکل رفع شده بود</p>\r\n",
+              "created": "2026-01-05 06:18:21.967000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohsen khorasani",
+              "body": "<p dir=\"auto\">بررسی شد و مشکل رفع شده بود</p>\r\n",
+              "created": "2026-01-05 06:20:34.423000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 7200,
+          "total_time_spent_formatted": "2h"
+        },
+        {
+          "issue_key": "APP-89",
+          "issue_summary": "تهیه لیست کارهای موردنیاز برای ریسپانسیو کردن اپلیکیشن",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "Done",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-22 11:51:44.080000+00:00",
+          "updated": "2026-01-18 07:55:50.493000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-12-30 14:34:00+00:00",
+              "comment": "<p dir=\"auto\">بعد از بررسی و کمک گرفتن از llm برای ریفکتور ریسپانسیو کردن پرتال این لیست نهایی شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">بعد از بررسی و کمک گرفتن از llm برای ریفکتور ریسپانسیو کردن پرتال این لیست نهایی شد</p>\r\n",
+              "created": "2026-01-04 14:37:22.287000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohsen khorasani",
+              "body": "<p dir=\"auto\">این تسک به همراه اقای قلیچ خانی انجام شد<br>\r\nلیست نهایی بررسی شد</p>\r\n",
+              "created": "2026-01-05 06:22:16.147000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Navid Nouri",
+              "body": "<p dir=\"auto\">task seems complete,</p>\r\n\r\n<p dir=\"auto\">remaining work:</p>\r\n\r\n<ul dir=\"auto\">\r\n\t<li>break down to smaller tasks</li>\r\n\t<li>prioritization.</li>\r\n</ul>\r\n\r\n<p dir=\"auto\">tasks is awaiting f inal review by <a class=\"user-hover\" data-context=\"\" data-issue=\"20319\" data-mention=\"8A7SoHmZ\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=samiei\" rel=\"samiei\" data-wiki=\"[~samiei]\">Saeed Samiei</a>&nbsp;</p>\r\n",
+              "created": "2026-01-12 21:12:15.803000+00:00",
+              "updated": "2026-01-12 21:13:18.760000+00:00"
+            }
+          ],
+          "total_time_spent": 10800,
+          "total_time_spent_formatted": "3h"
+        },
+        {
+          "issue_key": "APP-81",
+          "issue_summary": "رفع باگ نمایش درصد اشتباه خلاصه شده در ATS",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "mohsen khorasani",
+          "status": "In Review",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-14 06:21:03.830000+00:00",
+          "updated": "2025-12-27 12:02:40.057000+00:00",
+          "worklogs": [
+            {
+              "author": "mohsen khorasani",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-12-14 09:34:00+00:00",
+              "comment": "<p dir=\"auto\">در صورتی که تعداد کلمات متن خلاصه شده برابر یا بیشتر از متن ورودی بود درصد محاسبه نمیشود و به جای آن پیام خطا چاپ می شود</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">در صورتی که تعداد کلمات متن خلاصه شده برابر یا بیشتر از متن ورودی بود درصد محاسبه نمیشود و به جای آن پیام خطا چاپ می شود</p>\r\n",
+              "created": "2025-12-14 09:43:33.270000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohsen khorasani",
+              "body": "<p dir=\"auto\">merge request link:<br>\r\n<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/195\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/195</a></p>\r\n",
+              "created": "2025-12-14 09:47:36.293000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohammad baybordi",
+              "body": "<p dir=\"auto\">با توجه به کامنت خانم صمدی به to do برگشت</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-12-21 05:52:09.700000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 1800,
+          "total_time_spent_formatted": "30m"
+        },
+        {
+          "issue_key": "APP-73",
+          "issue_summary": "رفع باگ قبول نکردن فایل doc در CTS",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "mohsen khorasani",
+          "status": "Done",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-13 04:47:03.750000+00:00",
+          "updated": "2025-12-22 10:55:21.267000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-17 15:19:00+00:00",
+              "comment": "<p dir=\"auto\">در cts طبق توضیحات فایل های word ظاهرا برخی پشتیبانی نمیشد که من اکسپشن utaf8 رو برداشتم و مشکل حل شد&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">در cts طبق توضیحات فایل های word ظاهرا برخی پشتیبانی نمیشد که من اکسپشن utaf8 رو برداشتم و مشکل حل شد&nbsp;</p>\r\n",
+              "created": "2025-12-20 15:20:50.397000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 3600,
+          "total_time_spent_formatted": "1h"
+        },
+        {
+          "issue_key": "APP-71",
+          "issue_summary": "بررسی و رفع باگ های دیاریزیشن در پرتال",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "mohsen khorasani",
+          "status": "Done",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-09 11:32:26.727000+00:00",
+          "updated": "2025-12-22 10:55:20.857000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h 40m",
+              "time_spent_seconds": 9600,
+              "started": "2025-12-10 09:25:00+00:00",
+              "comment": "<p dir=\"auto\">workdone :</p>\r\n\r\n<p dir=\"auto\">مواردی در ایشو های این تسک گفته شده بود همگی برسی شدند و بعد از تست رفع شدند و مجدد تست شدند&nbsp; همگی برطرف شده اند&nbsp;</p>\r\n\r\n<p dir=\"auto\">nextstep:</p>\r\n\r\n<p dir=\"auto\">الان این سرویس مشکلی نداره فقط نیاز دارد مانند بقیه مثل asr امکانات ان هارا داشته باشند&nbsp;</p>\r\n\r\n<p dir=\"auto\">block:</p>\r\n\r\n<p dir=\"auto\">❌</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-12-12 17:01:00+00:00",
+              "comment": "<p dir=\"auto\">کد های ner ریفکتور شدند مشکل در عدم تطبیق فایل نمایشی&nbsp; وپاسخ بود که الان کلا داره هرچی از سرویس میگیره نمایش میده ui هم مشکلاتی مثل اسکرول داشت که برطرف شد&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-12 17:03:00+00:00",
+              "comment": "<p dir=\"auto\">برای ner تست&nbsp; نوشته شد که مشکلی جدید براش پیش نیاد&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-16 15:18:00+00:00",
+              "comment": "<p dir=\"auto\">یک سری باگ های ظاهری داشت که در ابشوی گیت لب توضحش وجود داره اونا کامل برطرف شده&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">workdone :</p>\r\n\r\n<p dir=\"auto\">مواردی در ایشو های این تسک گفته شده بود همگی برسی شدند و بعد از تست رفع شدند و مجدد تست شدند&nbsp; همگی برطرف شده اند&nbsp;</p>\r\n\r\n<p dir=\"auto\">nextstep:</p>\r\n\r\n<p dir=\"auto\">الان این سرویس مشکلی نداره فقط نیاز دارد مانند بقیه مثل asr امکانات ان هارا داشته باشند&nbsp;</p>\r\n\r\n<p dir=\"auto\">block:</p>\r\n\r\n<p dir=\"auto\">❌</p>\r\n",
+              "created": "2025-12-11 09:27:16.467000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">workdone :</p>\r\n\r\n<p dir=\"auto\">مواردی در ایشو های این تسک گفته شده بود همگی برسی شدند و بعد از تست رفع شدند و مجدد تست شدند&nbsp; همگی برطرف شده اند&nbsp;</p>\r\n\r\n<p dir=\"auto\">nextstep:</p>\r\n\r\n<p dir=\"auto\">الان این سرویس مشکلی نداره فقط نیاز دارد مانند بقیه مثل asr امکانات ان هارا داشته باشند&nbsp;</p>\r\n\r\n<p dir=\"auto\">block:</p>\r\n\r\n<p dir=\"auto\">❌</p>\r\n",
+              "created": "2025-12-11 09:31:42.153000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">کد های ner ریفکتور شدند مشکل در عدم تطبیق فایل نمایشی&nbsp; وپاسخ بود که الان کلا داره هرچی از سرویس میگیره نمایش میده ui هم مشکلاتی مثل اسکرول داشت که برطرف شد&nbsp;</p>\r\n",
+              "created": "2025-12-12 17:03:05.953000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">برای ner تست&nbsp; نوشته شد که مشکلی جدید براش پیش نیاد&nbsp;</p>\r\n",
+              "created": "2025-12-12 17:03:49.133000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">یک سری باگ های ظاهری داشت که در ابشوی گیت لب توضحش وجود داره اونا کامل برطرف شده&nbsp;</p>\r\n",
+              "created": "2025-12-20 15:19:31.113000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 34800,
+          "total_time_spent_formatted": "9h 40m"
+        },
+        {
+          "issue_key": "APP-70",
+          "issue_summary": "رفع باگ نمایش دو ورودی متفاوت در یک خروجی",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "mohsen khorasani",
+          "status": "In Review",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-09 11:23:29.890000+00:00",
+          "updated": "2025-12-28 12:04:48.227000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-16 15:17:00+00:00",
+              "comment": "<p dir=\"auto\">این مربوط به دیاریزیشن بود که استیت قبلی رو نگه میداشت من کد ها رو بازبینی و مشکل رو حل کردم&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">این مربوط به دیاریزیشن بود که استیت قبلی رو نگه میداشت من کد ها رو بازبینی و مشکل رو حل کردم&nbsp;</p>\r\n",
+              "created": "2025-12-20 15:18:32.903000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 7200,
+          "total_time_spent_formatted": "2h"
+        },
+        {
+          "issue_key": "APP-55",
+          "issue_summary": "بررسی و فیکس کردن ایشو های MINOR ",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "In Review",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-16 08:17:11.630000+00:00",
+          "updated": "2026-01-05 10:31:22.530000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-12-20 15:24:00+00:00",
+              "comment": "<p dir=\"auto\">ایشو های minor همه گی بررسی شدند و بطرف شدند لینک ایشو ها رو اینجا قرار خواهم داد&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">ایشو های minor همه گی بررسی شدند و بطرف شدند لینک ایشو ها رو اینجا قرار خواهم داد&nbsp;</p>\r\n",
+              "created": "2025-12-20 15:25:27.573000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 14400,
+          "total_time_spent_formatted": "4h"
+        },
+        {
+          "issue_key": "APP-54",
+          "issue_summary": "تدوین ویدیوهای ضبط شده ی اقای پیام ",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-11-16 21:15:00.547000+00:00",
+          "updated": "2026-01-05 09:31:44.623000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-11-15 21:17:00+00:00",
+              "comment": "<p dir=\"auto\">بازبینی ویدیو و پیوسته کردن ویدیو ها طبق ترتیب&nbsp;<br>\r\nبخش های اضافه حذف شده و سخش هایی مثل نصب پکیج ها سرعتشوم بالا رفته&nbsp;<br>\r\n&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">بازبینی ویدیو و پیوسته کردن ویدیو ها طبق ترتیب&nbsp;<br>\r\nبخش های اضافه حذف شده و سخش هایی مثل نصب پکیج ها سرعتشوم بالا رفته&nbsp;<br>\r\n&nbsp;</p>\r\n",
+              "created": "2025-11-16 21:17:31.270000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 7200,
+          "total_time_spent_formatted": "2h"
+        },
+        {
+          "issue_key": "APP-53",
+          "issue_summary": "تدوین ویدیو های ضبط شده اقای فراهانی",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-11-16 21:13:53.637000+00:00",
+          "updated": "2026-01-05 09:31:44.550000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-11-14 21:15:00+00:00",
+              "comment": "<p dir=\"auto\">بازبینی ویدیو و پیوسته کردن ویدیو ها طبق ترتیب&nbsp;<br>\r\nبخش های اضافه حذف شده و سخش هایی مثل نصب پکیج ها سرعتشوم بالا رفته&nbsp;<br>\r\n&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-11-21 19:16:00+00:00",
+              "comment": "<p dir=\"auto\">ویدیو ادیت شده توسط اقای الله کرم مورد بازبینی قرار گرفت قرار شد بنا بر درخواست ایشون قسمت هایی را جابجا کرده و بخش هایی را حذف و سرعت پخش را بالا ببرم&nbsp;<br>\r\n&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">بازبینی ویدیو و پیوسته کردن ویدیو ها طبق ترتیب&nbsp;<br>\r\nبخش های اضافه حذف شده و سخش هایی مثل نصب پکیج ها سرعتشوم بالا رفته&nbsp;<br>\r\n&nbsp;</p>\r\n",
+              "created": "2025-11-16 21:16:55.293000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">بازبینی ویدیو و پیوسته کردن ویدیو ها طبق ترتیب&nbsp;<br>\r\nبخش های اضافه حذف شده و سخش هایی مثل نصب پکیج ها سرعتشوم بالا رفته&nbsp;<br>\r\n&nbsp;</p>\r\n",
+              "created": "2025-11-16 21:18:09.703000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">ویدیو ادیت شده توسط اقای الله کرم مورد بازبینی قرار گرفت قرار شد بنا بر درخواست ایشون قسمت هایی را جابجا کرده و بخش هایی را حذف و سرعت پخش را بالا ببرم&nbsp;<br>\r\n&nbsp;</p>\r\n",
+              "created": "2025-11-21 19:18:04.143000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 14400,
+          "total_time_spent_formatted": "4h"
+        },
+        {
+          "issue_key": "APP-34",
+          "issue_summary": "ابدیت توضیحات یا دیسکریپشن سرویس های صوتی",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-22 10:01:38.757000+00:00",
+          "updated": "2026-01-19 11:02:35.850000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-23 11:17:00+00:00",
+              "comment": "<p dir=\"auto\">طبق داکیومنتی که از خانم خالقی دریافت کردم هر چیزی که باید تغیر میگرد را تغیر دادم تاتل ها دیسکریپشن ها و info ها&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "10m",
+              "time_spent_seconds": 600,
+              "started": "2025-12-23 11:56:00+00:00",
+              "comment": "<p dir=\"auto\">لینک مرج رکوعست گیت لب&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/219\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/219</a>&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">طبق داکیومنتی که از خانم خالقی دریافت کردم هر چیزی که باید تغیر میگرد را تغیر دادم تاتل ها دیسکریپشن ها و info ها&nbsp;</p>\r\n",
+              "created": "2025-12-23 11:18:30.100000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">لینک مرج رکوعست گیت لب&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/219\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/219</a>&nbsp;</p>\r\n",
+              "created": "2025-12-23 11:56:38.273000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mohammad Farahani",
+              "body": "<p dir=\"auto\">با توجه به این که درخواست از طرف خانم خالقی مطرح شده، بنظر خود ایشان هم باید این تسک را review کنند<br>\r\n<a class=\"user-hover\" data-context=\"\" data-issue=\"20311\" data-mention=\"W4yrdLF7\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=khaleghi\" rel=\"khaleghi\" data-wiki=\"[~khaleghi]\">Arefeh Khaleghi</a>&nbsp;</p>\r\n",
+              "created": "2025-12-30 11:35:35.667000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohsen khorasani",
+              "body": "<p dir=\"auto\">از انجایی که به توضیحات جدید دسترسی ندارم نمیدانم به درستی تغییر کردند یا نه</p>\r\n",
+              "created": "2026-01-05 06:27:35.297000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Arefeh Khaleghi",
+              "body": "<p dir=\"auto\">سرویس های صوتی پرتال مجددا بررسی شدند. تعدادی از تغییرات درخواستی اعمال نشده بودند که داکیومنت مربوطه با عنوان&nbsp;portal_voice_services_review در DS-1178 قرار گرفت. لطفا بررسی کنید <a class=\"user-hover\" data-context=\"\" data-issue=\"20311\" data-mention=\"S49qx6J8\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=f.ghelichkhani\" rel=\"f.ghelichkhani\" data-wiki=\"[~f.ghelichkhani]\">Farshid GhelichKhani</a>&nbsp;</p>\r\n",
+              "created": "2026-01-14 06:59:12.413000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 7800,
+          "total_time_spent_formatted": "2h 10m"
+        },
+        {
+          "issue_key": "APP-32",
+          "issue_summary": "برسی و رفع باگ های major",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "In Review",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-09 05:56:54.243000+00:00",
+          "updated": "2026-01-05 09:31:44.337000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-12-10 09:20:00+00:00",
+              "comment": "<h4 dir=\"auto\"><b>work done:✅✅✅✅</b></h4>\r\n\r\n<p dir=\"auto\">ریفکتور و استفاده از یک کتابخانه برای میکروفن portal&nbsp; . به این دلیل که میکروفن تا الان دستی هندل میشد و قابل اطمینان نبود بعد از 2 بار ضبط و کنسل استیت ها قاطی میکردند من برای جلو گیری از این موضوع به دنبال میکروفن از قبل پیاده سازی شده در ریکت گشتم و بعد از 2 ساعت تست مواردی که پیدا کردم شرو به پیاده سازی میکروفن جدید شدیم و در تمام پروژه اضافه شد<br>\r\nnext step :⏭️⏭️⏭️⏭️⏭️</p>\r\n\r\n<p dir=\"auto\">تست مواردی که قبلا با ان به مشکل خورده بودیم&nbsp;</p>\r\n\r\n<p dir=\"auto\">block:&nbsp;<br>\r\n❌❌❌❌</p>\r\n\r\n<div aria-expanded=\"false\" class=\"notranslate\" id=\"mttContainer\" style=\"transform:translate(413px, 130px)\">&nbsp;</div>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-12-13 14:34:00+00:00",
+              "comment": "<p dir=\"auto\">همه ایشو های ثبت شده برسی شد حدود 20 تا برطرف شد و کامنت گزاشته شد با مرج ریکوعست برطرف میشوند&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-12-17 15:21:00+00:00",
+              "comment": "<p dir=\"auto\">امروز روی این باگ ها وقت گزاشته شد تمامی مشکلات برطرف شد و کد ها همه بازبینی و مرج شد&nbsp;<br>\r\n&nbsp;</p>\r\n\r\n<div style=\"background-color:#22272b; direction:rtl; text-align:start\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/51\" rel=\"noopener\" style=\"text-decoration: rgb(87, 157, 255); color: rgb(87, 157, 255);\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/51</a>&nbsp;</div>\r\n\r\n<div style=\"background-color:#22272b; direction:rtl; text-align:start\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/53\" rel=\"noopener\" style=\"text-decoration: rgb(87, 157, 255); color: rgb(87, 157, 255);\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/53</a>&nbsp;</div>\r\n\r\n<div style=\"background-color:#22272b; direction:rtl; text-align:start\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/56\" rel=\"noopener\" style=\"text-decoration: rgb(87, 157, 255); color: rgb(87, 157, 255);\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/56</a>&nbsp;</div>\r\n\r\n<div style=\"background-color:#22272b; direction:rtl; text-align:start\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/75\" rel=\"noopener\" style=\"text-decoration: rgb(87, 157, 255); color: rgb(87, 157, 255);\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/75</a>&nbsp;</div>\r\n\r\n<div style=\"background-color:#22272b; direction:rtl; text-align:start\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/76\" rel=\"noopener\" style=\"text-decoration: rgb(87, 157, 255); color: rgb(87, 157, 255);\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/76</a>&nbsp;</div>\r\n\r\n<div style=\"background-color:#22272b; direction:rtl; text-align:start\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/77\" rel=\"noopener\" style=\"text-decoration: rgb(87, 157, 255); color: rgb(87, 157, 255);\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/77</a>&nbsp;</div>\r\n\r\n<div style=\"background-color:#22272b; direction:rtl; text-align:start\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/84\" rel=\"noopener\" style=\"text-decoration: rgb(87, 157, 255); color: rgb(87, 157, 255);\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/84</a>&nbsp;</div>\r\n\r\n<div style=\"background-color:#22272b; direction:rtl; text-align:start\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/85\" rel=\"noopener\" style=\"text-decoration: rgb(87, 157, 255); color: rgb(87, 157, 255);\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/85</a>&nbsp;</div>\r\n\r\n<div style=\"background-color:#22272b; direction:rtl; text-align:start\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/86\" rel=\"noopener\" style=\"text-decoration: rgb(87, 157, 255); color: rgb(87, 157, 255);\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/86</a>&nbsp;</div>\r\n\r\n<div style=\"background-color:#22272b; direction:rtl; text-align:start\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/89\" rel=\"noopener\" style=\"text-decoration: rgb(87, 157, 255); color: rgb(87, 157, 255);\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/89</a>&nbsp;</div>\r\n\r\n<div style=\"background-color:#22272b; direction:rtl; text-align:start\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/90\" rel=\"noopener\" style=\"text-decoration: rgb(87, 157, 255); color: rgb(87, 157, 255);\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/90</a>&nbsp;<br>\r\n&nbsp;</div>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-17 15:23:00+00:00",
+              "comment": "<p dir=\"auto\">تقریبا تمام باگ های major برطرف شده انهایی که ماندند مربوط به مدل بودند که اساین شدند&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-27 15:39:00+00:00",
+              "comment": "<p dir=\"auto\">یه مشکلی با sse داشیتیم اینم این بود که با اپلود فایل بزگ کرش میکرد&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/198\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/198</a>&nbsp;<br>\r\nکاری که من کردم&nbsp;<br>\r\nمحدودیت 30 مگابایتی گزاشتم برای اپلود&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-28 11:51:00+00:00",
+              "comment": "<p dir=\"auto\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/205\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/205</a>&nbsp;<br>\r\nاین باگ برطرف شد کاری که کردم این بود که یک فاکنشنی نوشتم که داخل فایل رو چک میکنه و اگر تصویر یا ویدیو یا هر media&nbsp; دیگری داشته باشه اجازه اپلود نمیده</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-28 11:53:00+00:00",
+              "comment": "<p dir=\"auto\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/203\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/203</a>&nbsp;<br>\r\nبرای این ایشو file name file type file size&nbsp; اضافه گردید&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-28 11:54:00+00:00",
+              "comment": "<p dir=\"auto\">ایشو های زیر برطرف شد :<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/206\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/206</a>&nbsp;</p>\r\n\r\n<p dir=\"auto\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/201\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/201</a>&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/202\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/202</a>&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/210\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/210</a>&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/216\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/216</a>&nbsp;<br>\r\nmerge request link :<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/227\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/227</a>&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-28 11:56:00+00:00",
+              "comment": "<p dir=\"auto\">ایشو های زیر برطرف شدند :<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/215\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/215</a>&nbsp;</p>\r\n\r\n<p dir=\"auto\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/149\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/149</a>&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/151\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/151</a>&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/152\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/152</a>&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/153\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/153</a>&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/211\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/211</a>&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/213\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/213</a>&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/216\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/216</a>&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-29 14:28:00+00:00",
+              "comment": "<p dir=\"auto\">ایشو های زیر بررسی و برطرف شدند<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/205\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/205</a>&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/205\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/203</a>&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/205\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/206</a>&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/205\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/201</a>&nbsp;</p>\r\n\r\n<p dir=\"auto\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/205\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/20</a>2<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/205\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/2</a>10<br>\r\n&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-12-30 14:33:00+00:00",
+              "comment": "<p dir=\"auto\">ایشو های زیر بررسی و رفع شدند&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/205\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/2</a>16<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/205\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/21</a>5&nbsp;&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/205\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/2</a>13&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/205\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/</a>152<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/205\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/</a>153<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/205\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/</a>151<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/205\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/1</a>49&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2026-01-04 14:42:00+00:00",
+              "comment": "<div class=\"md\">\r\n<p data-sourcepos=\"1:1-2:11\" dir=\"auto\">مشکل ریدایرکت به صفحه لاگین برطرف شد وقتی دکمه home رو میزد برگرده فانکشن navigate اشتباهی ریدایرکت میکرد -1 که من ادرس ریدایرکت رو گزاشتم&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/118\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/118</a>&nbsp;</p>\r\n</div>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2026-01-04 14:46:00+00:00",
+              "comment": "<p dir=\"auto\">بررسی مشکل LPR:<br>\r\nمشکل ui این بود که کنترلی روی اندازه عکس نداشتیم و اینکه پلاکی اگر تشخیص داده نمیشد شمارشو نشون میداد<br>\r\nیه مشکل دیگری که پیدا کردم مشکل مدل هست که پلاکی که نمیتونه تشخیص&nbsp; بده رو نصفه برمیگردونه</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<h4 dir=\"auto\"><b>work done:✅✅✅✅</b></h4>\r\n\r\n<p dir=\"auto\">ریفکتور و استفاده از یک کتابخانه برای میکروفن portal&nbsp; . به این دلیل که میکروفن تا الان دستی هندل میشد و قابل اطمینان نبود بعد از 2 بار ضبط و کنسل استیت ها قاطی میکردند من برای جلو گیری از این موضوع به دنبال میکروفن از قبل پیاده سازی شده در ریکت گشتم و بعد از 2 ساعت تست مواردی که پیدا کردم شرو به پیاده سازی میکروفن جدید شدیم و در تمام پروژه اضافه شد<br>\r\nnext step :⏭️⏭️⏭️⏭️⏭️</p>\r\n\r\n<p dir=\"auto\">تست مواردی که قبلا با ان به مشکل خورده بودیم&nbsp;</p>\r\n\r\n<p dir=\"auto\">block:&nbsp;<br>\r\n❌❌❌❌</p>\r\n",
+              "created": "2025-12-11 09:25:06.507000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<h4 dir=\"auto\"><b>work done:✅✅✅✅</b></h4>\r\n\r\n<p dir=\"auto\">ریفکتور و استفاده از یک کتابخانه برای میکروفن portal&nbsp; . به این دلیل که میکروفن تا الان دستی هندل میشد و قابل اطمینان نبود بعد از 2 بار ضبط و کنسل استیت ها قاطی میکردند من برای جلو گیری از این موضوع به دنبال میکروفن از قبل پیاده سازی شده در ریکت گشتم و بعد از 2 ساعت تست مواردی که پیدا کردم شرو به پیاده سازی میکروفن جدید شدیم و در تمام پروژه اضافه شد<br>\r\nnext step :⏭️⏭️⏭️⏭️⏭️</p>\r\n\r\n<p dir=\"auto\">تست مواردی که قبلا با ان به مشکل خورده بودیم&nbsp;</p>\r\n\r\n<p dir=\"auto\">block:&nbsp;<br>\r\n❌❌❌❌</p>\r\n\r\n<div aria-expanded=\"false\" class=\"notranslate\" id=\"mttContainer\" style=\"transform:translate(413px, 130px)\">&nbsp;</div>\r\n",
+              "created": "2025-12-11 09:32:21.807000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">همه ایشو های ثبت شده برسی شد حدود 20 تا برطرف شد و کامنت گزاشته شد با مرج ریکوعست برطرف میشوند&nbsp;</p>\r\n",
+              "created": "2025-12-13 14:35:18.587000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">امروز روی این باگ ها وقت گزاشته شد تمامی مشکلات برطرف شد و کد ها همه بازبینی و مرج شد&nbsp;<br>\r\n&nbsp;</p>\r\n\r\n<div style=\"background-color:#22272b; direction:rtl; text-align:start\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/51\" rel=\"noopener\" style=\"text-decoration: rgb(87, 157, 255); color: rgb(87, 157, 255);\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/51</a>&nbsp;</div>\r\n\r\n<div style=\"background-color:#22272b; direction:rtl; text-align:start\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/53\" rel=\"noopener\" style=\"text-decoration: rgb(87, 157, 255); color: rgb(87, 157, 255);\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/53</a>&nbsp;</div>\r\n\r\n<div style=\"background-color:#22272b; direction:rtl; text-align:start\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/56\" rel=\"noopener\" style=\"text-decoration: rgb(87, 157, 255); color: rgb(87, 157, 255);\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/56</a>&nbsp;</div>\r\n\r\n<div style=\"background-color:#22272b; direction:rtl; text-align:start\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/75\" rel=\"noopener\" style=\"text-decoration: rgb(87, 157, 255); color: rgb(87, 157, 255);\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/75</a>&nbsp;</div>\r\n\r\n<div style=\"background-color:#22272b; direction:rtl; text-align:start\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/76\" rel=\"noopener\" style=\"text-decoration: rgb(87, 157, 255); color: rgb(87, 157, 255);\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/76</a>&nbsp;</div>\r\n\r\n<div style=\"background-color:#22272b; direction:rtl; text-align:start\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/77\" rel=\"noopener\" style=\"text-decoration: rgb(87, 157, 255); color: rgb(87, 157, 255);\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/77</a>&nbsp;</div>\r\n\r\n<div style=\"background-color:#22272b; direction:rtl; text-align:start\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/84\" rel=\"noopener\" style=\"text-decoration: rgb(87, 157, 255); color: rgb(87, 157, 255);\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/84</a>&nbsp;</div>\r\n\r\n<div style=\"background-color:#22272b; direction:rtl; text-align:start\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/85\" rel=\"noopener\" style=\"text-decoration: rgb(87, 157, 255); color: rgb(87, 157, 255);\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/85</a>&nbsp;</div>\r\n\r\n<div style=\"background-color:#22272b; direction:rtl; text-align:start\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/86\" rel=\"noopener\" style=\"text-decoration: rgb(87, 157, 255); color: rgb(87, 157, 255);\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/86</a>&nbsp;</div>\r\n\r\n<div style=\"background-color:#22272b; direction:rtl; text-align:start\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/89\" rel=\"noopener\" style=\"text-decoration: rgb(87, 157, 255); color: rgb(87, 157, 255);\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/89</a>&nbsp;</div>\r\n\r\n<div style=\"background-color:#22272b; direction:rtl; text-align:start\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/90\" rel=\"noopener\" style=\"text-decoration: rgb(87, 157, 255); color: rgb(87, 157, 255);\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/90</a>&nbsp;<br>\r\n&nbsp;</div>\r\n",
+              "created": "2025-12-20 15:22:40.197000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">تقریبا تمام باگ های major برطرف شده انهایی که ماندند مربوط به مدل بودند که اساین شدند&nbsp;</p>\r\n",
+              "created": "2025-12-20 15:24:23.073000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">یه مشکلی با sse داشیتیم اینم این بود که با اپلود فایل بزگ کرش میکرد&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/198\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/198</a>&nbsp;<br>\r\nکاری که من کردم&nbsp;<br>\r\nمحدودیت 30 مگابایتی گزاشتم برای اپلود&nbsp;</p>\r\n",
+              "created": "2025-12-27 15:40:56.723000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/205\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/205</a>&nbsp;<br>\r\nاین باگ برطرف شد کاری که کردم این بود که یک فاکنشنی نوشتم که داخل فایل رو چک میکنه و اگر تصویر یا ویدیو یا هر media&nbsp; دیگری داشته باشه اجازه اپلود نمیده</p>\r\n",
+              "created": "2025-12-28 11:52:51.970000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/203\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/203</a>&nbsp;<br>\r\nبرای این ایشو file name file type file size&nbsp; اضافه گردید&nbsp;</p>\r\n",
+              "created": "2025-12-28 11:54:22.127000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">ایشو های زیر برطرف شد :<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/206\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/206</a>&nbsp;</p>\r\n\r\n<p dir=\"auto\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/201\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/201</a>&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/202\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/202</a>&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/210\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/210</a>&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/216\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/216</a>&nbsp;<br>\r\nmerge request link :<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/227\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/227</a>&nbsp;</p>\r\n",
+              "created": "2025-12-28 11:56:23.830000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">ایشو های زیر برطرف شدند :<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/215\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/215</a>&nbsp;</p>\r\n\r\n<p dir=\"auto\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/149\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/149</a>&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/151\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/151</a>&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/152\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/152</a>&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/153\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/153</a>&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/211\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/211</a>&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/213\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/213</a>&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/216\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/216</a>&nbsp;</p>\r\n",
+              "created": "2025-12-28 12:00:50.733000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">ایشو های زیر بررسی و برطرف شدند<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/205\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/205</a>&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/205\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/203</a>&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/205\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/206</a>&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/205\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/201</a>&nbsp;</p>\r\n\r\n<p dir=\"auto\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/205\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/20</a>2<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/205\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/2</a>10<br>\r\n&nbsp;</p>\r\n",
+              "created": "2026-01-04 14:32:58.620000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">ایشو های زیر بررسی و رفع شدند&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/205\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/2</a>16<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/205\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/21</a>5&nbsp;&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/205\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/2</a>13&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/205\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/</a>152<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/205\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/</a>153<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/205\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/</a>151<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/205\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/1</a>49&nbsp;</p>\r\n",
+              "created": "2026-01-04 14:33:37.470000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<div class=\"md\">\r\n<p data-sourcepos=\"1:1-2:11\" dir=\"auto\">مشکل ریدایرکت به صفحه لاگین برطرف شد وقتی دکمه home رو میزد برگرده فانکشن navigate اشتباهی ریدایرکت میکرد -1 که من ادرس ریدایرکت رو گزاشتم&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/118\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/118</a>&nbsp;</p>\r\n</div>\r\n",
+              "created": "2026-01-04 14:43:54.113000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">بررسی مشکل LPR:<br>\r\nمشکل ui این بود که کنترلی روی اندازه عکس نداشتیم و اینکه پلاکی اگر تشخیص داده نمیشد شمارشو نشون میداد<br>\r\nیه مشکل دیگری که پیدا کردم مشکل مدل هست که پلاکی که نمیتونه تشخیص&nbsp; بده رو نصفه برمیگردونه</p>\r\n",
+              "created": "2026-01-04 14:48:32.433000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 100800,
+          "total_time_spent_formatted": "28h"
+        },
+        {
+          "issue_key": "APP-31",
+          "issue_summary": "تدوین ویدیوهای ماژول‌های هوش مصنوعی",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "In Review",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-11-07 12:32:10.610000+00:00",
+          "updated": "2026-01-05 09:31:44.240000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-11-07 12:32:00+00:00",
+              "comment": "<p dir=\"auto\">پیدا کردم ابزار ادیت ویدیو با رابط کاربری راحت&nbsp;<br>\r\nنرم افزار capcup دانلود شد کرک شد&nbsp;<br>\r\nویدیو ها از کانال تلگرام دانلود شده و نام گزاری شدند به ترتیب</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-11-07 12:33:00+00:00",
+              "comment": "<p dir=\"auto\">تمامی ویدیو ها بازبینی شد و توسط نرم افزار کپ کات جاهای اضافه و قسمت های طولانی ادیت و کراپ شدند سرع بخش هایی بالا برده شد&nbsp;<br>\r\nحدود 1 ساعت رندر فایل خروجی زمان برد به دلیل نداشتن کارت خوب&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-11-08 18:58:00+00:00",
+              "comment": "<p dir=\"auto\">ویدیو ادیت مجدد شد&nbsp;<br>\r\nبه علت مشکل &nbsp;کارت گرافیکه مجبورم خونه با کارت ضعیف رندر بگیرم که خیلی طول میکشه رندر کنه&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-11-09 06:31:00+00:00",
+              "comment": "<p dir=\"auto\">ادییت ویدیو های دریافت شده از طرف اقای فراهانی 1 ساعت زمان ادیت حدودی&nbsp;<br>\r\nو ساعت زمان رندر شدن فایل خروجی</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-11-12 05:30:00+00:00",
+              "comment": "<p dir=\"auto\">مجدد طبق درخواست اقای الله کرم ادیت برای ویدیو های محمد زاده انجام شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">پیدا کردم ابزار ادیت ویدیو با رابط کاربری راحت&nbsp;<br>\r\nنرم افزار capcup دانلود شد کرک شد&nbsp;<br>\r\nویدیو ها از کانال تلگرام دانلود شده و نام گزاری شدند به ترتیب</p>\r\n",
+              "created": "2025-11-07 12:33:40.670000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">تمامی ویدیو ها بازبینی شد و توسط نرم افزار کپ کات جاهای اضافه و قسمت های طولانی ادیت و کراپ شدند سرع بخش هایی بالا برده شد&nbsp;<br>\r\nحدود 1 ساعت رندر فایل خروجی زمان برد به دلیل نداشتن کارت خوب&nbsp;</p>\r\n",
+              "created": "2025-11-07 12:36:20.260000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">ویدیو ادیت مجدد شد&nbsp;<br>\r\nبه علت مشکل &nbsp;کارت گرافیکه مجبورم خونه با کارت ضعیف رندر بگیرم که خیلی طول میکشه رندر کنه&nbsp;</p>\r\n",
+              "created": "2025-11-08 19:00:04.980000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">ادییت ویدیو های دریافت شده از طرف اقای فراهانی 1 ساعت زمان ادیت حدودی&nbsp;<br>\r\nو ساعت زمان رندر شدن فایل خروجی</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-11-10 06:32:34.630000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">ادییت ویدیو های دریافت شده از طرف اقای فراهانی 1 ساعت زمان ادیت حدودی&nbsp;<br>\r\nو ساعت زمان رندر شدن فایل خروجی</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-11-10 07:56:30.317000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">مجدد طبق درخواست اقای الله کرم ادیت برای ویدیو های محمد زاده انجام شد</p>\r\n",
+              "created": "2025-11-15 05:31:47.877000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">مجدد طبق درخواست اقای الله کرم ادیت برای ویدیو های محمد زاده انجام شد</p>\r\n",
+              "created": "2025-11-15 05:38:38.333000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mohammad Farahani",
+              "body": "<p dir=\"auto\">The videos were reviewed with <a class=\"user-hover\" data-context=\"\" data-issue=\"null\" data-mention=\"iOODoWZ6\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=allahkaram\" rel=\"allahkaram\" data-wiki=\"[~allahkaram]\">Sina AllahKaram</a>&nbsp;&nbsp;and the necessary points were passed on to <a class=\"user-hover\" data-context=\"\" data-issue=\"null\" data-mention=\"d0aB7T22\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=f.ghelichkhani\" rel=\"f.ghelichkhani\" data-wiki=\"[~f.ghelichkhani]\">Farshid GhelichKhani</a>&nbsp;</p>\r\n",
+              "created": "2025-11-19 11:48:47.320000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Navid Nouri",
+              "body": "<p dir=\"auto\">awaiting further review by <a class=\"user-hover\" data-context=\"\" data-issue=\"19913\" data-mention=\"TawMkrFJ\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=m.mohammadzade\" rel=\"m.mohammadzade\" data-wiki=\"[~m.mohammadzade]\">MRM</a>&nbsp;</p>\r\n",
+              "created": "2025-11-25 10:23:18.893000+00:00",
+              "updated": "2025-11-25 10:25:02.827000+00:00"
+            }
+          ],
+          "total_time_spent": 39600,
+          "total_time_spent_formatted": "11h"
+        }
+      ],
+      "all_issues": [
+        {
+          "issue_key": "APP-166",
+          "issue_summary": "بهبود صفحه لیست سرویس ها (responsive)",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-06T06:40:01.223000+00:00",
+          "updated": "2026-01-19T08:24:04.817000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2026-01-19T08:23:00+00:00",
+              "comment": "<p dir=\"auto\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/233\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/233</a>&nbsp;<br>\r\nتغیرات صورت گرفته :</p>\r\n\r\n<ol dir=\"rtl\">\r\n\t<li>کارت ها در سایز موبایل به صورت افقی اسکرول میشوند</li>\r\n\t<li>&nbsp;کارت ها به صورت نوع سرویس ها دسته بندی شدند</li>\r\n\t<li>سایزینگ کارت ها با توجه به اندازه دستگاه ریسپانسیو هستند</li>\r\n\t<li>هدر و لوگو در سایز موبایل</li>\r\n</ol>\r\n\r\n<div aria-expanded=\"false\" class=\"notranslate\" id=\"mttContainer\" style=\"transform:translate(384px, 199px)\">&nbsp;</div>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Farshid GhelichKhani",
+              "body": "<p dir=\"auto\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/233\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/233</a>&nbsp;</p>\r\n",
+              "created": "2026-01-19T08:22:58.193000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/233\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/233</a>&nbsp;<br>\r\nتغیرات صورت گرفته :</p>\r\n\r\n<ol dir=\"rtl\">\r\n\t<li>کارت ها در سایز موبایل به صورت افقی اسکرول میشوند</li>\r\n\t<li>&nbsp;کارت ها به صورت نوع سرویس ها دسته بندی شدند</li>\r\n\t<li>سایزینگ کارت ها با توجه به اندازه دستگاه ریسپانسیو هستند</li>\r\n\t<li>هدر و لوگو در سایز موبایل</li>\r\n</ol>\r\n\r\n<div aria-expanded=\"false\" class=\"notranslate\" id=\"mttContainer\" style=\"transform:translate(384px, 199px)\">&nbsp;</div>\r\n",
+              "created": "2026-01-19T08:24:04.817000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 10800,
+          "total_time_spent_formatted": "3h"
+        },
+        {
+          "issue_key": "APP-150",
+          "issue_summary": "ریسپانسیو کردن نمایش خروجی سرویس و اکشن‌ها در موبایل",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "mohsen khorasani",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-05T08:35:34.613000+00:00",
+          "updated": "2026-01-19T08:38:36.390000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-148",
+          "issue_summary": "پیاده‌سازی فیلتر و جستجو به‌صورت Bottom Sheet در موبایل",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "mohsen khorasani",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-05T08:32:13.747000+00:00",
+          "updated": "2026-01-19T08:24:48.327000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-146",
+          "issue_summary": "ریسپانسیو کردن Layout صفحه لاگین در موبایل",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "mohsen khorasani",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-05T08:24:29.027000+00:00",
+          "updated": "2026-01-19T11:02:41.377000+00:00",
+          "worklogs": [],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n",
+              "created": "2026-01-05T12:37:12.280000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n",
+              "created": "2026-01-05T12:39:16.887000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-145",
+          "issue_summary": "بهبود استفاده از سرویس در موبایل",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": true,
+          "missing_fields": [],
+          "quality_score": 100.0,
+          "issues_found": [],
+          "created": "2026-01-05T08:22:35.927000+00:00",
+          "updated": "2026-01-19T11:02:11.960000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-144",
+          "issue_summary": "بهبود مشاهده و انتخاب سرویس‌ها در موبایل",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": true,
+          "missing_fields": [],
+          "quality_score": 100.0,
+          "issues_found": [],
+          "created": "2026-01-05T08:16:31.093000+00:00",
+          "updated": "2026-01-19T08:24:33.003000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-142",
+          "issue_summary": "بهینه‌سازی لاگین و ورود به پرتال در موبایل",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": true,
+          "missing_fields": [],
+          "quality_score": 100.0,
+          "issues_found": [],
+          "created": "2026-01-05T08:11:10.403000+00:00",
+          "updated": "2026-01-19T08:38:34.600000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-123",
+          "issue_summary": "بررسی و مطالعه راجب keycloak ",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 70.0,
+          "issues_found": [
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-28T12:10:00.280000+00:00",
+          "updated": "2026-01-05T10:31:22.797000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2026-01-02T12:41:00+00:00",
+              "comment": "<p dir=\"auto\"><a href=\"https://www.youtube.com/watch?v=fvxQ8bW0vO8\">https://www.youtube.com/watch?v=fvxQ8bW0vO8</a>&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\"><a href=\"https://www.youtube.com/watch?v=fvxQ8bW0vO8\">https://www.youtube.com/watch?v=fvxQ8bW0vO8</a>&nbsp;</p>\r\n",
+              "created": "2026-01-02T12:41:56.923000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 3600,
+          "total_time_spent_formatted": "1h"
+        },
+        {
+          "issue_key": "APP-117",
+          "issue_summary": "برسی و رفع مشکلات پرفورمنسی ATS",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "Done",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-27T11:07:37.477000+00:00",
+          "updated": "2026-01-05T06:20:34.427000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-27T12:00:00+00:00",
+              "comment": "<div class=\"md\">\r\n<p data-sourcepos=\"1:1-3:544\" dir=\"auto\">&nbsp; مشکل برطرف شده : اگر در داخل فایل word عکسی بود یا ویدیویی مشکل برای فرانت پیش می امد حالا کاری که من برای رفع این مشکل انجام دادم اینه که فایل اپلودی هر بار باز میشه و یک حلقه روی کاراکتر های اون زده میشه که اگر فایلی با پسوند png یا jpeg یا ویدیو یا هر پسوند عکس دیگه ای داشته باشه به کاربر خطا میده که فایل شما حاوی عکس میباشد<br>\r\n<br>\r\nلینک مرج رکوعست&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/227\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/227</a>&nbsp;</p>\r\n</div>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<div class=\"md\">\r\n<p data-sourcepos=\"1:1-3:544\" dir=\"auto\">&nbsp; مشکل برطرف شده : اگر در داخل فایل word عکسی بود یا ویدیویی مشکل برای فرانت پیش می امد حالا کاری که من برای رفع این مشکل انجام دادم اینه که فایل اپلودی هر بار باز میشه و یک حلقه روی کاراکتر های اون زده میشه که اگر فایلی با پسوند png یا jpeg یا ویدیو یا هر پسوند عکس دیگه ای داشته باشه به کاربر خطا میده که فایل شما حاوی عکس میباشد<br>\r\n<br>\r\nلینک مرج رکوعست&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/227\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/227</a>&nbsp;</p>\r\n</div>\r\n",
+              "created": "2025-12-27T12:01:21.793000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohsen khorasani",
+              "body": "<p dir=\"auto\">بررسی شد و مشکل رفع شده بود</p>\r\n",
+              "created": "2026-01-05T06:18:21.967000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohsen khorasani",
+              "body": "<p dir=\"auto\">بررسی شد و مشکل رفع شده بود</p>\r\n",
+              "created": "2026-01-05T06:20:34.423000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 7200,
+          "total_time_spent_formatted": "2h"
+        },
+        {
+          "issue_key": "APP-89",
+          "issue_summary": "تهیه لیست کارهای موردنیاز برای ریسپانسیو کردن اپلیکیشن",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "Done",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-22T11:51:44.080000+00:00",
+          "updated": "2026-01-18T07:55:50.493000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-12-30T14:34:00+00:00",
+              "comment": "<p dir=\"auto\">بعد از بررسی و کمک گرفتن از llm برای ریفکتور ریسپانسیو کردن پرتال این لیست نهایی شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">بعد از بررسی و کمک گرفتن از llm برای ریفکتور ریسپانسیو کردن پرتال این لیست نهایی شد</p>\r\n",
+              "created": "2026-01-04T14:37:22.287000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohsen khorasani",
+              "body": "<p dir=\"auto\">این تسک به همراه اقای قلیچ خانی انجام شد<br>\r\nلیست نهایی بررسی شد</p>\r\n",
+              "created": "2026-01-05T06:22:16.147000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Navid Nouri",
+              "body": "<p dir=\"auto\">task seems complete,</p>\r\n\r\n<p dir=\"auto\">remaining work:</p>\r\n\r\n<ul dir=\"auto\">\r\n\t<li>break down to smaller tasks</li>\r\n\t<li>prioritization.</li>\r\n</ul>\r\n\r\n<p dir=\"auto\">tasks is awaiting f inal review by <a class=\"user-hover\" data-context=\"\" data-issue=\"20319\" data-mention=\"8A7SoHmZ\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=samiei\" rel=\"samiei\" data-wiki=\"[~samiei]\">Saeed Samiei</a>&nbsp;</p>\r\n",
+              "created": "2026-01-12T21:12:15.803000+00:00",
+              "updated": "2026-01-12T21:13:18.760000+00:00"
+            }
+          ],
+          "total_time_spent": 10800,
+          "total_time_spent_formatted": "3h"
+        },
+        {
+          "issue_key": "APP-81",
+          "issue_summary": "رفع باگ نمایش درصد اشتباه خلاصه شده در ATS",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "mohsen khorasani",
+          "status": "In Review",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-14T06:21:03.830000+00:00",
+          "updated": "2025-12-27T12:02:40.057000+00:00",
+          "worklogs": [
+            {
+              "author": "mohsen khorasani",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-12-14T09:34:00+00:00",
+              "comment": "<p dir=\"auto\">در صورتی که تعداد کلمات متن خلاصه شده برابر یا بیشتر از متن ورودی بود درصد محاسبه نمیشود و به جای آن پیام خطا چاپ می شود</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">در صورتی که تعداد کلمات متن خلاصه شده برابر یا بیشتر از متن ورودی بود درصد محاسبه نمیشود و به جای آن پیام خطا چاپ می شود</p>\r\n",
+              "created": "2025-12-14T09:43:33.270000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohsen khorasani",
+              "body": "<p dir=\"auto\">merge request link:<br>\r\n<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/195\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/195</a></p>\r\n",
+              "created": "2025-12-14T09:47:36.293000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohammad baybordi",
+              "body": "<p dir=\"auto\">با توجه به کامنت خانم صمدی به to do برگشت</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-12-21T05:52:09.700000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 1800,
+          "total_time_spent_formatted": "30m"
+        },
+        {
+          "issue_key": "APP-73",
+          "issue_summary": "رفع باگ قبول نکردن فایل doc در CTS",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "mohsen khorasani",
+          "status": "Done",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-13T04:47:03.750000+00:00",
+          "updated": "2025-12-22T10:55:21.267000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-17T15:19:00+00:00",
+              "comment": "<p dir=\"auto\">در cts طبق توضیحات فایل های word ظاهرا برخی پشتیبانی نمیشد که من اکسپشن utaf8 رو برداشتم و مشکل حل شد&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">در cts طبق توضیحات فایل های word ظاهرا برخی پشتیبانی نمیشد که من اکسپشن utaf8 رو برداشتم و مشکل حل شد&nbsp;</p>\r\n",
+              "created": "2025-12-20T15:20:50.397000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 3600,
+          "total_time_spent_formatted": "1h"
+        },
+        {
+          "issue_key": "APP-71",
+          "issue_summary": "بررسی و رفع باگ های دیاریزیشن در پرتال",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "mohsen khorasani",
+          "status": "Done",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-09T11:32:26.727000+00:00",
+          "updated": "2025-12-22T10:55:20.857000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h 40m",
+              "time_spent_seconds": 9600,
+              "started": "2025-12-10T09:25:00+00:00",
+              "comment": "<p dir=\"auto\">workdone :</p>\r\n\r\n<p dir=\"auto\">مواردی در ایشو های این تسک گفته شده بود همگی برسی شدند و بعد از تست رفع شدند و مجدد تست شدند&nbsp; همگی برطرف شده اند&nbsp;</p>\r\n\r\n<p dir=\"auto\">nextstep:</p>\r\n\r\n<p dir=\"auto\">الان این سرویس مشکلی نداره فقط نیاز دارد مانند بقیه مثل asr امکانات ان هارا داشته باشند&nbsp;</p>\r\n\r\n<p dir=\"auto\">block:</p>\r\n\r\n<p dir=\"auto\">❌</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-12-12T17:01:00+00:00",
+              "comment": "<p dir=\"auto\">کد های ner ریفکتور شدند مشکل در عدم تطبیق فایل نمایشی&nbsp; وپاسخ بود که الان کلا داره هرچی از سرویس میگیره نمایش میده ui هم مشکلاتی مثل اسکرول داشت که برطرف شد&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-12T17:03:00+00:00",
+              "comment": "<p dir=\"auto\">برای ner تست&nbsp; نوشته شد که مشکلی جدید براش پیش نیاد&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-16T15:18:00+00:00",
+              "comment": "<p dir=\"auto\">یک سری باگ های ظاهری داشت که در ابشوی گیت لب توضحش وجود داره اونا کامل برطرف شده&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">workdone :</p>\r\n\r\n<p dir=\"auto\">مواردی در ایشو های این تسک گفته شده بود همگی برسی شدند و بعد از تست رفع شدند و مجدد تست شدند&nbsp; همگی برطرف شده اند&nbsp;</p>\r\n\r\n<p dir=\"auto\">nextstep:</p>\r\n\r\n<p dir=\"auto\">الان این سرویس مشکلی نداره فقط نیاز دارد مانند بقیه مثل asr امکانات ان هارا داشته باشند&nbsp;</p>\r\n\r\n<p dir=\"auto\">block:</p>\r\n\r\n<p dir=\"auto\">❌</p>\r\n",
+              "created": "2025-12-11T09:27:16.467000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">workdone :</p>\r\n\r\n<p dir=\"auto\">مواردی در ایشو های این تسک گفته شده بود همگی برسی شدند و بعد از تست رفع شدند و مجدد تست شدند&nbsp; همگی برطرف شده اند&nbsp;</p>\r\n\r\n<p dir=\"auto\">nextstep:</p>\r\n\r\n<p dir=\"auto\">الان این سرویس مشکلی نداره فقط نیاز دارد مانند بقیه مثل asr امکانات ان هارا داشته باشند&nbsp;</p>\r\n\r\n<p dir=\"auto\">block:</p>\r\n\r\n<p dir=\"auto\">❌</p>\r\n",
+              "created": "2025-12-11T09:31:42.153000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">کد های ner ریفکتور شدند مشکل در عدم تطبیق فایل نمایشی&nbsp; وپاسخ بود که الان کلا داره هرچی از سرویس میگیره نمایش میده ui هم مشکلاتی مثل اسکرول داشت که برطرف شد&nbsp;</p>\r\n",
+              "created": "2025-12-12T17:03:05.953000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">برای ner تست&nbsp; نوشته شد که مشکلی جدید براش پیش نیاد&nbsp;</p>\r\n",
+              "created": "2025-12-12T17:03:49.133000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">یک سری باگ های ظاهری داشت که در ابشوی گیت لب توضحش وجود داره اونا کامل برطرف شده&nbsp;</p>\r\n",
+              "created": "2025-12-20T15:19:31.113000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 34800,
+          "total_time_spent_formatted": "9h 40m"
+        },
+        {
+          "issue_key": "APP-70",
+          "issue_summary": "رفع باگ نمایش دو ورودی متفاوت در یک خروجی",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "mohsen khorasani",
+          "status": "In Review",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-09T11:23:29.890000+00:00",
+          "updated": "2025-12-28T12:04:48.227000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-16T15:17:00+00:00",
+              "comment": "<p dir=\"auto\">این مربوط به دیاریزیشن بود که استیت قبلی رو نگه میداشت من کد ها رو بازبینی و مشکل رو حل کردم&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">این مربوط به دیاریزیشن بود که استیت قبلی رو نگه میداشت من کد ها رو بازبینی و مشکل رو حل کردم&nbsp;</p>\r\n",
+              "created": "2025-12-20T15:18:32.903000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 7200,
+          "total_time_spent_formatted": "2h"
+        },
+        {
+          "issue_key": "APP-55",
+          "issue_summary": "بررسی و فیکس کردن ایشو های MINOR ",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "In Review",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-16T08:17:11.630000+00:00",
+          "updated": "2026-01-05T10:31:22.530000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-12-20T15:24:00+00:00",
+              "comment": "<p dir=\"auto\">ایشو های minor همه گی بررسی شدند و بطرف شدند لینک ایشو ها رو اینجا قرار خواهم داد&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">ایشو های minor همه گی بررسی شدند و بطرف شدند لینک ایشو ها رو اینجا قرار خواهم داد&nbsp;</p>\r\n",
+              "created": "2025-12-20T15:25:27.573000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 14400,
+          "total_time_spent_formatted": "4h"
+        },
+        {
+          "issue_key": "APP-54",
+          "issue_summary": "تدوین ویدیوهای ضبط شده ی اقای پیام ",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-11-16T21:15:00.547000+00:00",
+          "updated": "2026-01-05T09:31:44.623000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-11-15T21:17:00+00:00",
+              "comment": "<p dir=\"auto\">بازبینی ویدیو و پیوسته کردن ویدیو ها طبق ترتیب&nbsp;<br>\r\nبخش های اضافه حذف شده و سخش هایی مثل نصب پکیج ها سرعتشوم بالا رفته&nbsp;<br>\r\n&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">بازبینی ویدیو و پیوسته کردن ویدیو ها طبق ترتیب&nbsp;<br>\r\nبخش های اضافه حذف شده و سخش هایی مثل نصب پکیج ها سرعتشوم بالا رفته&nbsp;<br>\r\n&nbsp;</p>\r\n",
+              "created": "2025-11-16T21:17:31.270000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 7200,
+          "total_time_spent_formatted": "2h"
+        },
+        {
+          "issue_key": "APP-53",
+          "issue_summary": "تدوین ویدیو های ضبط شده اقای فراهانی",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-11-16T21:13:53.637000+00:00",
+          "updated": "2026-01-05T09:31:44.550000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-11-14T21:15:00+00:00",
+              "comment": "<p dir=\"auto\">بازبینی ویدیو و پیوسته کردن ویدیو ها طبق ترتیب&nbsp;<br>\r\nبخش های اضافه حذف شده و سخش هایی مثل نصب پکیج ها سرعتشوم بالا رفته&nbsp;<br>\r\n&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-11-21T19:16:00+00:00",
+              "comment": "<p dir=\"auto\">ویدیو ادیت شده توسط اقای الله کرم مورد بازبینی قرار گرفت قرار شد بنا بر درخواست ایشون قسمت هایی را جابجا کرده و بخش هایی را حذف و سرعت پخش را بالا ببرم&nbsp;<br>\r\n&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">بازبینی ویدیو و پیوسته کردن ویدیو ها طبق ترتیب&nbsp;<br>\r\nبخش های اضافه حذف شده و سخش هایی مثل نصب پکیج ها سرعتشوم بالا رفته&nbsp;<br>\r\n&nbsp;</p>\r\n",
+              "created": "2025-11-16T21:16:55.293000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">بازبینی ویدیو و پیوسته کردن ویدیو ها طبق ترتیب&nbsp;<br>\r\nبخش های اضافه حذف شده و سخش هایی مثل نصب پکیج ها سرعتشوم بالا رفته&nbsp;<br>\r\n&nbsp;</p>\r\n",
+              "created": "2025-11-16T21:18:09.703000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">ویدیو ادیت شده توسط اقای الله کرم مورد بازبینی قرار گرفت قرار شد بنا بر درخواست ایشون قسمت هایی را جابجا کرده و بخش هایی را حذف و سرعت پخش را بالا ببرم&nbsp;<br>\r\n&nbsp;</p>\r\n",
+              "created": "2025-11-21T19:18:04.143000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 14400,
+          "total_time_spent_formatted": "4h"
+        },
+        {
+          "issue_key": "APP-34",
+          "issue_summary": "ابدیت توضیحات یا دیسکریپشن سرویس های صوتی",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-22T10:01:38.757000+00:00",
+          "updated": "2026-01-19T11:02:35.850000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-23T11:17:00+00:00",
+              "comment": "<p dir=\"auto\">طبق داکیومنتی که از خانم خالقی دریافت کردم هر چیزی که باید تغیر میگرد را تغیر دادم تاتل ها دیسکریپشن ها و info ها&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "10m",
+              "time_spent_seconds": 600,
+              "started": "2025-12-23T11:56:00+00:00",
+              "comment": "<p dir=\"auto\">لینک مرج رکوعست گیت لب&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/219\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/219</a>&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">طبق داکیومنتی که از خانم خالقی دریافت کردم هر چیزی که باید تغیر میگرد را تغیر دادم تاتل ها دیسکریپشن ها و info ها&nbsp;</p>\r\n",
+              "created": "2025-12-23T11:18:30.100000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">لینک مرج رکوعست گیت لب&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/219\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/219</a>&nbsp;</p>\r\n",
+              "created": "2025-12-23T11:56:38.273000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mohammad Farahani",
+              "body": "<p dir=\"auto\">با توجه به این که درخواست از طرف خانم خالقی مطرح شده، بنظر خود ایشان هم باید این تسک را review کنند<br>\r\n<a class=\"user-hover\" data-context=\"\" data-issue=\"20311\" data-mention=\"W4yrdLF7\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=khaleghi\" rel=\"khaleghi\" data-wiki=\"[~khaleghi]\">Arefeh Khaleghi</a>&nbsp;</p>\r\n",
+              "created": "2025-12-30T11:35:35.667000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohsen khorasani",
+              "body": "<p dir=\"auto\">از انجایی که به توضیحات جدید دسترسی ندارم نمیدانم به درستی تغییر کردند یا نه</p>\r\n",
+              "created": "2026-01-05T06:27:35.297000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Arefeh Khaleghi",
+              "body": "<p dir=\"auto\">سرویس های صوتی پرتال مجددا بررسی شدند. تعدادی از تغییرات درخواستی اعمال نشده بودند که داکیومنت مربوطه با عنوان&nbsp;portal_voice_services_review در DS-1178 قرار گرفت. لطفا بررسی کنید <a class=\"user-hover\" data-context=\"\" data-issue=\"20311\" data-mention=\"S49qx6J8\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=f.ghelichkhani\" rel=\"f.ghelichkhani\" data-wiki=\"[~f.ghelichkhani]\">Farshid GhelichKhani</a>&nbsp;</p>\r\n",
+              "created": "2026-01-14T06:59:12.413000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 7800,
+          "total_time_spent_formatted": "2h 10m"
+        },
+        {
+          "issue_key": "APP-32",
+          "issue_summary": "برسی و رفع باگ های major",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "In Review",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-09T05:56:54.243000+00:00",
+          "updated": "2026-01-05T09:31:44.337000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-12-10T09:20:00+00:00",
+              "comment": "<h4 dir=\"auto\"><b>work done:✅✅✅✅</b></h4>\r\n\r\n<p dir=\"auto\">ریفکتور و استفاده از یک کتابخانه برای میکروفن portal&nbsp; . به این دلیل که میکروفن تا الان دستی هندل میشد و قابل اطمینان نبود بعد از 2 بار ضبط و کنسل استیت ها قاطی میکردند من برای جلو گیری از این موضوع به دنبال میکروفن از قبل پیاده سازی شده در ریکت گشتم و بعد از 2 ساعت تست مواردی که پیدا کردم شرو به پیاده سازی میکروفن جدید شدیم و در تمام پروژه اضافه شد<br>\r\nnext step :⏭️⏭️⏭️⏭️⏭️</p>\r\n\r\n<p dir=\"auto\">تست مواردی که قبلا با ان به مشکل خورده بودیم&nbsp;</p>\r\n\r\n<p dir=\"auto\">block:&nbsp;<br>\r\n❌❌❌❌</p>\r\n\r\n<div aria-expanded=\"false\" class=\"notranslate\" id=\"mttContainer\" style=\"transform:translate(413px, 130px)\">&nbsp;</div>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-12-13T14:34:00+00:00",
+              "comment": "<p dir=\"auto\">همه ایشو های ثبت شده برسی شد حدود 20 تا برطرف شد و کامنت گزاشته شد با مرج ریکوعست برطرف میشوند&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-12-17T15:21:00+00:00",
+              "comment": "<p dir=\"auto\">امروز روی این باگ ها وقت گزاشته شد تمامی مشکلات برطرف شد و کد ها همه بازبینی و مرج شد&nbsp;<br>\r\n&nbsp;</p>\r\n\r\n<div style=\"background-color:#22272b; direction:rtl; text-align:start\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/51\" rel=\"noopener\" style=\"text-decoration: rgb(87, 157, 255); color: rgb(87, 157, 255);\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/51</a>&nbsp;</div>\r\n\r\n<div style=\"background-color:#22272b; direction:rtl; text-align:start\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/53\" rel=\"noopener\" style=\"text-decoration: rgb(87, 157, 255); color: rgb(87, 157, 255);\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/53</a>&nbsp;</div>\r\n\r\n<div style=\"background-color:#22272b; direction:rtl; text-align:start\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/56\" rel=\"noopener\" style=\"text-decoration: rgb(87, 157, 255); color: rgb(87, 157, 255);\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/56</a>&nbsp;</div>\r\n\r\n<div style=\"background-color:#22272b; direction:rtl; text-align:start\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/75\" rel=\"noopener\" style=\"text-decoration: rgb(87, 157, 255); color: rgb(87, 157, 255);\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/75</a>&nbsp;</div>\r\n\r\n<div style=\"background-color:#22272b; direction:rtl; text-align:start\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/76\" rel=\"noopener\" style=\"text-decoration: rgb(87, 157, 255); color: rgb(87, 157, 255);\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/76</a>&nbsp;</div>\r\n\r\n<div style=\"background-color:#22272b; direction:rtl; text-align:start\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/77\" rel=\"noopener\" style=\"text-decoration: rgb(87, 157, 255); color: rgb(87, 157, 255);\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/77</a>&nbsp;</div>\r\n\r\n<div style=\"background-color:#22272b; direction:rtl; text-align:start\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/84\" rel=\"noopener\" style=\"text-decoration: rgb(87, 157, 255); color: rgb(87, 157, 255);\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/84</a>&nbsp;</div>\r\n\r\n<div style=\"background-color:#22272b; direction:rtl; text-align:start\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/85\" rel=\"noopener\" style=\"text-decoration: rgb(87, 157, 255); color: rgb(87, 157, 255);\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/85</a>&nbsp;</div>\r\n\r\n<div style=\"background-color:#22272b; direction:rtl; text-align:start\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/86\" rel=\"noopener\" style=\"text-decoration: rgb(87, 157, 255); color: rgb(87, 157, 255);\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/86</a>&nbsp;</div>\r\n\r\n<div style=\"background-color:#22272b; direction:rtl; text-align:start\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/89\" rel=\"noopener\" style=\"text-decoration: rgb(87, 157, 255); color: rgb(87, 157, 255);\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/89</a>&nbsp;</div>\r\n\r\n<div style=\"background-color:#22272b; direction:rtl; text-align:start\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/90\" rel=\"noopener\" style=\"text-decoration: rgb(87, 157, 255); color: rgb(87, 157, 255);\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/90</a>&nbsp;<br>\r\n&nbsp;</div>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-17T15:23:00+00:00",
+              "comment": "<p dir=\"auto\">تقریبا تمام باگ های major برطرف شده انهایی که ماندند مربوط به مدل بودند که اساین شدند&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-27T15:39:00+00:00",
+              "comment": "<p dir=\"auto\">یه مشکلی با sse داشیتیم اینم این بود که با اپلود فایل بزگ کرش میکرد&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/198\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/198</a>&nbsp;<br>\r\nکاری که من کردم&nbsp;<br>\r\nمحدودیت 30 مگابایتی گزاشتم برای اپلود&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-28T11:51:00+00:00",
+              "comment": "<p dir=\"auto\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/205\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/205</a>&nbsp;<br>\r\nاین باگ برطرف شد کاری که کردم این بود که یک فاکنشنی نوشتم که داخل فایل رو چک میکنه و اگر تصویر یا ویدیو یا هر media&nbsp; دیگری داشته باشه اجازه اپلود نمیده</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-28T11:53:00+00:00",
+              "comment": "<p dir=\"auto\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/203\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/203</a>&nbsp;<br>\r\nبرای این ایشو file name file type file size&nbsp; اضافه گردید&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-28T11:54:00+00:00",
+              "comment": "<p dir=\"auto\">ایشو های زیر برطرف شد :<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/206\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/206</a>&nbsp;</p>\r\n\r\n<p dir=\"auto\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/201\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/201</a>&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/202\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/202</a>&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/210\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/210</a>&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/216\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/216</a>&nbsp;<br>\r\nmerge request link :<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/227\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/227</a>&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-28T11:56:00+00:00",
+              "comment": "<p dir=\"auto\">ایشو های زیر برطرف شدند :<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/215\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/215</a>&nbsp;</p>\r\n\r\n<p dir=\"auto\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/149\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/149</a>&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/151\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/151</a>&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/152\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/152</a>&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/153\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/153</a>&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/211\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/211</a>&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/213\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/213</a>&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/216\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/216</a>&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-29T14:28:00+00:00",
+              "comment": "<p dir=\"auto\">ایشو های زیر بررسی و برطرف شدند<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/205\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/205</a>&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/205\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/203</a>&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/205\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/206</a>&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/205\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/201</a>&nbsp;</p>\r\n\r\n<p dir=\"auto\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/205\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/20</a>2<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/205\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/2</a>10<br>\r\n&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-12-30T14:33:00+00:00",
+              "comment": "<p dir=\"auto\">ایشو های زیر بررسی و رفع شدند&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/205\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/2</a>16<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/205\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/21</a>5&nbsp;&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/205\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/2</a>13&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/205\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/</a>152<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/205\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/</a>153<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/205\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/</a>151<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/205\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/1</a>49&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2026-01-04T14:42:00+00:00",
+              "comment": "<div class=\"md\">\r\n<p data-sourcepos=\"1:1-2:11\" dir=\"auto\">مشکل ریدایرکت به صفحه لاگین برطرف شد وقتی دکمه home رو میزد برگرده فانکشن navigate اشتباهی ریدایرکت میکرد -1 که من ادرس ریدایرکت رو گزاشتم&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/118\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/118</a>&nbsp;</p>\r\n</div>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2026-01-04T14:46:00+00:00",
+              "comment": "<p dir=\"auto\">بررسی مشکل LPR:<br>\r\nمشکل ui این بود که کنترلی روی اندازه عکس نداشتیم و اینکه پلاکی اگر تشخیص داده نمیشد شمارشو نشون میداد<br>\r\nیه مشکل دیگری که پیدا کردم مشکل مدل هست که پلاکی که نمیتونه تشخیص&nbsp; بده رو نصفه برمیگردونه</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<h4 dir=\"auto\"><b>work done:✅✅✅✅</b></h4>\r\n\r\n<p dir=\"auto\">ریفکتور و استفاده از یک کتابخانه برای میکروفن portal&nbsp; . به این دلیل که میکروفن تا الان دستی هندل میشد و قابل اطمینان نبود بعد از 2 بار ضبط و کنسل استیت ها قاطی میکردند من برای جلو گیری از این موضوع به دنبال میکروفن از قبل پیاده سازی شده در ریکت گشتم و بعد از 2 ساعت تست مواردی که پیدا کردم شرو به پیاده سازی میکروفن جدید شدیم و در تمام پروژه اضافه شد<br>\r\nnext step :⏭️⏭️⏭️⏭️⏭️</p>\r\n\r\n<p dir=\"auto\">تست مواردی که قبلا با ان به مشکل خورده بودیم&nbsp;</p>\r\n\r\n<p dir=\"auto\">block:&nbsp;<br>\r\n❌❌❌❌</p>\r\n",
+              "created": "2025-12-11T09:25:06.507000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<h4 dir=\"auto\"><b>work done:✅✅✅✅</b></h4>\r\n\r\n<p dir=\"auto\">ریفکتور و استفاده از یک کتابخانه برای میکروفن portal&nbsp; . به این دلیل که میکروفن تا الان دستی هندل میشد و قابل اطمینان نبود بعد از 2 بار ضبط و کنسل استیت ها قاطی میکردند من برای جلو گیری از این موضوع به دنبال میکروفن از قبل پیاده سازی شده در ریکت گشتم و بعد از 2 ساعت تست مواردی که پیدا کردم شرو به پیاده سازی میکروفن جدید شدیم و در تمام پروژه اضافه شد<br>\r\nnext step :⏭️⏭️⏭️⏭️⏭️</p>\r\n\r\n<p dir=\"auto\">تست مواردی که قبلا با ان به مشکل خورده بودیم&nbsp;</p>\r\n\r\n<p dir=\"auto\">block:&nbsp;<br>\r\n❌❌❌❌</p>\r\n\r\n<div aria-expanded=\"false\" class=\"notranslate\" id=\"mttContainer\" style=\"transform:translate(413px, 130px)\">&nbsp;</div>\r\n",
+              "created": "2025-12-11T09:32:21.807000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">همه ایشو های ثبت شده برسی شد حدود 20 تا برطرف شد و کامنت گزاشته شد با مرج ریکوعست برطرف میشوند&nbsp;</p>\r\n",
+              "created": "2025-12-13T14:35:18.587000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">امروز روی این باگ ها وقت گزاشته شد تمامی مشکلات برطرف شد و کد ها همه بازبینی و مرج شد&nbsp;<br>\r\n&nbsp;</p>\r\n\r\n<div style=\"background-color:#22272b; direction:rtl; text-align:start\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/51\" rel=\"noopener\" style=\"text-decoration: rgb(87, 157, 255); color: rgb(87, 157, 255);\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/51</a>&nbsp;</div>\r\n\r\n<div style=\"background-color:#22272b; direction:rtl; text-align:start\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/53\" rel=\"noopener\" style=\"text-decoration: rgb(87, 157, 255); color: rgb(87, 157, 255);\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/53</a>&nbsp;</div>\r\n\r\n<div style=\"background-color:#22272b; direction:rtl; text-align:start\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/56\" rel=\"noopener\" style=\"text-decoration: rgb(87, 157, 255); color: rgb(87, 157, 255);\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/56</a>&nbsp;</div>\r\n\r\n<div style=\"background-color:#22272b; direction:rtl; text-align:start\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/75\" rel=\"noopener\" style=\"text-decoration: rgb(87, 157, 255); color: rgb(87, 157, 255);\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/75</a>&nbsp;</div>\r\n\r\n<div style=\"background-color:#22272b; direction:rtl; text-align:start\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/76\" rel=\"noopener\" style=\"text-decoration: rgb(87, 157, 255); color: rgb(87, 157, 255);\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/76</a>&nbsp;</div>\r\n\r\n<div style=\"background-color:#22272b; direction:rtl; text-align:start\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/77\" rel=\"noopener\" style=\"text-decoration: rgb(87, 157, 255); color: rgb(87, 157, 255);\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/77</a>&nbsp;</div>\r\n\r\n<div style=\"background-color:#22272b; direction:rtl; text-align:start\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/84\" rel=\"noopener\" style=\"text-decoration: rgb(87, 157, 255); color: rgb(87, 157, 255);\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/84</a>&nbsp;</div>\r\n\r\n<div style=\"background-color:#22272b; direction:rtl; text-align:start\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/85\" rel=\"noopener\" style=\"text-decoration: rgb(87, 157, 255); color: rgb(87, 157, 255);\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/85</a>&nbsp;</div>\r\n\r\n<div style=\"background-color:#22272b; direction:rtl; text-align:start\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/86\" rel=\"noopener\" style=\"text-decoration: rgb(87, 157, 255); color: rgb(87, 157, 255);\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/86</a>&nbsp;</div>\r\n\r\n<div style=\"background-color:#22272b; direction:rtl; text-align:start\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/89\" rel=\"noopener\" style=\"text-decoration: rgb(87, 157, 255); color: rgb(87, 157, 255);\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/89</a>&nbsp;</div>\r\n\r\n<div style=\"background-color:#22272b; direction:rtl; text-align:start\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/90\" rel=\"noopener\" style=\"text-decoration: rgb(87, 157, 255); color: rgb(87, 157, 255);\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/90</a>&nbsp;<br>\r\n&nbsp;</div>\r\n",
+              "created": "2025-12-20T15:22:40.197000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">تقریبا تمام باگ های major برطرف شده انهایی که ماندند مربوط به مدل بودند که اساین شدند&nbsp;</p>\r\n",
+              "created": "2025-12-20T15:24:23.073000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">یه مشکلی با sse داشیتیم اینم این بود که با اپلود فایل بزگ کرش میکرد&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/198\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/198</a>&nbsp;<br>\r\nکاری که من کردم&nbsp;<br>\r\nمحدودیت 30 مگابایتی گزاشتم برای اپلود&nbsp;</p>\r\n",
+              "created": "2025-12-27T15:40:56.723000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/205\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/205</a>&nbsp;<br>\r\nاین باگ برطرف شد کاری که کردم این بود که یک فاکنشنی نوشتم که داخل فایل رو چک میکنه و اگر تصویر یا ویدیو یا هر media&nbsp; دیگری داشته باشه اجازه اپلود نمیده</p>\r\n",
+              "created": "2025-12-28T11:52:51.970000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/203\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/203</a>&nbsp;<br>\r\nبرای این ایشو file name file type file size&nbsp; اضافه گردید&nbsp;</p>\r\n",
+              "created": "2025-12-28T11:54:22.127000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">ایشو های زیر برطرف شد :<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/206\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/206</a>&nbsp;</p>\r\n\r\n<p dir=\"auto\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/201\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/201</a>&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/202\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/202</a>&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/210\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/210</a>&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/216\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/216</a>&nbsp;<br>\r\nmerge request link :<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/227\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/227</a>&nbsp;</p>\r\n",
+              "created": "2025-12-28T11:56:23.830000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">ایشو های زیر برطرف شدند :<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/215\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/215</a>&nbsp;</p>\r\n\r\n<p dir=\"auto\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/149\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/149</a>&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/151\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/151</a>&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/152\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/152</a>&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/153\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/153</a>&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/211\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/211</a>&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/213\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/213</a>&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/216\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/216</a>&nbsp;</p>\r\n",
+              "created": "2025-12-28T12:00:50.733000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">ایشو های زیر بررسی و برطرف شدند<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/205\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/205</a>&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/205\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/203</a>&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/205\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/206</a>&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/205\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/201</a>&nbsp;</p>\r\n\r\n<p dir=\"auto\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/205\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/20</a>2<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/205\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/2</a>10<br>\r\n&nbsp;</p>\r\n",
+              "created": "2026-01-04T14:32:58.620000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">ایشو های زیر بررسی و رفع شدند&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/205\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/2</a>16<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/205\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/21</a>5&nbsp;&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/205\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/2</a>13&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/205\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/</a>152<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/205\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/</a>153<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/205\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/</a>151<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/205\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/1</a>49&nbsp;</p>\r\n",
+              "created": "2026-01-04T14:33:37.470000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<div class=\"md\">\r\n<p data-sourcepos=\"1:1-2:11\" dir=\"auto\">مشکل ریدایرکت به صفحه لاگین برطرف شد وقتی دکمه home رو میزد برگرده فانکشن navigate اشتباهی ریدایرکت میکرد -1 که من ادرس ریدایرکت رو گزاشتم&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/118\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/118</a>&nbsp;</p>\r\n</div>\r\n",
+              "created": "2026-01-04T14:43:54.113000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">بررسی مشکل LPR:<br>\r\nمشکل ui این بود که کنترلی روی اندازه عکس نداشتیم و اینکه پلاکی اگر تشخیص داده نمیشد شمارشو نشون میداد<br>\r\nیه مشکل دیگری که پیدا کردم مشکل مدل هست که پلاکی که نمیتونه تشخیص&nbsp; بده رو نصفه برمیگردونه</p>\r\n",
+              "created": "2026-01-04T14:48:32.433000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 100800,
+          "total_time_spent_formatted": "28h"
+        },
+        {
+          "issue_key": "APP-31",
+          "issue_summary": "تدوین ویدیوهای ماژول‌های هوش مصنوعی",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "In Review",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-11-07T12:32:10.610000+00:00",
+          "updated": "2026-01-05T09:31:44.240000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-11-07T12:32:00+00:00",
+              "comment": "<p dir=\"auto\">پیدا کردم ابزار ادیت ویدیو با رابط کاربری راحت&nbsp;<br>\r\nنرم افزار capcup دانلود شد کرک شد&nbsp;<br>\r\nویدیو ها از کانال تلگرام دانلود شده و نام گزاری شدند به ترتیب</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-11-07T12:33:00+00:00",
+              "comment": "<p dir=\"auto\">تمامی ویدیو ها بازبینی شد و توسط نرم افزار کپ کات جاهای اضافه و قسمت های طولانی ادیت و کراپ شدند سرع بخش هایی بالا برده شد&nbsp;<br>\r\nحدود 1 ساعت رندر فایل خروجی زمان برد به دلیل نداشتن کارت خوب&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-11-08T18:58:00+00:00",
+              "comment": "<p dir=\"auto\">ویدیو ادیت مجدد شد&nbsp;<br>\r\nبه علت مشکل &nbsp;کارت گرافیکه مجبورم خونه با کارت ضعیف رندر بگیرم که خیلی طول میکشه رندر کنه&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-11-09T06:31:00+00:00",
+              "comment": "<p dir=\"auto\">ادییت ویدیو های دریافت شده از طرف اقای فراهانی 1 ساعت زمان ادیت حدودی&nbsp;<br>\r\nو ساعت زمان رندر شدن فایل خروجی</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-11-12T05:30:00+00:00",
+              "comment": "<p dir=\"auto\">مجدد طبق درخواست اقای الله کرم ادیت برای ویدیو های محمد زاده انجام شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">پیدا کردم ابزار ادیت ویدیو با رابط کاربری راحت&nbsp;<br>\r\nنرم افزار capcup دانلود شد کرک شد&nbsp;<br>\r\nویدیو ها از کانال تلگرام دانلود شده و نام گزاری شدند به ترتیب</p>\r\n",
+              "created": "2025-11-07T12:33:40.670000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">تمامی ویدیو ها بازبینی شد و توسط نرم افزار کپ کات جاهای اضافه و قسمت های طولانی ادیت و کراپ شدند سرع بخش هایی بالا برده شد&nbsp;<br>\r\nحدود 1 ساعت رندر فایل خروجی زمان برد به دلیل نداشتن کارت خوب&nbsp;</p>\r\n",
+              "created": "2025-11-07T12:36:20.260000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">ویدیو ادیت مجدد شد&nbsp;<br>\r\nبه علت مشکل &nbsp;کارت گرافیکه مجبورم خونه با کارت ضعیف رندر بگیرم که خیلی طول میکشه رندر کنه&nbsp;</p>\r\n",
+              "created": "2025-11-08T19:00:04.980000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">ادییت ویدیو های دریافت شده از طرف اقای فراهانی 1 ساعت زمان ادیت حدودی&nbsp;<br>\r\nو ساعت زمان رندر شدن فایل خروجی</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-11-10T06:32:34.630000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">ادییت ویدیو های دریافت شده از طرف اقای فراهانی 1 ساعت زمان ادیت حدودی&nbsp;<br>\r\nو ساعت زمان رندر شدن فایل خروجی</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-11-10T07:56:30.317000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">مجدد طبق درخواست اقای الله کرم ادیت برای ویدیو های محمد زاده انجام شد</p>\r\n",
+              "created": "2025-11-15T05:31:47.877000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">مجدد طبق درخواست اقای الله کرم ادیت برای ویدیو های محمد زاده انجام شد</p>\r\n",
+              "created": "2025-11-15T05:38:38.333000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mohammad Farahani",
+              "body": "<p dir=\"auto\">The videos were reviewed with <a class=\"user-hover\" data-context=\"\" data-issue=\"null\" data-mention=\"iOODoWZ6\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=allahkaram\" rel=\"allahkaram\" data-wiki=\"[~allahkaram]\">Sina AllahKaram</a>&nbsp;&nbsp;and the necessary points were passed on to <a class=\"user-hover\" data-context=\"\" data-issue=\"null\" data-mention=\"d0aB7T22\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=f.ghelichkhani\" rel=\"f.ghelichkhani\" data-wiki=\"[~f.ghelichkhani]\">Farshid GhelichKhani</a>&nbsp;</p>\r\n",
+              "created": "2025-11-19T11:48:47.320000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Navid Nouri",
+              "body": "<p dir=\"auto\">awaiting further review by <a class=\"user-hover\" data-context=\"\" data-issue=\"19913\" data-mention=\"TawMkrFJ\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=m.mohammadzade\" rel=\"m.mohammadzade\" data-wiki=\"[~m.mohammadzade]\">MRM</a>&nbsp;</p>\r\n",
+              "created": "2025-11-25T10:23:18.893000+00:00",
+              "updated": "2025-11-25T10:25:02.827000+00:00"
+            }
+          ],
+          "total_time_spent": 39600,
+          "total_time_spent_formatted": "11h"
+        }
+      ],
+      "overall_quality_score": 90.5,
+      "total_time_spent": 264000,
+      "total_time_spent_formatted": "73h 20m"
+    }
+  ]
+}

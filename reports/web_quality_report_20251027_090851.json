@@ -1,0 +1,2000 @@
+{
+  "metadata": {
+    "timestamp": "20251027_090851",
+    "project": "PLT",
+    "sprint": "50271",
+    "user": null,
+    "total_issues": 20,
+    "issues_with_problems": 20
+  },
+  "user_reports": [
+    {
+      "username": "Mohammad Farahani",
+      "email": null,
+      "total_issues": 2,
+      "issues_with_problems": 2,
+      "quality_issues": [
+        {
+          "issue_key": "PLT-1015",
+          "issue_summary": "deploy new voice micro services on stage machine",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-22 07:01:40.390000+00:00",
+          "updated": "2025-10-22 09:03:40.150000+00:00",
+          "worklogs": [
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "4h 45m",
+              "time_spent_seconds": 17100,
+              "started": "2025-10-21 09:30:00+00:00",
+              "comment": "<p dir=\"auto\">prepare, deploy, test and integarte new version of voice micro services on stage machine</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">prepare, deploy, test and integarte new version of voice micro services on stage machine</p>\r\n",
+              "created": "2025-10-22 07:28:54.550000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mohammad Farahani",
+              "body": "<p dir=\"auto\"><a href=\"https://stage.bz91.ir/api/v1/alsr/Automated_Long_Speech_Recognition_Module/docs\">https://stage.bz91.ir/api/v1/alsr/Automated_Long_Speech_Recognition_Module/docs</a>&nbsp;<br>\r\n<a href=\"https://stage.bz91.ir/api/v1/asr/Farsi_rnnt_optional/docs\">https://stage.bz91.ir/api/v1/asr/Farsi_rnnt_optional/docs</a>&nbsp;<br>\r\n<a href=\"https://stage.bz91.ir/api/v1/sse/speech_separation_windows60s/docs\">https://stage.bz91.ir/api/v1/sse/speech_separation_windows60s/docs</a>&nbsp;<br>\r\n<a href=\"https://stage.bz91.ir/api/v1/sct/conversation_chain/docs\">https://stage.bz91.ir/api/v1/sct/conversation_chain/docs</a>&nbsp;<br>\r\n<a href=\"https://stage.bz91.ir/api/v1/vad/voice_activity_detection/docs\">https://stage.bz91.ir/api/v1/vad/voice_activity_detection/docs</a>&nbsp;</p>\r\n",
+              "created": "2025-10-22 07:35:08.373000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 17100,
+          "total_time_spent_formatted": "4h 45m"
+        },
+        {
+          "issue_key": "PLT-982",
+          "issue_summary": "Solving the problem of stress testing the new ASR model with timestamp",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "Done",
+          "priority": "Highest",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-15 11:44:06.897000+00:00",
+          "updated": "2025-10-18 11:28:51.107000+00:00",
+          "worklogs": [
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "1h 15m",
+              "time_spent_seconds": 4500,
+              "started": "2025-10-15 07:15:00+00:00",
+              "comment": "<p dir=\"auto\">Deploy the module on the stress test machine and try to reproduce the error</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "2h 45m",
+              "time_spent_seconds": 9900,
+              "started": "2025-10-15 09:00:00+00:00",
+              "comment": "<p dir=\"auto\">- Trying to debug the model error<br>\r\n- Pairing with Mr. X to explain and fix the error</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-10-18 05:15:00+00:00",
+              "comment": "<p dir=\"auto\">pair with <a class=\"user-hover\" data-context=\"\" data-issue=\"19741\" data-mention=\"UpPPWmYr\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=a.masoum\" rel=\"a.masoum\" data-wiki=\"[~a.masoum]\">Amir Hossein Masoum</a>&nbsp;to resolve problem of ASR stress testing.<br>\r\n&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">Deploy the module on the stress test machine and try to reproduce the error</p>\r\n",
+              "created": "2025-10-15 11:45:16.593000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">- Trying to debug the model error<br>\r\n- Pairing with Mr. X to explain and fix the error</p>\r\n",
+              "created": "2025-10-15 11:47:24.100000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">pair with <a class=\"user-hover\" data-context=\"\" data-issue=\"19741\" data-mention=\"UpPPWmYr\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=a.masoum\" rel=\"a.masoum\" data-wiki=\"[~a.masoum]\">Amir Hossein Masoum</a>&nbsp;to resolve problem of ASR stress testing.<br>\r\n&nbsp;</p>\r\n",
+              "created": "2025-10-18 11:28:46.883000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 19800,
+          "total_time_spent_formatted": "5h 30m"
+        }
+      ],
+      "all_issues": [
+        {
+          "issue_key": "PLT-1015",
+          "issue_summary": "deploy new voice micro services on stage machine",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-22T07:01:40.390000+00:00",
+          "updated": "2025-10-22T09:03:40.150000+00:00",
+          "worklogs": [
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "4h 45m",
+              "time_spent_seconds": 17100,
+              "started": "2025-10-21T09:30:00+00:00",
+              "comment": "<p dir=\"auto\">prepare, deploy, test and integarte new version of voice micro services on stage machine</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">prepare, deploy, test and integarte new version of voice micro services on stage machine</p>\r\n",
+              "created": "2025-10-22T07:28:54.550000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mohammad Farahani",
+              "body": "<p dir=\"auto\"><a href=\"https://stage.bz91.ir/api/v1/alsr/Automated_Long_Speech_Recognition_Module/docs\">https://stage.bz91.ir/api/v1/alsr/Automated_Long_Speech_Recognition_Module/docs</a>&nbsp;<br>\r\n<a href=\"https://stage.bz91.ir/api/v1/asr/Farsi_rnnt_optional/docs\">https://stage.bz91.ir/api/v1/asr/Farsi_rnnt_optional/docs</a>&nbsp;<br>\r\n<a href=\"https://stage.bz91.ir/api/v1/sse/speech_separation_windows60s/docs\">https://stage.bz91.ir/api/v1/sse/speech_separation_windows60s/docs</a>&nbsp;<br>\r\n<a href=\"https://stage.bz91.ir/api/v1/sct/conversation_chain/docs\">https://stage.bz91.ir/api/v1/sct/conversation_chain/docs</a>&nbsp;<br>\r\n<a href=\"https://stage.bz91.ir/api/v1/vad/voice_activity_detection/docs\">https://stage.bz91.ir/api/v1/vad/voice_activity_detection/docs</a>&nbsp;</p>\r\n",
+              "created": "2025-10-22T07:35:08.373000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 17100,
+          "total_time_spent_formatted": "4h 45m"
+        },
+        {
+          "issue_key": "PLT-982",
+          "issue_summary": "Solving the problem of stress testing the new ASR model with timestamp",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "Done",
+          "priority": "Highest",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-15T11:44:06.897000+00:00",
+          "updated": "2025-10-18T11:28:51.107000+00:00",
+          "worklogs": [
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "1h 15m",
+              "time_spent_seconds": 4500,
+              "started": "2025-10-15T07:15:00+00:00",
+              "comment": "<p dir=\"auto\">Deploy the module on the stress test machine and try to reproduce the error</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "2h 45m",
+              "time_spent_seconds": 9900,
+              "started": "2025-10-15T09:00:00+00:00",
+              "comment": "<p dir=\"auto\">- Trying to debug the model error<br>\r\n- Pairing with Mr. X to explain and fix the error</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-10-18T05:15:00+00:00",
+              "comment": "<p dir=\"auto\">pair with <a class=\"user-hover\" data-context=\"\" data-issue=\"19741\" data-mention=\"UpPPWmYr\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=a.masoum\" rel=\"a.masoum\" data-wiki=\"[~a.masoum]\">Amir Hossein Masoum</a>&nbsp;to resolve problem of ASR stress testing.<br>\r\n&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">Deploy the module on the stress test machine and try to reproduce the error</p>\r\n",
+              "created": "2025-10-15T11:45:16.593000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">- Trying to debug the model error<br>\r\n- Pairing with Mr. X to explain and fix the error</p>\r\n",
+              "created": "2025-10-15T11:47:24.100000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">pair with <a class=\"user-hover\" data-context=\"\" data-issue=\"19741\" data-mention=\"UpPPWmYr\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=a.masoum\" rel=\"a.masoum\" data-wiki=\"[~a.masoum]\">Amir Hossein Masoum</a>&nbsp;to resolve problem of ASR stress testing.<br>\r\n&nbsp;</p>\r\n",
+              "created": "2025-10-18T11:28:46.883000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 19800,
+          "total_time_spent_formatted": "5h 30m"
+        }
+      ],
+      "overall_quality_score": 45.0,
+      "total_time_spent": 36900,
+      "total_time_spent_formatted": "10h 15m"
+    },
+    {
+      "username": "Farshid GhelichKhani",
+      "email": null,
+      "total_issues": 4,
+      "issues_with_problems": 4,
+      "quality_issues": [
+        {
+          "issue_key": "PLT-1014",
+          "issue_summary": "remove captcha for stage and dev environment",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "Done",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-20 12:16:40.233000+00:00",
+          "updated": "2025-10-21 12:51:21.300000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-20 12:16:00+00:00",
+              "comment": "<p dir=\"auto\">برای محیط های dev و stage برداشته شد&nbsp;&nbsp;<br>\r\nولی در پرتال بیرونی نمایش داده میشه&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">برای محیط های dev و stage برداشته شد&nbsp;&nbsp;<br>\r\nولی در پرتال بیرونی نمایش داده میشه&nbsp;</p>\r\n",
+              "created": "2025-10-20 12:17:56.017000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 3600,
+          "total_time_spent_formatted": "1h"
+        },
+        {
+          "issue_key": "PLT-1013",
+          "issue_summary": "sprint retro",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-20 11:42:48.787000+00:00",
+          "updated": "2025-10-20 11:43:26.140000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-10-20 11:43:00+00:00",
+              "comment": null
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n",
+              "created": "2025-10-20 11:43:26.140000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 5400,
+          "total_time_spent_formatted": "1h 30m"
+        },
+        {
+          "issue_key": "PLT-1012",
+          "issue_summary": "backlog grooming",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18 13:05:34.150000+00:00",
+          "updated": "2025-10-18 13:05:51.883000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-10-18 13:05:00+00:00",
+              "comment": null
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n",
+              "created": "2025-10-18 13:05:51.883000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 5400,
+          "total_time_spent_formatted": "1h 30m"
+        },
+        {
+          "issue_key": "PLT-980",
+          "issue_summary": "edit video for drBazaz",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 70.0,
+          "issues_found": [
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14 13:14:30.960000+00:00",
+          "updated": "2025-10-18 08:15:36.200000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-10-14 13:14:00+00:00",
+              "comment": "<p dir=\"auto\">یک ویدیو از دکتر دریافت شد باید همان روز ادیت و ارسال میشد&nbsp;<br>\r\nبا کمک ایثار ویدیو ادیت شد و به دکتر تحویل داده شده&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">یک ویدیو از دکتر دریافت شد باید همان روز ادیت و ارسال میشد&nbsp;<br>\r\nبا کمک ایثار ویدیو ادیت شد و به دکتر تحویل داده شده&nbsp;</p>\r\n",
+              "created": "2025-10-14 13:14:57.637000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 5400,
+          "total_time_spent_formatted": "1h 30m"
+        }
+      ],
+      "all_issues": [
+        {
+          "issue_key": "PLT-1014",
+          "issue_summary": "remove captcha for stage and dev environment",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "Done",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-20T12:16:40.233000+00:00",
+          "updated": "2025-10-21T12:51:21.300000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-20T12:16:00+00:00",
+              "comment": "<p dir=\"auto\">برای محیط های dev و stage برداشته شد&nbsp;&nbsp;<br>\r\nولی در پرتال بیرونی نمایش داده میشه&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">برای محیط های dev و stage برداشته شد&nbsp;&nbsp;<br>\r\nولی در پرتال بیرونی نمایش داده میشه&nbsp;</p>\r\n",
+              "created": "2025-10-20T12:17:56.017000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 3600,
+          "total_time_spent_formatted": "1h"
+        },
+        {
+          "issue_key": "PLT-1013",
+          "issue_summary": "sprint retro",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-20T11:42:48.787000+00:00",
+          "updated": "2025-10-20T11:43:26.140000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-10-20T11:43:00+00:00",
+              "comment": null
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n",
+              "created": "2025-10-20T11:43:26.140000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 5400,
+          "total_time_spent_formatted": "1h 30m"
+        },
+        {
+          "issue_key": "PLT-1012",
+          "issue_summary": "backlog grooming",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18T13:05:34.150000+00:00",
+          "updated": "2025-10-18T13:05:51.883000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-10-18T13:05:00+00:00",
+              "comment": null
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n",
+              "created": "2025-10-18T13:05:51.883000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 5400,
+          "total_time_spent_formatted": "1h 30m"
+        },
+        {
+          "issue_key": "PLT-980",
+          "issue_summary": "edit video for drBazaz",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 70.0,
+          "issues_found": [
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14T13:14:30.960000+00:00",
+          "updated": "2025-10-18T08:15:36.200000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-10-14T13:14:00+00:00",
+              "comment": "<p dir=\"auto\">یک ویدیو از دکتر دریافت شد باید همان روز ادیت و ارسال میشد&nbsp;<br>\r\nبا کمک ایثار ویدیو ادیت شد و به دکتر تحویل داده شده&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">یک ویدیو از دکتر دریافت شد باید همان روز ادیت و ارسال میشد&nbsp;<br>\r\nبا کمک ایثار ویدیو ادیت شد و به دکتر تحویل داده شده&nbsp;</p>\r\n",
+              "created": "2025-10-14T13:14:57.637000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 5400,
+          "total_time_spent_formatted": "1h 30m"
+        }
+      ],
+      "overall_quality_score": 40.0,
+      "total_time_spent": 19800,
+      "total_time_spent_formatted": "5h 30m"
+    },
+    {
+      "username": "Sina AllahKaram",
+      "email": null,
+      "total_issues": 2,
+      "issues_with_problems": 2,
+      "quality_issues": [
+        {
+          "issue_key": "PLT-1011",
+          "issue_summary": "Meeting with Shervin",
+          "assignee": "Sina AllahKaram",
+          "reporter": "Sina AllahKaram",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18 11:38:13.353000+00:00",
+          "updated": "2025-10-19 08:08:03.157000+00:00",
+          "worklogs": [
+            {
+              "author": "Sina AllahKaram",
+              "time_spent": "40m",
+              "time_spent_seconds": 2400,
+              "started": "2025-10-18 08:07:00+00:00",
+              "comment": "<p data-end=\"132\" data-start=\"75\" dir=\"auto\"><b data-end=\"85\" data-start=\"75\">Title:</b><br data-end=\"88\" data-start=\"85\">\r\nMeeting with Shervin on Mocking AI Modules</p>\r\n\r\n<p data-end=\"378\" data-start=\"134\" dir=\"auto\"><b data-end=\"150\" data-start=\"134\">Description:</b><br data-end=\"153\" data-start=\"150\">\r\nHeld a technical discussion with Shervin to explore possible approaches for mocking an AI Module without including any actual module code inside the package. The goal was to design a clean and independent mocking mechanism.</p>\r\n\r\n<p data-end=\"394\" data-start=\"380\" dir=\"auto\"><b data-end=\"392\" data-start=\"380\">Actions:</b></p>\r\n\r\n<ul data-end=\"849\" data-start=\"395\" dir=\"auto\">\r\n\t<li data-end=\"500\" data-start=\"395\">\r\n\t<p data-end=\"500\" data-start=\"397\" dir=\"auto\">Discussed various strategies for mocking AI Modules while maintaining isolation from real module code</p>\r\n\t</li>\r\n\t<li data-end=\"606\" data-start=\"501\">\r\n\t<p data-end=\"606\" data-start=\"503\" dir=\"auto\">Evaluated options such as dynamic class generation, interface-based mocking, and dependency injection</p>\r\n\t</li>\r\n\t<li data-end=\"733\" data-start=\"607\">\r\n\t<p data-end=\"733\" data-start=\"609\" dir=\"auto\">Analyzed limitations within the current framework that prevent fully decoupling the mock from the AI Module implementation</p>\r\n\t</li>\r\n\t<li data-end=\"849\" data-start=\"734\">\r\n\t<p data-end=\"849\" data-start=\"736\" dir=\"auto\">Concluded that it’s <b data-end=\"782\" data-start=\"756\">not currently feasible</b> to create a complete mock without referencing actual module code</p>\r\n\t</li>\r\n</ul>\r\n\r\n<p data-end=\"870\" data-start=\"851\" dir=\"auto\"><b data-end=\"868\" data-start=\"851\">Next Actions:</b></p>\r\n\r\n<ul data-end=\"1040\" data-start=\"871\" dir=\"auto\">\r\n\t<li data-end=\"971\" data-start=\"871\">\r\n\t<p data-end=\"971\" data-start=\"873\" dir=\"auto\">Consider alternative design adjustments or interfaces to improve mockability in future refactors</p>\r\n\t</li>\r\n\t<li data-end=\"1040\" data-start=\"972\">\r\n\t<p data-end=\"1040\" data-start=\"974\" dir=\"auto\">Document findings and technical constraints for future reference</p>\r\n\t</li>\r\n</ul>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Sina AllahKaram:\n<p data-end=\"132\" data-start=\"75\" dir=\"auto\"><b data-end=\"85\" data-start=\"75\">Title:</b><br data-end=\"88\" data-start=\"85\">\r\nMeeting with Shervin on Mocking AI Modules</p>\r\n\r\n<p data-end=\"378\" data-start=\"134\" dir=\"auto\"><b data-end=\"150\" data-start=\"134\">Description:</b><br data-end=\"153\" data-start=\"150\">\r\nHeld a technical discussion with Shervin to explore possible approaches for mocking an AI Module without including any actual module code inside the package. The goal was to design a clean and independent mocking mechanism.</p>\r\n\r\n<p data-end=\"394\" data-start=\"380\" dir=\"auto\"><b data-end=\"392\" data-start=\"380\">Actions:</b></p>\r\n\r\n<ul data-end=\"849\" data-start=\"395\" dir=\"auto\">\r\n\t<li data-end=\"500\" data-start=\"395\">\r\n\t<p data-end=\"500\" data-start=\"397\" dir=\"auto\">Discussed various strategies for mocking AI Modules while maintaining isolation from real module code</p>\r\n\t</li>\r\n\t<li data-end=\"606\" data-start=\"501\">\r\n\t<p data-end=\"606\" data-start=\"503\" dir=\"auto\">Evaluated options such as dynamic class generation, interface-based mocking, and dependency injection</p>\r\n\t</li>\r\n\t<li data-end=\"733\" data-start=\"607\">\r\n\t<p data-end=\"733\" data-start=\"609\" dir=\"auto\">Analyzed limitations within the current framework that prevent fully decoupling the mock from the AI Module implementation</p>\r\n\t</li>\r\n\t<li data-end=\"849\" data-start=\"734\">\r\n\t<p data-end=\"849\" data-start=\"736\" dir=\"auto\">Concluded that it’s <b data-end=\"782\" data-start=\"756\">not currently feasible</b> to create a complete mock without referencing actual module code</p>\r\n\t</li>\r\n</ul>\r\n\r\n<p data-end=\"870\" data-start=\"851\" dir=\"auto\"><b data-end=\"868\" data-start=\"851\">Next Actions:</b></p>\r\n\r\n<ul data-end=\"1040\" data-start=\"871\" dir=\"auto\">\r\n\t<li data-end=\"971\" data-start=\"871\">\r\n\t<p data-end=\"971\" data-start=\"873\" dir=\"auto\">Consider alternative design adjustments or interfaces to improve mockability in future refactors</p>\r\n\t</li>\r\n\t<li data-end=\"1040\" data-start=\"972\">\r\n\t<p data-end=\"1040\" data-start=\"974\" dir=\"auto\">Document findings and technical constraints for future reference</p>\r\n\t</li>\r\n</ul>\r\n",
+              "created": "2025-10-19 08:07:55.650000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 2400,
+          "total_time_spent_formatted": "40m"
+        },
+        {
+          "issue_key": "PLT-1010",
+          "issue_summary": "backlog grooming",
+          "assignee": "Sina AllahKaram",
+          "reporter": "Sina AllahKaram",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18 11:29:29.513000+00:00",
+          "updated": "2025-10-18 11:34:29.357000+00:00",
+          "worklogs": [
+            {
+              "author": "Sina AllahKaram",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-10-18 11:34:00+00:00",
+              "comment": "<p data-end=\"165\" data-start=\"102\" dir=\"auto\"><b data-end=\"112\" data-start=\"102\">Title:</b><br data-end=\"115\" data-start=\"112\">\r\nBacklog Grooming and Sprint Planning Adjustments</p>\r\n\r\n<p data-end=\"448\" data-start=\"167\" dir=\"auto\"><b data-end=\"183\" data-start=\"167\">Description:</b><br data-end=\"186\" data-start=\"183\">\r\nPerformed backlog grooming activities to ensure task clarity, proper prioritization, and alignment with upcoming sprints. Updated task descriptions, reviewed dependencies, and coordinated with team members to plan an efficient workflow for the next iterations.</p>\r\n\r\n<p data-end=\"464\" data-start=\"450\" dir=\"auto\"><b data-end=\"462\" data-start=\"450\">Actions:</b></p>\r\n\r\n<ul data-end=\"894\" data-start=\"465\" dir=\"auto\">\r\n\t<li data-end=\"550\" data-start=\"465\">\r\n\t<p data-end=\"550\" data-start=\"467\" dir=\"auto\">Updated and refined the <b data-end=\"517\" data-start=\"491\">description of PLT-911</b> for better clarity and context</p>\r\n\t</li>\r\n\t<li data-end=\"672\" data-start=\"551\">\r\n\t<p data-end=\"672\" data-start=\"553\" dir=\"auto\">Moved several tasks from <b data-end=\"591\" data-start=\"578\">Sprint 42</b> to <b data-end=\"616\" data-start=\"595\">Sprints 43 and 44</b> based on current priorities and workload distribution</p>\r\n\t</li>\r\n\t<li data-end=\"800\" data-start=\"673\">\r\n\t<p data-end=\"800\" data-start=\"675\" dir=\"auto\">Discussed task prerequisites and dependencies with <b data-end=\"735\" data-start=\"726\">Issar</b>, <b data-end=\"749\" data-start=\"737\">Mohammad</b>, and <b data-end=\"764\" data-start=\"755\">Saeed</b> to confirm proper execution order</p>\r\n\t</li>\r\n</ul>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Sina AllahKaram:\n<p data-end=\"165\" data-start=\"102\" dir=\"auto\"><b data-end=\"112\" data-start=\"102\">Title:</b><br data-end=\"115\" data-start=\"112\">\r\nBacklog Grooming and Sprint Planning Adjustments</p>\r\n\r\n<p data-end=\"448\" data-start=\"167\" dir=\"auto\"><b data-end=\"183\" data-start=\"167\">Description:</b><br data-end=\"186\" data-start=\"183\">\r\nPerformed backlog grooming activities to ensure task clarity, proper prioritization, and alignment with upcoming sprints. Updated task descriptions, reviewed dependencies, and coordinated with team members to plan an efficient workflow for the next iterations.</p>\r\n\r\n<p data-end=\"464\" data-start=\"450\" dir=\"auto\"><b data-end=\"462\" data-start=\"450\">Actions:</b></p>\r\n\r\n<ul data-end=\"894\" data-start=\"465\" dir=\"auto\">\r\n\t<li data-end=\"550\" data-start=\"465\">\r\n\t<p data-end=\"550\" data-start=\"467\" dir=\"auto\">Updated and refined the <b data-end=\"517\" data-start=\"491\">description of PLT-911</b> for better clarity and context</p>\r\n\t</li>\r\n\t<li data-end=\"672\" data-start=\"551\">\r\n\t<p data-end=\"672\" data-start=\"553\" dir=\"auto\">Moved several tasks from <b data-end=\"591\" data-start=\"578\">Sprint 42</b> to <b data-end=\"616\" data-start=\"595\">Sprints 43 and 44</b> based on current priorities and workload distribution</p>\r\n\t</li>\r\n\t<li data-end=\"800\" data-start=\"673\">\r\n\t<p data-end=\"800\" data-start=\"675\" dir=\"auto\">Discussed task prerequisites and dependencies with <b data-end=\"735\" data-start=\"726\">Issar</b>, <b data-end=\"749\" data-start=\"737\">Mohammad</b>, and <b data-end=\"764\" data-start=\"755\">Saeed</b> to confirm proper execution order</p>\r\n\t</li>\r\n</ul>\r\n",
+              "created": "2025-10-18 11:34:25.360000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 5400,
+          "total_time_spent_formatted": "1h 30m"
+        }
+      ],
+      "all_issues": [
+        {
+          "issue_key": "PLT-1011",
+          "issue_summary": "Meeting with Shervin",
+          "assignee": "Sina AllahKaram",
+          "reporter": "Sina AllahKaram",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18T11:38:13.353000+00:00",
+          "updated": "2025-10-19T08:08:03.157000+00:00",
+          "worklogs": [
+            {
+              "author": "Sina AllahKaram",
+              "time_spent": "40m",
+              "time_spent_seconds": 2400,
+              "started": "2025-10-18T08:07:00+00:00",
+              "comment": "<p data-end=\"132\" data-start=\"75\" dir=\"auto\"><b data-end=\"85\" data-start=\"75\">Title:</b><br data-end=\"88\" data-start=\"85\">\r\nMeeting with Shervin on Mocking AI Modules</p>\r\n\r\n<p data-end=\"378\" data-start=\"134\" dir=\"auto\"><b data-end=\"150\" data-start=\"134\">Description:</b><br data-end=\"153\" data-start=\"150\">\r\nHeld a technical discussion with Shervin to explore possible approaches for mocking an AI Module without including any actual module code inside the package. The goal was to design a clean and independent mocking mechanism.</p>\r\n\r\n<p data-end=\"394\" data-start=\"380\" dir=\"auto\"><b data-end=\"392\" data-start=\"380\">Actions:</b></p>\r\n\r\n<ul data-end=\"849\" data-start=\"395\" dir=\"auto\">\r\n\t<li data-end=\"500\" data-start=\"395\">\r\n\t<p data-end=\"500\" data-start=\"397\" dir=\"auto\">Discussed various strategies for mocking AI Modules while maintaining isolation from real module code</p>\r\n\t</li>\r\n\t<li data-end=\"606\" data-start=\"501\">\r\n\t<p data-end=\"606\" data-start=\"503\" dir=\"auto\">Evaluated options such as dynamic class generation, interface-based mocking, and dependency injection</p>\r\n\t</li>\r\n\t<li data-end=\"733\" data-start=\"607\">\r\n\t<p data-end=\"733\" data-start=\"609\" dir=\"auto\">Analyzed limitations within the current framework that prevent fully decoupling the mock from the AI Module implementation</p>\r\n\t</li>\r\n\t<li data-end=\"849\" data-start=\"734\">\r\n\t<p data-end=\"849\" data-start=\"736\" dir=\"auto\">Concluded that it’s <b data-end=\"782\" data-start=\"756\">not currently feasible</b> to create a complete mock without referencing actual module code</p>\r\n\t</li>\r\n</ul>\r\n\r\n<p data-end=\"870\" data-start=\"851\" dir=\"auto\"><b data-end=\"868\" data-start=\"851\">Next Actions:</b></p>\r\n\r\n<ul data-end=\"1040\" data-start=\"871\" dir=\"auto\">\r\n\t<li data-end=\"971\" data-start=\"871\">\r\n\t<p data-end=\"971\" data-start=\"873\" dir=\"auto\">Consider alternative design adjustments or interfaces to improve mockability in future refactors</p>\r\n\t</li>\r\n\t<li data-end=\"1040\" data-start=\"972\">\r\n\t<p data-end=\"1040\" data-start=\"974\" dir=\"auto\">Document findings and technical constraints for future reference</p>\r\n\t</li>\r\n</ul>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Sina AllahKaram:\n<p data-end=\"132\" data-start=\"75\" dir=\"auto\"><b data-end=\"85\" data-start=\"75\">Title:</b><br data-end=\"88\" data-start=\"85\">\r\nMeeting with Shervin on Mocking AI Modules</p>\r\n\r\n<p data-end=\"378\" data-start=\"134\" dir=\"auto\"><b data-end=\"150\" data-start=\"134\">Description:</b><br data-end=\"153\" data-start=\"150\">\r\nHeld a technical discussion with Shervin to explore possible approaches for mocking an AI Module without including any actual module code inside the package. The goal was to design a clean and independent mocking mechanism.</p>\r\n\r\n<p data-end=\"394\" data-start=\"380\" dir=\"auto\"><b data-end=\"392\" data-start=\"380\">Actions:</b></p>\r\n\r\n<ul data-end=\"849\" data-start=\"395\" dir=\"auto\">\r\n\t<li data-end=\"500\" data-start=\"395\">\r\n\t<p data-end=\"500\" data-start=\"397\" dir=\"auto\">Discussed various strategies for mocking AI Modules while maintaining isolation from real module code</p>\r\n\t</li>\r\n\t<li data-end=\"606\" data-start=\"501\">\r\n\t<p data-end=\"606\" data-start=\"503\" dir=\"auto\">Evaluated options such as dynamic class generation, interface-based mocking, and dependency injection</p>\r\n\t</li>\r\n\t<li data-end=\"733\" data-start=\"607\">\r\n\t<p data-end=\"733\" data-start=\"609\" dir=\"auto\">Analyzed limitations within the current framework that prevent fully decoupling the mock from the AI Module implementation</p>\r\n\t</li>\r\n\t<li data-end=\"849\" data-start=\"734\">\r\n\t<p data-end=\"849\" data-start=\"736\" dir=\"auto\">Concluded that it’s <b data-end=\"782\" data-start=\"756\">not currently feasible</b> to create a complete mock without referencing actual module code</p>\r\n\t</li>\r\n</ul>\r\n\r\n<p data-end=\"870\" data-start=\"851\" dir=\"auto\"><b data-end=\"868\" data-start=\"851\">Next Actions:</b></p>\r\n\r\n<ul data-end=\"1040\" data-start=\"871\" dir=\"auto\">\r\n\t<li data-end=\"971\" data-start=\"871\">\r\n\t<p data-end=\"971\" data-start=\"873\" dir=\"auto\">Consider alternative design adjustments or interfaces to improve mockability in future refactors</p>\r\n\t</li>\r\n\t<li data-end=\"1040\" data-start=\"972\">\r\n\t<p data-end=\"1040\" data-start=\"974\" dir=\"auto\">Document findings and technical constraints for future reference</p>\r\n\t</li>\r\n</ul>\r\n",
+              "created": "2025-10-19T08:07:55.650000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 2400,
+          "total_time_spent_formatted": "40m"
+        },
+        {
+          "issue_key": "PLT-1010",
+          "issue_summary": "backlog grooming",
+          "assignee": "Sina AllahKaram",
+          "reporter": "Sina AllahKaram",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18T11:29:29.513000+00:00",
+          "updated": "2025-10-18T11:34:29.357000+00:00",
+          "worklogs": [
+            {
+              "author": "Sina AllahKaram",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-10-18T11:34:00+00:00",
+              "comment": "<p data-end=\"165\" data-start=\"102\" dir=\"auto\"><b data-end=\"112\" data-start=\"102\">Title:</b><br data-end=\"115\" data-start=\"112\">\r\nBacklog Grooming and Sprint Planning Adjustments</p>\r\n\r\n<p data-end=\"448\" data-start=\"167\" dir=\"auto\"><b data-end=\"183\" data-start=\"167\">Description:</b><br data-end=\"186\" data-start=\"183\">\r\nPerformed backlog grooming activities to ensure task clarity, proper prioritization, and alignment with upcoming sprints. Updated task descriptions, reviewed dependencies, and coordinated with team members to plan an efficient workflow for the next iterations.</p>\r\n\r\n<p data-end=\"464\" data-start=\"450\" dir=\"auto\"><b data-end=\"462\" data-start=\"450\">Actions:</b></p>\r\n\r\n<ul data-end=\"894\" data-start=\"465\" dir=\"auto\">\r\n\t<li data-end=\"550\" data-start=\"465\">\r\n\t<p data-end=\"550\" data-start=\"467\" dir=\"auto\">Updated and refined the <b data-end=\"517\" data-start=\"491\">description of PLT-911</b> for better clarity and context</p>\r\n\t</li>\r\n\t<li data-end=\"672\" data-start=\"551\">\r\n\t<p data-end=\"672\" data-start=\"553\" dir=\"auto\">Moved several tasks from <b data-end=\"591\" data-start=\"578\">Sprint 42</b> to <b data-end=\"616\" data-start=\"595\">Sprints 43 and 44</b> based on current priorities and workload distribution</p>\r\n\t</li>\r\n\t<li data-end=\"800\" data-start=\"673\">\r\n\t<p data-end=\"800\" data-start=\"675\" dir=\"auto\">Discussed task prerequisites and dependencies with <b data-end=\"735\" data-start=\"726\">Issar</b>, <b data-end=\"749\" data-start=\"737\">Mohammad</b>, and <b data-end=\"764\" data-start=\"755\">Saeed</b> to confirm proper execution order</p>\r\n\t</li>\r\n</ul>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Sina AllahKaram:\n<p data-end=\"165\" data-start=\"102\" dir=\"auto\"><b data-end=\"112\" data-start=\"102\">Title:</b><br data-end=\"115\" data-start=\"112\">\r\nBacklog Grooming and Sprint Planning Adjustments</p>\r\n\r\n<p data-end=\"448\" data-start=\"167\" dir=\"auto\"><b data-end=\"183\" data-start=\"167\">Description:</b><br data-end=\"186\" data-start=\"183\">\r\nPerformed backlog grooming activities to ensure task clarity, proper prioritization, and alignment with upcoming sprints. Updated task descriptions, reviewed dependencies, and coordinated with team members to plan an efficient workflow for the next iterations.</p>\r\n\r\n<p data-end=\"464\" data-start=\"450\" dir=\"auto\"><b data-end=\"462\" data-start=\"450\">Actions:</b></p>\r\n\r\n<ul data-end=\"894\" data-start=\"465\" dir=\"auto\">\r\n\t<li data-end=\"550\" data-start=\"465\">\r\n\t<p data-end=\"550\" data-start=\"467\" dir=\"auto\">Updated and refined the <b data-end=\"517\" data-start=\"491\">description of PLT-911</b> for better clarity and context</p>\r\n\t</li>\r\n\t<li data-end=\"672\" data-start=\"551\">\r\n\t<p data-end=\"672\" data-start=\"553\" dir=\"auto\">Moved several tasks from <b data-end=\"591\" data-start=\"578\">Sprint 42</b> to <b data-end=\"616\" data-start=\"595\">Sprints 43 and 44</b> based on current priorities and workload distribution</p>\r\n\t</li>\r\n\t<li data-end=\"800\" data-start=\"673\">\r\n\t<p data-end=\"800\" data-start=\"675\" dir=\"auto\">Discussed task prerequisites and dependencies with <b data-end=\"735\" data-start=\"726\">Issar</b>, <b data-end=\"749\" data-start=\"737\">Mohammad</b>, and <b data-end=\"764\" data-start=\"755\">Saeed</b> to confirm proper execution order</p>\r\n\t</li>\r\n</ul>\r\n",
+              "created": "2025-10-18T11:34:25.360000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 5400,
+          "total_time_spent_formatted": "1h 30m"
+        }
+      ],
+      "overall_quality_score": 0.0,
+      "total_time_spent": 7800,
+      "total_time_spent_formatted": "2h 10m"
+    },
+    {
+      "username": "mohammad baybordi",
+      "email": null,
+      "total_issues": 2,
+      "issues_with_problems": 2,
+      "quality_issues": [
+        {
+          "issue_key": "PLT-991",
+          "issue_summary": "QA Team Sync Meeting – SCT Service",
+          "assignee": "mohammad baybordi",
+          "reporter": "Fatemeh Samadi",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 20.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18 08:02:08.937000+00:00",
+          "updated": "2025-10-25 05:39:39.607000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-983",
+          "issue_summary": "Meeting with Sina",
+          "assignee": "mohammad baybordi",
+          "reporter": "mohammad baybordi",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 40.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18 07:13:38.747000+00:00",
+          "updated": "2025-10-25 09:37:47.623000+00:00",
+          "worklogs": [
+            {
+              "author": "mohammad baybordi",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-18 07:13:00+00:00",
+              "comment": null
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohammad baybordi:\n",
+              "created": "2025-10-18 07:14:33.810000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 3600,
+          "total_time_spent_formatted": "1h"
+        }
+      ],
+      "all_issues": [
+        {
+          "issue_key": "PLT-991",
+          "issue_summary": "QA Team Sync Meeting – SCT Service",
+          "assignee": "mohammad baybordi",
+          "reporter": "Fatemeh Samadi",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 20.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18T08:02:08.937000+00:00",
+          "updated": "2025-10-25T05:39:39.607000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-983",
+          "issue_summary": "Meeting with Sina",
+          "assignee": "mohammad baybordi",
+          "reporter": "mohammad baybordi",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 40.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18T07:13:38.747000+00:00",
+          "updated": "2025-10-25T09:37:47.623000+00:00",
+          "worklogs": [
+            {
+              "author": "mohammad baybordi",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-18T07:13:00+00:00",
+              "comment": null
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohammad baybordi:\n",
+              "created": "2025-10-18T07:14:33.810000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 3600,
+          "total_time_spent_formatted": "1h"
+        }
+      ],
+      "overall_quality_score": 30.0,
+      "total_time_spent": 3600,
+      "total_time_spent_formatted": "1h"
+    },
+    {
+      "username": "Fatemeh Samadi",
+      "email": null,
+      "total_issues": 7,
+      "issues_with_problems": 7,
+      "quality_issues": [
+        {
+          "issue_key": "PLT-990",
+          "issue_summary": "QA Team Sync Meeting – SCT Service",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 20.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18 08:01:22.810000+00:00",
+          "updated": "2025-10-18 16:11:52.927000+00:00",
+          "worklogs": [
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "24m",
+              "time_spent_seconds": 1440,
+              "started": "2025-10-18 09:30:00+00:00",
+              "comment": "<p dir=\"auto\">حضور در جلسه انجام و تقسیم وظایف صورت گرفت</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">حضور در جلسه انجام و تقسیم وظایف صورت گرفت</p>\r\n",
+              "created": "2025-10-18 16:11:15.320000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 1440,
+          "total_time_spent_formatted": "24m"
+        },
+        {
+          "issue_key": "PLT-989",
+          "issue_summary": "QA Team Sync Meeting",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 20.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18 07:59:35.157000+00:00",
+          "updated": "2025-10-27 05:05:56.043000+00:00",
+          "worklogs": [],
+          "comments": [
+            {
+              "author": "Mostafa Bazzaz",
+              "body": "<p dir=\"auto\">Where is the description?</p>\r\n",
+              "created": "2025-10-24 20:24:46.513000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohammad baybordi",
+              "body": "<p dir=\"auto\">دو سه جلسه در این اسپرینت&nbsp;برای هماهنگی بیشتر تیم تضمین کیفیت انجام شد</p>\r\n",
+              "created": "2025-10-27 05:05:56.043000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-985",
+          "issue_summary": "Design Test Scenarios for ALSR Service — Software &amp; Data Analysis Perspectives",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18 07:46:46.143000+00:00",
+          "updated": "2025-10-26 18:09:23.007000+00:00",
+          "worklogs": [
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-25 08:30:00+00:00",
+              "comment": "<p dir=\"auto\">مقدمه و دامنه و هدف تست بررسی شد و گزارش آن در kb قرار داده شد</p>\r\n"
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-26 17:13:00+00:00",
+              "comment": "<p dir=\"auto\">انواع سناریوهای تست برای تست سرویس ALSR از دید دیتا آنالیز نوشته شد و گزارش آن در kb قرار داده شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">مقدمه و دامنه و هدف تست بررسی شد و گزارش آن در kb قرار داده شد</p>\r\n",
+              "created": "2025-10-26 09:13:38.947000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">انواع سناریوهای تست برای تست سرویس ALSR از دید دیتا آنالیز نوشته شد و گزارش آن در kb قرار داده شد</p>\r\n",
+              "created": "2025-10-26 09:14:44.963000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 21600,
+          "total_time_spent_formatted": "6h"
+        },
+        {
+          "issue_key": "PLT-984",
+          "issue_summary": "As a data analyst, I want to test the ALSR service",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18 07:38:13.957000+00:00",
+          "updated": "2025-10-26 09:21:07.183000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-979",
+          "issue_summary": "Design Test Scenarios for SCT Service — Software &amp; Data Analysis Perspectives",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Saeed Samiei",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14 11:43:27.473000+00:00",
+          "updated": "2025-10-26 18:10:28.517000+00:00",
+          "worklogs": [
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-18 10:30:00+00:00",
+              "comment": "<p dir=\"auto\">چند سناریو&nbsp;Functional Test نوشته شد</p>\r\n"
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "5h",
+              "time_spent_seconds": 18000,
+              "started": "2025-10-19 06:35:00+00:00",
+              "comment": "<p dir=\"auto\">انواع تایپ سناریو از دید آنالیزی برای سرویس SCT نوشته شد و در kb قرار داده شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">چند سناریو&nbsp;Functional Test نوشته شد</p>\r\n",
+              "created": "2025-10-18 16:13:05.983000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">انواع تایپ سناریو از دید آنالیزی برای سرویس SCT نوشته شد و در kb قرار داده شد</p>\r\n",
+              "created": "2025-10-19 13:35:32.270000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Saeed Samiei",
+              "body": "<p dir=\"auto\">نوشتید تست های مدل محور&nbsp;<br>\r\nدقیق نیست ممکنه یه سری از نارسایی ها در لایه preprocess و post process ایجاد بشه.<br>\r\nبهتره بگید تست های&nbsp;محور سرویس هوش مصنوعی</p>\r\n",
+              "created": "2025-10-19 15:48:30.123000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Saeed Samiei",
+              "body": "<p dir=\"auto\">همونطوری که میدونید فاکتور مهم در تست ها قابلیت اجرای دوباره آنهاست. پس مهمه که این سناریو ها قابل تکرار باشن.<br>\r\nفایل هایی که باهاشون تست ها انجام شدن کجان؟ چطوری&nbsp; این سناریو ها رو دوباره میتونیم اجرا کنیم؟</p>\r\n",
+              "created": "2025-10-19 15:50:28.027000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mostafa Bazzaz",
+              "body": "<p dir=\"auto\">Where is the description?</p>\r\n",
+              "created": "2025-10-24 20:07:20.650000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "body": "<p dir=\"auto\">مواردی که آقای <a class=\"user-hover\" data-context=\"\" data-issue=\"19735\" data-mention=\"9cyaJmw4\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=samiei\" rel=\"samiei\" data-wiki=\"[~samiei]\">Saeed Samiei</a>&nbsp;در ریویو گفته بودند اصلاح شد</p>\r\n",
+              "created": "2025-10-26 17:27:05.007000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 28800,
+          "total_time_spent_formatted": "8h"
+        },
+        {
+          "issue_key": "PLT-978",
+          "issue_summary": "Understanding Data Analyst Responsibilities and Framework within QA Role",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Saeed Samiei",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14 11:42:21.097000+00:00",
+          "updated": "2025-10-27 04:53:22.313000+00:00",
+          "worklogs": [
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-14 09:24:00+00:00",
+              "comment": "<p dir=\"auto\">مطالعه و بررسی چارچوب ها و وظایف یک تحلیلگر داده در موقعیت شغلی QA انجام شد و گزارش آن در word نوشته و در جیرا آپلود شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">مطالعه و بررسی چارچوب ها و وظایف یک تحلیلگر داده در موقعیت شغلی QA انجام شد و گزارش آن در word نوشته و در جیرا آپلود شد</p>\r\n",
+              "created": "2025-10-15 09:18:28.267000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohammad baybordi",
+              "body": "<p dir=\"auto\">طبق جلسه‌ای که من با آقای سمیعی داشتم&nbsp;خیلی تاکید داشتن که هدفی که ما از تست داریم بررسی خروجی مدل با نیازمندی که از طرف کارفرما به ما داده&nbsp;می‌شود (و هنوز هم به صورت کامل اعلام نشده) بررسی شود نه استفاده‌ی کاربر.<br>\r\n<span style=\"direction:rtl; unicode-bidi:embed\"><span style=\"font-size:12pt\">برای مثال در بخش چهارچوب:&nbsp;</span></span><span style=\"direction:rtl; font-size:11pt; unicode-bidi:embed\"><span style=\"font-size:12pt\">کار کردن به عنوان </span><span dir=\"LTR\" style=\"font-size:12pt\">QA</span> <span style=\"font-size:12pt\">اما با نگاه تحلیلی و خروجی کار، <b>گزارش کیفیت مدل در شرایط واقعی استفاده‌ی کاربر</b></span></span><span style=\"direction:rtl; font-size:12pt; unicode-bidi:embed\">&nbsp;پیشنهاد میگردد با توجه به نیازمندی پروژه بازنویسی شود.</span></p>\r\n\r\n<p dir=\"auto\"><br>\r\nپیشنهاد می‌شود در این مورد با ایشون مشورت بفرمایید.</p>\r\n",
+              "created": "2025-10-27 04:53:22.313000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 10800,
+          "total_time_spent_formatted": "3h"
+        },
+        {
+          "issue_key": "PLT-977",
+          "issue_summary": "As a data analyst, I want to test the SCT service",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Saeed Samiei",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14 11:40:04.063000+00:00",
+          "updated": "2025-10-27 05:20:10.627000+00:00",
+          "worklogs": [
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "5h",
+              "time_spent_seconds": 18000,
+              "started": "2025-10-20 06:08:00+00:00",
+              "comment": "<p dir=\"auto\">جمع آوری دیتای مناسب جهت تست سرویس در حالات مختلف</p>\r\n"
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-20 12:09:00+00:00",
+              "comment": "<p dir=\"auto\">تست سرویس روی برخی سناریوها</p>\r\n"
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "6h",
+              "time_spent_seconds": 21600,
+              "started": "2025-10-21 06:04:00+00:00",
+              "comment": "<p dir=\"auto\">انواع سناریوهای تست بر روی سرویس انجام شد و نتیجه ی تست ها به صورت گزارش در kb قرار داده شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">جمع آوری دیتای مناسب جهت تست سرویس در حالات مختلف</p>\r\n",
+              "created": "2025-10-20 14:08:59.707000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">تست سرویس روی برخی سناریوها</p>\r\n",
+              "created": "2025-10-20 14:09:32.760000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">انواع سناریوهای تست بر روی سرویس انجام شد و نتیجه ی تست ها به صورت گزارش در kb قرار داده شد</p>\r\n",
+              "created": "2025-10-22 13:05:34.390000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohammad baybordi",
+              "body": "<p dir=\"auto\">داکیومنت بسیاری خوبی طراحی شده به ویژه گزارشی که در مورد نقاط ضعف و قدرت سرویس SCT تهییه شده.<br>\r\nفقط توصیه می‌شود ریز تست‌هایی که انجام شده هم در داکیومنتی آورده شود تا در صورت نیاز تیم دیتا برای بازتولید این خطا و اثبات این نقاط قوت و ضعف استفاده شود.</p>\r\n",
+              "created": "2025-10-27 05:20:10.627000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 46800,
+          "total_time_spent_formatted": "13h"
+        }
+      ],
+      "all_issues": [
+        {
+          "issue_key": "PLT-990",
+          "issue_summary": "QA Team Sync Meeting – SCT Service",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 20.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18T08:01:22.810000+00:00",
+          "updated": "2025-10-18T16:11:52.927000+00:00",
+          "worklogs": [
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "24m",
+              "time_spent_seconds": 1440,
+              "started": "2025-10-18T09:30:00+00:00",
+              "comment": "<p dir=\"auto\">حضور در جلسه انجام و تقسیم وظایف صورت گرفت</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">حضور در جلسه انجام و تقسیم وظایف صورت گرفت</p>\r\n",
+              "created": "2025-10-18T16:11:15.320000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 1440,
+          "total_time_spent_formatted": "24m"
+        },
+        {
+          "issue_key": "PLT-989",
+          "issue_summary": "QA Team Sync Meeting",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 20.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18T07:59:35.157000+00:00",
+          "updated": "2025-10-27T05:05:56.043000+00:00",
+          "worklogs": [],
+          "comments": [
+            {
+              "author": "Mostafa Bazzaz",
+              "body": "<p dir=\"auto\">Where is the description?</p>\r\n",
+              "created": "2025-10-24T20:24:46.513000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohammad baybordi",
+              "body": "<p dir=\"auto\">دو سه جلسه در این اسپرینت&nbsp;برای هماهنگی بیشتر تیم تضمین کیفیت انجام شد</p>\r\n",
+              "created": "2025-10-27T05:05:56.043000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-985",
+          "issue_summary": "Design Test Scenarios for ALSR Service — Software &amp; Data Analysis Perspectives",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18T07:46:46.143000+00:00",
+          "updated": "2025-10-26T18:09:23.007000+00:00",
+          "worklogs": [
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-25T08:30:00+00:00",
+              "comment": "<p dir=\"auto\">مقدمه و دامنه و هدف تست بررسی شد و گزارش آن در kb قرار داده شد</p>\r\n"
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-26T17:13:00+00:00",
+              "comment": "<p dir=\"auto\">انواع سناریوهای تست برای تست سرویس ALSR از دید دیتا آنالیز نوشته شد و گزارش آن در kb قرار داده شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">مقدمه و دامنه و هدف تست بررسی شد و گزارش آن در kb قرار داده شد</p>\r\n",
+              "created": "2025-10-26T09:13:38.947000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">انواع سناریوهای تست برای تست سرویس ALSR از دید دیتا آنالیز نوشته شد و گزارش آن در kb قرار داده شد</p>\r\n",
+              "created": "2025-10-26T09:14:44.963000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 21600,
+          "total_time_spent_formatted": "6h"
+        },
+        {
+          "issue_key": "PLT-984",
+          "issue_summary": "As a data analyst, I want to test the ALSR service",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18T07:38:13.957000+00:00",
+          "updated": "2025-10-26T09:21:07.183000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-979",
+          "issue_summary": "Design Test Scenarios for SCT Service — Software &amp; Data Analysis Perspectives",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Saeed Samiei",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14T11:43:27.473000+00:00",
+          "updated": "2025-10-26T18:10:28.517000+00:00",
+          "worklogs": [
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-18T10:30:00+00:00",
+              "comment": "<p dir=\"auto\">چند سناریو&nbsp;Functional Test نوشته شد</p>\r\n"
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "5h",
+              "time_spent_seconds": 18000,
+              "started": "2025-10-19T06:35:00+00:00",
+              "comment": "<p dir=\"auto\">انواع تایپ سناریو از دید آنالیزی برای سرویس SCT نوشته شد و در kb قرار داده شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">چند سناریو&nbsp;Functional Test نوشته شد</p>\r\n",
+              "created": "2025-10-18T16:13:05.983000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">انواع تایپ سناریو از دید آنالیزی برای سرویس SCT نوشته شد و در kb قرار داده شد</p>\r\n",
+              "created": "2025-10-19T13:35:32.270000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Saeed Samiei",
+              "body": "<p dir=\"auto\">نوشتید تست های مدل محور&nbsp;<br>\r\nدقیق نیست ممکنه یه سری از نارسایی ها در لایه preprocess و post process ایجاد بشه.<br>\r\nبهتره بگید تست های&nbsp;محور سرویس هوش مصنوعی</p>\r\n",
+              "created": "2025-10-19T15:48:30.123000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Saeed Samiei",
+              "body": "<p dir=\"auto\">همونطوری که میدونید فاکتور مهم در تست ها قابلیت اجرای دوباره آنهاست. پس مهمه که این سناریو ها قابل تکرار باشن.<br>\r\nفایل هایی که باهاشون تست ها انجام شدن کجان؟ چطوری&nbsp; این سناریو ها رو دوباره میتونیم اجرا کنیم؟</p>\r\n",
+              "created": "2025-10-19T15:50:28.027000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mostafa Bazzaz",
+              "body": "<p dir=\"auto\">Where is the description?</p>\r\n",
+              "created": "2025-10-24T20:07:20.650000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "body": "<p dir=\"auto\">مواردی که آقای <a class=\"user-hover\" data-context=\"\" data-issue=\"19735\" data-mention=\"9cyaJmw4\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=samiei\" rel=\"samiei\" data-wiki=\"[~samiei]\">Saeed Samiei</a>&nbsp;در ریویو گفته بودند اصلاح شد</p>\r\n",
+              "created": "2025-10-26T17:27:05.007000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 28800,
+          "total_time_spent_formatted": "8h"
+        },
+        {
+          "issue_key": "PLT-978",
+          "issue_summary": "Understanding Data Analyst Responsibilities and Framework within QA Role",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Saeed Samiei",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14T11:42:21.097000+00:00",
+          "updated": "2025-10-27T04:53:22.313000+00:00",
+          "worklogs": [
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-14T09:24:00+00:00",
+              "comment": "<p dir=\"auto\">مطالعه و بررسی چارچوب ها و وظایف یک تحلیلگر داده در موقعیت شغلی QA انجام شد و گزارش آن در word نوشته و در جیرا آپلود شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">مطالعه و بررسی چارچوب ها و وظایف یک تحلیلگر داده در موقعیت شغلی QA انجام شد و گزارش آن در word نوشته و در جیرا آپلود شد</p>\r\n",
+              "created": "2025-10-15T09:18:28.267000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohammad baybordi",
+              "body": "<p dir=\"auto\">طبق جلسه‌ای که من با آقای سمیعی داشتم&nbsp;خیلی تاکید داشتن که هدفی که ما از تست داریم بررسی خروجی مدل با نیازمندی که از طرف کارفرما به ما داده&nbsp;می‌شود (و هنوز هم به صورت کامل اعلام نشده) بررسی شود نه استفاده‌ی کاربر.<br>\r\n<span style=\"direction:rtl; unicode-bidi:embed\"><span style=\"font-size:12pt\">برای مثال در بخش چهارچوب:&nbsp;</span></span><span style=\"direction:rtl; font-size:11pt; unicode-bidi:embed\"><span style=\"font-size:12pt\">کار کردن به عنوان </span><span dir=\"LTR\" style=\"font-size:12pt\">QA</span> <span style=\"font-size:12pt\">اما با نگاه تحلیلی و خروجی کار، <b>گزارش کیفیت مدل در شرایط واقعی استفاده‌ی کاربر</b></span></span><span style=\"direction:rtl; font-size:12pt; unicode-bidi:embed\">&nbsp;پیشنهاد میگردد با توجه به نیازمندی پروژه بازنویسی شود.</span></p>\r\n\r\n<p dir=\"auto\"><br>\r\nپیشنهاد می‌شود در این مورد با ایشون مشورت بفرمایید.</p>\r\n",
+              "created": "2025-10-27T04:53:22.313000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 10800,
+          "total_time_spent_formatted": "3h"
+        },
+        {
+          "issue_key": "PLT-977",
+          "issue_summary": "As a data analyst, I want to test the SCT service",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Saeed Samiei",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14T11:40:04.063000+00:00",
+          "updated": "2025-10-27T05:20:10.627000+00:00",
+          "worklogs": [
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "5h",
+              "time_spent_seconds": 18000,
+              "started": "2025-10-20T06:08:00+00:00",
+              "comment": "<p dir=\"auto\">جمع آوری دیتای مناسب جهت تست سرویس در حالات مختلف</p>\r\n"
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-20T12:09:00+00:00",
+              "comment": "<p dir=\"auto\">تست سرویس روی برخی سناریوها</p>\r\n"
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "6h",
+              "time_spent_seconds": 21600,
+              "started": "2025-10-21T06:04:00+00:00",
+              "comment": "<p dir=\"auto\">انواع سناریوهای تست بر روی سرویس انجام شد و نتیجه ی تست ها به صورت گزارش در kb قرار داده شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">جمع آوری دیتای مناسب جهت تست سرویس در حالات مختلف</p>\r\n",
+              "created": "2025-10-20T14:08:59.707000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">تست سرویس روی برخی سناریوها</p>\r\n",
+              "created": "2025-10-20T14:09:32.760000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">انواع سناریوهای تست بر روی سرویس انجام شد و نتیجه ی تست ها به صورت گزارش در kb قرار داده شد</p>\r\n",
+              "created": "2025-10-22T13:05:34.390000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohammad baybordi",
+              "body": "<p dir=\"auto\">داکیومنت بسیاری خوبی طراحی شده به ویژه گزارشی که در مورد نقاط ضعف و قدرت سرویس SCT تهییه شده.<br>\r\nفقط توصیه می‌شود ریز تست‌هایی که انجام شده هم در داکیومنتی آورده شود تا در صورت نیاز تیم دیتا برای بازتولید این خطا و اثبات این نقاط قوت و ضعف استفاده شود.</p>\r\n",
+              "created": "2025-10-27T05:20:10.627000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 46800,
+          "total_time_spent_formatted": "13h"
+        }
+      ],
+      "overall_quality_score": 70.0,
+      "total_time_spent": 109440,
+      "total_time_spent_formatted": "30h 24m"
+    },
+    {
+      "username": "Isar Afzali",
+      "email": null,
+      "total_issues": 3,
+      "issues_with_problems": 3,
+      "quality_issues": [
+        {
+          "issue_key": "PLT-976",
+          "issue_summary": "Define evaluation task for new Devops ",
+          "assignee": "Isar Afzali",
+          "reporter": "Saeed Samiei",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 20.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14 11:18:29.183000+00:00",
+          "updated": "2025-10-24 20:04:07.413000+00:00",
+          "worklogs": [],
+          "comments": [
+            {
+              "author": "Mostafa Bazzaz",
+              "body": "<p dir=\"auto\">Where is the description?</p>\r\n",
+              "created": "2025-10-24 20:04:07.413000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-975",
+          "issue_summary": "repair-sp-41",
+          "assignee": "Isar Afzali",
+          "reporter": "Isar Afzali",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14 10:15:12.617000+00:00",
+          "updated": "2025-10-21 11:40:11.253000+00:00",
+          "worklogs": [
+            {
+              "author": "Isar Afzali",
+              "time_spent": "1d",
+              "time_spent_seconds": 28800,
+              "started": "2025-10-21 11:31:00+00:00",
+              "comment": "i add new dns server as secondry dns to in new vm to demo we can use [nexus.bz91.ir|http://nexus.bz91.ir] \nfor this goal needs to drain and cordon the nodes one by one \nin nexus configuration be set storage class : local path . thats mean only data accessible on the current node !!!! is unavailble !!!!! all data will be lost . this soooo bad configuration make me surprized !!!! \nI think if I configure the Kubernetes cluster from the beginning, it will take less effort for me than it does now.!!!!!"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Isar Afzali:\ni add new dns server as secondry dns to in new vm to demo we can use [nexus.bz91.ir|http://nexus.bz91.ir] \nfor this goal needs to drain and cordon the nodes one by one \nin nexus configuration be set storage class : local path . thats mean only data accessible on the current node !!!! is unavailble !!!!! all data will be lost . this soooo bad configuration make me surprized !!!! \nI think if I configure the Kubernetes cluster from the beginning, it will take less effort for me than it does now.!!!!!",
+              "created": "2025-10-21 11:40:11.253000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 28800,
+          "total_time_spent_formatted": "8h"
+        },
+        {
+          "issue_key": "PLT-974",
+          "issue_summary": "maintenace-sp-41",
+          "assignee": "Isar Afzali",
+          "reporter": "Isar Afzali",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 40.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14 10:14:44.043000+00:00",
+          "updated": "2025-10-19 10:49:01.310000+00:00",
+          "worklogs": [
+            {
+              "author": "Isar Afzali",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-18 10:30:00+00:00",
+              "comment": "<p dir=\"auto\">follow up with mr.afrad&nbsp;<br>\r\nissue:<br>\r\nbase on runner vms not reserved in dhcp server all ore most of them has conflict and must be reload to get new ip address.&nbsp;<br>\r\nthis issue reported to mr.afrad&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Isar Afzali",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-18 09:38:00+00:00",
+              "comment": "<p dir=\"auto\">base on gitlab runners wasnt resolved domain names i found that it had network issues&nbsp;<br>\r\nso check vms ...<br>\r\nfollow up with hossein to explain issue:<br>\r\ndhcp server probably dont reserved ip based mac addres so it resolved them and my guese was true</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Isar Afzali:\n<p dir=\"auto\">follow up with mr.afrad&nbsp;<br>\r\nissue:<br>\r\nbase on runner vms not reserved in dhcp server all ore most of them has conflict and must be reload to get new ip address.&nbsp;<br>\r\nthis issue reported to mr.afrad&nbsp;</p>\r\n",
+              "created": "2025-10-18 10:33:10.357000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Isar Afzali:\n<p dir=\"auto\">base on gitlab runners wasnt resolved domain names i found that it had network issues&nbsp;<br>\r\nso check vms ...<br>\r\nfollow up with hossein to explain issue:<br>\r\ndhcp server probably dont reserved ip based mac addres so it resolved them and my guese was true</p>\r\n",
+              "created": "2025-10-19 10:49:01.310000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 10800,
+          "total_time_spent_formatted": "3h"
+        }
+      ],
+      "all_issues": [
+        {
+          "issue_key": "PLT-976",
+          "issue_summary": "Define evaluation task for new Devops ",
+          "assignee": "Isar Afzali",
+          "reporter": "Saeed Samiei",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 20.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14T11:18:29.183000+00:00",
+          "updated": "2025-10-24T20:04:07.413000+00:00",
+          "worklogs": [],
+          "comments": [
+            {
+              "author": "Mostafa Bazzaz",
+              "body": "<p dir=\"auto\">Where is the description?</p>\r\n",
+              "created": "2025-10-24T20:04:07.413000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-975",
+          "issue_summary": "repair-sp-41",
+          "assignee": "Isar Afzali",
+          "reporter": "Isar Afzali",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14T10:15:12.617000+00:00",
+          "updated": "2025-10-21T11:40:11.253000+00:00",
+          "worklogs": [
+            {
+              "author": "Isar Afzali",
+              "time_spent": "1d",
+              "time_spent_seconds": 28800,
+              "started": "2025-10-21T11:31:00+00:00",
+              "comment": "i add new dns server as secondry dns to in new vm to demo we can use [nexus.bz91.ir|http://nexus.bz91.ir] \nfor this goal needs to drain and cordon the nodes one by one \nin nexus configuration be set storage class : local path . thats mean only data accessible on the current node !!!! is unavailble !!!!! all data will be lost . this soooo bad configuration make me surprized !!!! \nI think if I configure the Kubernetes cluster from the beginning, it will take less effort for me than it does now.!!!!!"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Isar Afzali:\ni add new dns server as secondry dns to in new vm to demo we can use [nexus.bz91.ir|http://nexus.bz91.ir] \nfor this goal needs to drain and cordon the nodes one by one \nin nexus configuration be set storage class : local path . thats mean only data accessible on the current node !!!! is unavailble !!!!! all data will be lost . this soooo bad configuration make me surprized !!!! \nI think if I configure the Kubernetes cluster from the beginning, it will take less effort for me than it does now.!!!!!",
+              "created": "2025-10-21T11:40:11.253000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 28800,
+          "total_time_spent_formatted": "8h"
+        },
+        {
+          "issue_key": "PLT-974",
+          "issue_summary": "maintenace-sp-41",
+          "assignee": "Isar Afzali",
+          "reporter": "Isar Afzali",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 40.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14T10:14:44.043000+00:00",
+          "updated": "2025-10-19T10:49:01.310000+00:00",
+          "worklogs": [
+            {
+              "author": "Isar Afzali",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-18T10:30:00+00:00",
+              "comment": "<p dir=\"auto\">follow up with mr.afrad&nbsp;<br>\r\nissue:<br>\r\nbase on runner vms not reserved in dhcp server all ore most of them has conflict and must be reload to get new ip address.&nbsp;<br>\r\nthis issue reported to mr.afrad&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Isar Afzali",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-18T09:38:00+00:00",
+              "comment": "<p dir=\"auto\">base on gitlab runners wasnt resolved domain names i found that it had network issues&nbsp;<br>\r\nso check vms ...<br>\r\nfollow up with hossein to explain issue:<br>\r\ndhcp server probably dont reserved ip based mac addres so it resolved them and my guese was true</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Isar Afzali:\n<p dir=\"auto\">follow up with mr.afrad&nbsp;<br>\r\nissue:<br>\r\nbase on runner vms not reserved in dhcp server all ore most of them has conflict and must be reload to get new ip address.&nbsp;<br>\r\nthis issue reported to mr.afrad&nbsp;</p>\r\n",
+              "created": "2025-10-18T10:33:10.357000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Isar Afzali:\n<p dir=\"auto\">base on gitlab runners wasnt resolved domain names i found that it had network issues&nbsp;<br>\r\nso check vms ...<br>\r\nfollow up with hossein to explain issue:<br>\r\ndhcp server probably dont reserved ip based mac addres so it resolved them and my guese was true</p>\r\n",
+              "created": "2025-10-19T10:49:01.310000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 10800,
+          "total_time_spent_formatted": "3h"
+        }
+      ],
+      "overall_quality_score": 20.0,
+      "total_time_spent": 39600,
+      "total_time_spent_formatted": "11h"
+    }
+  ]
+}

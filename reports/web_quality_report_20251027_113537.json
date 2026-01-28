@@ -1,0 +1,2633 @@
+{
+  "metadata": {
+    "timestamp": "20251027_113537",
+    "project": "PLT",
+    "sprint": "50271",
+    "user": "Mohammad Farahani",
+    "total_issues": 19,
+    "issues_with_problems": 19
+  },
+  "user_reports": [
+    {
+      "username": "Mohammad Farahani",
+      "email": null,
+      "total_issues": 19,
+      "issues_with_problems": 19,
+      "quality_issues": [
+        {
+          "issue_key": "PLT-1015",
+          "issue_summary": "deploy new voice micro services on stage machine",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-22 07:01:40.390000+00:00",
+          "updated": "2025-10-22 09:03:40.150000+00:00",
+          "worklogs": [
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "4h 45m",
+              "time_spent_seconds": 17100,
+              "started": "2025-10-21 09:30:00+00:00",
+              "comment": "<p dir=\"auto\">prepare, deploy, test and integarte new version of voice micro services on stage machine</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">prepare, deploy, test and integarte new version of voice micro services on stage machine</p>\r\n",
+              "created": "2025-10-22 07:28:54.550000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mohammad Farahani",
+              "body": "<p dir=\"auto\"><a href=\"https://stage.bz91.ir/api/v1/alsr/Automated_Long_Speech_Recognition_Module/docs\">https://stage.bz91.ir/api/v1/alsr/Automated_Long_Speech_Recognition_Module/docs</a>&nbsp;<br>\r\n<a href=\"https://stage.bz91.ir/api/v1/asr/Farsi_rnnt_optional/docs\">https://stage.bz91.ir/api/v1/asr/Farsi_rnnt_optional/docs</a>&nbsp;<br>\r\n<a href=\"https://stage.bz91.ir/api/v1/sse/speech_separation_windows60s/docs\">https://stage.bz91.ir/api/v1/sse/speech_separation_windows60s/docs</a>&nbsp;<br>\r\n<a href=\"https://stage.bz91.ir/api/v1/sct/conversation_chain/docs\">https://stage.bz91.ir/api/v1/sct/conversation_chain/docs</a>&nbsp;<br>\r\n<a href=\"https://stage.bz91.ir/api/v1/vad/voice_activity_detection/docs\">https://stage.bz91.ir/api/v1/vad/voice_activity_detection/docs</a>&nbsp;</p>\r\n",
+              "created": "2025-10-22 07:35:08.373000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 17100,
+          "total_time_spent_formatted": "4h 45m"
+        },
+        {
+          "issue_key": "PLT-982",
+          "issue_summary": "Solving the problem of stress testing the new ASR model with timestamp",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "Done",
+          "priority": "Highest",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-15 11:44:06.897000+00:00",
+          "updated": "2025-10-18 11:28:51.107000+00:00",
+          "worklogs": [
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "1h 15m",
+              "time_spent_seconds": 4500,
+              "started": "2025-10-15 07:15:00+00:00",
+              "comment": "<p dir=\"auto\">Deploy the module on the stress test machine and try to reproduce the error</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "2h 45m",
+              "time_spent_seconds": 9900,
+              "started": "2025-10-15 09:00:00+00:00",
+              "comment": "<p dir=\"auto\">- Trying to debug the model error<br>\r\n- Pairing with Mr. X to explain and fix the error</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-10-18 05:15:00+00:00",
+              "comment": "<p dir=\"auto\">pair with <a class=\"user-hover\" data-context=\"\" data-issue=\"19741\" data-mention=\"UpPPWmYr\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=a.masoum\" rel=\"a.masoum\" data-wiki=\"[~a.masoum]\">Amir Hossein Masoum</a>&nbsp;to resolve problem of ASR stress testing.<br>\r\n&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">Deploy the module on the stress test machine and try to reproduce the error</p>\r\n",
+              "created": "2025-10-15 11:45:16.593000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">- Trying to debug the model error<br>\r\n- Pairing with Mr. X to explain and fix the error</p>\r\n",
+              "created": "2025-10-15 11:47:24.100000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">pair with <a class=\"user-hover\" data-context=\"\" data-issue=\"19741\" data-mention=\"UpPPWmYr\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=a.masoum\" rel=\"a.masoum\" data-wiki=\"[~a.masoum]\">Amir Hossein Masoum</a>&nbsp;to resolve problem of ASR stress testing.<br>\r\n&nbsp;</p>\r\n",
+              "created": "2025-10-18 11:28:46.883000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 19800,
+          "total_time_spent_formatted": "5h 30m"
+        },
+        {
+          "issue_key": "PLT-964",
+          "issue_summary": "CleanUp postgres db on stage portal",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Saeed Samiei",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 60.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14 07:36:43.980000+00:00",
+          "updated": "2025-10-18 08:29:27.937000+00:00",
+          "worklogs": [
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-10-15 11:45:00+00:00",
+              "comment": "<p dir=\"auto\">clean up all users in stage portal&nbsp;Except \"admin\"<span class=\"image-wrap\" style=\"\"><img src=\"https://jira.bz91.ir/plugins/servlet/jeditor_file_provider?imgId=ckupload202510159078324216739835456&amp;fileName=pastedImage_10_15_2025__15_37_56_395.png\" alt=\"pastedImage_10_15_2025__15_37_56_395.png\" class=\"je-pasted-image\" width=\"570\" height=\"98\" style=\"border: 0px solid black;\"></span></p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">clean up all users in stage portal&nbsp;Except \"admin\"<span class=\"image-wrap\" style=\"\"><img src=\"https://jira.bz91.ir/secure/attachment/13721/pastedImage_10_15_2025__15_37_56_395.png\" alt=\"pastedImage_10_15_2025__15_37_56_395.png\" class=\"je-pasted-image\" width=\"570\" height=\"98\" style=\"border: 0px solid black;\"></span></p>\r\n",
+              "created": "2025-10-15 12:08:27.090000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 1800,
+          "total_time_spent_formatted": "30m"
+        },
+        {
+          "issue_key": "PLT-960",
+          "issue_summary": "Deploy ATC, ATT and IFC modules on nlp stage",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "To Do",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14 06:44:36.823000+00:00",
+          "updated": "2025-10-25 05:38:45.407000+00:00",
+          "worklogs": [],
+          "comments": [
+            {
+              "author": "Mostafa Bazzaz",
+              "body": "<p dir=\"auto\">Where is the description?</p>\r\n",
+              "created": "2025-10-24 20:23:27.770000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mohammad Farahani",
+              "body": "<img class='emoticon' src='https://jira.bz91.ir/images/icons/emoticons/flag.png' height='16' width='16' align='absmiddle' alt='' border='0'> Flag added\n\n<p dir=\"auto\">This task is blocked because the modules are not ready.</p>",
+              "created": "2025-10-25 05:38:45.407000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-958",
+          "issue_summary": "Moving selected Stage audio microservices onto the L40s G9 server",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "In Progress",
+          "priority": "Highest",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14 06:23:40.213000+00:00",
+          "updated": "2025-10-24 20:10:42.460000+00:00",
+          "worklogs": [
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "15m",
+              "time_spent_seconds": 900,
+              "started": "2025-10-15 12:15:00+00:00",
+              "comment": "<p dir=\"auto\">follow up to run stress test with new paya-ai-service version (<span style=\"background-color:rgba(63, 67, 80, 0); color:#3f4350; font-size:13.5px; white-space:pre-wrap\">0.16.0a2</span>)</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">follow up to run stress test with new paya-ai-service version (<span style=\"background-color:rgba(63, 67, 80, 0); color:#3f4350; font-size:13.5px; white-space:pre-wrap\">0.16.0a2</span>)</p>\r\n",
+              "created": "2025-10-15 12:26:17.783000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mohammad Farahani",
+              "body": "<img class='emoticon' src='https://jira.bz91.ir/images/icons/emoticons/flag.png' height='16' width='16' align='absmiddle' alt='' border='0'> Flag added\n\n<p dir=\"auto\">This task has been blocked due to infrastructure problems.</p>",
+              "created": "2025-10-22 06:57:21.113000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mostafa Bazzaz",
+              "body": "<p dir=\"auto\">Where is the description?</p>\r\n",
+              "created": "2025-10-24 20:10:42.460000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 900,
+          "total_time_spent_formatted": "15m"
+        },
+        {
+          "issue_key": "PLT-957",
+          "issue_summary": "Deploy production Microservices on \"Amin\" server ",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "Done",
+          "priority": "Highest",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14 06:18:28.677000+00:00",
+          "updated": "2025-10-26 18:02:39.730000+00:00",
+          "worklogs": [
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "4h 15m",
+              "time_spent_seconds": 15300,
+              "started": "2025-10-18 09:30:00+00:00",
+              "comment": "<p dir=\"auto\">follow up ASR, VAD and ALSR pipeline to release stable version</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-19 05:30:00+00:00",
+              "comment": "<p dir=\"auto\">follow up to release stable version of sct application</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "3h 30m",
+              "time_spent_seconds": 12600,
+              "started": "2025-10-19 09:30:00+00:00",
+              "comment": "<p dir=\"auto\">try to create package of amin-portal (failed - requirements conflict)</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-20 06:00:00+00:00",
+              "comment": "<p dir=\"auto\">pair with <a class=\"user-hover\" data-context=\"\" data-issue=\"19710\" data-mention=\"fd3IoItj\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=y.fathi\" rel=\"y.fathi\" data-wiki=\"[~y.fathi]\">Yaser Fathi</a>&nbsp;to resolve problem of ATT, ATS/CTS and IFC module and release new version</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-10-20 10:00:00+00:00",
+              "comment": "<p dir=\"auto\">- prepare new version of package of portal-amin and transfer on amin-server<br>\r\n- deploy failed&nbsp;Due to resource limitations</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "2h 15m",
+              "time_spent_seconds": 8100,
+              "started": "2025-10-21 05:15:00+00:00",
+              "comment": "<p dir=\"auto\">deploy and test micro services sucessfully on amin server</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">follow up ASR, VAD and ALSR pipeline to release stable version</p>\r\n",
+              "created": "2025-10-19 06:39:31.770000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">follow up ASR, VAD and ALSR pipeline to release stable version</p>\r\n",
+              "created": "2025-10-19 06:40:06.087000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">follow up to release stable version of sct application</p>\r\n",
+              "created": "2025-10-21 06:03:28.410000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">try to create package of amin-portal (failed - requirements conflict)</p>\r\n",
+              "created": "2025-10-21 06:06:12.500000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">pair with <a class=\"user-hover\" data-context=\"\" data-issue=\"19710\" data-mention=\"fd3IoItj\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=y.fathi\" rel=\"y.fathi\" data-wiki=\"[~y.fathi]\">Yaser Fathi</a>&nbsp;to resolve problem of ATT, ATS/CTS and IFC module and release new version</p>\r\n",
+              "created": "2025-10-21 06:08:03.490000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">- prepare new version of package of portal-amin and transfer on amin-server<br>\r\n- deploy failed&nbsp;Due to resource limitations</p>\r\n",
+              "created": "2025-10-21 06:09:45.890000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">deploy and test micro services sucessfully on amin server</p>\r\n",
+              "created": "2025-10-21 08:12:39.407000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mohammad Farahani",
+              "body": "<p dir=\"auto\"><span class=\"image-wrap\" style=\"\"><img src=\"https://jira.bz91.ir/secure/attachment/13746/pastedImage_10_21_2025__11_43_03_407.png\" alt=\"pastedImage_10_21_2025__11_43_03_407.png\" class=\"je-pasted-image\" width=\"933\" height=\"352\" style=\"border: 0px solid black;\"></span></p>\r\n",
+              "created": "2025-10-21 08:13:14.657000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mohammad Farahani",
+              "body": "<p dir=\"auto\"><a href=\"http://172.16.200.55:30001/docs\">http://172.16.200.55:30001/docs</a>&nbsp;(asr)<br>\r\n<a href=\"http://172.16.200.55:30002/docs\">http://172.16.200.55:30002/docs</a>&nbsp;(vad)<br>\r\n<a href=\"http://172.16.200.55:30003/docs\">http://172.16.200.55:30003/docs</a>&nbsp;(alsr)<br>\r\n<a href=\"http://172.16.200.55:30004/docs\">http://172.16.200.55:30004/docs</a>&nbsp;(sse)<br>\r\n<a href=\"http://172.16.200.55:30005/docs\">http://172.16.200.55:30005/docs</a>&nbsp;(sct)<br>\r\n<a href=\"http://172.16.200.55:30006/docs\">http://172.16.200.55:30006/docs</a>&nbsp;(see)<br>\r\n<a href=\"http://172.16.200.55:30007/docs\">http://172.16.200.55:30007/docs</a>&nbsp;(lpr)<br>\r\n<a href=\"http://172.16.200.55:30008/docs\">http://172.16.200.55:30008/docs</a>&nbsp;(fde)<br>\r\n<a href=\"http://172.16.200.55:30009/docs\">http://172.16.200.55:30009/docs</a>&nbsp;(fee)<br>\r\n<a href=\"http://172.16.200.55:30010/docs\">http://172.16.200.55:30010/docs</a>&nbsp;(osod)<br>\r\n<a href=\"http://172.16.200.55:30011/docs\">http://172.16.200.55:30011/docs</a>&nbsp;(ats)<br>\r\n<a href=\"http://172.16.200.55:30012/docs\">http://172.16.200.55:30012/docs</a>&nbsp;(cts)<br>\r\n<br>\r\n<a href=\"http://172.16.200.55:20001/docs\">http://172.16.200.55:20001/docs</a>&nbsp;&nbsp;(face-similarity-search)<br>\r\n<a href=\"http://172.16.200.55:20002/docs\">http://172.16.200.55:20002/docs</a>&nbsp;&nbsp;(speaker-similarity-search)</p>\r\n",
+              "created": "2025-10-21 10:27:59.267000+00:00",
+              "updated": "2025-10-21 12:00:28.817000+00:00"
+            },
+            {
+              "author": "Mostafa Bazzaz",
+              "body": "<p dir=\"auto\">Where is the description?</p>\r\n",
+              "created": "2025-10-24 20:14:22.123000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 68400,
+          "total_time_spent_formatted": "19h"
+        },
+        {
+          "issue_key": "PLT-956",
+          "issue_summary": "MLOps maintenance - Sprint 41",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14 06:14:19.530000+00:00",
+          "updated": "2025-10-27 05:28:10.463000+00:00",
+          "worklogs": [
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-22 09:30:00+00:00",
+              "comment": "<p dir=\"auto\">resolve problem of download models in dynamic packaging</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">resolve problem of download models in dynamic packaging</p>\r\n",
+              "created": "2025-10-25 05:40:11.153000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 10800,
+          "total_time_spent_formatted": "3h"
+        },
+        {
+          "issue_key": "PLT-955",
+          "issue_summary": "MlFlow and Minio maintenance - Sprint 41",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14 06:13:52.830000+00:00",
+          "updated": "2025-10-27 05:28:16.330000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-945",
+          "issue_summary": "add deploy docker image stage for the main branch",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 20.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-07 10:14:43.947000+00:00",
+          "updated": "2025-10-07 10:50:19.083000+00:00",
+          "worklogs": [
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-10-06 08:30:00+00:00",
+              "comment": "<p dir=\"auto\">test pushing stable docker image on docker registry<br>\r\n<br>\r\n<a href=\"https://gitlab.bz91.ir/ai/CV/object-detection/ODE_module/-/jobs/41245\">https://gitlab.bz91.ir/ai/CV/object-detection/ODE_module/-/jobs/41245</a>&nbsp;<br>\r\n<a href=\"https://nexus.bz91.ir/#browse/browse:docker_private:v2%2Fpaya-ode-module%2Ftags%2F0.6.0\">https://nexus.bz91.ir/#browse/browse:docker_private:v2%2Fpaya-ode-module%2Ftags%2F0.6.0</a>&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-07 05:30:00+00:00",
+              "comment": "<p dir=\"auto\">add deploy_docker_image stage for the main branch to cookiecutter pypackage</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-07 09:30:00+00:00",
+              "comment": "<p dir=\"auto\">add deploy_docker_image stage for the main branch in&nbsp; pypackage cookiecutter<br>\r\n<br>\r\n<a href=\"https://gitlab.bz91.ir/ai/cookiecutters/cookiecutter-pypackage/-/merge_requests/101\">https://gitlab.bz91.ir/ai/cookiecutters/cookiecutter-pypackage/-/merge_requests/101</a>&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">test pushing stable docker image on docker registry<br>\r\n<br>\r\n<a href=\"https://gitlab.bz91.ir/ai/CV/object-detection/ODE_module/-/jobs/41245\">https://gitlab.bz91.ir/ai/CV/object-detection/ODE_module/-/jobs/41245</a>&nbsp;<br>\r\n<a href=\"https://nexus.bz91.ir/#browse/browse:docker_private:v2%2Fpaya-ode-module%2Ftags%2F0.6.0\">https://nexus.bz91.ir/#browse/browse:docker_private:v2%2Fpaya-ode-module%2Ftags%2F0.6.0</a>&nbsp;</p>\r\n",
+              "created": "2025-10-07 10:18:46.107000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">add deploy_docker_image stage for the main branch to cookiecutter pypackage</p>\r\n",
+              "created": "2025-10-07 10:19:52.387000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">add deploy_docker_image stage for the main branch in&nbsp; pypackage cookiecutter<br>\r\n<br>\r\n<a href=\"https://gitlab.bz91.ir/ai/cookiecutters/cookiecutter-pypackage/-/merge_requests/101\">https://gitlab.bz91.ir/ai/cookiecutters/cookiecutter-pypackage/-/merge_requests/101</a>&nbsp;</p>\r\n",
+              "created": "2025-10-07 10:22:13.293000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Sina AllahKaram",
+              "body": "<p dir=\"auto\">Thank you, Mohammad. This task was completed very well.</p>\r\n",
+              "created": "2025-10-07 10:34:21.867000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 28800,
+          "total_time_spent_formatted": "8h"
+        },
+        {
+          "issue_key": "PLT-940",
+          "issue_summary": "Preparing documents for the Sajjad platform",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-05 05:32:28.717000+00:00",
+          "updated": "2025-10-27 08:17:46.530000+00:00",
+          "worklogs": [
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-04 08:30:00+00:00",
+              "comment": "<p dir=\"auto\">Holding a meeting regarding what should be included in the slides</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "2h 40m",
+              "time_spent_seconds": 9600,
+              "started": "2025-10-04 10:30:00+00:00",
+              "comment": "<p dir=\"auto\">Preparing slides in Google Slides<br>\r\n<br>\r\n<a href=\"https://docs.google.com/presentation/d/1loumpIz9GfVJaMMCj7sGnECZYmnvxZGWq4LaV6Ow6bQ/edit?usp=sharing\">https://docs.google.com/presentation/d/1loumpIz9GfVJaMMCj7sGnECZYmnvxZGWq4LaV6Ow6bQ/edit?usp=sharing</a>&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "4h 30m",
+              "time_spent_seconds": 16200,
+              "started": "2025-10-05 08:30:00+00:00",
+              "comment": "<p dir=\"auto\">Review and edit Presentation slides</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">Holding a meeting regarding what should be included in the slides</p>\r\n",
+              "created": "2025-10-05 05:33:56.983000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">Preparing slides in Google Slides<br>\r\n<br>\r\n<a href=\"https://docs.google.com/presentation/d/1loumpIz9GfVJaMMCj7sGnECZYmnvxZGWq4LaV6Ow6bQ/edit?usp=sharing\">https://docs.google.com/presentation/d/1loumpIz9GfVJaMMCj7sGnECZYmnvxZGWq4LaV6Ow6bQ/edit?usp=sharing</a>&nbsp;</p>\r\n",
+              "created": "2025-10-05 05:35:03.567000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">Review and edit Presentation slides</p>\r\n",
+              "created": "2025-10-06 05:54:46.477000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 33000,
+          "total_time_spent_formatted": "9h 10m"
+        },
+        {
+          "issue_key": "PLT-900",
+          "issue_summary": "Service deployment communication & issues report",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "In Review",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-09-29 08:12:08.387000+00:00",
+          "updated": "2025-10-27 05:35:37.850000+00:00",
+          "worklogs": [
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-01 05:30:00+00:00",
+              "comment": "<p dir=\"auto\">write section 1 and 2</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "2h 15m",
+              "time_spent_seconds": 8100,
+              "started": "2025-10-05 05:15:00+00:00",
+              "comment": "<p dir=\"auto\">write section 3</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-10-06 05:15:00+00:00",
+              "comment": "<p dir=\"auto\">complete section 3</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-26 12:30:00+00:00",
+              "comment": "<p dir=\"auto\">Apply the requested changes.</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">write section 1 and 2</p>\r\n",
+              "created": "2025-10-01 09:54:44.710000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">write section 3</p>\r\n",
+              "created": "2025-10-06 05:55:50.843000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">complete section 3</p>\r\n",
+              "created": "2025-10-06 06:44:39.950000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mostafa Bazzaz",
+              "body": "<p dir=\"auto\">Please also include the time of the events. For example, what time exactly was this call made?</p>\r\n\r\n<p dir=\"auto\">This will help us get a sense of the amount of&nbsp;time we were waiting for each customer to do something.</p>\r\n\r\n<p dir=\"auto\">Also, add a table that shows the total time you spent on each client (use Jira for help).</p>\r\n",
+              "created": "2025-10-08 07:44:07.510000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mohammad Farahani",
+              "body": "<p dir=\"auto\"><a class=\"user-hover\" data-context=\"\" data-issue=\"19566\" data-mention=\"momqGziv\" data-wiki=\"[~m.bazzaz]\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=m.bazzaz\" rel=\"m.bazzaz\">Mostafa Bazzaz</a>&nbsp;<br>\r\n<br>\r\nUnfortunately, because the names of some of the stakeholders were not known at the time of the tasks, there is no reliable report in this regard at this time.<br>\r\nWe can take the requested item into account from now on in relation to operators who contact us.</p>\r\n",
+              "created": "2025-10-13 09:02:07.570000+00:00",
+              "updated": "2025-10-13 09:03:36.310000+00:00"
+            },
+            {
+              "author": "Mostafa Bazzaz",
+              "body": "<p dir=\"auto\">Where is the description?</p>\r\n",
+              "created": "2025-10-24 20:04:55.073000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">Apply the requested changes.</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-10-27 05:35:34.797000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 24300,
+          "total_time_spent_formatted": "6h 45m"
+        },
+        {
+          "issue_key": "PLT-840",
+          "issue_summary": "Sajjad's MLOps Engineer - generate k8s values",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-09-06 06:48:05.233000+00:00",
+          "updated": "2025-10-25 05:34:41.763000+00:00",
+          "worklogs": [],
+          "comments": [
+            {
+              "author": "Mohammad Farahani",
+              "body": "<img class='emoticon' src='https://jira.bz91.ir/images/icons/emoticons/flag.png' height='16' width='16' align='absmiddle' alt='' border='0'> Flag added\n\n<p dir=\"auto\">This task is frozen for next sprint</p>",
+              "created": "2025-09-14 09:42:45.223000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Saeed Samiei",
+              "body": "<p dir=\"auto\">Why is it frozen?</p>\r\n",
+              "created": "2025-09-28 16:48:55.127000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mohammad Farahani",
+              "body": "<img class='emoticon' src='https://jira.bz91.ir/images/icons/emoticons/flag.png' height='16' width='16' align='absmiddle' alt='' border='0'> Flag added\n\n<p dir=\"auto\">Because the process of deploying services on Kubernetes has not yet been standardized, this task is currently blocked.</p>",
+              "created": "2025-10-25 05:34:41.763000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-820",
+          "issue_summary": "Follow up AI modules to update with new cookiecutter",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 70.0,
+          "issues_found": [
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-08-18 11:42:29.327000+00:00",
+          "updated": "2025-10-15 08:09:54.483000+00:00",
+          "worklogs": [
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-08-23 10:30:00+00:00",
+              "comment": "<p dir=\"auto\">Integrate all changes onto a middle branch and create a merge request from it:<br>\r\n<a href=\"https://gitlab.bz91.ir/ai/cookiecutters/cookiecutter-pypackage/-/merge_requests/100\">https://gitlab.bz91.ir/ai/cookiecutters/cookiecutter-pypackage/-/merge_requests/100</a>&nbsp;<br>\r\n<br>\r\npipeline failed!&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai/cookiecutters/cookiecutter-pypackage/-/jobs/39933\">https://gitlab.bz91.ir/ai/cookiecutters/cookiecutter-pypackage/-/jobs/39933</a>&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "2h 30m",
+              "time_spent_seconds": 9000,
+              "started": "2025-10-12 06:30:00+00:00",
+              "comment": "<p dir=\"auto\">follow up vision and nlp modules cruft update</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-10-14 09:00:00+00:00",
+              "comment": "<p dir=\"auto\">follow up other voice modules to update their curft</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">Integrate all changes onto a middle branch and create a merge request from it:<br>\r\n<a href=\"https://gitlab.bz91.ir/ai/cookiecutters/cookiecutter-pypackage/-/merge_requests/100\">https://gitlab.bz91.ir/ai/cookiecutters/cookiecutter-pypackage/-/merge_requests/100</a>&nbsp;<br>\r\n<br>\r\npipeline failed!&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai/cookiecutters/cookiecutter-pypackage/-/jobs/39933\">https://gitlab.bz91.ir/ai/cookiecutters/cookiecutter-pypackage/-/jobs/39933</a>&nbsp;</p>\r\n",
+              "created": "2025-08-23 12:40:35.757000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mohammad Farahani",
+              "body": "<img class='emoticon' src='https://jira.bz91.ir/images/icons/emoticons/flag.png' height='16' width='16' align='absmiddle' alt='' border='0'> Flag added\n\n<p dir=\"auto\">pipeline failed because of installation cruft 0.0.0<br>\n<br>\n<a href=\"https://gitlab.bz91.ir/ai/cookiecutters/cookiecutter-pypackage/-/jobs/39933\">https://gitlab.bz91.ir/ai/cookiecutters/cookiecutter-pypackage/-/jobs/39933</a>&nbsp;</p>",
+              "created": "2025-08-23 13:06:13.387000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "The linked issue - PLT-841 has been resolved",
+              "created": "2025-09-29 06:52:45.840000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">follow up vision and nlp modules cruft update</p>\r\n",
+              "created": "2025-10-13 08:54:32.497000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">follow up other voice modules to update their curft</p>\r\n",
+              "created": "2025-10-15 07:58:01.117000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mohammad Farahani",
+              "body": "<p dir=\"auto\">Except for the AMLSR project (due to the project not being updated) and the SSE project (due to the integration test problem), the rest of the projects were updated.</p>\r\n",
+              "created": "2025-10-15 08:09:47.967000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 30600,
+          "total_time_spent_formatted": "8h 30m"
+        },
+        {
+          "issue_key": "PLT-792",
+          "issue_summary": "ALSR service performance testing by connecting modules together",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "Done",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-08-05 07:03:28.580000+00:00",
+          "updated": "2025-10-26 17:06:35.960000+00:00",
+          "worklogs": [
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "1h 15m",
+              "time_spent_seconds": 4500,
+              "started": "2025-09-22 05:15:00+00:00",
+              "comment": "<p dir=\"auto\">add feature of support module dependencies to dynamic packaging</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-09-22 09:30:00+00:00",
+              "comment": "<p dir=\"auto\">add feature of support module dependencies to dynamic packaging</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-09-22 12:45:00+00:00",
+              "comment": "<p dir=\"auto\">follow up to release de version of \"paya-aimodule\" and&nbsp;\"paya-alsr-module\" that support module dependency</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-09-23 05:30:00+00:00",
+              "comment": "<p dir=\"auto\">- resolve problem of set env predictor env varibales&nbsp; in dynamic packaging<br>\r\n- resolve problem of add titon serivce for modular alsr&nbsp;<br>\r\n- test modular alsr with new version of dynamic packging<br>\r\ncomplete modular dependency feature&nbsp;<img alt=\"Tick\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick.png\" title=\"Tick\" width=\"24\"><br>\r\n<br>\r\n<a href=\"https://gitlab.bz91.ir/ai/dynamic-packaging/-/merge_requests/73\">https://gitlab.bz91.ir/ai/dynamic-packaging/-/merge_requests/73</a>&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-09-23 09:30:00+00:00",
+              "comment": "<p dir=\"auto\">prepare alsr service (modular mode) on machine 35 to run stress test</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-09-23 11:00:00+00:00",
+              "comment": "<p dir=\"auto\">run stress test for alsr service in modular mode (basic , paya-alsr-module 0.8.0.dev3)<br>\r\n<br>\r\n&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-09-23 11:30:00+00:00",
+              "comment": "<p dir=\"auto\">run stress test for alsr service in modular mode (optimized , paya-alsr-module 0.8.0.dev3)</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "1h 45m",
+              "time_spent_seconds": 6300,
+              "started": "2025-09-24 06:45:00+00:00",
+              "comment": "<p dir=\"auto\">re run benchmark on modular alsr with correct samples</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Mohammad Farahani",
+              "body": "<img class='emoticon' src='https://jira.bz91.ir/images/icons/emoticons/flag.png' height='16' width='16' align='absmiddle' alt='' border='0'> Flag added\n\n<p dir=\"auto\">Waiting for the release of the new version of ALSR</p>",
+              "created": "2025-08-13 12:06:40.733000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">add feature of support module dependencies to dynamic packaging</p>\r\n",
+              "created": "2025-09-23 09:23:12.213000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">add feature of support module dependencies to dynamic packaging</p>\r\n",
+              "created": "2025-09-23 09:23:53.383000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">follow up to release de version of \"paya-aimodule\" and&nbsp;\"paya-alsr-module\" that support module dependency</p>\r\n",
+              "created": "2025-09-23 09:25:45.507000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">- resolve problem of set env predictor env varibales&nbsp; in dynamic packaging<br>\r\n- resolve problem of add titon serivce for modular alsr&nbsp;<br>\r\n- test modular alsr with new version of dynamic packging<br>\r\ncomplete modular dependency feature&nbsp;<img alt=\"Tick\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick.png\" title=\"Tick\" width=\"24\"><br>\r\n<br>\r\n<a href=\"https://gitlab.bz91.ir/ai/dynamic-packaging/-/merge_requests/73\">https://gitlab.bz91.ir/ai/dynamic-packaging/-/merge_requests/73</a>&nbsp;</p>\r\n",
+              "created": "2025-09-23 09:28:49.157000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">prepare alsr service (modular mode) on machine 35 to run stress test</p>\r\n",
+              "created": "2025-09-23 11:26:27.813000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">run stress test for alsr service in modular mode (basic , paya-alsr-module 0.8.0.dev3)<br>\r\n<br>\r\n&nbsp;</p>\r\n",
+              "created": "2025-09-23 11:39:49.060000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">run stress test for alsr service in modular mode (optimized , paya-alsr-module 0.8.0.dev3)</p>\r\n",
+              "created": "2025-09-23 12:01:24.477000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">re run benchmark on modular alsr with correct samples</p>\r\n",
+              "created": "2025-09-24 09:27:08.593000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Amir Hossein Masoum",
+              "body": "<p dir=\"auto\">مورد تایید است</p>\r\n",
+              "created": "2025-10-19 08:20:22.917000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mohammad Roodbari",
+              "body": "<p dir=\"auto\">مورد تایید است</p>\r\n",
+              "created": "2025-10-20 04:14:23.877000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 43200,
+          "total_time_spent_formatted": "12h"
+        },
+        {
+          "issue_key": "PLT-791",
+          "issue_summary": "Preparing ALSR with different Triton model configs",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "Done",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-08-05 06:59:03.847000+00:00",
+          "updated": "2025-10-11 12:30:52.480000+00:00",
+          "worklogs": [
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-08-12 12:00:00+00:00",
+              "comment": "<p dir=\"auto\">prepare and deploy ALSR service with default model configs on machine 35 (GPU 4060 ti)</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "45m",
+              "time_spent_seconds": 2700,
+              "started": "2025-08-12 13:00:00+00:00",
+              "comment": "<p dir=\"auto\">run stress test with locust_file on ASLR service with default model config</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-08-13 10:00:00+00:00",
+              "comment": "<p dir=\"auto\">prepare and deploy ALSR service with optimized model configs on machine 35 (GPU 4060 ti)</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-08-13 10:30:00+00:00",
+              "comment": "<p dir=\"auto\">run stress test with locust_file on ASLR service with optimized model configs</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">prepare and deploy ALSR service with default model configs on machine 35 (GPU 4060 ti)</p>\r\n",
+              "created": "2025-08-12 13:52:36.767000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">run stress test with locust_file on ASLR service with default model config</p>\r\n",
+              "created": "2025-08-12 13:55:46.227000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">prepare and deploy ALSR service with optimized model configs on machine 35 (GPU 4060 ti)</p>\r\n",
+              "created": "2025-08-13 11:27:36.530000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">run stress test with locust_file on ASLR service with optimized model configs</p>\r\n",
+              "created": "2025-08-13 11:28:14.917000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Sina AllahKaram",
+              "body": "<p dir=\"auto\">The reports indicate the performance results, showing that the Triton recommended configuration achieves the best performance.</p>\r\n",
+              "created": "2025-09-29 05:10:39.980000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 9900,
+          "total_time_spent_formatted": "2h 45m"
+        },
+        {
+          "issue_key": "PLT-787",
+          "issue_summary": "run triton benchmark on \"vad\" mdoel",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "Done",
+          "priority": "Very High",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 20.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-08-05 06:39:58.103000+00:00",
+          "updated": "2025-09-16 05:17:10.490000+00:00",
+          "worklogs": [
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "45m",
+              "time_spent_seconds": 2700,
+              "started": "2025-08-12 11:15:00+00:00",
+              "comment": "<p dir=\"auto\">run benchmark on machine 35 with gpu 4060 Ti for \"vad\" model</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">run benchmark on machine 35 with gpu 4060 Ti for \"vad\" model</p>\r\n",
+              "created": "2025-08-12 12:04:53.657000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Amir Hossein Masoum",
+              "body": "<p dir=\"auto\">مورد تایید است</p>\r\n",
+              "created": "2025-09-02 14:43:27.097000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 2700,
+          "total_time_spent_formatted": "45m"
+        },
+        {
+          "issue_key": "PLT-779",
+          "issue_summary": "run triton benchmark on new version of ASR models",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "Done",
+          "priority": "Very High",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 20.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-08-02 07:47:27.857000+00:00",
+          "updated": "2025-09-16 05:17:17.113000+00:00",
+          "worklogs": [
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "3h 30m",
+              "time_spent_seconds": 12600,
+              "started": "2025-08-02 10:00:00+00:00",
+              "comment": "<p dir=\"auto\">run benchmark on&nbsp;fa_enc_rnnt_asr model</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "5h",
+              "time_spent_seconds": 18000,
+              "started": "2025-08-03 09:30:00+00:00",
+              "comment": "<p dir=\"auto\">- run benchmark on \"fa_dec_rnnt_asr\"&nbsp;model<br>\r\n- try to run benchmark on both ASR models (enc and dec) parallel (unsucessful)</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-08-13 05:45:00+00:00",
+              "comment": "<p dir=\"auto\">run triton benchmark on machine 35 (GPU 4060) for fa_enc_rnnt_asr</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-08-13 09:30:00+00:00",
+              "comment": "<p dir=\"auto\">run triton benchmark on machine 35 (GPU 4060) for fa_dec_rnnt_asr</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">run benchmark on&nbsp;fa_enc_rnnt_asr model</p>\r\n",
+              "created": "2025-08-02 14:45:34.110000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">- run benchmark on \"fa_dec_rnnt_asr\"&nbsp;model<br>\r\n- try to run benchmark on both ASR models (enc and dec) parallel (unsucessful)</p>\r\n",
+              "created": "2025-08-03 14:44:38.490000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">run triton benchmark on machine 35 (GPU 4060) for fa_enc_rnnt_asr</p>\r\n",
+              "created": "2025-08-13 09:42:16.443000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">run triton benchmark on machine 35 (GPU 4060) for fa_dec_rnnt_asr</p>\r\n",
+              "created": "2025-08-13 09:56:22.237000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Amir Hossein Masoum",
+              "body": "<p dir=\"auto\">مورد تایید است</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-09-02 14:43:46.367000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 36000,
+          "total_time_spent_formatted": "10h"
+        },
+        {
+          "issue_key": "PLT-772",
+          "issue_summary": "Sajjad's Customer Software Engineer - ALSR speed up",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "Done",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-07-27 11:42:39.630000+00:00",
+          "updated": "2025-10-19 15:55:44.430000+00:00",
+          "worklogs": [
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-08-23 08:00:00+00:00",
+              "comment": "<p dir=\"auto\">talk to Mr. Sh about convention of packaging of new ALSR version</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-08-23 09:45:00+00:00",
+              "comment": "<p dir=\"auto\">build and export new image of ALSR images on machine 106</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-08-25 09:45:00+00:00",
+              "comment": "<p dir=\"auto\">prepare and test new package of ALSR for Mr. Sh and Mr. Syd&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">talk to Mr. Sh about convention of packaging of new ALSR version</p>\r\n",
+              "created": "2025-08-23 10:10:13.753000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">build and export new image of ALSR images on machine 106</p>\r\n",
+              "created": "2025-08-23 10:10:58.377000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">prepare and test new package of ALSR for Mr. Sh and Mr. Syd&nbsp;</p>\r\n",
+              "created": "2025-08-25 13:28:02.487000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 10800,
+          "total_time_spent_formatted": "3h"
+        },
+        {
+          "issue_key": "PLT-768",
+          "issue_summary": "Prepare ALSR version 2 for Mr. Sh",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "Done",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 70.0,
+          "issues_found": [
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-07-27 11:24:23.767000+00:00",
+          "updated": "2025-08-02 07:46:19.370000+00:00",
+          "worklogs": [],
+          "comments": [
+            {
+              "author": "Mohammad Farahani",
+              "body": "<p dir=\"auto\">This task was canceled due to the arrival of the new ASR model with batch size support. (v3)</p>\r\n",
+              "created": "2025-08-02 07:46:11.557000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        }
+      ],
+      "all_issues": [
+        {
+          "issue_key": "PLT-1015",
+          "issue_summary": "deploy new voice micro services on stage machine",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-22T07:01:40.390000+00:00",
+          "updated": "2025-10-22T09:03:40.150000+00:00",
+          "worklogs": [
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "4h 45m",
+              "time_spent_seconds": 17100,
+              "started": "2025-10-21T09:30:00+00:00",
+              "comment": "<p dir=\"auto\">prepare, deploy, test and integarte new version of voice micro services on stage machine</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">prepare, deploy, test and integarte new version of voice micro services on stage machine</p>\r\n",
+              "created": "2025-10-22T07:28:54.550000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mohammad Farahani",
+              "body": "<p dir=\"auto\"><a href=\"https://stage.bz91.ir/api/v1/alsr/Automated_Long_Speech_Recognition_Module/docs\">https://stage.bz91.ir/api/v1/alsr/Automated_Long_Speech_Recognition_Module/docs</a>&nbsp;<br>\r\n<a href=\"https://stage.bz91.ir/api/v1/asr/Farsi_rnnt_optional/docs\">https://stage.bz91.ir/api/v1/asr/Farsi_rnnt_optional/docs</a>&nbsp;<br>\r\n<a href=\"https://stage.bz91.ir/api/v1/sse/speech_separation_windows60s/docs\">https://stage.bz91.ir/api/v1/sse/speech_separation_windows60s/docs</a>&nbsp;<br>\r\n<a href=\"https://stage.bz91.ir/api/v1/sct/conversation_chain/docs\">https://stage.bz91.ir/api/v1/sct/conversation_chain/docs</a>&nbsp;<br>\r\n<a href=\"https://stage.bz91.ir/api/v1/vad/voice_activity_detection/docs\">https://stage.bz91.ir/api/v1/vad/voice_activity_detection/docs</a>&nbsp;</p>\r\n",
+              "created": "2025-10-22T07:35:08.373000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 17100,
+          "total_time_spent_formatted": "4h 45m"
+        },
+        {
+          "issue_key": "PLT-982",
+          "issue_summary": "Solving the problem of stress testing the new ASR model with timestamp",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "Done",
+          "priority": "Highest",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-15T11:44:06.897000+00:00",
+          "updated": "2025-10-18T11:28:51.107000+00:00",
+          "worklogs": [
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "1h 15m",
+              "time_spent_seconds": 4500,
+              "started": "2025-10-15T07:15:00+00:00",
+              "comment": "<p dir=\"auto\">Deploy the module on the stress test machine and try to reproduce the error</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "2h 45m",
+              "time_spent_seconds": 9900,
+              "started": "2025-10-15T09:00:00+00:00",
+              "comment": "<p dir=\"auto\">- Trying to debug the model error<br>\r\n- Pairing with Mr. X to explain and fix the error</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-10-18T05:15:00+00:00",
+              "comment": "<p dir=\"auto\">pair with <a class=\"user-hover\" data-context=\"\" data-issue=\"19741\" data-mention=\"UpPPWmYr\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=a.masoum\" rel=\"a.masoum\" data-wiki=\"[~a.masoum]\">Amir Hossein Masoum</a>&nbsp;to resolve problem of ASR stress testing.<br>\r\n&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">Deploy the module on the stress test machine and try to reproduce the error</p>\r\n",
+              "created": "2025-10-15T11:45:16.593000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">- Trying to debug the model error<br>\r\n- Pairing with Mr. X to explain and fix the error</p>\r\n",
+              "created": "2025-10-15T11:47:24.100000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">pair with <a class=\"user-hover\" data-context=\"\" data-issue=\"19741\" data-mention=\"UpPPWmYr\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=a.masoum\" rel=\"a.masoum\" data-wiki=\"[~a.masoum]\">Amir Hossein Masoum</a>&nbsp;to resolve problem of ASR stress testing.<br>\r\n&nbsp;</p>\r\n",
+              "created": "2025-10-18T11:28:46.883000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 19800,
+          "total_time_spent_formatted": "5h 30m"
+        },
+        {
+          "issue_key": "PLT-964",
+          "issue_summary": "CleanUp postgres db on stage portal",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Saeed Samiei",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 60.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14T07:36:43.980000+00:00",
+          "updated": "2025-10-18T08:29:27.937000+00:00",
+          "worklogs": [
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-10-15T11:45:00+00:00",
+              "comment": "<p dir=\"auto\">clean up all users in stage portal&nbsp;Except \"admin\"<span class=\"image-wrap\" style=\"\"><img src=\"https://jira.bz91.ir/plugins/servlet/jeditor_file_provider?imgId=ckupload202510159078324216739835456&amp;fileName=pastedImage_10_15_2025__15_37_56_395.png\" alt=\"pastedImage_10_15_2025__15_37_56_395.png\" class=\"je-pasted-image\" width=\"570\" height=\"98\" style=\"border: 0px solid black;\"></span></p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">clean up all users in stage portal&nbsp;Except \"admin\"<span class=\"image-wrap\" style=\"\"><img src=\"https://jira.bz91.ir/secure/attachment/13721/pastedImage_10_15_2025__15_37_56_395.png\" alt=\"pastedImage_10_15_2025__15_37_56_395.png\" class=\"je-pasted-image\" width=\"570\" height=\"98\" style=\"border: 0px solid black;\"></span></p>\r\n",
+              "created": "2025-10-15T12:08:27.090000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 1800,
+          "total_time_spent_formatted": "30m"
+        },
+        {
+          "issue_key": "PLT-960",
+          "issue_summary": "Deploy ATC, ATT and IFC modules on nlp stage",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "To Do",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14T06:44:36.823000+00:00",
+          "updated": "2025-10-25T05:38:45.407000+00:00",
+          "worklogs": [],
+          "comments": [
+            {
+              "author": "Mostafa Bazzaz",
+              "body": "<p dir=\"auto\">Where is the description?</p>\r\n",
+              "created": "2025-10-24T20:23:27.770000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mohammad Farahani",
+              "body": "<img class='emoticon' src='https://jira.bz91.ir/images/icons/emoticons/flag.png' height='16' width='16' align='absmiddle' alt='' border='0'> Flag added\n\n<p dir=\"auto\">This task is blocked because the modules are not ready.</p>",
+              "created": "2025-10-25T05:38:45.407000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-958",
+          "issue_summary": "Moving selected Stage audio microservices onto the L40s G9 server",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "In Progress",
+          "priority": "Highest",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14T06:23:40.213000+00:00",
+          "updated": "2025-10-24T20:10:42.460000+00:00",
+          "worklogs": [
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "15m",
+              "time_spent_seconds": 900,
+              "started": "2025-10-15T12:15:00+00:00",
+              "comment": "<p dir=\"auto\">follow up to run stress test with new paya-ai-service version (<span style=\"background-color:rgba(63, 67, 80, 0); color:#3f4350; font-size:13.5px; white-space:pre-wrap\">0.16.0a2</span>)</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">follow up to run stress test with new paya-ai-service version (<span style=\"background-color:rgba(63, 67, 80, 0); color:#3f4350; font-size:13.5px; white-space:pre-wrap\">0.16.0a2</span>)</p>\r\n",
+              "created": "2025-10-15T12:26:17.783000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mohammad Farahani",
+              "body": "<img class='emoticon' src='https://jira.bz91.ir/images/icons/emoticons/flag.png' height='16' width='16' align='absmiddle' alt='' border='0'> Flag added\n\n<p dir=\"auto\">This task has been blocked due to infrastructure problems.</p>",
+              "created": "2025-10-22T06:57:21.113000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mostafa Bazzaz",
+              "body": "<p dir=\"auto\">Where is the description?</p>\r\n",
+              "created": "2025-10-24T20:10:42.460000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 900,
+          "total_time_spent_formatted": "15m"
+        },
+        {
+          "issue_key": "PLT-957",
+          "issue_summary": "Deploy production Microservices on \"Amin\" server ",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "Done",
+          "priority": "Highest",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14T06:18:28.677000+00:00",
+          "updated": "2025-10-26T18:02:39.730000+00:00",
+          "worklogs": [
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "4h 15m",
+              "time_spent_seconds": 15300,
+              "started": "2025-10-18T09:30:00+00:00",
+              "comment": "<p dir=\"auto\">follow up ASR, VAD and ALSR pipeline to release stable version</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-19T05:30:00+00:00",
+              "comment": "<p dir=\"auto\">follow up to release stable version of sct application</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "3h 30m",
+              "time_spent_seconds": 12600,
+              "started": "2025-10-19T09:30:00+00:00",
+              "comment": "<p dir=\"auto\">try to create package of amin-portal (failed - requirements conflict)</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-20T06:00:00+00:00",
+              "comment": "<p dir=\"auto\">pair with <a class=\"user-hover\" data-context=\"\" data-issue=\"19710\" data-mention=\"fd3IoItj\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=y.fathi\" rel=\"y.fathi\" data-wiki=\"[~y.fathi]\">Yaser Fathi</a>&nbsp;to resolve problem of ATT, ATS/CTS and IFC module and release new version</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-10-20T10:00:00+00:00",
+              "comment": "<p dir=\"auto\">- prepare new version of package of portal-amin and transfer on amin-server<br>\r\n- deploy failed&nbsp;Due to resource limitations</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "2h 15m",
+              "time_spent_seconds": 8100,
+              "started": "2025-10-21T05:15:00+00:00",
+              "comment": "<p dir=\"auto\">deploy and test micro services sucessfully on amin server</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">follow up ASR, VAD and ALSR pipeline to release stable version</p>\r\n",
+              "created": "2025-10-19T06:39:31.770000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">follow up ASR, VAD and ALSR pipeline to release stable version</p>\r\n",
+              "created": "2025-10-19T06:40:06.087000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">follow up to release stable version of sct application</p>\r\n",
+              "created": "2025-10-21T06:03:28.410000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">try to create package of amin-portal (failed - requirements conflict)</p>\r\n",
+              "created": "2025-10-21T06:06:12.500000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">pair with <a class=\"user-hover\" data-context=\"\" data-issue=\"19710\" data-mention=\"fd3IoItj\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=y.fathi\" rel=\"y.fathi\" data-wiki=\"[~y.fathi]\">Yaser Fathi</a>&nbsp;to resolve problem of ATT, ATS/CTS and IFC module and release new version</p>\r\n",
+              "created": "2025-10-21T06:08:03.490000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">- prepare new version of package of portal-amin and transfer on amin-server<br>\r\n- deploy failed&nbsp;Due to resource limitations</p>\r\n",
+              "created": "2025-10-21T06:09:45.890000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">deploy and test micro services sucessfully on amin server</p>\r\n",
+              "created": "2025-10-21T08:12:39.407000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mohammad Farahani",
+              "body": "<p dir=\"auto\"><span class=\"image-wrap\" style=\"\"><img src=\"https://jira.bz91.ir/secure/attachment/13746/pastedImage_10_21_2025__11_43_03_407.png\" alt=\"pastedImage_10_21_2025__11_43_03_407.png\" class=\"je-pasted-image\" width=\"933\" height=\"352\" style=\"border: 0px solid black;\"></span></p>\r\n",
+              "created": "2025-10-21T08:13:14.657000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mohammad Farahani",
+              "body": "<p dir=\"auto\"><a href=\"http://172.16.200.55:30001/docs\">http://172.16.200.55:30001/docs</a>&nbsp;(asr)<br>\r\n<a href=\"http://172.16.200.55:30002/docs\">http://172.16.200.55:30002/docs</a>&nbsp;(vad)<br>\r\n<a href=\"http://172.16.200.55:30003/docs\">http://172.16.200.55:30003/docs</a>&nbsp;(alsr)<br>\r\n<a href=\"http://172.16.200.55:30004/docs\">http://172.16.200.55:30004/docs</a>&nbsp;(sse)<br>\r\n<a href=\"http://172.16.200.55:30005/docs\">http://172.16.200.55:30005/docs</a>&nbsp;(sct)<br>\r\n<a href=\"http://172.16.200.55:30006/docs\">http://172.16.200.55:30006/docs</a>&nbsp;(see)<br>\r\n<a href=\"http://172.16.200.55:30007/docs\">http://172.16.200.55:30007/docs</a>&nbsp;(lpr)<br>\r\n<a href=\"http://172.16.200.55:30008/docs\">http://172.16.200.55:30008/docs</a>&nbsp;(fde)<br>\r\n<a href=\"http://172.16.200.55:30009/docs\">http://172.16.200.55:30009/docs</a>&nbsp;(fee)<br>\r\n<a href=\"http://172.16.200.55:30010/docs\">http://172.16.200.55:30010/docs</a>&nbsp;(osod)<br>\r\n<a href=\"http://172.16.200.55:30011/docs\">http://172.16.200.55:30011/docs</a>&nbsp;(ats)<br>\r\n<a href=\"http://172.16.200.55:30012/docs\">http://172.16.200.55:30012/docs</a>&nbsp;(cts)<br>\r\n<br>\r\n<a href=\"http://172.16.200.55:20001/docs\">http://172.16.200.55:20001/docs</a>&nbsp;&nbsp;(face-similarity-search)<br>\r\n<a href=\"http://172.16.200.55:20002/docs\">http://172.16.200.55:20002/docs</a>&nbsp;&nbsp;(speaker-similarity-search)</p>\r\n",
+              "created": "2025-10-21T10:27:59.267000+00:00",
+              "updated": "2025-10-21T12:00:28.817000+00:00"
+            },
+            {
+              "author": "Mostafa Bazzaz",
+              "body": "<p dir=\"auto\">Where is the description?</p>\r\n",
+              "created": "2025-10-24T20:14:22.123000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 68400,
+          "total_time_spent_formatted": "19h"
+        },
+        {
+          "issue_key": "PLT-956",
+          "issue_summary": "MLOps maintenance - Sprint 41",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14T06:14:19.530000+00:00",
+          "updated": "2025-10-27T05:28:10.463000+00:00",
+          "worklogs": [
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-22T09:30:00+00:00",
+              "comment": "<p dir=\"auto\">resolve problem of download models in dynamic packaging</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">resolve problem of download models in dynamic packaging</p>\r\n",
+              "created": "2025-10-25T05:40:11.153000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 10800,
+          "total_time_spent_formatted": "3h"
+        },
+        {
+          "issue_key": "PLT-955",
+          "issue_summary": "MlFlow and Minio maintenance - Sprint 41",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14T06:13:52.830000+00:00",
+          "updated": "2025-10-27T05:28:16.330000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-945",
+          "issue_summary": "add deploy docker image stage for the main branch",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 20.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-07T10:14:43.947000+00:00",
+          "updated": "2025-10-07T10:50:19.083000+00:00",
+          "worklogs": [
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-10-06T08:30:00+00:00",
+              "comment": "<p dir=\"auto\">test pushing stable docker image on docker registry<br>\r\n<br>\r\n<a href=\"https://gitlab.bz91.ir/ai/CV/object-detection/ODE_module/-/jobs/41245\">https://gitlab.bz91.ir/ai/CV/object-detection/ODE_module/-/jobs/41245</a>&nbsp;<br>\r\n<a href=\"https://nexus.bz91.ir/#browse/browse:docker_private:v2%2Fpaya-ode-module%2Ftags%2F0.6.0\">https://nexus.bz91.ir/#browse/browse:docker_private:v2%2Fpaya-ode-module%2Ftags%2F0.6.0</a>&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-07T05:30:00+00:00",
+              "comment": "<p dir=\"auto\">add deploy_docker_image stage for the main branch to cookiecutter pypackage</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-07T09:30:00+00:00",
+              "comment": "<p dir=\"auto\">add deploy_docker_image stage for the main branch in&nbsp; pypackage cookiecutter<br>\r\n<br>\r\n<a href=\"https://gitlab.bz91.ir/ai/cookiecutters/cookiecutter-pypackage/-/merge_requests/101\">https://gitlab.bz91.ir/ai/cookiecutters/cookiecutter-pypackage/-/merge_requests/101</a>&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">test pushing stable docker image on docker registry<br>\r\n<br>\r\n<a href=\"https://gitlab.bz91.ir/ai/CV/object-detection/ODE_module/-/jobs/41245\">https://gitlab.bz91.ir/ai/CV/object-detection/ODE_module/-/jobs/41245</a>&nbsp;<br>\r\n<a href=\"https://nexus.bz91.ir/#browse/browse:docker_private:v2%2Fpaya-ode-module%2Ftags%2F0.6.0\">https://nexus.bz91.ir/#browse/browse:docker_private:v2%2Fpaya-ode-module%2Ftags%2F0.6.0</a>&nbsp;</p>\r\n",
+              "created": "2025-10-07T10:18:46.107000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">add deploy_docker_image stage for the main branch to cookiecutter pypackage</p>\r\n",
+              "created": "2025-10-07T10:19:52.387000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">add deploy_docker_image stage for the main branch in&nbsp; pypackage cookiecutter<br>\r\n<br>\r\n<a href=\"https://gitlab.bz91.ir/ai/cookiecutters/cookiecutter-pypackage/-/merge_requests/101\">https://gitlab.bz91.ir/ai/cookiecutters/cookiecutter-pypackage/-/merge_requests/101</a>&nbsp;</p>\r\n",
+              "created": "2025-10-07T10:22:13.293000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Sina AllahKaram",
+              "body": "<p dir=\"auto\">Thank you, Mohammad. This task was completed very well.</p>\r\n",
+              "created": "2025-10-07T10:34:21.867000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 28800,
+          "total_time_spent_formatted": "8h"
+        },
+        {
+          "issue_key": "PLT-940",
+          "issue_summary": "Preparing documents for the Sajjad platform",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-05T05:32:28.717000+00:00",
+          "updated": "2025-10-27T08:17:46.530000+00:00",
+          "worklogs": [
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-04T08:30:00+00:00",
+              "comment": "<p dir=\"auto\">Holding a meeting regarding what should be included in the slides</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "2h 40m",
+              "time_spent_seconds": 9600,
+              "started": "2025-10-04T10:30:00+00:00",
+              "comment": "<p dir=\"auto\">Preparing slides in Google Slides<br>\r\n<br>\r\n<a href=\"https://docs.google.com/presentation/d/1loumpIz9GfVJaMMCj7sGnECZYmnvxZGWq4LaV6Ow6bQ/edit?usp=sharing\">https://docs.google.com/presentation/d/1loumpIz9GfVJaMMCj7sGnECZYmnvxZGWq4LaV6Ow6bQ/edit?usp=sharing</a>&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "4h 30m",
+              "time_spent_seconds": 16200,
+              "started": "2025-10-05T08:30:00+00:00",
+              "comment": "<p dir=\"auto\">Review and edit Presentation slides</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">Holding a meeting regarding what should be included in the slides</p>\r\n",
+              "created": "2025-10-05T05:33:56.983000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">Preparing slides in Google Slides<br>\r\n<br>\r\n<a href=\"https://docs.google.com/presentation/d/1loumpIz9GfVJaMMCj7sGnECZYmnvxZGWq4LaV6Ow6bQ/edit?usp=sharing\">https://docs.google.com/presentation/d/1loumpIz9GfVJaMMCj7sGnECZYmnvxZGWq4LaV6Ow6bQ/edit?usp=sharing</a>&nbsp;</p>\r\n",
+              "created": "2025-10-05T05:35:03.567000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">Review and edit Presentation slides</p>\r\n",
+              "created": "2025-10-06T05:54:46.477000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 33000,
+          "total_time_spent_formatted": "9h 10m"
+        },
+        {
+          "issue_key": "PLT-900",
+          "issue_summary": "Service deployment communication & issues report",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "In Review",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-09-29T08:12:08.387000+00:00",
+          "updated": "2025-10-27T05:35:37.850000+00:00",
+          "worklogs": [
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-01T05:30:00+00:00",
+              "comment": "<p dir=\"auto\">write section 1 and 2</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "2h 15m",
+              "time_spent_seconds": 8100,
+              "started": "2025-10-05T05:15:00+00:00",
+              "comment": "<p dir=\"auto\">write section 3</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-10-06T05:15:00+00:00",
+              "comment": "<p dir=\"auto\">complete section 3</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-26T12:30:00+00:00",
+              "comment": "<p dir=\"auto\">Apply the requested changes.</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">write section 1 and 2</p>\r\n",
+              "created": "2025-10-01T09:54:44.710000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">write section 3</p>\r\n",
+              "created": "2025-10-06T05:55:50.843000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">complete section 3</p>\r\n",
+              "created": "2025-10-06T06:44:39.950000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mostafa Bazzaz",
+              "body": "<p dir=\"auto\">Please also include the time of the events. For example, what time exactly was this call made?</p>\r\n\r\n<p dir=\"auto\">This will help us get a sense of the amount of&nbsp;time we were waiting for each customer to do something.</p>\r\n\r\n<p dir=\"auto\">Also, add a table that shows the total time you spent on each client (use Jira for help).</p>\r\n",
+              "created": "2025-10-08T07:44:07.510000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mohammad Farahani",
+              "body": "<p dir=\"auto\"><a class=\"user-hover\" data-context=\"\" data-issue=\"19566\" data-mention=\"momqGziv\" data-wiki=\"[~m.bazzaz]\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=m.bazzaz\" rel=\"m.bazzaz\">Mostafa Bazzaz</a>&nbsp;<br>\r\n<br>\r\nUnfortunately, because the names of some of the stakeholders were not known at the time of the tasks, there is no reliable report in this regard at this time.<br>\r\nWe can take the requested item into account from now on in relation to operators who contact us.</p>\r\n",
+              "created": "2025-10-13T09:02:07.570000+00:00",
+              "updated": "2025-10-13T09:03:36.310000+00:00"
+            },
+            {
+              "author": "Mostafa Bazzaz",
+              "body": "<p dir=\"auto\">Where is the description?</p>\r\n",
+              "created": "2025-10-24T20:04:55.073000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">Apply the requested changes.</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-10-27T05:35:34.797000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 24300,
+          "total_time_spent_formatted": "6h 45m"
+        },
+        {
+          "issue_key": "PLT-840",
+          "issue_summary": "Sajjad's MLOps Engineer - generate k8s values",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-09-06T06:48:05.233000+00:00",
+          "updated": "2025-10-25T05:34:41.763000+00:00",
+          "worklogs": [],
+          "comments": [
+            {
+              "author": "Mohammad Farahani",
+              "body": "<img class='emoticon' src='https://jira.bz91.ir/images/icons/emoticons/flag.png' height='16' width='16' align='absmiddle' alt='' border='0'> Flag added\n\n<p dir=\"auto\">This task is frozen for next sprint</p>",
+              "created": "2025-09-14T09:42:45.223000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Saeed Samiei",
+              "body": "<p dir=\"auto\">Why is it frozen?</p>\r\n",
+              "created": "2025-09-28T16:48:55.127000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mohammad Farahani",
+              "body": "<img class='emoticon' src='https://jira.bz91.ir/images/icons/emoticons/flag.png' height='16' width='16' align='absmiddle' alt='' border='0'> Flag added\n\n<p dir=\"auto\">Because the process of deploying services on Kubernetes has not yet been standardized, this task is currently blocked.</p>",
+              "created": "2025-10-25T05:34:41.763000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-820",
+          "issue_summary": "Follow up AI modules to update with new cookiecutter",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 70.0,
+          "issues_found": [
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-08-18T11:42:29.327000+00:00",
+          "updated": "2025-10-15T08:09:54.483000+00:00",
+          "worklogs": [
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-08-23T10:30:00+00:00",
+              "comment": "<p dir=\"auto\">Integrate all changes onto a middle branch and create a merge request from it:<br>\r\n<a href=\"https://gitlab.bz91.ir/ai/cookiecutters/cookiecutter-pypackage/-/merge_requests/100\">https://gitlab.bz91.ir/ai/cookiecutters/cookiecutter-pypackage/-/merge_requests/100</a>&nbsp;<br>\r\n<br>\r\npipeline failed!&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai/cookiecutters/cookiecutter-pypackage/-/jobs/39933\">https://gitlab.bz91.ir/ai/cookiecutters/cookiecutter-pypackage/-/jobs/39933</a>&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "2h 30m",
+              "time_spent_seconds": 9000,
+              "started": "2025-10-12T06:30:00+00:00",
+              "comment": "<p dir=\"auto\">follow up vision and nlp modules cruft update</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-10-14T09:00:00+00:00",
+              "comment": "<p dir=\"auto\">follow up other voice modules to update their curft</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">Integrate all changes onto a middle branch and create a merge request from it:<br>\r\n<a href=\"https://gitlab.bz91.ir/ai/cookiecutters/cookiecutter-pypackage/-/merge_requests/100\">https://gitlab.bz91.ir/ai/cookiecutters/cookiecutter-pypackage/-/merge_requests/100</a>&nbsp;<br>\r\n<br>\r\npipeline failed!&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai/cookiecutters/cookiecutter-pypackage/-/jobs/39933\">https://gitlab.bz91.ir/ai/cookiecutters/cookiecutter-pypackage/-/jobs/39933</a>&nbsp;</p>\r\n",
+              "created": "2025-08-23T12:40:35.757000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mohammad Farahani",
+              "body": "<img class='emoticon' src='https://jira.bz91.ir/images/icons/emoticons/flag.png' height='16' width='16' align='absmiddle' alt='' border='0'> Flag added\n\n<p dir=\"auto\">pipeline failed because of installation cruft 0.0.0<br>\n<br>\n<a href=\"https://gitlab.bz91.ir/ai/cookiecutters/cookiecutter-pypackage/-/jobs/39933\">https://gitlab.bz91.ir/ai/cookiecutters/cookiecutter-pypackage/-/jobs/39933</a>&nbsp;</p>",
+              "created": "2025-08-23T13:06:13.387000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "The linked issue - PLT-841 has been resolved",
+              "created": "2025-09-29T06:52:45.840000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">follow up vision and nlp modules cruft update</p>\r\n",
+              "created": "2025-10-13T08:54:32.497000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">follow up other voice modules to update their curft</p>\r\n",
+              "created": "2025-10-15T07:58:01.117000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mohammad Farahani",
+              "body": "<p dir=\"auto\">Except for the AMLSR project (due to the project not being updated) and the SSE project (due to the integration test problem), the rest of the projects were updated.</p>\r\n",
+              "created": "2025-10-15T08:09:47.967000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 30600,
+          "total_time_spent_formatted": "8h 30m"
+        },
+        {
+          "issue_key": "PLT-792",
+          "issue_summary": "ALSR service performance testing by connecting modules together",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "Done",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-08-05T07:03:28.580000+00:00",
+          "updated": "2025-10-26T17:06:35.960000+00:00",
+          "worklogs": [
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "1h 15m",
+              "time_spent_seconds": 4500,
+              "started": "2025-09-22T05:15:00+00:00",
+              "comment": "<p dir=\"auto\">add feature of support module dependencies to dynamic packaging</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-09-22T09:30:00+00:00",
+              "comment": "<p dir=\"auto\">add feature of support module dependencies to dynamic packaging</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-09-22T12:45:00+00:00",
+              "comment": "<p dir=\"auto\">follow up to release de version of \"paya-aimodule\" and&nbsp;\"paya-alsr-module\" that support module dependency</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-09-23T05:30:00+00:00",
+              "comment": "<p dir=\"auto\">- resolve problem of set env predictor env varibales&nbsp; in dynamic packaging<br>\r\n- resolve problem of add titon serivce for modular alsr&nbsp;<br>\r\n- test modular alsr with new version of dynamic packging<br>\r\ncomplete modular dependency feature&nbsp;<img alt=\"Tick\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick.png\" title=\"Tick\" width=\"24\"><br>\r\n<br>\r\n<a href=\"https://gitlab.bz91.ir/ai/dynamic-packaging/-/merge_requests/73\">https://gitlab.bz91.ir/ai/dynamic-packaging/-/merge_requests/73</a>&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-09-23T09:30:00+00:00",
+              "comment": "<p dir=\"auto\">prepare alsr service (modular mode) on machine 35 to run stress test</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-09-23T11:00:00+00:00",
+              "comment": "<p dir=\"auto\">run stress test for alsr service in modular mode (basic , paya-alsr-module 0.8.0.dev3)<br>\r\n<br>\r\n&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-09-23T11:30:00+00:00",
+              "comment": "<p dir=\"auto\">run stress test for alsr service in modular mode (optimized , paya-alsr-module 0.8.0.dev3)</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "1h 45m",
+              "time_spent_seconds": 6300,
+              "started": "2025-09-24T06:45:00+00:00",
+              "comment": "<p dir=\"auto\">re run benchmark on modular alsr with correct samples</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Mohammad Farahani",
+              "body": "<img class='emoticon' src='https://jira.bz91.ir/images/icons/emoticons/flag.png' height='16' width='16' align='absmiddle' alt='' border='0'> Flag added\n\n<p dir=\"auto\">Waiting for the release of the new version of ALSR</p>",
+              "created": "2025-08-13T12:06:40.733000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">add feature of support module dependencies to dynamic packaging</p>\r\n",
+              "created": "2025-09-23T09:23:12.213000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">add feature of support module dependencies to dynamic packaging</p>\r\n",
+              "created": "2025-09-23T09:23:53.383000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">follow up to release de version of \"paya-aimodule\" and&nbsp;\"paya-alsr-module\" that support module dependency</p>\r\n",
+              "created": "2025-09-23T09:25:45.507000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">- resolve problem of set env predictor env varibales&nbsp; in dynamic packaging<br>\r\n- resolve problem of add titon serivce for modular alsr&nbsp;<br>\r\n- test modular alsr with new version of dynamic packging<br>\r\ncomplete modular dependency feature&nbsp;<img alt=\"Tick\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick.png\" title=\"Tick\" width=\"24\"><br>\r\n<br>\r\n<a href=\"https://gitlab.bz91.ir/ai/dynamic-packaging/-/merge_requests/73\">https://gitlab.bz91.ir/ai/dynamic-packaging/-/merge_requests/73</a>&nbsp;</p>\r\n",
+              "created": "2025-09-23T09:28:49.157000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">prepare alsr service (modular mode) on machine 35 to run stress test</p>\r\n",
+              "created": "2025-09-23T11:26:27.813000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">run stress test for alsr service in modular mode (basic , paya-alsr-module 0.8.0.dev3)<br>\r\n<br>\r\n&nbsp;</p>\r\n",
+              "created": "2025-09-23T11:39:49.060000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">run stress test for alsr service in modular mode (optimized , paya-alsr-module 0.8.0.dev3)</p>\r\n",
+              "created": "2025-09-23T12:01:24.477000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">re run benchmark on modular alsr with correct samples</p>\r\n",
+              "created": "2025-09-24T09:27:08.593000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Amir Hossein Masoum",
+              "body": "<p dir=\"auto\">مورد تایید است</p>\r\n",
+              "created": "2025-10-19T08:20:22.917000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mohammad Roodbari",
+              "body": "<p dir=\"auto\">مورد تایید است</p>\r\n",
+              "created": "2025-10-20T04:14:23.877000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 43200,
+          "total_time_spent_formatted": "12h"
+        },
+        {
+          "issue_key": "PLT-791",
+          "issue_summary": "Preparing ALSR with different Triton model configs",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "Done",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-08-05T06:59:03.847000+00:00",
+          "updated": "2025-10-11T12:30:52.480000+00:00",
+          "worklogs": [
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-08-12T12:00:00+00:00",
+              "comment": "<p dir=\"auto\">prepare and deploy ALSR service with default model configs on machine 35 (GPU 4060 ti)</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "45m",
+              "time_spent_seconds": 2700,
+              "started": "2025-08-12T13:00:00+00:00",
+              "comment": "<p dir=\"auto\">run stress test with locust_file on ASLR service with default model config</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-08-13T10:00:00+00:00",
+              "comment": "<p dir=\"auto\">prepare and deploy ALSR service with optimized model configs on machine 35 (GPU 4060 ti)</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-08-13T10:30:00+00:00",
+              "comment": "<p dir=\"auto\">run stress test with locust_file on ASLR service with optimized model configs</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">prepare and deploy ALSR service with default model configs on machine 35 (GPU 4060 ti)</p>\r\n",
+              "created": "2025-08-12T13:52:36.767000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">run stress test with locust_file on ASLR service with default model config</p>\r\n",
+              "created": "2025-08-12T13:55:46.227000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">prepare and deploy ALSR service with optimized model configs on machine 35 (GPU 4060 ti)</p>\r\n",
+              "created": "2025-08-13T11:27:36.530000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">run stress test with locust_file on ASLR service with optimized model configs</p>\r\n",
+              "created": "2025-08-13T11:28:14.917000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Sina AllahKaram",
+              "body": "<p dir=\"auto\">The reports indicate the performance results, showing that the Triton recommended configuration achieves the best performance.</p>\r\n",
+              "created": "2025-09-29T05:10:39.980000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 9900,
+          "total_time_spent_formatted": "2h 45m"
+        },
+        {
+          "issue_key": "PLT-787",
+          "issue_summary": "run triton benchmark on \"vad\" mdoel",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "Done",
+          "priority": "Very High",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 20.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-08-05T06:39:58.103000+00:00",
+          "updated": "2025-09-16T05:17:10.490000+00:00",
+          "worklogs": [
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "45m",
+              "time_spent_seconds": 2700,
+              "started": "2025-08-12T11:15:00+00:00",
+              "comment": "<p dir=\"auto\">run benchmark on machine 35 with gpu 4060 Ti for \"vad\" model</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">run benchmark on machine 35 with gpu 4060 Ti for \"vad\" model</p>\r\n",
+              "created": "2025-08-12T12:04:53.657000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Amir Hossein Masoum",
+              "body": "<p dir=\"auto\">مورد تایید است</p>\r\n",
+              "created": "2025-09-02T14:43:27.097000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 2700,
+          "total_time_spent_formatted": "45m"
+        },
+        {
+          "issue_key": "PLT-779",
+          "issue_summary": "run triton benchmark on new version of ASR models",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "Done",
+          "priority": "Very High",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 20.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-08-02T07:47:27.857000+00:00",
+          "updated": "2025-09-16T05:17:17.113000+00:00",
+          "worklogs": [
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "3h 30m",
+              "time_spent_seconds": 12600,
+              "started": "2025-08-02T10:00:00+00:00",
+              "comment": "<p dir=\"auto\">run benchmark on&nbsp;fa_enc_rnnt_asr model</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "5h",
+              "time_spent_seconds": 18000,
+              "started": "2025-08-03T09:30:00+00:00",
+              "comment": "<p dir=\"auto\">- run benchmark on \"fa_dec_rnnt_asr\"&nbsp;model<br>\r\n- try to run benchmark on both ASR models (enc and dec) parallel (unsucessful)</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-08-13T05:45:00+00:00",
+              "comment": "<p dir=\"auto\">run triton benchmark on machine 35 (GPU 4060) for fa_enc_rnnt_asr</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-08-13T09:30:00+00:00",
+              "comment": "<p dir=\"auto\">run triton benchmark on machine 35 (GPU 4060) for fa_dec_rnnt_asr</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">run benchmark on&nbsp;fa_enc_rnnt_asr model</p>\r\n",
+              "created": "2025-08-02T14:45:34.110000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">- run benchmark on \"fa_dec_rnnt_asr\"&nbsp;model<br>\r\n- try to run benchmark on both ASR models (enc and dec) parallel (unsucessful)</p>\r\n",
+              "created": "2025-08-03T14:44:38.490000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">run triton benchmark on machine 35 (GPU 4060) for fa_enc_rnnt_asr</p>\r\n",
+              "created": "2025-08-13T09:42:16.443000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">run triton benchmark on machine 35 (GPU 4060) for fa_dec_rnnt_asr</p>\r\n",
+              "created": "2025-08-13T09:56:22.237000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Amir Hossein Masoum",
+              "body": "<p dir=\"auto\">مورد تایید است</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-09-02T14:43:46.367000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 36000,
+          "total_time_spent_formatted": "10h"
+        },
+        {
+          "issue_key": "PLT-772",
+          "issue_summary": "Sajjad's Customer Software Engineer - ALSR speed up",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "Done",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-07-27T11:42:39.630000+00:00",
+          "updated": "2025-10-19T15:55:44.430000+00:00",
+          "worklogs": [
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-08-23T08:00:00+00:00",
+              "comment": "<p dir=\"auto\">talk to Mr. Sh about convention of packaging of new ALSR version</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-08-23T09:45:00+00:00",
+              "comment": "<p dir=\"auto\">build and export new image of ALSR images on machine 106</p>\r\n"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-08-25T09:45:00+00:00",
+              "comment": "<p dir=\"auto\">prepare and test new package of ALSR for Mr. Sh and Mr. Syd&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">talk to Mr. Sh about convention of packaging of new ALSR version</p>\r\n",
+              "created": "2025-08-23T10:10:13.753000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">build and export new image of ALSR images on machine 106</p>\r\n",
+              "created": "2025-08-23T10:10:58.377000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Mohammad Farahani:\n<p dir=\"auto\">prepare and test new package of ALSR for Mr. Sh and Mr. Syd&nbsp;</p>\r\n",
+              "created": "2025-08-25T13:28:02.487000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 10800,
+          "total_time_spent_formatted": "3h"
+        },
+        {
+          "issue_key": "PLT-768",
+          "issue_summary": "Prepare ALSR version 2 for Mr. Sh",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "Done",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 70.0,
+          "issues_found": [
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-07-27T11:24:23.767000+00:00",
+          "updated": "2025-08-02T07:46:19.370000+00:00",
+          "worklogs": [],
+          "comments": [
+            {
+              "author": "Mohammad Farahani",
+              "body": "<p dir=\"auto\">This task was canceled due to the arrival of the new ASR model with batch size support. (v3)</p>\r\n",
+              "created": "2025-08-02T07:46:11.557000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        }
+      ],
+      "overall_quality_score": 56.31578947368421,
+      "total_time_spent": 338100,
+      "total_time_spent_formatted": "93h 55m"
+    }
+  ]
+}

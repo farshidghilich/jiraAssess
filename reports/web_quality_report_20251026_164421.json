@@ -1,0 +1,189 @@
+{
+  "metadata": {
+    "timestamp": "20251026_164421",
+    "project": "PLT",
+    "sprint": "50271",
+    "user": "Isar Afzali",
+    "total_issues": 2,
+    "issues_with_problems": 2
+  },
+  "user_reports": [
+    {
+      "username": "Isar Afzali",
+      "email": null,
+      "total_issues": 2,
+      "issues_with_problems": 2,
+      "quality_issues": [
+        {
+          "issue_key": "PLT-976",
+          "issue_summary": "Define evaluation task for new Devops ",
+          "assignee": "Isar Afzali",
+          "reporter": "Saeed Samiei",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 20.0,
+          "issues_found": [
+            "توضیحات (Description) وجود ندارد یا بسیار کوتاه است",
+            "تعریف انجام شده (DoD) مشخص نشده است",
+            "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+          ],
+          "created": "2025-10-14 11:18:29.183000+00:00",
+          "updated": "2025-10-24 20:04:07.413000+00:00",
+          "worklogs": [],
+          "comments": [
+            {
+              "author": "Mostafa Bazzaz",
+              "body": "<p dir=\"auto\">Where is the description?</p>\r\n",
+              "created": "2025-10-24 20:04:07.413000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-975",
+          "issue_summary": "repair-sp-41",
+          "assignee": "Isar Afzali",
+          "reporter": "Isar Afzali",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "توضیحات (Description) وجود ندارد یا بسیار کوتاه است",
+            "تعریف انجام شده (DoD) مشخص نشده است",
+            "بازبین (Reviewer) تعیین نشده است",
+            "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+          ],
+          "created": "2025-10-14 10:15:12.617000+00:00",
+          "updated": "2025-10-21 11:40:11.253000+00:00",
+          "worklogs": [
+            {
+              "author": "Isar Afzali",
+              "time_spent": "1d",
+              "time_spent_seconds": 28800,
+              "started": "2025-10-21 11:31:00+00:00",
+              "comment": "i add new dns server as secondry dns to in new vm to demo we can use [nexus.bz91.ir|http://nexus.bz91.ir] \nfor this goal needs to drain and cordon the nodes one by one \nin nexus configuration be set storage class : local path . thats mean only data accessible on the current node !!!! is unavailble !!!!! all data will be lost . this soooo bad configuration make me surprized !!!! \nI think if I configure the Kubernetes cluster from the beginning, it will take less effort for me than it does now.!!!!!"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Isar Afzali:\ni add new dns server as secondry dns to in new vm to demo we can use [nexus.bz91.ir|http://nexus.bz91.ir] \nfor this goal needs to drain and cordon the nodes one by one \nin nexus configuration be set storage class : local path . thats mean only data accessible on the current node !!!! is unavailble !!!!! all data will be lost . this soooo bad configuration make me surprized !!!! \nI think if I configure the Kubernetes cluster from the beginning, it will take less effort for me than it does now.!!!!!",
+              "created": "2025-10-21 11:40:11.253000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 28800,
+          "total_time_spent_formatted": "8h"
+        }
+      ],
+      "all_issues": [
+        {
+          "issue_key": "PLT-976",
+          "issue_summary": "Define evaluation task for new Devops ",
+          "assignee": "Isar Afzali",
+          "reporter": "Saeed Samiei",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 20.0,
+          "issues_found": [
+            "توضیحات (Description) وجود ندارد یا بسیار کوتاه است",
+            "تعریف انجام شده (DoD) مشخص نشده است",
+            "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+          ],
+          "created": "2025-10-14T11:18:29.183000+00:00",
+          "updated": "2025-10-24T20:04:07.413000+00:00",
+          "worklogs": [],
+          "comments": [
+            {
+              "author": "Mostafa Bazzaz",
+              "body": "<p dir=\"auto\">Where is the description?</p>\r\n",
+              "created": "2025-10-24T20:04:07.413000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-975",
+          "issue_summary": "repair-sp-41",
+          "assignee": "Isar Afzali",
+          "reporter": "Isar Afzali",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "توضیحات (Description) وجود ندارد یا بسیار کوتاه است",
+            "تعریف انجام شده (DoD) مشخص نشده است",
+            "بازبین (Reviewer) تعیین نشده است",
+            "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+          ],
+          "created": "2025-10-14T10:15:12.617000+00:00",
+          "updated": "2025-10-21T11:40:11.253000+00:00",
+          "worklogs": [
+            {
+              "author": "Isar Afzali",
+              "time_spent": "1d",
+              "time_spent_seconds": 28800,
+              "started": "2025-10-21T11:31:00+00:00",
+              "comment": "i add new dns server as secondry dns to in new vm to demo we can use [nexus.bz91.ir|http://nexus.bz91.ir] \nfor this goal needs to drain and cordon the nodes one by one \nin nexus configuration be set storage class : local path . thats mean only data accessible on the current node !!!! is unavailble !!!!! all data will be lost . this soooo bad configuration make me surprized !!!! \nI think if I configure the Kubernetes cluster from the beginning, it will take less effort for me than it does now.!!!!!"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Isar Afzali:\ni add new dns server as secondry dns to in new vm to demo we can use [nexus.bz91.ir|http://nexus.bz91.ir] \nfor this goal needs to drain and cordon the nodes one by one \nin nexus configuration be set storage class : local path . thats mean only data accessible on the current node !!!! is unavailble !!!!! all data will be lost . this soooo bad configuration make me surprized !!!! \nI think if I configure the Kubernetes cluster from the beginning, it will take less effort for me than it does now.!!!!!",
+              "created": "2025-10-21T11:40:11.253000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 28800,
+          "total_time_spent_formatted": "8h"
+        }
+      ],
+      "overall_quality_score": 10.0,
+      "total_time_spent": 28800,
+      "total_time_spent_formatted": "8h"
+    }
+  ]
+}

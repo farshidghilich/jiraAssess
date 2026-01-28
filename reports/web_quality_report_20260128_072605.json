@@ -1,0 +1,4715 @@
+{
+  "metadata": {
+    "timestamp": "20260128_072605",
+    "project": "PLT",
+    "sprint": "50285",
+    "user": "Saeed Samiei",
+    "total_issues": 4,
+    "issues_with_problems": 4
+  },
+  "user_reports": [
+    {
+      "username": "Saeed Samiei",
+      "email": null,
+      "total_issues": 4,
+      "issues_with_problems": 4,
+      "quality_issues": [
+        {
+          "issue_key": "PLT-937",
+          "issue_summary": "Scrum whiping",
+          "assignee": "Saeed Samiei",
+          "reporter": "Saeed Samiei",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 60.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-01 11:06:04.987000+00:00",
+          "updated": "2026-01-26 15:10:33.830000+00:00",
+          "worklogs": [
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-01 11:08:00+00:00",
+              "comment": "<p dir=\"auto\">Daily meeting</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-05 13:57:00+00:00",
+              "comment": "<p dir=\"auto\">Analyze and report work log for Platform team&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-06 05:30:00+00:00",
+              "comment": "<p dir=\"auto\">Sprint Review Meeting</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h 30m",
+              "time_spent_seconds": 9000,
+              "started": "2025-10-06 08:30:00+00:00",
+              "comment": "<p dir=\"auto\">Sprint Retro Meeting</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-06 11:30:00+00:00",
+              "comment": "<p dir=\"auto\">Sprint Planning meeting</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-10-07 19:00:00+00:00",
+              "comment": "<p dir=\"auto\">Daily Meeting&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-10-08 19:00:00+00:00",
+              "comment": "<p dir=\"auto\">Daily Meeting</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-11 08:49:00+00:00",
+              "comment": "<p dir=\"auto\">Daily Sprint Meeting</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-10-12 07:55:00+00:00",
+              "comment": "<p dir=\"auto\">Daily meeting</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1d 2h",
+              "time_spent_seconds": 36000,
+              "started": "2025-10-19 16:02:00+00:00",
+              "comment": "<p dir=\"auto\">Scrum meetings for Platform team</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "6h",
+              "time_spent_seconds": 21600,
+              "started": "2025-10-14 09:30:00+00:00",
+              "comment": "<p dir=\"auto\">Planning Meeting for Platform team</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "6h",
+              "time_spent_seconds": 21600,
+              "started": "2025-10-19 23:30:00+00:00",
+              "comment": "<p dir=\"auto\">Scrum meetings (review retro plan)</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "6h",
+              "time_spent_seconds": 21600,
+              "started": "2025-10-27 12:01:00+00:00",
+              "comment": "Scrum meetings"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1d 1h",
+              "time_spent_seconds": 32400,
+              "started": "2025-11-03 15:00:00+00:00",
+              "comment": "Scrum team meetings for Data science "
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "7h",
+              "time_spent_seconds": 25200,
+              "started": "2025-11-10 06:33:00+00:00",
+              "comment": "PLT team scrum meetings"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1d 1h",
+              "time_spent_seconds": 32400,
+              "started": "2025-11-17 15:08:00+00:00",
+              "comment": "Data science team scrum meetings"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "3h 30m",
+              "time_spent_seconds": 12600,
+              "started": "2025-11-18 12:02:00+00:00",
+              "comment": "daily meeting \nteam review meeting"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "45m",
+              "time_spent_seconds": 2700,
+              "started": "2025-11-22 15:12:00+00:00",
+              "comment": "scrum daily meeting\n\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-11-23 05:50:00+00:00",
+              "comment": "Daily scrum meeting"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-11-24 15:31:00+00:00",
+              "comment": "review platform team work logs and investigate on some tasks progress"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "7h 30m",
+              "time_spent_seconds": 27000,
+              "started": "2025-11-29 14:30:00+00:00",
+              "comment": "Platform team scrum planning"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-01 11:01:00+00:00",
+              "comment": "<p dir=\"auto\">platform team daily&nbsp;<br>\r\n&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-12-01 11:03:00+00:00",
+              "comment": "<p dir=\"auto\">data science scrum meeting (review)</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-12-01 12:34:00+00:00",
+              "comment": "<p dir=\"auto\">Retro</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-12-02 13:21:00+00:00",
+              "comment": "Data science Planning\n\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-02 13:22:00+00:00",
+              "comment": "Platform Daily meeting "
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-06 22:00:00+00:00",
+              "comment": "scrum plarform daily meeting"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "3h 30m",
+              "time_spent_seconds": 12600,
+              "started": "2025-12-08 14:24:00+00:00",
+              "comment": "Scrum review platform team meeting"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-12-09 12:20:00+00:00",
+              "comment": "Planning platform scrum meeting"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-12-14 07:27:00+00:00",
+              "comment": "daily meeting"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-15 15:29:00+00:00",
+              "comment": "Data science Review meeting "
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-15 15:35:00+00:00",
+              "comment": "Retro Meeting"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-16 19:03:00+00:00",
+              "comment": "Scrum daily meeting"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-12-18 16:42:00+00:00",
+              "comment": "Groom Backlog of Platfrom team"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-12-20 15:16:00+00:00",
+              "comment": "platform daily meeting "
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-21 12:10:00+00:00",
+              "comment": "Daily and pre-plan meeting Platform"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-12-22 11:04:00+00:00",
+              "comment": "Platform Review meeting "
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-12-22 11:07:00+00:00",
+              "comment": "Application and Platfrom team planning meetings"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-27 10:52:00+00:00",
+              "comment": "Daily Scrum meetings"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2026-01-05 12:47:00+00:00",
+              "comment": "Application team review meeting "
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2026-01-05 12:47:00+00:00",
+              "comment": "Platform team review meeting "
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2026-01-05 12:48:00+00:00",
+              "comment": "Application team Planning meeting "
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2026-01-05 12:48:00+00:00",
+              "comment": "Platform team review meeting "
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2026-01-06 11:36:00+00:00",
+              "comment": "Scrum Daily meeting for Datascience, Application and Platform teams."
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Daily meeting</p>\r\n",
+              "created": "2025-10-01 11:08:39.980000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Analyze and report work log for Platform team&nbsp;</p>\r\n",
+              "created": "2025-10-05 13:58:24.420000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Sprint Review Meeting</p>\r\n",
+              "created": "2025-10-06 16:15:11.133000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Sprint Retro Meeting</p>\r\n",
+              "created": "2025-10-06 16:16:04.597000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Sprint Planning meeting</p>\r\n",
+              "created": "2025-10-06 16:16:34.600000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Daily Meeting&nbsp;</p>\r\n",
+              "created": "2025-10-08 09:00:35.247000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Daily Meeting</p>\r\n",
+              "created": "2025-10-08 09:00:59.960000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Daily Sprint Meeting</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-10-11 08:49:37.220000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Daily meeting</p>\r\n",
+              "created": "2025-10-12 07:56:06.533000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Scrum meetings for Platform team</p>\r\n",
+              "created": "2025-10-19 16:02:42.323000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Planning Meeting for Platform team</p>\r\n",
+              "created": "2025-10-19 16:06:12.647000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n",
+              "created": "2025-10-21 11:14:16.723000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Scrum meetings (review retro plan)</p>\r\n",
+              "created": "2025-10-21 11:14:43.297000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nScrum meetings",
+              "created": "2025-10-28 12:01:45.307000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nScrum team meetings for Data science ",
+              "created": "2025-11-08 04:47:27.357000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nPLT team scrum meetings",
+              "created": "2025-11-11 06:35:00.290000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nData science team scrum meetings",
+              "created": "2025-11-17 15:09:27.400000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\ndaily meeting \nteam review meeting",
+              "created": "2025-11-19 12:03:53.997000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nscrum daily meeting\n\n",
+              "created": "2025-11-22 15:13:26.467000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nDaily scrum meeting",
+              "created": "2025-11-24 05:50:44.547000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nreview platform team work logs and investigate on some tasks progress",
+              "created": "2025-11-24 15:32:44.460000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nPlatform team scrum planning",
+              "created": "2025-12-01 06:05:02.563000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">platform team daily&nbsp;<br>\r\n&nbsp;</p>\r\n",
+              "created": "2025-12-01 11:02:49.573000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">data science scrum meeting (review)</p>\r\n",
+              "created": "2025-12-01 11:04:27.167000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Retro</p>\r\n",
+              "created": "2025-12-01 12:35:10.500000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nData science Planning\n\n",
+              "created": "2025-12-02 13:22:09.997000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nPlatform Daily meeting ",
+              "created": "2025-12-02 13:22:44.663000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nscrum plarform daily meeting",
+              "created": "2025-12-07 22:00:34.210000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nScrum review platform team meeting",
+              "created": "2025-12-08 14:27:28.540000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nPlanning platform scrum meeting",
+              "created": "2025-12-09 12:22:55.473000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\ndaily meeting",
+              "created": "2025-12-14 07:28:16.747000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\ndaily meeting",
+              "created": "2025-12-14 07:28:45.493000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nData science Review meeting ",
+              "created": "2025-12-15 15:30:00.777000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nRetro Meeting",
+              "created": "2025-12-15 15:35:52.900000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nScrum daily meeting",
+              "created": "2025-12-16 19:04:41.250000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nGroom Backlog of Platfrom team",
+              "created": "2025-12-18 16:43:23.023000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nplatform daily meeting ",
+              "created": "2025-12-20 15:17:12.860000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nDaily and pre-plan meeting Platform",
+              "created": "2025-12-21 12:10:54.930000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Navid Nouri",
+              "body": "<p dir=\"auto\">not whipped enough!</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-12-22 12:52:27.970000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nPlatform Review meeting ",
+              "created": "2025-12-23 11:06:44.627000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nApplication and Platfrom team planning meetings",
+              "created": "2025-12-23 11:08:12.873000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nDaily Scrum meetings",
+              "created": "2025-12-28 10:53:03.420000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nApplication team review meeting ",
+              "created": "2026-01-05 12:47:39.103000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nPlatform team review meeting ",
+              "created": "2026-01-05 12:47:58.957000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nApplication team Planning meeting ",
+              "created": "2026-01-05 12:48:26.063000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nPlatform team review meeting ",
+              "created": "2026-01-05 12:48:45.650000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nScrum Daily meeting for Datascience, Application and Platform teams.",
+              "created": "2026-01-06 11:37:26.783000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 456300,
+          "total_time_spent_formatted": "126h 45m"
+        },
+        {
+          "issue_key": "PLT-935",
+          "issue_summary": "Software engineering ",
+          "assignee": "Saeed Samiei",
+          "reporter": "Saeed Samiei",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 40.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-01 11:03:05.607000+00:00",
+          "updated": "2026-01-26 15:10:34.243000+00:00",
+          "worklogs": [
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-10-01 11:17:00+00:00",
+              "comment": "<p dir=\"auto\">Discuss with Farshid about the SCT Web Application Backend development&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-05 19:11:00+00:00",
+              "comment": "<p dir=\"auto\">Gitlab - Code reivew&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-06 16:19:00+00:00",
+              "comment": "<p dir=\"auto\">Providing a list for all the servers and define the access groups.</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-07 14:27:00+00:00",
+              "comment": "<p dir=\"auto\">meeting with MR sayyadi</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-07 14:27:00+00:00",
+              "comment": "<p dir=\"auto\">Fix SCT development branch problem to release the stable version without identity feature</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-08 09:02:00+00:00",
+              "comment": "<p dir=\"auto\">Code review SCT&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-08 13:47:00+00:00",
+              "comment": "<p dir=\"auto\">Design Meeting - AI Module refactor</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-10-10 18:40:00+00:00",
+              "comment": "<p dir=\"auto\">Discussion with Mr Feli on&nbsp;his onboarding project.</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-10-11 08:49:00+00:00",
+              "comment": "<p dir=\"auto\">Discuss the design issue on \"SSE heavy wheel size because of integration test outputs \"</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-11 08:52:00+00:00",
+              "comment": "<p dir=\"auto\">AI Module framework refactor design meeting with Sina.</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-10-12 13:13:00+00:00",
+              "comment": "<p dir=\"auto\">Meeting on \"a problem to deploy an RC version on SSE\"</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-10-12 13:15:00+00:00",
+              "comment": "<p dir=\"auto\">Task Review jira and gitlab</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-10-19 16:09:00+00:00",
+              "comment": "Jira Task Review for PLT and DS teams"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-21 12:49:00+00:00",
+              "comment": "<p dir=\"auto\">document review</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-10-26 18:19:00+00:00",
+              "comment": "<p dir=\"auto\">Review Platform tasks</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-26 18:28:00+00:00",
+              "comment": "<p dir=\"auto\">Review Data Science tasks</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "5h",
+              "time_spent_seconds": 18000,
+              "started": "2025-10-28 12:03:00+00:00",
+              "comment": "help team to prepare the production portal on Amin Server"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-11-01 11:00:00+00:00",
+              "comment": "Software discussion with team"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-11-02 08:30:00+00:00",
+              "comment": "Platform task review"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-11-04 14:30:00+00:00",
+              "comment": "Investigate and bug fix on Production services and portal"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-11-05 13:30:00+00:00",
+              "comment": "Software team discussions\n\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-11-06 14:30:00+00:00",
+              "comment": "Research on gateway solutions\n\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1d 2h",
+              "time_spent_seconds": 36000,
+              "started": "2025-11-07 04:53:00+00:00",
+              "comment": "Test the APISIX and add it to AI MAKET project.\nNow it needs some wiring.."
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1d 4h",
+              "time_spent_seconds": 43200,
+              "started": "2025-11-08 19:00:00+00:00",
+              "comment": "Setup keycloak and make the adjustment for the apisix integeration\nnext: make frontend compatible with the new endpoints"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1d 4h 30m",
+              "time_spent_seconds": 45000,
+              "started": "2025-11-09 20:00:00+00:00",
+              "comment": "Search on file management solutions, no solution is applicable.\nWrite a file managment service, merge it to other services behind apisix.\nGlue everything up together! \nCode an configurations is on [https://gitlab.bz91.ir/ai-market/ai-market-deploy|https://gitlab.bz91.ir/ai-market/ai-market-deploy]"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1d 2h",
+              "time_spent_seconds": 36000,
+              "started": "2025-11-13 18:30:00+00:00",
+              "comment": "front-end code cleanup \n\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "5h",
+              "time_spent_seconds": 18000,
+              "started": "2025-11-14 14:09:00+00:00",
+              "comment": "front-end code cleanup \n\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1d",
+              "time_spent_seconds": 28800,
+              "started": "2025-11-15 14:10:00+00:00",
+              "comment": "run new front end on dev server"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1d 1h 30m",
+              "time_spent_seconds": 34200,
+              "started": "2025-11-16 15:40:00+00:00",
+              "comment": "fix AI Market bugs\ndeployment on dev machine "
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-11-18 12:04:00+00:00",
+              "comment": "discuss on stress test implementation \nAnswer other implementaions related questions like failover llm service"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1d 4h",
+              "time_spent_seconds": 43200,
+              "started": "2025-11-18 23:02:00+00:00",
+              "comment": "AI Portal remove credentials from docker compose \nFix download endpoint bug \nDeploy new version on dev-portal"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-11-22 15:13:00+00:00",
+              "comment": "Consult on SCT application and Stress test implementation "
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-11-21 15:18:00+00:00",
+              "comment": "Bug fix on APISIX configuration"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-11-23 05:51:00+00:00",
+              "comment": "Add vision routes to dev portal"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-11-23 05:52:00+00:00",
+              "comment": "Farshid task review on dev-portal"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-11-23 05:53:00+00:00",
+              "comment": "Stress test follow up and code reivew"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-11-24 15:32:00+00:00",
+              "comment": "Task review on Jira for both platform and Datascience teams"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "3h 30m",
+              "time_spent_seconds": 12600,
+              "started": "2025-11-24 15:33:00+00:00",
+              "comment": "Fix token policy on new portal"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-11-30 06:05:00+00:00",
+              "comment": "Help farshid on Portal Login/Logout task"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-11-30 06:06:00+00:00",
+              "comment": "Follow up on new ATS on portal\n\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-01 11:00:00+00:00",
+              "comment": "<p dir=\"auto\">debug and fix url issue for Nimora portal</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-12-01 17:27:00+00:00",
+              "comment": "<p dir=\"auto\">Help farshid on keycloak setup&nbsp;</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-12-02 13:30:00+00:00",
+              "comment": "Help farshid on Portal Frontend development"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-12-04 17:01:00+00:00",
+              "comment": "review portal gateway and front end refeactor progress"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-05 17:02:00+00:00",
+              "comment": "review the configuration of portal gateway and deploy on dev vm"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-12-06 17:14:00+00:00",
+              "comment": "Review and debug portal code (help farshid and sina)"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1d 2h",
+              "time_spent_seconds": 36000,
+              "started": "2025-12-06 22:00:00+00:00",
+              "comment": "Fix and debug portal issues (help/replace farshid and sina)"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-08 14:28:00+00:00",
+              "comment": "team meeting on problems to run server on nimora"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-12-09 12:22:00+00:00",
+              "comment": "Nimora - dev portal code cleanup → migrate to production mode"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-09 13:19:00+00:00",
+              "comment": "investigate on reverse proxy setup in portal"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-10 16:37:00+00:00",
+              "comment": "Code review (Data science team)"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-10 16:38:00+00:00",
+              "comment": "Nimora code review meeting with Isar"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-10 16:39:00+00:00",
+              "comment": "Nimora code cleanup "
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-10 16:39:00+00:00",
+              "comment": "reasearch on best practices for portal"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-15 15:30:00+00:00",
+              "comment": "Software engineer Interview "
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-15 15:34:00+00:00",
+              "comment": "Meeting with Dr Khademi on development plan"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-12-15 16:01:00+00:00",
+              "comment": "Front end MR review"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-12-16 19:05:00+00:00",
+              "comment": "Front end code review and update dev portal"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-12-16 19:07:00+00:00",
+              "comment": "All env branch code review"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-17 14:33:00+00:00",
+              "comment": "Gateway virtual machine research"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-12-17 14:54:00+00:00",
+              "comment": "Portal front end code review"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-17 15:59:00+00:00",
+              "comment": "Read about keycloak and jwks authorization method"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-12-18 14:11:00+00:00",
+              "comment": "Portal - All env branch  Code review and fix"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-20 15:14:00+00:00",
+              "comment": "Resume Check Software Engineer position"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-20 15:19:00+00:00",
+              "comment": "Front end - Code review merge requests "
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-12-20 12:03:00+00:00",
+              "comment": "Meeting with Sina on Planning"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-21 12:11:00+00:00",
+              "comment": "Design meeting on Synchronous endpoint implementation in framework with Dr Khademi and Sina"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-28 10:51:00+00:00",
+              "comment": "Portal Frontend code review"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-27 10:53:00+00:00",
+              "comment": "Frontend code review"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2026-01-06 11:37:00+00:00",
+              "comment": "Hossain afrad Onboarding"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Discuss with Farshid about the SCT Web Application Backend development&nbsp;</p>\r\n",
+              "created": "2025-10-01 11:18:11.903000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Gitlab - Code reivew&nbsp;</p>\r\n",
+              "created": "2025-10-05 19:11:44.290000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Providing a list for all the servers and define the access groups.</p>\r\n",
+              "created": "2025-10-06 16:19:56.357000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">meeting with MR sayyadi</p>\r\n",
+              "created": "2025-10-07 14:27:54.867000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Fix SCT development branch problem to release the stable version without identity feature</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-10-07 14:28:54.367000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Saeed Samiei",
+              "body": "<p dir=\"auto\">Farshid Code review on nlp services getting Doc and docx file format</p>\r\n",
+              "created": "2025-10-07 14:29:52.020000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Code review SCT&nbsp;</p>\r\n",
+              "created": "2025-10-08 09:02:31.203000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Design Meeting - AI Module refactor</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-10-08 13:48:34.670000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Discussion with Mr Feli on&nbsp;his onboarding project.</p>\r\n",
+              "created": "2025-10-10 18:43:05.423000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Discuss the design issue on \"SSE heavy wheel size because of integration test outputs \"</p>\r\n",
+              "created": "2025-10-11 08:52:06.457000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">AI Module framework refactor design meeting with Sina.</p>\r\n",
+              "created": "2025-10-11 08:53:16.577000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Meeting on \"a problem to deploy an RC version on SSE\"</p>\r\n",
+              "created": "2025-10-12 13:15:04.633000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Task Review jira and gitlab</p>\r\n",
+              "created": "2025-10-12 13:15:42.937000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nJira Task Review for PLT and DS teams",
+              "created": "2025-10-19 16:10:07.490000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">document review</p>\r\n",
+              "created": "2025-10-21 12:50:38.153000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Review Platform tasks</p>\r\n",
+              "created": "2025-10-26 18:19:32.890000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Review Data Science tasks</p>\r\n",
+              "created": "2025-10-26 18:28:40.400000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nhelp team to prepare the production portal on Amin Server",
+              "created": "2025-10-28 12:04:35.177000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nSoftware discussion with team",
+              "created": "2025-11-08 04:41:07.870000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nPlatform task review",
+              "created": "2025-11-08 04:44:58.113000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nInvestigate and bug fix on Production services and portal",
+              "created": "2025-11-08 04:50:30.760000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nSoftware team discussions\n\n",
+              "created": "2025-11-08 04:52:24.457000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nResearch on gateway solutions\n\n",
+              "created": "2025-11-08 04:53:19.050000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nTest the APISIX and add it to AI MAKET project.\nNow it needs some wiring..",
+              "created": "2025-11-08 04:55:22.487000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nSetup keycloak and make the adjustment for the apisix integeration\nnext: make frontend compatible with the new endpoints",
+              "created": "2025-11-09 09:53:59.240000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nSearch on file management solutions, no solution is applicable.\nWrite a file managment service, merge it to other services behind apisix.\nGlue everything up together! \nCode an configurations is on [https://gitlab.bz91.ir/ai-market/ai-market-deploy|https://gitlab.bz91.ir/ai-market/ai-market-deploy]",
+              "created": "2025-11-09 21:06:15.327000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nfront-end code cleanup \n\n",
+              "created": "2025-11-15 14:09:47.513000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nfront-end code cleanup \n\n",
+              "created": "2025-11-15 14:10:03.593000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nrun new front end on dev server",
+              "created": "2025-11-15 14:10:33.367000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nfix AI Market bugs\ndeployment on dev machine ",
+              "created": "2025-11-16 15:41:31.957000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\ndiscuss on stress test implementation \nAnswer other implementaions related questions like failover llm service",
+              "created": "2025-11-19 12:06:17.493000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nAI Portal remove credentials from docker compose \nFix download endpoint bug \nDeploy new version on dev-portal",
+              "created": "2025-11-19 23:03:21.410000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nConsult on SCT application and Stress test implementation ",
+              "created": "2025-11-22 15:15:01.693000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nBug fix on APISIX configuration",
+              "created": "2025-11-22 15:18:26.933000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nAdd vision routes to dev portal",
+              "created": "2025-11-24 05:52:24.330000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nFarshid task review on dev-portal",
+              "created": "2025-11-24 05:53:08.260000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nStress test follow up and code reivew",
+              "created": "2025-11-24 05:55:39.500000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nTask review on Jira for both platform and Datascience teams",
+              "created": "2025-11-24 15:33:48.467000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nFix token policy on new portal",
+              "created": "2025-11-24 15:34:58.607000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nHelp farshid on Portal Login/Logout task",
+              "created": "2025-12-01 06:06:36.577000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nFollow up on new ATS on portal\n\n",
+              "created": "2025-12-01 06:07:21.717000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">debug and fix url issue for Nimora portal</p>\r\n",
+              "created": "2025-12-01 11:00:45.810000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Help farshid on keycloak setup&nbsp;</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-12-01 17:32:30.367000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nHelp farshid on Portal Frontend development",
+              "created": "2025-12-02 13:31:56.347000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nreview portal gateway and front end refeactor progress",
+              "created": "2025-12-06 17:02:09.323000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nreview the configuration of portal gateway and deploy on dev vm",
+              "created": "2025-12-06 17:02:58.023000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nReview and debug portal code (help farshid and sina)",
+              "created": "2025-12-06 17:15:35.227000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nFix and debug portal issues (help/replace farshid and sina)",
+              "created": "2025-12-07 22:01:29.530000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nFix and debug portal issues (help/replace farshid and sina)",
+              "created": "2025-12-08 14:24:33.550000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nteam meeting on problems to run server on nimora",
+              "created": "2025-12-08 14:33:30.973000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nNimora - dev portal code cleanup → migrate to production mode",
+              "created": "2025-12-09 12:24:02.393000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nNimora - dev portal code cleanup → migrate to production mode",
+              "created": "2025-12-09 12:24:43.730000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\ninvestigate on reverse proxy setup in portal",
+              "created": "2025-12-09 13:19:49.297000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nCode review (Data science team)",
+              "created": "2025-12-11 16:38:42.910000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nNimora code review meeting with Isar",
+              "created": "2025-12-11 16:39:21.027000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nNimora code cleanup ",
+              "created": "2025-12-11 16:39:41.363000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nreasearch on best practices for portal",
+              "created": "2025-12-11 16:41:24.853000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nSoftware engineer Interview ",
+              "created": "2025-12-15 15:34:00.810000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nMeeting with Dr Khademi on development plan",
+              "created": "2025-12-15 15:35:18.547000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nFront end MR review",
+              "created": "2025-12-15 16:01:58.570000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nFront end code review and update dev portal",
+              "created": "2025-12-16 19:07:23.087000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nAll env branch code review",
+              "created": "2025-12-16 19:08:13.487000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nGateway virtual machine research",
+              "created": "2025-12-17 14:33:48.800000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nPortal front end code review",
+              "created": "2025-12-17 14:55:43.013000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nRead about keycloak and jwks authorization method",
+              "created": "2025-12-17 16:00:44.207000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nPortal - All env branch  Code review and fix",
+              "created": "2025-12-18 14:12:27.057000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nResume Check Software Engineer position",
+              "created": "2025-12-20 15:16:41.367000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nFront end - Code review merge requests ",
+              "created": "2025-12-20 15:20:18.507000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nMeeting with Sina on Planning",
+              "created": "2025-12-21 12:04:18.657000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nDesign meeting on Synchronous endpoint implementation in framework with Dr Khademi and Sina",
+              "created": "2025-12-21 12:13:44.967000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nPortal Frontend code review",
+              "created": "2025-12-28 10:52:03.540000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nFrontend code review",
+              "created": "2025-12-28 10:53:30.973000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nHossain afrad Onboarding",
+              "created": "2026-01-06 11:38:27.363000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 781200,
+          "total_time_spent_formatted": "217h"
+        },
+        {
+          "issue_key": "PLT-934",
+          "issue_summary": "Team leading",
+          "assignee": "Saeed Samiei",
+          "reporter": "Saeed Samiei",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 40.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-01 11:01:30.027000+00:00",
+          "updated": "2026-01-26 15:10:34.177000+00:00",
+          "worklogs": [
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-01 11:15:00+00:00",
+              "comment": "<p dir=\"auto\">Task review for Mohammad hossein onboarding procsess.</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-01 12:45:00+00:00",
+              "comment": "<p dir=\"auto\">هماهنگی سازوکار دسترسی به پورتال با ایثار دکتر بزاز و آقای افراد و مکتوب کردن آن</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-10-06 16:17:00+00:00",
+              "comment": "<p dir=\"auto\">Meeting with dr bazzaz about team members productivities.</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-10-07 10:07:00+00:00",
+              "comment": "<p dir=\"auto\">Interview with Mr Feli</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-07 10:10:00+00:00",
+              "comment": "<p dir=\"auto\">Check and tick on Service Access Group&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-27 12:02:00+00:00",
+              "comment": "Meeting with Sina about team collaboration.\n\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-11-18 12:06:00+00:00",
+              "comment": "discuss with farshid on portal refactor plan"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-11-23 05:50:00+00:00",
+              "comment": "One on one meetig with Mr Baybordi "
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-11-24 20:22:00+00:00",
+              "comment": "Voice call with Dr Bazzaz on team productivity analysis\n\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-01 12:53:00+00:00",
+              "comment": "<p dir=\"auto\">Scrum team meetings conclusion with Navid and Dr Bazzaz</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-12-02 13:29:00+00:00",
+              "comment": "Meeting with Isar on Portal debugging issue"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-12-06 17:02:00+00:00",
+              "comment": "Interview with Mr.Khazaee"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-12-06 17:13:00+00:00",
+              "comment": "Meeting with teams on how to improve the Proactivity on out teams"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-12-08 14:27:00+00:00",
+              "comment": "meeting with sina and dr bazzaz on team performance "
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-11 16:42:00+00:00",
+              "comment": "Fill up Platform KPIs excel for AZAR"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "5h",
+              "time_spent_seconds": 18000,
+              "started": "2025-12-13 14:25:00+00:00",
+              "comment": "Team monthly analysis meeting with Navid Dr Bazzaz"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "4h 30m",
+              "time_spent_seconds": 16200,
+              "started": "2025-12-14 12:41:00+00:00",
+              "comment": "Meeting on process with Isar"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-16 19:04:00+00:00",
+              "comment": "On boarding meeting with Mohsen"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-12-18 14:12:00+00:00",
+              "comment": "Online meeting with Dr bazzaz on team management \n\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-12-18 17:14:00+00:00",
+              "comment": "Make a todo list for Isar off-boarding "
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-20 15:17:00+00:00",
+              "comment": "Scrum teams organization meeting with Navid and Dr Bazzaz"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-22 11:06:00+00:00",
+              "comment": "Meeting with sina on team management issues"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-12-23 11:08:00+00:00",
+              "comment": "Update the forms for offboarding Isar"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "5h",
+              "time_spent_seconds": 18000,
+              "started": "2025-12-24 13:04:00+00:00",
+              "comment": "Software engineer resume review "
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-24 13:05:00+00:00",
+              "comment": "Onboarding meeting with Mohammad Parvin"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-12-28 10:50:00+00:00",
+              "comment": "Isar Offboarding / Mohammad Parvin Onboarding "
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-27 10:53:00+00:00",
+              "comment": "Office placement meeting with Dr Bazzaz and Navid "
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2026-01-05 11:35:00+00:00",
+              "comment": "Telephone meeting with Dr Bazzaz on team management issues"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2026-01-06 11:38:00+00:00",
+              "comment": "Meeting with Dr bazzaz on team management issues"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Task review for Mohammad hossein onboarding procsess.</p>\r\n",
+              "created": "2025-10-01 11:16:26.170000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">هماهنگی سازوکار دسترسی به پورتال با ایثار دکتر بزاز و آقای افراد و مکتوب کردن آن</p>\r\n",
+              "created": "2025-10-01 12:46:16.553000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Meeting with dr bazzaz</p>\r\n",
+              "created": "2025-10-06 16:17:59.467000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Meeting with dr bazzaz about team memebers</p>\r\n",
+              "created": "2025-10-06 16:18:27.827000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Meeting with dr bazzaz about team members productivities.</p>\r\n",
+              "created": "2025-10-06 16:18:52.067000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Interview with Mr Feli</p>\r\n",
+              "created": "2025-10-07 10:08:16.070000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Check and tick on Service Access Group&nbsp;</p>\r\n",
+              "created": "2025-10-07 10:10:56.923000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nMeeting with Sina about team collaboration.\n\n",
+              "created": "2025-10-28 12:03:05.810000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\ndiscuss with farshid on portal refactor plan",
+              "created": "2025-11-19 12:07:07.377000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nOne on one meetig with Mr Baybordi ",
+              "created": "2025-11-24 05:51:24.363000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nVoice call with Dr Bazzaz on team productivity analysis\n\n",
+              "created": "2025-11-24 20:26:18.537000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Scrum team meetings conclusion with Navid and Dr Bazzaz</p>\r\n",
+              "created": "2025-12-01 12:54:43.287000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nMeeting with Isar on Portal debugging issue",
+              "created": "2025-12-02 13:30:35.720000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nInterview with Mr.Khazaee",
+              "created": "2025-12-06 17:03:53.183000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nMeeting with teams on how to improve the Proactivity on out teams",
+              "created": "2025-12-06 17:14:22.200000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nmeeting with sina and dr bazzaz on team performance ",
+              "created": "2025-12-08 14:28:04.603000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nFill up Platform KPIs excel for AZAR",
+              "created": "2025-12-11 16:43:41.190000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nTeam monthly analysis meeting with Navid Dr Bazzaz",
+              "created": "2025-12-13 14:28:28.557000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nMeeting on process with Isar",
+              "created": "2025-12-14 12:42:35.953000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nOn boarding meeting with Mohsen",
+              "created": "2025-12-16 19:05:42.123000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nOnline meeting with Dr bazzaz on team management \n\n",
+              "created": "2025-12-18 14:13:08.857000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nMake a todo list for Isar off-boarding ",
+              "created": "2025-12-18 17:14:56.590000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nScrum teams organization meeting with Navid and Dr Bazzaz",
+              "created": "2025-12-20 15:19:13.303000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nMeeting with sina on team management issues",
+              "created": "2025-12-23 11:07:36.607000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nUpdate the forms for offboarding Isar",
+              "created": "2025-12-23 11:08:54.670000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nSoftware engineer resume review ",
+              "created": "2025-12-24 13:05:16.570000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nOnboarding meeting with Mohammad Parvin",
+              "created": "2025-12-24 13:05:53.297000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nIsar Offboarding / Mohammad Parvin Onboarding ",
+              "created": "2025-12-28 10:51:35.157000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nOffice placement meeting with Dr Bazzaz and Navid ",
+              "created": "2025-12-28 10:55:20.070000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nTelephone meeting with Dr Bazzaz on team management issues",
+              "created": "2026-01-06 11:36:00.383000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nMeeting with Dr bazzaz on team management issues",
+              "created": "2026-01-06 11:39:02.157000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 216000,
+          "total_time_spent_formatted": "60h"
+        },
+        {
+          "issue_key": "PLT-933",
+          "issue_summary": "Product Managering",
+          "assignee": "Saeed Samiei",
+          "reporter": "Saeed Samiei",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 40.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-01 11:00:15.517000+00:00",
+          "updated": "2026-01-26 15:10:34.030000+00:00",
+          "worklogs": [
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-01 11:11:00+00:00",
+              "comment": "<p dir=\"auto\">Meeting with Dr. Bazzaz to discuss the new development plan and top priorities for the next two weeks.</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-01 12:46:00+00:00",
+              "comment": "<p dir=\"auto\">Review - Farebas Proposal</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-05 12:11:00+00:00",
+              "comment": "<p dir=\"auto\">Review and edit Farebas RFP</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-10-05 12:12:00+00:00",
+              "comment": "<p dir=\"auto\">Online meeting with Dr bazzaz on latest progress on tasks</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-10-11 08:53:00+00:00",
+              "comment": "<p dir=\"auto\">Review Mohammad Hossein's task on ASR Model comparison with other companies.</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-11 12:23:00+00:00",
+              "comment": "<p dir=\"auto\">Review and discuss&nbsp;Mohammad Hossein's tasks (QA)</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-11 12:27:00+00:00",
+              "comment": "<p dir=\"auto\">Meeting with Dr. Bazzaz, about QA and new team members.</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1d 30m",
+              "time_spent_seconds": 30600,
+              "started": "2025-10-19 16:02:00+00:00",
+              "comment": "<p dir=\"auto\">Meeting on product and process with Dr. Bazzaz, Navid, Dr Khademi.</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-10-19 16:06:00+00:00",
+              "comment": "<p dir=\"auto\">Meeting with Dr Bazzaz on problems in&nbsp;Product and Process.</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-10-21 12:46:00+00:00",
+              "comment": "<p dir=\"auto\">Explain the Kuberneteese test scaling factor experiment.</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-10-25 13:22:00+00:00",
+              "comment": "<p dir=\"auto\">Team planning for scaling factor report&nbsp;</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-31 07:30:00+00:00",
+              "comment": "<p dir=\"auto\">meeting with Dr bazzaz on product and team</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "5h 30m",
+              "time_spent_seconds": 19800,
+              "started": "2025-11-01 10:30:00+00:00",
+              "comment": "Meeting with Navid and Dr Bazzaz"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-11-02 14:30:00+00:00",
+              "comment": "Data science Task review"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-11-04 09:30:00+00:00",
+              "comment": "Out-site meeting with possible customer "
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-11-22 15:13:00+00:00",
+              "comment": "Meeting with navid "
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-12-13 14:28:00+00:00",
+              "comment": "Product managing meeting with Mr Hunter and Dr Bazzaz"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-14 14:01:00+00:00",
+              "comment": "Data science task review\n\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-15 16:04:00+00:00",
+              "comment": "make a todo list for development sajjad"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "7h",
+              "time_spent_seconds": 25200,
+              "started": "2025-12-17 14:27:00+00:00",
+              "comment": "Meeting with Dr bazzaz and Dr khademi on sajjad software development plan"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-12-21 12:10:00+00:00",
+              "comment": "Sajjad documentation review meeting with seyyed and sina"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-21 12:13:00+00:00",
+              "comment": "Meeting with Baybordi on his Access list Task"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Meeting with Dr. Bazzaz to discuss the new development plan and top priorities for the next two weeks.</p>\r\n",
+              "created": "2025-10-01 11:15:07.167000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Review - Farebas Proposal</p>\r\n",
+              "created": "2025-10-01 12:47:21.340000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Review and edit Farebas RFP</p>\r\n",
+              "created": "2025-10-05 12:12:02.127000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Online meeting with Dr bazzaz</p>\r\n",
+              "created": "2025-10-05 12:12:42.057000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Online meeting with Dr bazzaz on Latest progress on works</p>\r\n",
+              "created": "2025-10-05 12:13:10.097000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Online meeting with Dr bazzaz on latest progress on tasks</p>\r\n",
+              "created": "2025-10-05 12:13:35.243000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Review Mohammad Hossein's task on ASR Model comparison with other companies.</p>\r\n",
+              "created": "2025-10-11 08:55:17.537000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Review and discuss&nbsp;Mohammad Hossein's tasks (QA)</p>\r\n",
+              "created": "2025-10-11 12:26:55.207000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Meeting with Dr. Bazzaz, about QA and new team members.</p>\r\n",
+              "created": "2025-10-11 12:28:36.573000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Meeting on product and process with Dr. Bazzaz, Navid, Dr Khademi.</p>\r\n",
+              "created": "2025-10-19 16:04:35.633000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Meeting with Dr Bazzaz on problems in&nbsp;Product and Process.</p>\r\n",
+              "created": "2025-10-19 16:07:17.667000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Explain the Kuberneteese test scaling factor experiment.</p>\r\n",
+              "created": "2025-10-21 12:48:57.067000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Team planning for scaling factor report&nbsp;</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-10-25 13:23:38.017000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nmeeting with Dr bazzaz and Navid on product",
+              "created": "2025-11-08 04:37:13.453000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nmeeting with Dr bazzaz and Navid on product",
+              "created": "2025-11-08 04:42:34.100000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nMeeting with Navid and Dr Bazzaz",
+              "created": "2025-11-08 04:43:49.747000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nData science Task review",
+              "created": "2025-11-08 04:46:24.397000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nOut-site meeting with possible customer ",
+              "created": "2025-11-08 04:49:17.943000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">meeting with Dr bazzaz on product and team</p>\r\n",
+              "created": "2025-11-08 04:55:58.480000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nMeeting with navid ",
+              "created": "2025-11-22 15:13:47.553000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nProduct managing meeting with Mr Hunter and Dr Bazzaz",
+              "created": "2025-12-13 14:30:13.467000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nData science task review\n\n",
+              "created": "2025-12-14 14:03:48.170000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nmake a todo list for development sajjad",
+              "created": "2025-12-15 16:04:33.507000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nmake a todo list for development sajjad",
+              "created": "2025-12-15 16:04:55.543000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nMeeting with Dr bazzaz and Dr khademi on sajjad software development plan",
+              "created": "2025-12-17 14:28:25.643000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nSajjad documentation review meeting with seyyed and sina",
+              "created": "2025-12-21 12:11:50.020000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nMeeting with Baybordi on his Access list Task",
+              "created": "2025-12-21 12:14:37.073000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 210600,
+          "total_time_spent_formatted": "58h 30m"
+        }
+      ],
+      "all_issues": [
+        {
+          "issue_key": "PLT-937",
+          "issue_summary": "Scrum whiping",
+          "assignee": "Saeed Samiei",
+          "reporter": "Saeed Samiei",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 60.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-01T11:06:04.987000+00:00",
+          "updated": "2026-01-26T15:10:33.830000+00:00",
+          "worklogs": [
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-01T11:08:00+00:00",
+              "comment": "<p dir=\"auto\">Daily meeting</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-05T13:57:00+00:00",
+              "comment": "<p dir=\"auto\">Analyze and report work log for Platform team&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-06T05:30:00+00:00",
+              "comment": "<p dir=\"auto\">Sprint Review Meeting</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h 30m",
+              "time_spent_seconds": 9000,
+              "started": "2025-10-06T08:30:00+00:00",
+              "comment": "<p dir=\"auto\">Sprint Retro Meeting</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-06T11:30:00+00:00",
+              "comment": "<p dir=\"auto\">Sprint Planning meeting</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-10-07T19:00:00+00:00",
+              "comment": "<p dir=\"auto\">Daily Meeting&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-10-08T19:00:00+00:00",
+              "comment": "<p dir=\"auto\">Daily Meeting</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-11T08:49:00+00:00",
+              "comment": "<p dir=\"auto\">Daily Sprint Meeting</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-10-12T07:55:00+00:00",
+              "comment": "<p dir=\"auto\">Daily meeting</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1d 2h",
+              "time_spent_seconds": 36000,
+              "started": "2025-10-19T16:02:00+00:00",
+              "comment": "<p dir=\"auto\">Scrum meetings for Platform team</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "6h",
+              "time_spent_seconds": 21600,
+              "started": "2025-10-14T09:30:00+00:00",
+              "comment": "<p dir=\"auto\">Planning Meeting for Platform team</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "6h",
+              "time_spent_seconds": 21600,
+              "started": "2025-10-19T23:30:00+00:00",
+              "comment": "<p dir=\"auto\">Scrum meetings (review retro plan)</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "6h",
+              "time_spent_seconds": 21600,
+              "started": "2025-10-27T12:01:00+00:00",
+              "comment": "Scrum meetings"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1d 1h",
+              "time_spent_seconds": 32400,
+              "started": "2025-11-03T15:00:00+00:00",
+              "comment": "Scrum team meetings for Data science "
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "7h",
+              "time_spent_seconds": 25200,
+              "started": "2025-11-10T06:33:00+00:00",
+              "comment": "PLT team scrum meetings"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1d 1h",
+              "time_spent_seconds": 32400,
+              "started": "2025-11-17T15:08:00+00:00",
+              "comment": "Data science team scrum meetings"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "3h 30m",
+              "time_spent_seconds": 12600,
+              "started": "2025-11-18T12:02:00+00:00",
+              "comment": "daily meeting \nteam review meeting"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "45m",
+              "time_spent_seconds": 2700,
+              "started": "2025-11-22T15:12:00+00:00",
+              "comment": "scrum daily meeting\n\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-11-23T05:50:00+00:00",
+              "comment": "Daily scrum meeting"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-11-24T15:31:00+00:00",
+              "comment": "review platform team work logs and investigate on some tasks progress"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "7h 30m",
+              "time_spent_seconds": 27000,
+              "started": "2025-11-29T14:30:00+00:00",
+              "comment": "Platform team scrum planning"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-01T11:01:00+00:00",
+              "comment": "<p dir=\"auto\">platform team daily&nbsp;<br>\r\n&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-12-01T11:03:00+00:00",
+              "comment": "<p dir=\"auto\">data science scrum meeting (review)</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-12-01T12:34:00+00:00",
+              "comment": "<p dir=\"auto\">Retro</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-12-02T13:21:00+00:00",
+              "comment": "Data science Planning\n\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-02T13:22:00+00:00",
+              "comment": "Platform Daily meeting "
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-06T22:00:00+00:00",
+              "comment": "scrum plarform daily meeting"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "3h 30m",
+              "time_spent_seconds": 12600,
+              "started": "2025-12-08T14:24:00+00:00",
+              "comment": "Scrum review platform team meeting"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-12-09T12:20:00+00:00",
+              "comment": "Planning platform scrum meeting"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-12-14T07:27:00+00:00",
+              "comment": "daily meeting"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-15T15:29:00+00:00",
+              "comment": "Data science Review meeting "
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-15T15:35:00+00:00",
+              "comment": "Retro Meeting"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-16T19:03:00+00:00",
+              "comment": "Scrum daily meeting"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-12-18T16:42:00+00:00",
+              "comment": "Groom Backlog of Platfrom team"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-12-20T15:16:00+00:00",
+              "comment": "platform daily meeting "
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-21T12:10:00+00:00",
+              "comment": "Daily and pre-plan meeting Platform"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-12-22T11:04:00+00:00",
+              "comment": "Platform Review meeting "
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-12-22T11:07:00+00:00",
+              "comment": "Application and Platfrom team planning meetings"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-27T10:52:00+00:00",
+              "comment": "Daily Scrum meetings"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2026-01-05T12:47:00+00:00",
+              "comment": "Application team review meeting "
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2026-01-05T12:47:00+00:00",
+              "comment": "Platform team review meeting "
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2026-01-05T12:48:00+00:00",
+              "comment": "Application team Planning meeting "
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2026-01-05T12:48:00+00:00",
+              "comment": "Platform team review meeting "
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2026-01-06T11:36:00+00:00",
+              "comment": "Scrum Daily meeting for Datascience, Application and Platform teams."
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Daily meeting</p>\r\n",
+              "created": "2025-10-01T11:08:39.980000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Analyze and report work log for Platform team&nbsp;</p>\r\n",
+              "created": "2025-10-05T13:58:24.420000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Sprint Review Meeting</p>\r\n",
+              "created": "2025-10-06T16:15:11.133000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Sprint Retro Meeting</p>\r\n",
+              "created": "2025-10-06T16:16:04.597000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Sprint Planning meeting</p>\r\n",
+              "created": "2025-10-06T16:16:34.600000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Daily Meeting&nbsp;</p>\r\n",
+              "created": "2025-10-08T09:00:35.247000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Daily Meeting</p>\r\n",
+              "created": "2025-10-08T09:00:59.960000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Daily Sprint Meeting</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-10-11T08:49:37.220000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Daily meeting</p>\r\n",
+              "created": "2025-10-12T07:56:06.533000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Scrum meetings for Platform team</p>\r\n",
+              "created": "2025-10-19T16:02:42.323000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Planning Meeting for Platform team</p>\r\n",
+              "created": "2025-10-19T16:06:12.647000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n",
+              "created": "2025-10-21T11:14:16.723000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Scrum meetings (review retro plan)</p>\r\n",
+              "created": "2025-10-21T11:14:43.297000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nScrum meetings",
+              "created": "2025-10-28T12:01:45.307000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nScrum team meetings for Data science ",
+              "created": "2025-11-08T04:47:27.357000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nPLT team scrum meetings",
+              "created": "2025-11-11T06:35:00.290000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nData science team scrum meetings",
+              "created": "2025-11-17T15:09:27.400000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\ndaily meeting \nteam review meeting",
+              "created": "2025-11-19T12:03:53.997000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nscrum daily meeting\n\n",
+              "created": "2025-11-22T15:13:26.467000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nDaily scrum meeting",
+              "created": "2025-11-24T05:50:44.547000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nreview platform team work logs and investigate on some tasks progress",
+              "created": "2025-11-24T15:32:44.460000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nPlatform team scrum planning",
+              "created": "2025-12-01T06:05:02.563000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">platform team daily&nbsp;<br>\r\n&nbsp;</p>\r\n",
+              "created": "2025-12-01T11:02:49.573000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">data science scrum meeting (review)</p>\r\n",
+              "created": "2025-12-01T11:04:27.167000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Retro</p>\r\n",
+              "created": "2025-12-01T12:35:10.500000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nData science Planning\n\n",
+              "created": "2025-12-02T13:22:09.997000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nPlatform Daily meeting ",
+              "created": "2025-12-02T13:22:44.663000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nscrum plarform daily meeting",
+              "created": "2025-12-07T22:00:34.210000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nScrum review platform team meeting",
+              "created": "2025-12-08T14:27:28.540000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nPlanning platform scrum meeting",
+              "created": "2025-12-09T12:22:55.473000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\ndaily meeting",
+              "created": "2025-12-14T07:28:16.747000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\ndaily meeting",
+              "created": "2025-12-14T07:28:45.493000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nData science Review meeting ",
+              "created": "2025-12-15T15:30:00.777000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nRetro Meeting",
+              "created": "2025-12-15T15:35:52.900000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nScrum daily meeting",
+              "created": "2025-12-16T19:04:41.250000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nGroom Backlog of Platfrom team",
+              "created": "2025-12-18T16:43:23.023000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nplatform daily meeting ",
+              "created": "2025-12-20T15:17:12.860000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nDaily and pre-plan meeting Platform",
+              "created": "2025-12-21T12:10:54.930000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Navid Nouri",
+              "body": "<p dir=\"auto\">not whipped enough!</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-12-22T12:52:27.970000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nPlatform Review meeting ",
+              "created": "2025-12-23T11:06:44.627000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nApplication and Platfrom team planning meetings",
+              "created": "2025-12-23T11:08:12.873000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nDaily Scrum meetings",
+              "created": "2025-12-28T10:53:03.420000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nApplication team review meeting ",
+              "created": "2026-01-05T12:47:39.103000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nPlatform team review meeting ",
+              "created": "2026-01-05T12:47:58.957000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nApplication team Planning meeting ",
+              "created": "2026-01-05T12:48:26.063000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nPlatform team review meeting ",
+              "created": "2026-01-05T12:48:45.650000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nScrum Daily meeting for Datascience, Application and Platform teams.",
+              "created": "2026-01-06T11:37:26.783000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 456300,
+          "total_time_spent_formatted": "126h 45m"
+        },
+        {
+          "issue_key": "PLT-935",
+          "issue_summary": "Software engineering ",
+          "assignee": "Saeed Samiei",
+          "reporter": "Saeed Samiei",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 40.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-01T11:03:05.607000+00:00",
+          "updated": "2026-01-26T15:10:34.243000+00:00",
+          "worklogs": [
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-10-01T11:17:00+00:00",
+              "comment": "<p dir=\"auto\">Discuss with Farshid about the SCT Web Application Backend development&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-05T19:11:00+00:00",
+              "comment": "<p dir=\"auto\">Gitlab - Code reivew&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-06T16:19:00+00:00",
+              "comment": "<p dir=\"auto\">Providing a list for all the servers and define the access groups.</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-07T14:27:00+00:00",
+              "comment": "<p dir=\"auto\">meeting with MR sayyadi</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-07T14:27:00+00:00",
+              "comment": "<p dir=\"auto\">Fix SCT development branch problem to release the stable version without identity feature</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-08T09:02:00+00:00",
+              "comment": "<p dir=\"auto\">Code review SCT&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-08T13:47:00+00:00",
+              "comment": "<p dir=\"auto\">Design Meeting - AI Module refactor</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-10-10T18:40:00+00:00",
+              "comment": "<p dir=\"auto\">Discussion with Mr Feli on&nbsp;his onboarding project.</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-10-11T08:49:00+00:00",
+              "comment": "<p dir=\"auto\">Discuss the design issue on \"SSE heavy wheel size because of integration test outputs \"</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-11T08:52:00+00:00",
+              "comment": "<p dir=\"auto\">AI Module framework refactor design meeting with Sina.</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-10-12T13:13:00+00:00",
+              "comment": "<p dir=\"auto\">Meeting on \"a problem to deploy an RC version on SSE\"</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-10-12T13:15:00+00:00",
+              "comment": "<p dir=\"auto\">Task Review jira and gitlab</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-10-19T16:09:00+00:00",
+              "comment": "Jira Task Review for PLT and DS teams"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-21T12:49:00+00:00",
+              "comment": "<p dir=\"auto\">document review</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-10-26T18:19:00+00:00",
+              "comment": "<p dir=\"auto\">Review Platform tasks</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-26T18:28:00+00:00",
+              "comment": "<p dir=\"auto\">Review Data Science tasks</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "5h",
+              "time_spent_seconds": 18000,
+              "started": "2025-10-28T12:03:00+00:00",
+              "comment": "help team to prepare the production portal on Amin Server"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-11-01T11:00:00+00:00",
+              "comment": "Software discussion with team"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-11-02T08:30:00+00:00",
+              "comment": "Platform task review"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-11-04T14:30:00+00:00",
+              "comment": "Investigate and bug fix on Production services and portal"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-11-05T13:30:00+00:00",
+              "comment": "Software team discussions\n\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-11-06T14:30:00+00:00",
+              "comment": "Research on gateway solutions\n\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1d 2h",
+              "time_spent_seconds": 36000,
+              "started": "2025-11-07T04:53:00+00:00",
+              "comment": "Test the APISIX and add it to AI MAKET project.\nNow it needs some wiring.."
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1d 4h",
+              "time_spent_seconds": 43200,
+              "started": "2025-11-08T19:00:00+00:00",
+              "comment": "Setup keycloak and make the adjustment for the apisix integeration\nnext: make frontend compatible with the new endpoints"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1d 4h 30m",
+              "time_spent_seconds": 45000,
+              "started": "2025-11-09T20:00:00+00:00",
+              "comment": "Search on file management solutions, no solution is applicable.\nWrite a file managment service, merge it to other services behind apisix.\nGlue everything up together! \nCode an configurations is on [https://gitlab.bz91.ir/ai-market/ai-market-deploy|https://gitlab.bz91.ir/ai-market/ai-market-deploy]"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1d 2h",
+              "time_spent_seconds": 36000,
+              "started": "2025-11-13T18:30:00+00:00",
+              "comment": "front-end code cleanup \n\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "5h",
+              "time_spent_seconds": 18000,
+              "started": "2025-11-14T14:09:00+00:00",
+              "comment": "front-end code cleanup \n\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1d",
+              "time_spent_seconds": 28800,
+              "started": "2025-11-15T14:10:00+00:00",
+              "comment": "run new front end on dev server"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1d 1h 30m",
+              "time_spent_seconds": 34200,
+              "started": "2025-11-16T15:40:00+00:00",
+              "comment": "fix AI Market bugs\ndeployment on dev machine "
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-11-18T12:04:00+00:00",
+              "comment": "discuss on stress test implementation \nAnswer other implementaions related questions like failover llm service"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1d 4h",
+              "time_spent_seconds": 43200,
+              "started": "2025-11-18T23:02:00+00:00",
+              "comment": "AI Portal remove credentials from docker compose \nFix download endpoint bug \nDeploy new version on dev-portal"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-11-22T15:13:00+00:00",
+              "comment": "Consult on SCT application and Stress test implementation "
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-11-21T15:18:00+00:00",
+              "comment": "Bug fix on APISIX configuration"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-11-23T05:51:00+00:00",
+              "comment": "Add vision routes to dev portal"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-11-23T05:52:00+00:00",
+              "comment": "Farshid task review on dev-portal"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-11-23T05:53:00+00:00",
+              "comment": "Stress test follow up and code reivew"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-11-24T15:32:00+00:00",
+              "comment": "Task review on Jira for both platform and Datascience teams"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "3h 30m",
+              "time_spent_seconds": 12600,
+              "started": "2025-11-24T15:33:00+00:00",
+              "comment": "Fix token policy on new portal"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-11-30T06:05:00+00:00",
+              "comment": "Help farshid on Portal Login/Logout task"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-11-30T06:06:00+00:00",
+              "comment": "Follow up on new ATS on portal\n\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-01T11:00:00+00:00",
+              "comment": "<p dir=\"auto\">debug and fix url issue for Nimora portal</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-12-01T17:27:00+00:00",
+              "comment": "<p dir=\"auto\">Help farshid on keycloak setup&nbsp;</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-12-02T13:30:00+00:00",
+              "comment": "Help farshid on Portal Frontend development"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-12-04T17:01:00+00:00",
+              "comment": "review portal gateway and front end refeactor progress"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-05T17:02:00+00:00",
+              "comment": "review the configuration of portal gateway and deploy on dev vm"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-12-06T17:14:00+00:00",
+              "comment": "Review and debug portal code (help farshid and sina)"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1d 2h",
+              "time_spent_seconds": 36000,
+              "started": "2025-12-06T22:00:00+00:00",
+              "comment": "Fix and debug portal issues (help/replace farshid and sina)"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-08T14:28:00+00:00",
+              "comment": "team meeting on problems to run server on nimora"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-12-09T12:22:00+00:00",
+              "comment": "Nimora - dev portal code cleanup → migrate to production mode"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-09T13:19:00+00:00",
+              "comment": "investigate on reverse proxy setup in portal"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-10T16:37:00+00:00",
+              "comment": "Code review (Data science team)"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-10T16:38:00+00:00",
+              "comment": "Nimora code review meeting with Isar"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-10T16:39:00+00:00",
+              "comment": "Nimora code cleanup "
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-10T16:39:00+00:00",
+              "comment": "reasearch on best practices for portal"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-15T15:30:00+00:00",
+              "comment": "Software engineer Interview "
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-15T15:34:00+00:00",
+              "comment": "Meeting with Dr Khademi on development plan"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-12-15T16:01:00+00:00",
+              "comment": "Front end MR review"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-12-16T19:05:00+00:00",
+              "comment": "Front end code review and update dev portal"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-12-16T19:07:00+00:00",
+              "comment": "All env branch code review"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-17T14:33:00+00:00",
+              "comment": "Gateway virtual machine research"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-12-17T14:54:00+00:00",
+              "comment": "Portal front end code review"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-17T15:59:00+00:00",
+              "comment": "Read about keycloak and jwks authorization method"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-12-18T14:11:00+00:00",
+              "comment": "Portal - All env branch  Code review and fix"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-20T15:14:00+00:00",
+              "comment": "Resume Check Software Engineer position"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-20T15:19:00+00:00",
+              "comment": "Front end - Code review merge requests "
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-12-20T12:03:00+00:00",
+              "comment": "Meeting with Sina on Planning"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-21T12:11:00+00:00",
+              "comment": "Design meeting on Synchronous endpoint implementation in framework with Dr Khademi and Sina"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-28T10:51:00+00:00",
+              "comment": "Portal Frontend code review"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-27T10:53:00+00:00",
+              "comment": "Frontend code review"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2026-01-06T11:37:00+00:00",
+              "comment": "Hossain afrad Onboarding"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Discuss with Farshid about the SCT Web Application Backend development&nbsp;</p>\r\n",
+              "created": "2025-10-01T11:18:11.903000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Gitlab - Code reivew&nbsp;</p>\r\n",
+              "created": "2025-10-05T19:11:44.290000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Providing a list for all the servers and define the access groups.</p>\r\n",
+              "created": "2025-10-06T16:19:56.357000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">meeting with MR sayyadi</p>\r\n",
+              "created": "2025-10-07T14:27:54.867000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Fix SCT development branch problem to release the stable version without identity feature</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-10-07T14:28:54.367000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Saeed Samiei",
+              "body": "<p dir=\"auto\">Farshid Code review on nlp services getting Doc and docx file format</p>\r\n",
+              "created": "2025-10-07T14:29:52.020000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Code review SCT&nbsp;</p>\r\n",
+              "created": "2025-10-08T09:02:31.203000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Design Meeting - AI Module refactor</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-10-08T13:48:34.670000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Discussion with Mr Feli on&nbsp;his onboarding project.</p>\r\n",
+              "created": "2025-10-10T18:43:05.423000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Discuss the design issue on \"SSE heavy wheel size because of integration test outputs \"</p>\r\n",
+              "created": "2025-10-11T08:52:06.457000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">AI Module framework refactor design meeting with Sina.</p>\r\n",
+              "created": "2025-10-11T08:53:16.577000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Meeting on \"a problem to deploy an RC version on SSE\"</p>\r\n",
+              "created": "2025-10-12T13:15:04.633000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Task Review jira and gitlab</p>\r\n",
+              "created": "2025-10-12T13:15:42.937000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nJira Task Review for PLT and DS teams",
+              "created": "2025-10-19T16:10:07.490000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">document review</p>\r\n",
+              "created": "2025-10-21T12:50:38.153000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Review Platform tasks</p>\r\n",
+              "created": "2025-10-26T18:19:32.890000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Review Data Science tasks</p>\r\n",
+              "created": "2025-10-26T18:28:40.400000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nhelp team to prepare the production portal on Amin Server",
+              "created": "2025-10-28T12:04:35.177000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nSoftware discussion with team",
+              "created": "2025-11-08T04:41:07.870000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nPlatform task review",
+              "created": "2025-11-08T04:44:58.113000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nInvestigate and bug fix on Production services and portal",
+              "created": "2025-11-08T04:50:30.760000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nSoftware team discussions\n\n",
+              "created": "2025-11-08T04:52:24.457000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nResearch on gateway solutions\n\n",
+              "created": "2025-11-08T04:53:19.050000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nTest the APISIX and add it to AI MAKET project.\nNow it needs some wiring..",
+              "created": "2025-11-08T04:55:22.487000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nSetup keycloak and make the adjustment for the apisix integeration\nnext: make frontend compatible with the new endpoints",
+              "created": "2025-11-09T09:53:59.240000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nSearch on file management solutions, no solution is applicable.\nWrite a file managment service, merge it to other services behind apisix.\nGlue everything up together! \nCode an configurations is on [https://gitlab.bz91.ir/ai-market/ai-market-deploy|https://gitlab.bz91.ir/ai-market/ai-market-deploy]",
+              "created": "2025-11-09T21:06:15.327000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nfront-end code cleanup \n\n",
+              "created": "2025-11-15T14:09:47.513000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nfront-end code cleanup \n\n",
+              "created": "2025-11-15T14:10:03.593000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nrun new front end on dev server",
+              "created": "2025-11-15T14:10:33.367000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nfix AI Market bugs\ndeployment on dev machine ",
+              "created": "2025-11-16T15:41:31.957000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\ndiscuss on stress test implementation \nAnswer other implementaions related questions like failover llm service",
+              "created": "2025-11-19T12:06:17.493000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nAI Portal remove credentials from docker compose \nFix download endpoint bug \nDeploy new version on dev-portal",
+              "created": "2025-11-19T23:03:21.410000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nConsult on SCT application and Stress test implementation ",
+              "created": "2025-11-22T15:15:01.693000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nBug fix on APISIX configuration",
+              "created": "2025-11-22T15:18:26.933000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nAdd vision routes to dev portal",
+              "created": "2025-11-24T05:52:24.330000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nFarshid task review on dev-portal",
+              "created": "2025-11-24T05:53:08.260000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nStress test follow up and code reivew",
+              "created": "2025-11-24T05:55:39.500000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nTask review on Jira for both platform and Datascience teams",
+              "created": "2025-11-24T15:33:48.467000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nFix token policy on new portal",
+              "created": "2025-11-24T15:34:58.607000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nHelp farshid on Portal Login/Logout task",
+              "created": "2025-12-01T06:06:36.577000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nFollow up on new ATS on portal\n\n",
+              "created": "2025-12-01T06:07:21.717000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">debug and fix url issue for Nimora portal</p>\r\n",
+              "created": "2025-12-01T11:00:45.810000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Help farshid on keycloak setup&nbsp;</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-12-01T17:32:30.367000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nHelp farshid on Portal Frontend development",
+              "created": "2025-12-02T13:31:56.347000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nreview portal gateway and front end refeactor progress",
+              "created": "2025-12-06T17:02:09.323000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nreview the configuration of portal gateway and deploy on dev vm",
+              "created": "2025-12-06T17:02:58.023000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nReview and debug portal code (help farshid and sina)",
+              "created": "2025-12-06T17:15:35.227000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nFix and debug portal issues (help/replace farshid and sina)",
+              "created": "2025-12-07T22:01:29.530000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nFix and debug portal issues (help/replace farshid and sina)",
+              "created": "2025-12-08T14:24:33.550000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nteam meeting on problems to run server on nimora",
+              "created": "2025-12-08T14:33:30.973000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nNimora - dev portal code cleanup → migrate to production mode",
+              "created": "2025-12-09T12:24:02.393000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nNimora - dev portal code cleanup → migrate to production mode",
+              "created": "2025-12-09T12:24:43.730000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\ninvestigate on reverse proxy setup in portal",
+              "created": "2025-12-09T13:19:49.297000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nCode review (Data science team)",
+              "created": "2025-12-11T16:38:42.910000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nNimora code review meeting with Isar",
+              "created": "2025-12-11T16:39:21.027000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nNimora code cleanup ",
+              "created": "2025-12-11T16:39:41.363000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nreasearch on best practices for portal",
+              "created": "2025-12-11T16:41:24.853000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nSoftware engineer Interview ",
+              "created": "2025-12-15T15:34:00.810000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nMeeting with Dr Khademi on development plan",
+              "created": "2025-12-15T15:35:18.547000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nFront end MR review",
+              "created": "2025-12-15T16:01:58.570000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nFront end code review and update dev portal",
+              "created": "2025-12-16T19:07:23.087000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nAll env branch code review",
+              "created": "2025-12-16T19:08:13.487000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nGateway virtual machine research",
+              "created": "2025-12-17T14:33:48.800000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nPortal front end code review",
+              "created": "2025-12-17T14:55:43.013000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nRead about keycloak and jwks authorization method",
+              "created": "2025-12-17T16:00:44.207000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nPortal - All env branch  Code review and fix",
+              "created": "2025-12-18T14:12:27.057000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nResume Check Software Engineer position",
+              "created": "2025-12-20T15:16:41.367000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nFront end - Code review merge requests ",
+              "created": "2025-12-20T15:20:18.507000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nMeeting with Sina on Planning",
+              "created": "2025-12-21T12:04:18.657000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nDesign meeting on Synchronous endpoint implementation in framework with Dr Khademi and Sina",
+              "created": "2025-12-21T12:13:44.967000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nPortal Frontend code review",
+              "created": "2025-12-28T10:52:03.540000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nFrontend code review",
+              "created": "2025-12-28T10:53:30.973000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nHossain afrad Onboarding",
+              "created": "2026-01-06T11:38:27.363000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 781200,
+          "total_time_spent_formatted": "217h"
+        },
+        {
+          "issue_key": "PLT-934",
+          "issue_summary": "Team leading",
+          "assignee": "Saeed Samiei",
+          "reporter": "Saeed Samiei",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 40.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-01T11:01:30.027000+00:00",
+          "updated": "2026-01-26T15:10:34.177000+00:00",
+          "worklogs": [
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-01T11:15:00+00:00",
+              "comment": "<p dir=\"auto\">Task review for Mohammad hossein onboarding procsess.</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-01T12:45:00+00:00",
+              "comment": "<p dir=\"auto\">هماهنگی سازوکار دسترسی به پورتال با ایثار دکتر بزاز و آقای افراد و مکتوب کردن آن</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-10-06T16:17:00+00:00",
+              "comment": "<p dir=\"auto\">Meeting with dr bazzaz about team members productivities.</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-10-07T10:07:00+00:00",
+              "comment": "<p dir=\"auto\">Interview with Mr Feli</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-07T10:10:00+00:00",
+              "comment": "<p dir=\"auto\">Check and tick on Service Access Group&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-27T12:02:00+00:00",
+              "comment": "Meeting with Sina about team collaboration.\n\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-11-18T12:06:00+00:00",
+              "comment": "discuss with farshid on portal refactor plan"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-11-23T05:50:00+00:00",
+              "comment": "One on one meetig with Mr Baybordi "
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-11-24T20:22:00+00:00",
+              "comment": "Voice call with Dr Bazzaz on team productivity analysis\n\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-01T12:53:00+00:00",
+              "comment": "<p dir=\"auto\">Scrum team meetings conclusion with Navid and Dr Bazzaz</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-12-02T13:29:00+00:00",
+              "comment": "Meeting with Isar on Portal debugging issue"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-12-06T17:02:00+00:00",
+              "comment": "Interview with Mr.Khazaee"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-12-06T17:13:00+00:00",
+              "comment": "Meeting with teams on how to improve the Proactivity on out teams"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-12-08T14:27:00+00:00",
+              "comment": "meeting with sina and dr bazzaz on team performance "
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-11T16:42:00+00:00",
+              "comment": "Fill up Platform KPIs excel for AZAR"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "5h",
+              "time_spent_seconds": 18000,
+              "started": "2025-12-13T14:25:00+00:00",
+              "comment": "Team monthly analysis meeting with Navid Dr Bazzaz"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "4h 30m",
+              "time_spent_seconds": 16200,
+              "started": "2025-12-14T12:41:00+00:00",
+              "comment": "Meeting on process with Isar"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-16T19:04:00+00:00",
+              "comment": "On boarding meeting with Mohsen"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-12-18T14:12:00+00:00",
+              "comment": "Online meeting with Dr bazzaz on team management \n\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-12-18T17:14:00+00:00",
+              "comment": "Make a todo list for Isar off-boarding "
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-20T15:17:00+00:00",
+              "comment": "Scrum teams organization meeting with Navid and Dr Bazzaz"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-22T11:06:00+00:00",
+              "comment": "Meeting with sina on team management issues"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-12-23T11:08:00+00:00",
+              "comment": "Update the forms for offboarding Isar"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "5h",
+              "time_spent_seconds": 18000,
+              "started": "2025-12-24T13:04:00+00:00",
+              "comment": "Software engineer resume review "
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-24T13:05:00+00:00",
+              "comment": "Onboarding meeting with Mohammad Parvin"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-12-28T10:50:00+00:00",
+              "comment": "Isar Offboarding / Mohammad Parvin Onboarding "
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-27T10:53:00+00:00",
+              "comment": "Office placement meeting with Dr Bazzaz and Navid "
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2026-01-05T11:35:00+00:00",
+              "comment": "Telephone meeting with Dr Bazzaz on team management issues"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2026-01-06T11:38:00+00:00",
+              "comment": "Meeting with Dr bazzaz on team management issues"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Task review for Mohammad hossein onboarding procsess.</p>\r\n",
+              "created": "2025-10-01T11:16:26.170000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">هماهنگی سازوکار دسترسی به پورتال با ایثار دکتر بزاز و آقای افراد و مکتوب کردن آن</p>\r\n",
+              "created": "2025-10-01T12:46:16.553000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Meeting with dr bazzaz</p>\r\n",
+              "created": "2025-10-06T16:17:59.467000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Meeting with dr bazzaz about team memebers</p>\r\n",
+              "created": "2025-10-06T16:18:27.827000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Meeting with dr bazzaz about team members productivities.</p>\r\n",
+              "created": "2025-10-06T16:18:52.067000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Interview with Mr Feli</p>\r\n",
+              "created": "2025-10-07T10:08:16.070000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Check and tick on Service Access Group&nbsp;</p>\r\n",
+              "created": "2025-10-07T10:10:56.923000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nMeeting with Sina about team collaboration.\n\n",
+              "created": "2025-10-28T12:03:05.810000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\ndiscuss with farshid on portal refactor plan",
+              "created": "2025-11-19T12:07:07.377000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nOne on one meetig with Mr Baybordi ",
+              "created": "2025-11-24T05:51:24.363000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nVoice call with Dr Bazzaz on team productivity analysis\n\n",
+              "created": "2025-11-24T20:26:18.537000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Scrum team meetings conclusion with Navid and Dr Bazzaz</p>\r\n",
+              "created": "2025-12-01T12:54:43.287000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nMeeting with Isar on Portal debugging issue",
+              "created": "2025-12-02T13:30:35.720000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nInterview with Mr.Khazaee",
+              "created": "2025-12-06T17:03:53.183000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nMeeting with teams on how to improve the Proactivity on out teams",
+              "created": "2025-12-06T17:14:22.200000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nmeeting with sina and dr bazzaz on team performance ",
+              "created": "2025-12-08T14:28:04.603000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nFill up Platform KPIs excel for AZAR",
+              "created": "2025-12-11T16:43:41.190000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nTeam monthly analysis meeting with Navid Dr Bazzaz",
+              "created": "2025-12-13T14:28:28.557000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nMeeting on process with Isar",
+              "created": "2025-12-14T12:42:35.953000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nOn boarding meeting with Mohsen",
+              "created": "2025-12-16T19:05:42.123000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nOnline meeting with Dr bazzaz on team management \n\n",
+              "created": "2025-12-18T14:13:08.857000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nMake a todo list for Isar off-boarding ",
+              "created": "2025-12-18T17:14:56.590000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nScrum teams organization meeting with Navid and Dr Bazzaz",
+              "created": "2025-12-20T15:19:13.303000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nMeeting with sina on team management issues",
+              "created": "2025-12-23T11:07:36.607000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nUpdate the forms for offboarding Isar",
+              "created": "2025-12-23T11:08:54.670000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nSoftware engineer resume review ",
+              "created": "2025-12-24T13:05:16.570000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nOnboarding meeting with Mohammad Parvin",
+              "created": "2025-12-24T13:05:53.297000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nIsar Offboarding / Mohammad Parvin Onboarding ",
+              "created": "2025-12-28T10:51:35.157000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nOffice placement meeting with Dr Bazzaz and Navid ",
+              "created": "2025-12-28T10:55:20.070000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nTelephone meeting with Dr Bazzaz on team management issues",
+              "created": "2026-01-06T11:36:00.383000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nMeeting with Dr bazzaz on team management issues",
+              "created": "2026-01-06T11:39:02.157000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 216000,
+          "total_time_spent_formatted": "60h"
+        },
+        {
+          "issue_key": "PLT-933",
+          "issue_summary": "Product Managering",
+          "assignee": "Saeed Samiei",
+          "reporter": "Saeed Samiei",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 40.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-01T11:00:15.517000+00:00",
+          "updated": "2026-01-26T15:10:34.030000+00:00",
+          "worklogs": [
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-01T11:11:00+00:00",
+              "comment": "<p dir=\"auto\">Meeting with Dr. Bazzaz to discuss the new development plan and top priorities for the next two weeks.</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-01T12:46:00+00:00",
+              "comment": "<p dir=\"auto\">Review - Farebas Proposal</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-05T12:11:00+00:00",
+              "comment": "<p dir=\"auto\">Review and edit Farebas RFP</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-10-05T12:12:00+00:00",
+              "comment": "<p dir=\"auto\">Online meeting with Dr bazzaz on latest progress on tasks</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-10-11T08:53:00+00:00",
+              "comment": "<p dir=\"auto\">Review Mohammad Hossein's task on ASR Model comparison with other companies.</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-11T12:23:00+00:00",
+              "comment": "<p dir=\"auto\">Review and discuss&nbsp;Mohammad Hossein's tasks (QA)</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-11T12:27:00+00:00",
+              "comment": "<p dir=\"auto\">Meeting with Dr. Bazzaz, about QA and new team members.</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1d 30m",
+              "time_spent_seconds": 30600,
+              "started": "2025-10-19T16:02:00+00:00",
+              "comment": "<p dir=\"auto\">Meeting on product and process with Dr. Bazzaz, Navid, Dr Khademi.</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-10-19T16:06:00+00:00",
+              "comment": "<p dir=\"auto\">Meeting with Dr Bazzaz on problems in&nbsp;Product and Process.</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-10-21T12:46:00+00:00",
+              "comment": "<p dir=\"auto\">Explain the Kuberneteese test scaling factor experiment.</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-10-25T13:22:00+00:00",
+              "comment": "<p dir=\"auto\">Team planning for scaling factor report&nbsp;</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-31T07:30:00+00:00",
+              "comment": "<p dir=\"auto\">meeting with Dr bazzaz on product and team</p>\r\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "5h 30m",
+              "time_spent_seconds": 19800,
+              "started": "2025-11-01T10:30:00+00:00",
+              "comment": "Meeting with Navid and Dr Bazzaz"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-11-02T14:30:00+00:00",
+              "comment": "Data science Task review"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-11-04T09:30:00+00:00",
+              "comment": "Out-site meeting with possible customer "
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-11-22T15:13:00+00:00",
+              "comment": "Meeting with navid "
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-12-13T14:28:00+00:00",
+              "comment": "Product managing meeting with Mr Hunter and Dr Bazzaz"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-14T14:01:00+00:00",
+              "comment": "Data science task review\n\n"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-15T16:04:00+00:00",
+              "comment": "make a todo list for development sajjad"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "7h",
+              "time_spent_seconds": 25200,
+              "started": "2025-12-17T14:27:00+00:00",
+              "comment": "Meeting with Dr bazzaz and Dr khademi on sajjad software development plan"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-12-21T12:10:00+00:00",
+              "comment": "Sajjad documentation review meeting with seyyed and sina"
+            },
+            {
+              "author": "Saeed Samiei",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-21T12:13:00+00:00",
+              "comment": "Meeting with Baybordi on his Access list Task"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Meeting with Dr. Bazzaz to discuss the new development plan and top priorities for the next two weeks.</p>\r\n",
+              "created": "2025-10-01T11:15:07.167000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Review - Farebas Proposal</p>\r\n",
+              "created": "2025-10-01T12:47:21.340000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Review and edit Farebas RFP</p>\r\n",
+              "created": "2025-10-05T12:12:02.127000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Online meeting with Dr bazzaz</p>\r\n",
+              "created": "2025-10-05T12:12:42.057000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Online meeting with Dr bazzaz on Latest progress on works</p>\r\n",
+              "created": "2025-10-05T12:13:10.097000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Online meeting with Dr bazzaz on latest progress on tasks</p>\r\n",
+              "created": "2025-10-05T12:13:35.243000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Review Mohammad Hossein's task on ASR Model comparison with other companies.</p>\r\n",
+              "created": "2025-10-11T08:55:17.537000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Review and discuss&nbsp;Mohammad Hossein's tasks (QA)</p>\r\n",
+              "created": "2025-10-11T12:26:55.207000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Meeting with Dr. Bazzaz, about QA and new team members.</p>\r\n",
+              "created": "2025-10-11T12:28:36.573000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Meeting on product and process with Dr. Bazzaz, Navid, Dr Khademi.</p>\r\n",
+              "created": "2025-10-19T16:04:35.633000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Meeting with Dr Bazzaz on problems in&nbsp;Product and Process.</p>\r\n",
+              "created": "2025-10-19T16:07:17.667000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Explain the Kuberneteese test scaling factor experiment.</p>\r\n",
+              "created": "2025-10-21T12:48:57.067000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">Team planning for scaling factor report&nbsp;</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-10-25T13:23:38.017000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nmeeting with Dr bazzaz and Navid on product",
+              "created": "2025-11-08T04:37:13.453000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nmeeting with Dr bazzaz and Navid on product",
+              "created": "2025-11-08T04:42:34.100000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nMeeting with Navid and Dr Bazzaz",
+              "created": "2025-11-08T04:43:49.747000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nData science Task review",
+              "created": "2025-11-08T04:46:24.397000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nOut-site meeting with possible customer ",
+              "created": "2025-11-08T04:49:17.943000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\n<p dir=\"auto\">meeting with Dr bazzaz on product and team</p>\r\n",
+              "created": "2025-11-08T04:55:58.480000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nMeeting with navid ",
+              "created": "2025-11-22T15:13:47.553000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nProduct managing meeting with Mr Hunter and Dr Bazzaz",
+              "created": "2025-12-13T14:30:13.467000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nData science task review\n\n",
+              "created": "2025-12-14T14:03:48.170000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nmake a todo list for development sajjad",
+              "created": "2025-12-15T16:04:33.507000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nmake a todo list for development sajjad",
+              "created": "2025-12-15T16:04:55.543000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nMeeting with Dr bazzaz and Dr khademi on sajjad software development plan",
+              "created": "2025-12-17T14:28:25.643000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nSajjad documentation review meeting with seyyed and sina",
+              "created": "2025-12-21T12:11:50.020000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Saeed Samiei:\nMeeting with Baybordi on his Access list Task",
+              "created": "2025-12-21T12:14:37.073000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 210600,
+          "total_time_spent_formatted": "58h 30m"
+        }
+      ],
+      "overall_quality_score": 45.0,
+      "total_time_spent": 1664100,
+      "total_time_spent_formatted": "462h 15m"
+    }
+  ]
+}

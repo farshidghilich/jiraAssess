@@ -1,0 +1,579 @@
+{
+  "metadata": {
+    "timestamp": "20251026_192109",
+    "project": "DS",
+    "sprint": null,
+    "user": "Payam Saemi",
+    "total_issues": 3,
+    "issues_with_problems": 1
+  },
+  "user_reports": [
+    {
+      "username": "Payam Saemi",
+      "email": null,
+      "total_issues": 3,
+      "issues_with_problems": 1,
+      "quality_issues": [
+        {
+          "issue_key": "DS-966",
+          "issue_summary": "review sajad documents",
+          "assignee": "Payam Saemi",
+          "reporter": "Payam Saemi",
+          "status": "Done",
+          "priority": "Highest",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-13 12:49:07.563000+00:00",
+          "updated": "2025-10-20 05:09:47.497000+00:00",
+          "worklogs": [
+            {
+              "author": "Payam Saemi",
+              "time_spent": "5h",
+              "time_spent_seconds": 18000,
+              "started": "2025-10-14 07:02:00+00:00",
+              "comment": "<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: بررسی و ریویو مستندات فارسی سجاد و ارسال فیدبک برای آقای محمدزاده&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Payam Saemi",
+              "time_spent": "7h",
+              "time_spent_seconds": 25200,
+              "started": "2025-10-14 12:35:00+00:00",
+              "comment": "<p dir=\"auto\"><span style=\"background-color:#ecf0f1\">کاری که کردم: بررسی و ریویو مستندات فارسی سجاد و ارسال فیدبک برای آقای محمدزاده&nbsp;</span></p>\r\n"
+            },
+            {
+              "author": "Payam Saemi",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-10-15 09:06:00+00:00",
+              "comment": "<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: نوشتن فیدبک و&nbsp; ریویو</p>\r\n"
+            },
+            {
+              "author": "Payam Saemi",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-15 12:34:00+00:00",
+              "comment": "<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: ریویو و فیدبک</p>\r\n"
+            },
+            {
+              "author": "Payam Saemi",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-10-18 10:24:00+00:00",
+              "comment": "<p dir=\"auto\">کاری که کردم : ریویو و فیدبک</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: بررسی و ریویو مستندات فارسی سجاد و ارسال فیدبک برای آقای محمدزاده&nbsp;</p>\r\n",
+              "created": "2025-10-14 07:05:43.117000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\"><span style=\"background-color:#ecf0f1\">کاری که کردم: بررسی و ریویو مستندات فارسی سجاد و ارسال فیدبک برای آقای محمدزاده&nbsp;</span></p>\r\n",
+              "created": "2025-10-14 12:35:40.260000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: نوشتن فیدبک و&nbsp; ریویو</p>\r\n",
+              "created": "2025-10-15 09:08:10.790000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: ریویو و فیدبک</p>\r\n",
+              "created": "2025-10-15 12:34:26.893000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\">کاری که کردم : ریویو و فیدبک</p>\r\n",
+              "created": "2025-10-18 10:25:06.400000+00:00",
+              "updated": null
+            },
+            {
+              "author": "MRM",
+              "body": "<p dir=\"auto\">The task is approved</p>\r\n",
+              "created": "2025-10-20 05:09:43.207000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 79200,
+          "total_time_spent_formatted": "22h"
+        }
+      ],
+      "all_issues": [
+        {
+          "issue_key": "DS-980",
+          "issue_summary": "Split - As Sajjad data scientist, I want to read the model analysis for SSE model so that I can understand where the model performs well and where it has weaknesses",
+          "assignee": "Payam Saemi",
+          "reporter": "Parisa Absavaran",
+          "status": "In Progress",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": true,
+          "missing_fields": [],
+          "quality_score": 100.0,
+          "issues_found": [],
+          "created": "2025-10-19 11:52:49.137000+00:00",
+          "updated": "2025-10-26 12:36:29.373000+00:00",
+          "worklogs": [
+            {
+              "author": "Payam Saemi",
+              "time_spent": "2h 30m",
+              "time_spent_seconds": 9000,
+              "started": "2025-10-26 12:35:00+00:00",
+              "comment": "<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: گوش دادن به صوت های یوتوبی مشکوک و درست و یادداشت&nbsp; الگوهای تکرار شونده<br>\r\nقدم بعدی: نوشتن داکیومنت آنالیز</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">بنظر بنده خروجی تسک قبلی که دی او ار این تسک را تعریف میکند از استاندارد های کافی برای شروع برخوردار نیست&nbsp;<br>\r\nمگر اینکه با خانم آبسواران جلسه ای برگزار بشه که ابهام های پیش آمده شفاف سازی شود</p>\r\n",
+              "created": "2025-10-20 12:25:27.347000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">DOR به علت لوکال بودن آدرس ها در جیسون قابل پاس نشده است</p>\r\n",
+              "created": "2025-10-25 05:50:26.103000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: گوش دادن به صوت های یوتوبی مشکوک و درست و یادداشت&nbsp; الگوهای تکرار شونده<br>\r\nقدم بعدی: نوشتن داکیومنت آنالیز</p>\r\n",
+              "created": "2025-10-26 12:36:29.373000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 9000,
+          "total_time_spent_formatted": "2h 30m"
+        },
+        {
+          "issue_key": "DS-976",
+          "issue_summary": "Correction of Persian documents of Sajjad",
+          "assignee": "Payam Saemi",
+          "reporter": "Payam Saemi",
+          "status": "In Progress",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": true,
+          "missing_fields": [],
+          "quality_score": 100.0,
+          "issues_found": [],
+          "created": "2025-10-19 11:22:50.577000+00:00",
+          "updated": "2025-10-26 12:13:40.793000+00:00",
+          "worklogs": [
+            {
+              "author": "Payam Saemi",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-10-22 08:22:00+00:00",
+              "comment": "<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: تا حد امکان تمام کلمات هوش مصنوعی را به یادگیری ماشین تبدیل کردم (یه سری هاش به دلایلی انجام نشد به علت md بودن متن ها)</p>\r\n\r\n<p dir=\"auto\" style=\"text-align:right\">زمان صرف شد: 4 h</p>\r\n"
+            },
+            {
+              "author": "Payam Saemi",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-10-25 10:38:00+00:00",
+              "comment": "<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: نوشتن ترجمه مناسب برای کلمات، نوشتن و اصلاح ایرادها<br>\r\nتبدیل کلمه پلتفرم به سکو</p>\r\n"
+            },
+            {
+              "author": "Payam Saemi",
+              "time_spent": "1h 15m",
+              "time_spent_seconds": 4500,
+              "started": "2025-10-26 06:16:00+00:00",
+              "comment": "<p dir=\"auto\">کاری که کردم: تمام کلمه های پلتفرم به سکو تبدیل شد</p>\r\n"
+            },
+            {
+              "author": "Payam Saemi",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-10-26 06:27:00+00:00",
+              "comment": "<p dir=\"auto\">کاری که کردم: اصلاح و تکمیل تعریف سکو و سامانه سجاد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">در انتظار تایید یا رد فیدبک های داده شده</p>\r\n",
+              "created": "2025-10-20 12:25:43.860000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: تا حد امکان تمام کلمات هوش مصنوعی را به یادگیری ماشین تبدیل کردم (یه سری هاش به دلایلی انجام نشد به علت md بودن متن ها)</p>\r\n\r\n<p dir=\"auto\" style=\"text-align:right\">زمان صرف شد: 4 h</p>\r\n",
+              "created": "2025-10-22 08:23:41.127000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: نوشتن ترجمه مناسب برای کلمات، نوشتن و اصلاح ایرادها<br>\r\nتبدیل کلمه پلتفرم به سکو</p>\r\n",
+              "created": "2025-10-25 10:38:55.137000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\">کاری که کردم: تمام کلمه های پلتفرم به سکو تبدیل شد</p>\r\n",
+              "created": "2025-10-26 06:16:36.580000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\">کاری که کردم: اصلاح و تکمیل تعریف سکو و سامانه سجاد</p>\r\n",
+              "created": "2025-10-26 06:28:10.507000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 35100,
+          "total_time_spent_formatted": "9h 45m"
+        },
+        {
+          "issue_key": "DS-966",
+          "issue_summary": "review sajad documents",
+          "assignee": "Payam Saemi",
+          "reporter": "Payam Saemi",
+          "status": "Done",
+          "priority": "Highest",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-13 12:49:07.563000+00:00",
+          "updated": "2025-10-20 05:09:47.497000+00:00",
+          "worklogs": [
+            {
+              "author": "Payam Saemi",
+              "time_spent": "5h",
+              "time_spent_seconds": 18000,
+              "started": "2025-10-14 07:02:00+00:00",
+              "comment": "<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: بررسی و ریویو مستندات فارسی سجاد و ارسال فیدبک برای آقای محمدزاده&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Payam Saemi",
+              "time_spent": "7h",
+              "time_spent_seconds": 25200,
+              "started": "2025-10-14 12:35:00+00:00",
+              "comment": "<p dir=\"auto\"><span style=\"background-color:#ecf0f1\">کاری که کردم: بررسی و ریویو مستندات فارسی سجاد و ارسال فیدبک برای آقای محمدزاده&nbsp;</span></p>\r\n"
+            },
+            {
+              "author": "Payam Saemi",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-10-15 09:06:00+00:00",
+              "comment": "<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: نوشتن فیدبک و&nbsp; ریویو</p>\r\n"
+            },
+            {
+              "author": "Payam Saemi",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-15 12:34:00+00:00",
+              "comment": "<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: ریویو و فیدبک</p>\r\n"
+            },
+            {
+              "author": "Payam Saemi",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-10-18 10:24:00+00:00",
+              "comment": "<p dir=\"auto\">کاری که کردم : ریویو و فیدبک</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: بررسی و ریویو مستندات فارسی سجاد و ارسال فیدبک برای آقای محمدزاده&nbsp;</p>\r\n",
+              "created": "2025-10-14 07:05:43.117000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\"><span style=\"background-color:#ecf0f1\">کاری که کردم: بررسی و ریویو مستندات فارسی سجاد و ارسال فیدبک برای آقای محمدزاده&nbsp;</span></p>\r\n",
+              "created": "2025-10-14 12:35:40.260000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: نوشتن فیدبک و&nbsp; ریویو</p>\r\n",
+              "created": "2025-10-15 09:08:10.790000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: ریویو و فیدبک</p>\r\n",
+              "created": "2025-10-15 12:34:26.893000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\">کاری که کردم : ریویو و فیدبک</p>\r\n",
+              "created": "2025-10-18 10:25:06.400000+00:00",
+              "updated": null
+            },
+            {
+              "author": "MRM",
+              "body": "<p dir=\"auto\">The task is approved</p>\r\n",
+              "created": "2025-10-20 05:09:43.207000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 79200,
+          "total_time_spent_formatted": "22h"
+        }
+      ],
+      "overall_quality_score": 96.66666666666667,
+      "total_time_spent": 123300,
+      "total_time_spent_formatted": "34h 15m"
+    }
+  ],
+  "detailed_issues": [
+    {
+      "issue_key": "DS-980",
+      "issue_summary": "Split - As Sajjad data scientist, I want to read the model analysis for SSE model so that I can understand where the model performs well and where it has weaknesses",
+      "assignee": "Payam Saemi",
+      "reporter": "Parisa Absavaran",
+      "status": "In Progress",
+      "priority": "High",
+      "has_description": true,
+      "has_dod": true,
+      "has_reviewer": true,
+      "has_acceptance_criteria": true,
+      "missing_fields": [],
+      "quality_score": 100.0,
+      "issues_found": [],
+      "created": "2025-10-19 11:52:49.137000+00:00",
+      "updated": "2025-10-26 12:36:29.373000+00:00",
+      "worklogs": [
+        {
+          "author": "Payam Saemi",
+          "time_spent": "2h 30m",
+          "time_spent_seconds": 9000,
+          "started": "2025-10-26 12:35:00+00:00",
+          "comment": "<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: گوش دادن به صوت های یوتوبی مشکوک و درست و یادداشت&nbsp; الگوهای تکرار شونده<br>\r\nقدم بعدی: نوشتن داکیومنت آنالیز</p>\r\n"
+        }
+      ],
+      "comments": [
+        {
+          "author": "Payam Saemi",
+          "body": "<p dir=\"auto\">بنظر بنده خروجی تسک قبلی که دی او ار این تسک را تعریف میکند از استاندارد های کافی برای شروع برخوردار نیست&nbsp;<br>\r\nمگر اینکه با خانم آبسواران جلسه ای برگزار بشه که ابهام های پیش آمده شفاف سازی شود</p>\r\n",
+          "created": "2025-10-20 12:25:27.347000+00:00",
+          "updated": null
+        },
+        {
+          "author": "Payam Saemi",
+          "body": "<p dir=\"auto\">DOR به علت لوکال بودن آدرس ها در جیسون قابل پاس نشده است</p>\r\n",
+          "created": "2025-10-25 05:50:26.103000+00:00",
+          "updated": null
+        },
+        {
+          "author": "Commenter",
+          "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: گوش دادن به صوت های یوتوبی مشکوک و درست و یادداشت&nbsp; الگوهای تکرار شونده<br>\r\nقدم بعدی: نوشتن داکیومنت آنالیز</p>\r\n",
+          "created": "2025-10-26 12:36:29.373000+00:00",
+          "updated": null
+        }
+      ],
+      "total_time_spent": 9000,
+      "total_time_spent_formatted": "2h 30m"
+    },
+    {
+      "issue_key": "DS-976",
+      "issue_summary": "Correction of Persian documents of Sajjad",
+      "assignee": "Payam Saemi",
+      "reporter": "Payam Saemi",
+      "status": "In Progress",
+      "priority": "Very High",
+      "has_description": true,
+      "has_dod": true,
+      "has_reviewer": true,
+      "has_acceptance_criteria": true,
+      "missing_fields": [],
+      "quality_score": 100.0,
+      "issues_found": [],
+      "created": "2025-10-19 11:22:50.577000+00:00",
+      "updated": "2025-10-26 12:13:40.793000+00:00",
+      "worklogs": [
+        {
+          "author": "Payam Saemi",
+          "time_spent": "4h",
+          "time_spent_seconds": 14400,
+          "started": "2025-10-22 08:22:00+00:00",
+          "comment": "<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: تا حد امکان تمام کلمات هوش مصنوعی را به یادگیری ماشین تبدیل کردم (یه سری هاش به دلایلی انجام نشد به علت md بودن متن ها)</p>\r\n\r\n<p dir=\"auto\" style=\"text-align:right\">زمان صرف شد: 4 h</p>\r\n"
+        },
+        {
+          "author": "Payam Saemi",
+          "time_spent": "4h",
+          "time_spent_seconds": 14400,
+          "started": "2025-10-25 10:38:00+00:00",
+          "comment": "<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: نوشتن ترجمه مناسب برای کلمات، نوشتن و اصلاح ایرادها<br>\r\nتبدیل کلمه پلتفرم به سکو</p>\r\n"
+        },
+        {
+          "author": "Payam Saemi",
+          "time_spent": "1h 15m",
+          "time_spent_seconds": 4500,
+          "started": "2025-10-26 06:16:00+00:00",
+          "comment": "<p dir=\"auto\">کاری که کردم: تمام کلمه های پلتفرم به سکو تبدیل شد</p>\r\n"
+        },
+        {
+          "author": "Payam Saemi",
+          "time_spent": "30m",
+          "time_spent_seconds": 1800,
+          "started": "2025-10-26 06:27:00+00:00",
+          "comment": "<p dir=\"auto\">کاری که کردم: اصلاح و تکمیل تعریف سکو و سامانه سجاد</p>\r\n"
+        }
+      ],
+      "comments": [
+        {
+          "author": "Payam Saemi",
+          "body": "<p dir=\"auto\">در انتظار تایید یا رد فیدبک های داده شده</p>\r\n",
+          "created": "2025-10-20 12:25:43.860000+00:00",
+          "updated": null
+        },
+        {
+          "author": "Commenter",
+          "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: تا حد امکان تمام کلمات هوش مصنوعی را به یادگیری ماشین تبدیل کردم (یه سری هاش به دلایلی انجام نشد به علت md بودن متن ها)</p>\r\n\r\n<p dir=\"auto\" style=\"text-align:right\">زمان صرف شد: 4 h</p>\r\n",
+          "created": "2025-10-22 08:23:41.127000+00:00",
+          "updated": null
+        },
+        {
+          "author": "Commenter",
+          "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: نوشتن ترجمه مناسب برای کلمات، نوشتن و اصلاح ایرادها<br>\r\nتبدیل کلمه پلتفرم به سکو</p>\r\n",
+          "created": "2025-10-25 10:38:55.137000+00:00",
+          "updated": null
+        },
+        {
+          "author": "Commenter",
+          "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\">کاری که کردم: تمام کلمه های پلتفرم به سکو تبدیل شد</p>\r\n",
+          "created": "2025-10-26 06:16:36.580000+00:00",
+          "updated": null
+        },
+        {
+          "author": "Commenter",
+          "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\">کاری که کردم: اصلاح و تکمیل تعریف سکو و سامانه سجاد</p>\r\n",
+          "created": "2025-10-26 06:28:10.507000+00:00",
+          "updated": null
+        }
+      ],
+      "total_time_spent": 35100,
+      "total_time_spent_formatted": "9h 45m"
+    },
+    {
+      "issue_key": "DS-966",
+      "issue_summary": "review sajad documents",
+      "assignee": "Payam Saemi",
+      "reporter": "Payam Saemi",
+      "status": "Done",
+      "priority": "Highest",
+      "has_description": true,
+      "has_dod": true,
+      "has_reviewer": true,
+      "has_acceptance_criteria": false,
+      "missing_fields": [
+        "Acceptance Criteria"
+      ],
+      "quality_score": 90.0,
+      "issues_found": [
+        "Acceptance Criteria is not specified"
+      ],
+      "created": "2025-10-13 12:49:07.563000+00:00",
+      "updated": "2025-10-20 05:09:47.497000+00:00",
+      "worklogs": [
+        {
+          "author": "Payam Saemi",
+          "time_spent": "5h",
+          "time_spent_seconds": 18000,
+          "started": "2025-10-14 07:02:00+00:00",
+          "comment": "<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: بررسی و ریویو مستندات فارسی سجاد و ارسال فیدبک برای آقای محمدزاده&nbsp;</p>\r\n"
+        },
+        {
+          "author": "Payam Saemi",
+          "time_spent": "7h",
+          "time_spent_seconds": 25200,
+          "started": "2025-10-14 12:35:00+00:00",
+          "comment": "<p dir=\"auto\"><span style=\"background-color:#ecf0f1\">کاری که کردم: بررسی و ریویو مستندات فارسی سجاد و ارسال فیدبک برای آقای محمدزاده&nbsp;</span></p>\r\n"
+        },
+        {
+          "author": "Payam Saemi",
+          "time_spent": "4h",
+          "time_spent_seconds": 14400,
+          "started": "2025-10-15 09:06:00+00:00",
+          "comment": "<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: نوشتن فیدبک و&nbsp; ریویو</p>\r\n"
+        },
+        {
+          "author": "Payam Saemi",
+          "time_spent": "2h",
+          "time_spent_seconds": 7200,
+          "started": "2025-10-15 12:34:00+00:00",
+          "comment": "<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: ریویو و فیدبک</p>\r\n"
+        },
+        {
+          "author": "Payam Saemi",
+          "time_spent": "4h",
+          "time_spent_seconds": 14400,
+          "started": "2025-10-18 10:24:00+00:00",
+          "comment": "<p dir=\"auto\">کاری که کردم : ریویو و فیدبک</p>\r\n"
+        }
+      ],
+      "comments": [
+        {
+          "author": "Commenter",
+          "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: بررسی و ریویو مستندات فارسی سجاد و ارسال فیدبک برای آقای محمدزاده&nbsp;</p>\r\n",
+          "created": "2025-10-14 07:05:43.117000+00:00",
+          "updated": null
+        },
+        {
+          "author": "Commenter",
+          "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\"><span style=\"background-color:#ecf0f1\">کاری که کردم: بررسی و ریویو مستندات فارسی سجاد و ارسال فیدبک برای آقای محمدزاده&nbsp;</span></p>\r\n",
+          "created": "2025-10-14 12:35:40.260000+00:00",
+          "updated": null
+        },
+        {
+          "author": "Commenter",
+          "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: نوشتن فیدبک و&nbsp; ریویو</p>\r\n",
+          "created": "2025-10-15 09:08:10.790000+00:00",
+          "updated": null
+        },
+        {
+          "author": "Commenter",
+          "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: ریویو و فیدبک</p>\r\n",
+          "created": "2025-10-15 12:34:26.893000+00:00",
+          "updated": null
+        },
+        {
+          "author": "Commenter",
+          "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\">کاری که کردم : ریویو و فیدبک</p>\r\n",
+          "created": "2025-10-18 10:25:06.400000+00:00",
+          "updated": null
+        },
+        {
+          "author": "MRM",
+          "body": "<p dir=\"auto\">The task is approved</p>\r\n",
+          "created": "2025-10-20 05:09:43.207000+00:00",
+          "updated": null
+        }
+      ],
+      "total_time_spent": 79200,
+      "total_time_spent_formatted": "22h"
+    }
+  ]
+}

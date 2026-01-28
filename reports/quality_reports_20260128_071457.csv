@@ -1,0 +1,21 @@
+﻿کاربر,کلید تسک,عنوان تسک,وضعیت,اولویت,امتیاز کیفیت,توضیحات دارد,DoD دارد,Reviewer دارد,Acceptance Criteria دارد,فیلدهای گمشده,مشکلات
+Fatemeh Samadi,APP-211,تست عملکردی سرویسهای تحویل به ناظر-صمدی,In Review,Highest,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Fatemeh Samadi,APP-141, بررسی تسک‌های Jira و Issueهای GitLab در نقش Reviewer,Done,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Fatemeh Samadi,APP-140,انتقال و یکپارچه‌سازی مستندات KB در Confluence - صمدی,In Review,Medium,20.0,خیر,خیر,بله,خیر,"Description, Definition of Done, Acceptance Criteria",Description is missing or too short | Definition of Done (DoD) is not specified | Acceptance Criteria is not specified
+Fatemeh Samadi,APP-101,طراحی سناریوهای تست برای سرویس SEC- از دیدگاه Software و Data Analysis,To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Fatemeh Samadi,APP-100,به عنوان دیتا آنالیز می خواهم سرویس SEC را روی پورتال تست کنم,To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Fatemeh Samadi,APP-99,به عنوان دیتا آنالیز می خواهم سرویس GRE را روی پورتال تست کنم,To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Fatemeh Samadi,APP-98,طراحی سناریوهای تست برای سرویس GRE- از دیدگاه Software و Data Analysis,To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Fatemeh Samadi,APP-51,طراحی سناریوهای تست برای سرویس ATT - از دیدگاه Software و Data Analysis,In Review,High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Fatemeh Samadi,APP-49,به عنوان دیتا آنالیز می خواهم سرویس OSOD را روی پورتال تست کنم,In Progress,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Fatemeh Samadi,APP-48,طراحی سناریوهای تست برای سرویس OSOD- از دیدگاه Software و Data Analysis,In Review,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Fatemeh Samadi,APP-47,به عنوان دیتا آنالیز می خواهم سرویس ODE را روی پورتال تست کنم,In Review,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Fatemeh Samadi,APP-46,طراحی سناریوهای تست برای سرویس ODE- از دیدگاه Software و Data Analysis,In Review,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Fatemeh Samadi,APP-45,به عنوان دیتا آنالیز می خواهم سرویس LPR را روی پورتال تست کنم,In Review,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Fatemeh Samadi,APP-44,طراحی سناریوهای تست برای سرویس LPR- از دیدگاه Software و Data Analysis,In Review,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Fatemeh Samadi,APP-24,طراحی سناریوهای تست برای سرویس NER - از دیدگاه Software و Data Analysis,In Review,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Fatemeh Samadi,APP-23,به عنوان دیتا آنالیز می خواهم سرویس NER را روی پورتال تست کنم,To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Fatemeh Samadi,APP-22,به عنوان دیتا آنالیز می خواهم سرویس FDE را روی پورتال تست کنم,In Review,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Fatemeh Samadi,APP-21,طراحی سناریوهای تست برای سرویس FDE - از دیدگاه Software  و  Data Analysis,In Review,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Fatemeh Samadi,APP-20,طراحی سناریوهای تست برای سرویس DRZ- از دیدگاه Software و Data Analysis,In Review,High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Fatemeh Samadi,APP-19,به عنوان دیتا آنالیز می خواهم سرویس DRZ را روی پورتال تست کنم,In Review,High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified

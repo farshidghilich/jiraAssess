@@ -1,0 +1,1211 @@
+{
+  "expand": "renderedFields,names,schema,operations,editmeta,changelog,versionedRepresentations",
+  "id": "19780",
+  "self": "https://jira.bz91.ir/rest/api/2/issue/19780",
+  "key": "DS-976",
+  "fields": {
+    "issuetype": {
+      "self": "https://jira.bz91.ir/rest/api/2/issuetype/10002",
+      "id": "10002",
+      "description": "A task that needs to be done.",
+      "iconUrl": "https://jira.bz91.ir/secure/viewavatar?size=xsmall&avatarId=10318&avatarType=issuetype",
+      "name": "Task",
+      "subtask": false,
+      "avatarId": 10318
+    },
+    "timespent": 35100,
+    "project": {
+      "self": "https://jira.bz91.ir/rest/api/2/project/11000",
+      "id": "11000",
+      "key": "DS",
+      "name": "Data Science",
+      "projectTypeKey": "software",
+      "avatarUrls": {
+        "48x48": "https://jira.bz91.ir/secure/projectavatar?avatarId=10324",
+        "24x24": "https://jira.bz91.ir/secure/projectavatar?size=small&avatarId=10324",
+        "16x16": "https://jira.bz91.ir/secure/projectavatar?size=xsmall&avatarId=10324",
+        "32x32": "https://jira.bz91.ir/secure/projectavatar?size=medium&avatarId=10324"
+      }
+    },
+    "fixVersions": [],
+    "customfield_10111": null,
+    "aggregatetimespent": 35100,
+    "resolution": null,
+    "customfield_10112": null,
+    "customfield_10500": null,
+    "customfield_10501": null,
+    "customfield_10107": [
+      "com.atlassian.greenhopper.service.sprint.Sprint@78914f99[activatedDate=2025-10-20T11:36:26.719Z,autoStartStop=false,completeDate=<null>,endDate=2025-11-02T20:30:00.000Z,goal=All task done,id=50279,incompleteIssuesDestinationId=<null>,name=DS Sprint 42,rapidViewId=60,sequence=50279,startDate=2025-10-19T20:30:00.000Z,state=ACTIVE,synced=false]"
+    ],
+    "customfield_10108": "DS-145",
+    "customfield_10109": "0|hzzzlw:vcrj00000e",
+    "resolutiondate": null,
+    "workratio": -1,
+    "lastViewed": null,
+    "watches": {
+      "self": "https://jira.bz91.ir/rest/api/2/issue/DS-976/watchers",
+      "watchCount": 2,
+      "isWatching": false
+    },
+    "created": "2025-10-19T11:22:50.577+0000",
+    "priority": {
+      "self": "https://jira.bz91.ir/rest/api/2/priority/1",
+      "iconUrl": "https://jira.bz91.ir/images/icons/priorities/highest.svg",
+      "name": "Very High",
+      "id": "1"
+    },
+    "customfield_10100": null,
+    "customfield_10101": null,
+    "customfield_10102": null,
+    "labels": [],
+    "customfield_10103": null,
+    "customfield_10301": null,
+    "timeestimate": 0,
+    "aggregatetimeoriginalestimate": null,
+    "versions": [],
+    "issuelinks": [],
+    "assignee": {
+      "self": "https://jira.bz91.ir/rest/api/2/user?username=ps",
+      "name": "ps",
+      "key": "JIRAUSER10605",
+      "emailAddress": "p.saemi@paya-local.net",
+      "avatarUrls": {
+        "48x48": "https://jira.bz91.ir/secure/useravatar?avatarId=10346",
+        "24x24": "https://jira.bz91.ir/secure/useravatar?size=small&avatarId=10346",
+        "16x16": "https://jira.bz91.ir/secure/useravatar?size=xsmall&avatarId=10346",
+        "32x32": "https://jira.bz91.ir/secure/useravatar?size=medium&avatarId=10346"
+      },
+      "displayName": "Payam Saemi",
+      "active": true,
+      "timeZone": "Asia/Tehran"
+    },
+    "updated": "2025-10-26T12:13:40.793+0000",
+    "status": {
+      "self": "https://jira.bz91.ir/rest/api/2/status/3",
+      "description": "This issue is being actively worked on at the moment by the assignee.",
+      "iconUrl": "https://jira.bz91.ir/images/icons/statuses/inprogress.png",
+      "name": "In Progress",
+      "id": "3",
+      "statusCategory": {
+        "self": "https://jira.bz91.ir/rest/api/2/statuscategory/4",
+        "id": 4,
+        "key": "indeterminate",
+        "colorName": "inprogress",
+        "name": "In Progress"
+      }
+    },
+    "components": [],
+    "timeoriginalestimate": null,
+    "description": "<p dir=\"auto\" style=\"text-align:right\">این تسک برای اصلاح ایرادهای اسناد فارسی سجاد است.</p>\r\n\r\n<p dir=\"auto\" style=\"text-align:right\">DOR:</p>\r\n\r\n<p dir=\"auto\" style=\"text-align:right\">تایید یا رد فیدبک ها برای لحاظ کردن (توسط آقای سمیعی، آقای محمدزاده، آقای دکتر بزاز)</p>\r\n\r\n<p dir=\"auto\" style=\"text-align:right\">DOD:</p>\r\n\r\n<p dir=\"auto\" style=\"text-align:right\">ابهام زدایی از اصطلاحات و جملات<br>\r\nیکسان سازی عبارات پایه</p>\r\n\r\n<p dir=\"auto\" style=\"text-align:right\">&nbsp;</p>\r\n\r\n<h3 data-end=\"147\" data-start=\"103\" dir=\"auto\" style=\"text-align:right\"><b data-end=\"147\" data-start=\"107\">معیارهای پذیرش (Acceptance Criteria)</b></h3>\r\n\r\n<ol data-end=\"619\" data-start=\"149\" dir=\"auto\">\r\n\t<li data-end=\"223\" data-start=\"149\">\r\n\t<p data-end=\"223\" data-start=\"152\" dir=\"auto\" style=\"text-align:right\">تمامی اسناد فارسی سجاد <b data-end=\"210\" data-start=\"175\">بازبینی و ویرایش زبانی و نگارشی</b> شده باشند.</p>\r\n\t</li>\r\n\t<li data-end=\"319\" data-start=\"224\">\r\n\t<p data-end=\"319\" data-start=\"227\" dir=\"auto\" style=\"text-align:right\"><b data-end=\"253\" data-start=\"227\">اصطلاحات و عبارات مبهم</b> در متن‌ها شناسایی و به‌صورت روشن و قابل‌فهم بازنویسی شده باشند.</p>\r\n\t</li>\r\n\t<li data-end=\"405\" data-start=\"320\">\r\n\t<p data-end=\"405\" data-start=\"323\" dir=\"auto\" style=\"text-align:right\"><b data-end=\"346\" data-start=\"323\">عبارات پایه و کلیدی</b> در تمامی اسناد <b data-end=\"392\" data-start=\"362\">یکسان‌سازی و استانداردسازی</b> شده باشند.</p>\r\n\t</li>\r\n\t<li data-end=\"527\" data-start=\"406\">\r\n\t<p data-end=\"527\" data-start=\"409\" dir=\"auto\" style=\"text-align:right\">تمامی <b data-end=\"461\" data-start=\"415\">فیدبک‌ها دریافت، بررسی و تأیید یا رد آن‌ها</b> توسط آقای سمیعی، آقای محمدزاده و آقای دکتر بزاز انجام شده باشد.</p>\r\n\t</li>\r\n\t<li data-end=\"619\" data-start=\"528\">\r\n\t<p data-end=\"619\" data-start=\"531\" dir=\"auto\" style=\"text-align:right\">نسخه نهایی اسناد پس از اعمال اصلاحات، <b data-end=\"600\" data-start=\"569\">مورد تأیید نهایی تیم ویرایش</b> قرار گرفته باشد.</p>\r\n\t</li>\r\n</ol>\r\n",
+    "timetracking": {
+      "remainingEstimate": "0m",
+      "timeSpent": "1d 1h 45m",
+      "remainingEstimateSeconds": 0,
+      "timeSpentSeconds": 35100
+    },
+    "archiveddate": null,
+    "customfield_10600": [
+      {
+        "self": "https://jira.bz91.ir/rest/api/2/user?username=m.mohammadzade",
+        "name": "m.mohammadzade",
+        "key": "JIRAUSER10304",
+        "emailAddress": "m.mohammadzade@paya-local.net",
+        "avatarUrls": {
+          "48x48": "https://jira.bz91.ir/secure/useravatar?ownerId=JIRAUSER10304&avatarId=11501",
+          "24x24": "https://jira.bz91.ir/secure/useravatar?size=small&ownerId=JIRAUSER10304&avatarId=11501",
+          "16x16": "https://jira.bz91.ir/secure/useravatar?size=xsmall&ownerId=JIRAUSER10304&avatarId=11501",
+          "32x32": "https://jira.bz91.ir/secure/useravatar?size=medium&ownerId=JIRAUSER10304&avatarId=11501"
+        },
+        "displayName": "MRM",
+        "active": true,
+        "timeZone": "Asia/Tehran"
+      },
+      {
+        "self": "https://jira.bz91.ir/rest/api/2/user?username=samiei",
+        "name": "samiei",
+        "key": "JIRAUSER10401",
+        "emailAddress": "s.samiee@paya-local.net",
+        "avatarUrls": {
+          "48x48": "https://jira.bz91.ir/secure/useravatar?avatarId=10506",
+          "24x24": "https://jira.bz91.ir/secure/useravatar?size=small&avatarId=10506",
+          "16x16": "https://jira.bz91.ir/secure/useravatar?size=xsmall&avatarId=10506",
+          "32x32": "https://jira.bz91.ir/secure/useravatar?size=medium&avatarId=10506"
+        },
+        "displayName": "Saeed Samiei",
+        "active": true,
+        "timeZone": "Asia/Tehran"
+      },
+      {
+        "self": "https://jira.bz91.ir/rest/api/2/user?username=y.fathi",
+        "name": "y.fathi",
+        "key": "JIRAUSER10306",
+        "emailAddress": "y.fathi@paya-local.net",
+        "avatarUrls": {
+          "48x48": "https://jira.bz91.ir/secure/useravatar?ownerId=JIRAUSER10306&avatarId=11502",
+          "24x24": "https://jira.bz91.ir/secure/useravatar?size=small&ownerId=JIRAUSER10306&avatarId=11502",
+          "16x16": "https://jira.bz91.ir/secure/useravatar?size=xsmall&ownerId=JIRAUSER10306&avatarId=11502",
+          "32x32": "https://jira.bz91.ir/secure/useravatar?size=medium&ownerId=JIRAUSER10306&avatarId=11502"
+        },
+        "displayName": "Yaser Fathi",
+        "active": true,
+        "timeZone": "Asia/Tehran"
+      }
+    ],
+    "attachment": [],
+    "aggregatetimeestimate": 0,
+    "summary": "Correction of Persian documents of Sajjad",
+    "creator": {
+      "self": "https://jira.bz91.ir/rest/api/2/user?username=ps",
+      "name": "ps",
+      "key": "JIRAUSER10605",
+      "emailAddress": "p.saemi@paya-local.net",
+      "avatarUrls": {
+        "48x48": "https://jira.bz91.ir/secure/useravatar?avatarId=10346",
+        "24x24": "https://jira.bz91.ir/secure/useravatar?size=small&avatarId=10346",
+        "16x16": "https://jira.bz91.ir/secure/useravatar?size=xsmall&avatarId=10346",
+        "32x32": "https://jira.bz91.ir/secure/useravatar?size=medium&avatarId=10346"
+      },
+      "displayName": "Payam Saemi",
+      "active": true,
+      "timeZone": "Asia/Tehran"
+    },
+    "subtasks": [],
+    "reporter": {
+      "self": "https://jira.bz91.ir/rest/api/2/user?username=ps",
+      "name": "ps",
+      "key": "JIRAUSER10605",
+      "emailAddress": "p.saemi@paya-local.net",
+      "avatarUrls": {
+        "48x48": "https://jira.bz91.ir/secure/useravatar?avatarId=10346",
+        "24x24": "https://jira.bz91.ir/secure/useravatar?size=small&avatarId=10346",
+        "16x16": "https://jira.bz91.ir/secure/useravatar?size=xsmall&avatarId=10346",
+        "32x32": "https://jira.bz91.ir/secure/useravatar?size=medium&avatarId=10346"
+      },
+      "displayName": "Payam Saemi",
+      "active": true,
+      "timeZone": "Asia/Tehran"
+    },
+    "customfield_10000": "{summaryBean=com.atlassian.jira.plugin.devstatus.rest.SummaryBean@51c4287b[summary={pullrequest=com.atlassian.jira.plugin.devstatus.rest.SummaryItemBean@2803878[byInstanceType={},overall=PullRequestOverallBean{stateCount=0, state='OPEN', details=PullRequestOverallDetails{openCount=0, mergedCount=0, declinedCount=0}}], build=com.atlassian.jira.plugin.devstatus.rest.SummaryItemBean@351f0a40[byInstanceType={},overall=com.atlassian.jira.plugin.devstatus.summary.beans.BuildOverallBean@365fb763[failedBuildCount=0,successfulBuildCount=0,unknownBuildCount=0,count=0,lastUpdated=<null>,lastUpdatedTimestamp=<null>]], review=com.atlassian.jira.plugin.devstatus.rest.SummaryItemBean@935bbe[byInstanceType={},overall=com.atlassian.jira.plugin.devstatus.summary.beans.ReviewsOverallBean@6564d9f[dueDate=<null>,overDue=false,state=<null>,stateCount=0,count=0,lastUpdated=<null>,lastUpdatedTimestamp=<null>]], deployment-environment=com.atlassian.jira.plugin.devstatus.rest.SummaryItemBean@4bd61a1f[byInstanceType={},overall=com.atlassian.jira.plugin.devstatus.summary.beans.DeploymentOverallBean@f958a9[showProjects=false,successfulCount=0,topEnvironments=[],count=0,lastUpdated=<null>,lastUpdatedTimestamp=<null>]], repository=com.atlassian.jira.plugin.devstatus.rest.SummaryItemBean@1a2dada3[byInstanceType={},overall=com.atlassian.jira.plugin.devstatus.summary.beans.CommitOverallBean@2e2321cc[count=0,lastUpdated=<null>,lastUpdatedTimestamp=<null>]], branch=com.atlassian.jira.plugin.devstatus.rest.SummaryItemBean@55dec0f5[byInstanceType={},overall=com.atlassian.jira.plugin.devstatus.summary.beans.BranchOverallBean@1fa8f6f7[count=0,lastUpdated=<null>,lastUpdatedTimestamp=<null>]]},configErrors=[],errors=[]], devSummaryJson={\"cachedValue\":{\"errors\":[],\"configErrors\":[],\"summary\":{\"pullrequest\":{\"overall\":{\"count\":0,\"lastUpdated\":null,\"stateCount\":0,\"state\":\"OPEN\",\"details\":{\"openCount\":0,\"mergedCount\":0,\"declinedCount\":0,\"total\":0},\"open\":true},\"byInstanceType\":{}},\"build\":{\"overall\":{\"count\":0,\"lastUpdated\":null,\"failedBuildCount\":0,\"successfulBuildCount\":0,\"unknownBuildCount\":0},\"byInstanceType\":{}},\"review\":{\"overall\":{\"count\":0,\"lastUpdated\":null,\"stateCount\":0,\"state\":null,\"dueDate\":null,\"overDue\":false,\"completed\":false},\"byInstanceType\":{}},\"deployment-environment\":{\"overall\":{\"count\":0,\"lastUpdated\":null,\"topEnvironments\":[],\"showProjects\":false,\"successfulCount\":0},\"byInstanceType\":{}},\"repository\":{\"overall\":{\"count\":0,\"lastUpdated\":null},\"byInstanceType\":{}},\"branch\":{\"overall\":{\"count\":0,\"lastUpdated\":null},\"byInstanceType\":{}}}},\"isStale\":false}}",
+    "aggregateprogress": {
+      "progress": 35100,
+      "total": 35100,
+      "percent": 100
+    },
+    "customfield_10200": null,
+    "customfield_10400": null,
+    "environment": null,
+    "duedate": null,
+    "progress": {
+      "progress": 35100,
+      "total": 35100,
+      "percent": 100
+    },
+    "comment": {
+      "comments": [
+        {
+          "self": "https://jira.bz91.ir/rest/api/2/issue/19780/comment/20492",
+          "id": "20492",
+          "author": {
+            "self": "https://jira.bz91.ir/rest/api/2/user?username=ps",
+            "name": "ps",
+            "key": "JIRAUSER10605",
+            "emailAddress": "p.saemi@paya-local.net",
+            "avatarUrls": {
+              "48x48": "https://jira.bz91.ir/secure/useravatar?avatarId=10346",
+              "24x24": "https://jira.bz91.ir/secure/useravatar?size=small&avatarId=10346",
+              "16x16": "https://jira.bz91.ir/secure/useravatar?size=xsmall&avatarId=10346",
+              "32x32": "https://jira.bz91.ir/secure/useravatar?size=medium&avatarId=10346"
+            },
+            "displayName": "Payam Saemi",
+            "active": true,
+            "timeZone": "Asia/Tehran"
+          },
+          "body": "<p dir=\"auto\">در انتظار تایید یا رد فیدبک های داده شده</p>\r\n",
+          "updateAuthor": {
+            "self": "https://jira.bz91.ir/rest/api/2/user?username=ps",
+            "name": "ps",
+            "key": "JIRAUSER10605",
+            "emailAddress": "p.saemi@paya-local.net",
+            "avatarUrls": {
+              "48x48": "https://jira.bz91.ir/secure/useravatar?avatarId=10346",
+              "24x24": "https://jira.bz91.ir/secure/useravatar?size=small&avatarId=10346",
+              "16x16": "https://jira.bz91.ir/secure/useravatar?size=xsmall&avatarId=10346",
+              "32x32": "https://jira.bz91.ir/secure/useravatar?size=medium&avatarId=10346"
+            },
+            "displayName": "Payam Saemi",
+            "active": true,
+            "timeZone": "Asia/Tehran"
+          },
+          "created": "2025-10-20T12:25:43.860+0000",
+          "updated": "2025-10-20T12:25:43.860+0000"
+        },
+        {
+          "self": "https://jira.bz91.ir/rest/api/2/issue/19780/comment/20536",
+          "id": "20536",
+          "author": {
+            "self": "https://jira.bz91.ir/rest/api/2/user?username=comment",
+            "name": "comment",
+            "key": "JIRAUSER11400",
+            "emailAddress": "Commenter@paya",
+            "avatarUrls": {
+              "48x48": "https://jira.bz91.ir/secure/useravatar?ownerId=JIRAUSER11400&avatarId=12100",
+              "24x24": "https://jira.bz91.ir/secure/useravatar?size=small&ownerId=JIRAUSER11400&avatarId=12100",
+              "16x16": "https://jira.bz91.ir/secure/useravatar?size=xsmall&ownerId=JIRAUSER11400&avatarId=12100",
+              "32x32": "https://jira.bz91.ir/secure/useravatar?size=medium&ownerId=JIRAUSER11400&avatarId=12100"
+            },
+            "displayName": "Commenter",
+            "active": true,
+            "timeZone": "Asia/Tehran"
+          },
+          "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: تا حد امکان تمام کلمات هوش مصنوعی را به یادگیری ماشین تبدیل کردم (یه سری هاش به دلایلی انجام نشد به علت md بودن متن ها)</p>\r\n\r\n<p dir=\"auto\" style=\"text-align:right\">زمان صرف شد: 4 h</p>\r\n",
+          "updateAuthor": {
+            "self": "https://jira.bz91.ir/rest/api/2/user?username=comment",
+            "name": "comment",
+            "key": "JIRAUSER11400",
+            "emailAddress": "Commenter@paya",
+            "avatarUrls": {
+              "48x48": "https://jira.bz91.ir/secure/useravatar?ownerId=JIRAUSER11400&avatarId=12100",
+              "24x24": "https://jira.bz91.ir/secure/useravatar?size=small&ownerId=JIRAUSER11400&avatarId=12100",
+              "16x16": "https://jira.bz91.ir/secure/useravatar?size=xsmall&ownerId=JIRAUSER11400&avatarId=12100",
+              "32x32": "https://jira.bz91.ir/secure/useravatar?size=medium&ownerId=JIRAUSER11400&avatarId=12100"
+            },
+            "displayName": "Commenter",
+            "active": true,
+            "timeZone": "Asia/Tehran"
+          },
+          "created": "2025-10-22T08:23:41.127+0000",
+          "updated": "2025-10-22T08:23:41.127+0000"
+        },
+        {
+          "self": "https://jira.bz91.ir/rest/api/2/issue/19780/comment/20610",
+          "id": "20610",
+          "author": {
+            "self": "https://jira.bz91.ir/rest/api/2/user?username=comment",
+            "name": "comment",
+            "key": "JIRAUSER11400",
+            "emailAddress": "Commenter@paya",
+            "avatarUrls": {
+              "48x48": "https://jira.bz91.ir/secure/useravatar?ownerId=JIRAUSER11400&avatarId=12100",
+              "24x24": "https://jira.bz91.ir/secure/useravatar?size=small&ownerId=JIRAUSER11400&avatarId=12100",
+              "16x16": "https://jira.bz91.ir/secure/useravatar?size=xsmall&ownerId=JIRAUSER11400&avatarId=12100",
+              "32x32": "https://jira.bz91.ir/secure/useravatar?size=medium&ownerId=JIRAUSER11400&avatarId=12100"
+            },
+            "displayName": "Commenter",
+            "active": true,
+            "timeZone": "Asia/Tehran"
+          },
+          "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: نوشتن ترجمه مناسب برای کلمات، نوشتن و اصلاح ایرادها<br>\r\nتبدیل کلمه پلتفرم به سکو</p>\r\n",
+          "updateAuthor": {
+            "self": "https://jira.bz91.ir/rest/api/2/user?username=comment",
+            "name": "comment",
+            "key": "JIRAUSER11400",
+            "emailAddress": "Commenter@paya",
+            "avatarUrls": {
+              "48x48": "https://jira.bz91.ir/secure/useravatar?ownerId=JIRAUSER11400&avatarId=12100",
+              "24x24": "https://jira.bz91.ir/secure/useravatar?size=small&ownerId=JIRAUSER11400&avatarId=12100",
+              "16x16": "https://jira.bz91.ir/secure/useravatar?size=xsmall&ownerId=JIRAUSER11400&avatarId=12100",
+              "32x32": "https://jira.bz91.ir/secure/useravatar?size=medium&ownerId=JIRAUSER11400&avatarId=12100"
+            },
+            "displayName": "Commenter",
+            "active": true,
+            "timeZone": "Asia/Tehran"
+          },
+          "created": "2025-10-25T10:38:55.137+0000",
+          "updated": "2025-10-25T10:38:55.137+0000"
+        },
+        {
+          "self": "https://jira.bz91.ir/rest/api/2/issue/19780/comment/20623",
+          "id": "20623",
+          "author": {
+            "self": "https://jira.bz91.ir/rest/api/2/user?username=comment",
+            "name": "comment",
+            "key": "JIRAUSER11400",
+            "emailAddress": "Commenter@paya",
+            "avatarUrls": {
+              "48x48": "https://jira.bz91.ir/secure/useravatar?ownerId=JIRAUSER11400&avatarId=12100",
+              "24x24": "https://jira.bz91.ir/secure/useravatar?size=small&ownerId=JIRAUSER11400&avatarId=12100",
+              "16x16": "https://jira.bz91.ir/secure/useravatar?size=xsmall&ownerId=JIRAUSER11400&avatarId=12100",
+              "32x32": "https://jira.bz91.ir/secure/useravatar?size=medium&ownerId=JIRAUSER11400&avatarId=12100"
+            },
+            "displayName": "Commenter",
+            "active": true,
+            "timeZone": "Asia/Tehran"
+          },
+          "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\">کاری که کردم: تمام کلمه های پلتفرم به سکو تبدیل شد</p>\r\n",
+          "updateAuthor": {
+            "self": "https://jira.bz91.ir/rest/api/2/user?username=comment",
+            "name": "comment",
+            "key": "JIRAUSER11400",
+            "emailAddress": "Commenter@paya",
+            "avatarUrls": {
+              "48x48": "https://jira.bz91.ir/secure/useravatar?ownerId=JIRAUSER11400&avatarId=12100",
+              "24x24": "https://jira.bz91.ir/secure/useravatar?size=small&ownerId=JIRAUSER11400&avatarId=12100",
+              "16x16": "https://jira.bz91.ir/secure/useravatar?size=xsmall&ownerId=JIRAUSER11400&avatarId=12100",
+              "32x32": "https://jira.bz91.ir/secure/useravatar?size=medium&ownerId=JIRAUSER11400&avatarId=12100"
+            },
+            "displayName": "Commenter",
+            "active": true,
+            "timeZone": "Asia/Tehran"
+          },
+          "created": "2025-10-26T06:16:36.580+0000",
+          "updated": "2025-10-26T06:16:36.580+0000"
+        },
+        {
+          "self": "https://jira.bz91.ir/rest/api/2/issue/19780/comment/20625",
+          "id": "20625",
+          "author": {
+            "self": "https://jira.bz91.ir/rest/api/2/user?username=comment",
+            "name": "comment",
+            "key": "JIRAUSER11400",
+            "emailAddress": "Commenter@paya",
+            "avatarUrls": {
+              "48x48": "https://jira.bz91.ir/secure/useravatar?ownerId=JIRAUSER11400&avatarId=12100",
+              "24x24": "https://jira.bz91.ir/secure/useravatar?size=small&ownerId=JIRAUSER11400&avatarId=12100",
+              "16x16": "https://jira.bz91.ir/secure/useravatar?size=xsmall&ownerId=JIRAUSER11400&avatarId=12100",
+              "32x32": "https://jira.bz91.ir/secure/useravatar?size=medium&ownerId=JIRAUSER11400&avatarId=12100"
+            },
+            "displayName": "Commenter",
+            "active": true,
+            "timeZone": "Asia/Tehran"
+          },
+          "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\">کاری که کردم: اصلاح و تکمیل تعریف سکو و سامانه سجاد</p>\r\n",
+          "updateAuthor": {
+            "self": "https://jira.bz91.ir/rest/api/2/user?username=comment",
+            "name": "comment",
+            "key": "JIRAUSER11400",
+            "emailAddress": "Commenter@paya",
+            "avatarUrls": {
+              "48x48": "https://jira.bz91.ir/secure/useravatar?ownerId=JIRAUSER11400&avatarId=12100",
+              "24x24": "https://jira.bz91.ir/secure/useravatar?size=small&ownerId=JIRAUSER11400&avatarId=12100",
+              "16x16": "https://jira.bz91.ir/secure/useravatar?size=xsmall&ownerId=JIRAUSER11400&avatarId=12100",
+              "32x32": "https://jira.bz91.ir/secure/useravatar?size=medium&ownerId=JIRAUSER11400&avatarId=12100"
+            },
+            "displayName": "Commenter",
+            "active": true,
+            "timeZone": "Asia/Tehran"
+          },
+          "created": "2025-10-26T06:28:10.507+0000",
+          "updated": "2025-10-26T06:28:10.507+0000"
+        }
+      ],
+      "maxResults": 5,
+      "total": 5,
+      "startAt": 0
+    },
+    "votes": {
+      "self": "https://jira.bz91.ir/rest/api/2/issue/DS-976/votes",
+      "votes": 0,
+      "hasVoted": false
+    },
+    "worklog": {
+      "startAt": 0,
+      "maxResults": 20,
+      "total": 4,
+      "worklogs": [
+        {
+          "self": "https://jira.bz91.ir/rest/api/2/issue/19780/worklog/22698",
+          "author": {
+            "self": "https://jira.bz91.ir/rest/api/2/user?username=ps",
+            "name": "ps",
+            "key": "JIRAUSER10605",
+            "emailAddress": "p.saemi@paya-local.net",
+            "avatarUrls": {
+              "48x48": "https://jira.bz91.ir/secure/useravatar?avatarId=10346",
+              "24x24": "https://jira.bz91.ir/secure/useravatar?size=small&avatarId=10346",
+              "16x16": "https://jira.bz91.ir/secure/useravatar?size=xsmall&avatarId=10346",
+              "32x32": "https://jira.bz91.ir/secure/useravatar?size=medium&avatarId=10346"
+            },
+            "displayName": "Payam Saemi",
+            "active": true,
+            "timeZone": "Asia/Tehran"
+          },
+          "updateAuthor": {
+            "self": "https://jira.bz91.ir/rest/api/2/user?username=ps",
+            "name": "ps",
+            "key": "JIRAUSER10605",
+            "emailAddress": "p.saemi@paya-local.net",
+            "avatarUrls": {
+              "48x48": "https://jira.bz91.ir/secure/useravatar?avatarId=10346",
+              "24x24": "https://jira.bz91.ir/secure/useravatar?size=small&avatarId=10346",
+              "16x16": "https://jira.bz91.ir/secure/useravatar?size=xsmall&avatarId=10346",
+              "32x32": "https://jira.bz91.ir/secure/useravatar?size=medium&avatarId=10346"
+            },
+            "displayName": "Payam Saemi",
+            "active": true,
+            "timeZone": "Asia/Tehran"
+          },
+          "comment": "<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: تا حد امکان تمام کلمات هوش مصنوعی را به یادگیری ماشین تبدیل کردم (یه سری هاش به دلایلی انجام نشد به علت md بودن متن ها)</p>\r\n\r\n<p dir=\"auto\" style=\"text-align:right\">زمان صرف شد: 4 h</p>\r\n",
+          "created": "2025-10-22T08:23:40.933+0000",
+          "updated": "2025-10-22T08:23:40.933+0000",
+          "started": "2025-10-22T08:22:00.000+0000",
+          "timeSpent": "4h",
+          "timeSpentSeconds": 14400,
+          "id": "22698",
+          "issueId": "19780"
+        },
+        {
+          "self": "https://jira.bz91.ir/rest/api/2/issue/19780/worklog/22721",
+          "author": {
+            "self": "https://jira.bz91.ir/rest/api/2/user?username=ps",
+            "name": "ps",
+            "key": "JIRAUSER10605",
+            "emailAddress": "p.saemi@paya-local.net",
+            "avatarUrls": {
+              "48x48": "https://jira.bz91.ir/secure/useravatar?avatarId=10346",
+              "24x24": "https://jira.bz91.ir/secure/useravatar?size=small&avatarId=10346",
+              "16x16": "https://jira.bz91.ir/secure/useravatar?size=xsmall&avatarId=10346",
+              "32x32": "https://jira.bz91.ir/secure/useravatar?size=medium&avatarId=10346"
+            },
+            "displayName": "Payam Saemi",
+            "active": true,
+            "timeZone": "Asia/Tehran"
+          },
+          "updateAuthor": {
+            "self": "https://jira.bz91.ir/rest/api/2/user?username=ps",
+            "name": "ps",
+            "key": "JIRAUSER10605",
+            "emailAddress": "p.saemi@paya-local.net",
+            "avatarUrls": {
+              "48x48": "https://jira.bz91.ir/secure/useravatar?avatarId=10346",
+              "24x24": "https://jira.bz91.ir/secure/useravatar?size=small&avatarId=10346",
+              "16x16": "https://jira.bz91.ir/secure/useravatar?size=xsmall&avatarId=10346",
+              "32x32": "https://jira.bz91.ir/secure/useravatar?size=medium&avatarId=10346"
+            },
+            "displayName": "Payam Saemi",
+            "active": true,
+            "timeZone": "Asia/Tehran"
+          },
+          "comment": "<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: نوشتن ترجمه مناسب برای کلمات، نوشتن و اصلاح ایرادها<br>\r\nتبدیل کلمه پلتفرم به سکو</p>\r\n",
+          "created": "2025-10-25T10:38:54.907+0000",
+          "updated": "2025-10-25T10:38:54.907+0000",
+          "started": "2025-10-25T10:38:00.000+0000",
+          "timeSpent": "4h",
+          "timeSpentSeconds": 14400,
+          "id": "22721",
+          "issueId": "19780"
+        },
+        {
+          "self": "https://jira.bz91.ir/rest/api/2/issue/19780/worklog/22731",
+          "author": {
+            "self": "https://jira.bz91.ir/rest/api/2/user?username=ps",
+            "name": "ps",
+            "key": "JIRAUSER10605",
+            "emailAddress": "p.saemi@paya-local.net",
+            "avatarUrls": {
+              "48x48": "https://jira.bz91.ir/secure/useravatar?avatarId=10346",
+              "24x24": "https://jira.bz91.ir/secure/useravatar?size=small&avatarId=10346",
+              "16x16": "https://jira.bz91.ir/secure/useravatar?size=xsmall&avatarId=10346",
+              "32x32": "https://jira.bz91.ir/secure/useravatar?size=medium&avatarId=10346"
+            },
+            "displayName": "Payam Saemi",
+            "active": true,
+            "timeZone": "Asia/Tehran"
+          },
+          "updateAuthor": {
+            "self": "https://jira.bz91.ir/rest/api/2/user?username=ps",
+            "name": "ps",
+            "key": "JIRAUSER10605",
+            "emailAddress": "p.saemi@paya-local.net",
+            "avatarUrls": {
+              "48x48": "https://jira.bz91.ir/secure/useravatar?avatarId=10346",
+              "24x24": "https://jira.bz91.ir/secure/useravatar?size=small&avatarId=10346",
+              "16x16": "https://jira.bz91.ir/secure/useravatar?size=xsmall&avatarId=10346",
+              "32x32": "https://jira.bz91.ir/secure/useravatar?size=medium&avatarId=10346"
+            },
+            "displayName": "Payam Saemi",
+            "active": true,
+            "timeZone": "Asia/Tehran"
+          },
+          "comment": "<p dir=\"auto\">کاری که کردم: تمام کلمه های پلتفرم به سکو تبدیل شد</p>\r\n",
+          "created": "2025-10-26T06:16:36.387+0000",
+          "updated": "2025-10-26T06:16:36.387+0000",
+          "started": "2025-10-26T06:16:00.000+0000",
+          "timeSpent": "1h 15m",
+          "timeSpentSeconds": 4500,
+          "id": "22731",
+          "issueId": "19780"
+        },
+        {
+          "self": "https://jira.bz91.ir/rest/api/2/issue/19780/worklog/22733",
+          "author": {
+            "self": "https://jira.bz91.ir/rest/api/2/user?username=ps",
+            "name": "ps",
+            "key": "JIRAUSER10605",
+            "emailAddress": "p.saemi@paya-local.net",
+            "avatarUrls": {
+              "48x48": "https://jira.bz91.ir/secure/useravatar?avatarId=10346",
+              "24x24": "https://jira.bz91.ir/secure/useravatar?size=small&avatarId=10346",
+              "16x16": "https://jira.bz91.ir/secure/useravatar?size=xsmall&avatarId=10346",
+              "32x32": "https://jira.bz91.ir/secure/useravatar?size=medium&avatarId=10346"
+            },
+            "displayName": "Payam Saemi",
+            "active": true,
+            "timeZone": "Asia/Tehran"
+          },
+          "updateAuthor": {
+            "self": "https://jira.bz91.ir/rest/api/2/user?username=ps",
+            "name": "ps",
+            "key": "JIRAUSER10605",
+            "emailAddress": "p.saemi@paya-local.net",
+            "avatarUrls": {
+              "48x48": "https://jira.bz91.ir/secure/useravatar?avatarId=10346",
+              "24x24": "https://jira.bz91.ir/secure/useravatar?size=small&avatarId=10346",
+              "16x16": "https://jira.bz91.ir/secure/useravatar?size=xsmall&avatarId=10346",
+              "32x32": "https://jira.bz91.ir/secure/useravatar?size=medium&avatarId=10346"
+            },
+            "displayName": "Payam Saemi",
+            "active": true,
+            "timeZone": "Asia/Tehran"
+          },
+          "comment": "<p dir=\"auto\">کاری که کردم: اصلاح و تکمیل تعریف سکو و سامانه سجاد</p>\r\n",
+          "created": "2025-10-26T06:28:10.357+0000",
+          "updated": "2025-10-26T06:28:10.357+0000",
+          "started": "2025-10-26T06:27:00.000+0000",
+          "timeSpent": "30m",
+          "timeSpentSeconds": 1800,
+          "id": "22733",
+          "issueId": "19780"
+        }
+      ]
+    },
+    "archivedby": null
+  },
+  "renderedFields": {
+    "issuetype": null,
+    "timespent": "1 day, 1 hour, 45 minutes",
+    "project": null,
+    "fixVersions": null,
+    "customfield_10111": null,
+    "aggregatetimespent": "1 day, 1 hour, 45 minutes",
+    "resolution": null,
+    "customfield_10112": null,
+    "customfield_10500": "",
+    "customfield_10501": "",
+    "customfield_10107": null,
+    "customfield_10108": null,
+    "customfield_10109": null,
+    "resolutiondate": null,
+    "workratio": null,
+    "lastViewed": null,
+    "watches": null,
+    "created": "1 week ago 2:52 PM",
+    "priority": null,
+    "customfield_10100": null,
+    "customfield_10101": null,
+    "customfield_10102": null,
+    "labels": null,
+    "customfield_10103": null,
+    "customfield_10301": null,
+    "timeestimate": "0 minutes",
+    "aggregatetimeoriginalestimate": null,
+    "versions": null,
+    "issuelinks": null,
+    "assignee": null,
+    "updated": "5 minutes ago",
+    "status": null,
+    "components": null,
+    "timeoriginalestimate": null,
+    "description": "<div class='je_rdata_container je_html' style='text-align:start'><div class='je_preview'><p dir=\"auto\" style=\"text-align:right\">این تسک برای اصلاح ایرادهای اسناد فارسی سجاد است.</p>\r\n\r\n<p dir=\"auto\" style=\"text-align:right\">DOR:</p>\r\n\r\n<p dir=\"auto\" style=\"text-align:right\">تایید یا رد فیدبک ها برای لحاظ کردن (توسط آقای سمیعی، آقای محمدزاده، آقای دکتر بزاز)</p>\r\n\r\n<p dir=\"auto\" style=\"text-align:right\">DOD:</p>\r\n\r\n<p dir=\"auto\" style=\"text-align:right\">ابهام زدایی از اصطلاحات و جملات<br>\r\nیکسان سازی عبارات پایه</p>\r\n\r\n<p dir=\"auto\" style=\"text-align:right\">&nbsp;</p>\r\n\r\n<h3 dir=\"auto\" style=\"text-align:right\"><b>معیارهای پذیرش (Acceptance Criteria)</b></h3>\r\n\r\n<ol dir=\"auto\">\r\n\t<li>\r\n\t<p dir=\"auto\" style=\"text-align:right\">تمامی اسناد فارسی سجاد <b>بازبینی و ویرایش زبانی و نگارشی</b> شده باشند.</p>\r\n\t</li>\r\n\t<li>\r\n\t<p dir=\"auto\" style=\"text-align:right\"><b>اصطلاحات و عبارات مبهم</b> در متن‌ها شناسایی و به‌صورت روشن و قابل‌فهم بازنویسی شده باشند.</p>\r\n\t</li>\r\n\t<li>\r\n\t<p dir=\"auto\" style=\"text-align:right\"><b>عبارات پایه و کلیدی</b> در تمامی اسناد <b>یکسان‌سازی و استانداردسازی</b> شده باشند.</p>\r\n\t</li>\r\n\t<li>\r\n\t<p dir=\"auto\" style=\"text-align:right\">تمامی <b>فیدبک‌ها دریافت، بررسی و تأیید یا رد آن‌ها</b> توسط آقای سمیعی، آقای محمدزاده و آقای دکتر بزاز انجام شده باشد.</p>\r\n\t</li>\r\n\t<li>\r\n\t<p dir=\"auto\" style=\"text-align:right\">نسخه نهایی اسناد پس از اعمال اصلاحات، <b>مورد تأیید نهایی تیم ویرایش</b> قرار گرفته باشد.</p>\r\n\t</li>\r\n</ol></div><div class='je_sep' style='display:none'>&nbsp;&zwnj;</div><div class='je_cdata' style='display:none'><!--&lt;p dir=\"auto\" style=\"text-align:right\"&gt;این تسک برای اصلاح ایرادهای اسناد فارسی سجاد است.&lt;/p&gt;\r\n\r\n&lt;p dir=\"auto\" style=\"text-align:right\"&gt;DOR:&lt;/p&gt;\r\n\r\n&lt;p dir=\"auto\" style=\"text-align:right\"&gt;تایید یا رد فیدبک ها برای لحاظ کردن (توسط آقای سمیعی، آقای محمدزاده، آقای دکتر بزاز)&lt;/p&gt;\r\n\r\n&lt;p dir=\"auto\" style=\"text-align:right\"&gt;DOD:&lt;/p&gt;\r\n\r\n&lt;p dir=\"auto\" style=\"text-align:right\"&gt;ابهام زدایی از اصطلاحات و جملات&lt;br&gt;\r\nیکسان سازی عبارات پایه&lt;/p&gt;\r\n\r\n&lt;p dir=\"auto\" style=\"text-align:right\"&gt;&amp;nbsp;&lt;/p&gt;\r\n\r\n&lt;h3 data-end=\"147\" data-start=\"103\" dir=\"auto\" style=\"text-align:right\"&gt;&lt;b data-end=\"147\" data-start=\"107\"&gt;معیارهای پذیرش (Acceptance Criteria)&lt;/b&gt;&lt;/h3&gt;\r\n\r\n&lt;ol data-end=\"619\" data-start=\"149\" dir=\"auto\"&gt;\r\n\t&lt;li data-end=\"223\" data-start=\"149\"&gt;\r\n\t&lt;p data-end=\"223\" data-start=\"152\" dir=\"auto\" style=\"text-align:right\"&gt;تمامی اسناد فارسی سجاد &lt;b data-end=\"210\" data-start=\"175\"&gt;بازبینی و ویرایش زبانی و نگارشی&lt;/b&gt; شده باشند.&lt;/p&gt;\r\n\t&lt;/li&gt;\r\n\t&lt;li data-end=\"319\" data-start=\"224\"&gt;\r\n\t&lt;p data-end=\"319\" data-start=\"227\" dir=\"auto\" style=\"text-align:right\"&gt;&lt;b data-end=\"253\" data-start=\"227\"&gt;اصطلاحات و عبارات مبهم&lt;/b&gt; در متن‌ها شناسایی و به‌صورت روشن و قابل‌فهم بازنویسی شده باشند.&lt;/p&gt;\r\n\t&lt;/li&gt;\r\n\t&lt;li data-end=\"405\" data-start=\"320\"&gt;\r\n\t&lt;p data-end=\"405\" data-start=\"323\" dir=\"auto\" style=\"text-align:right\"&gt;&lt;b data-end=\"346\" data-start=\"323\"&gt;عبارات پایه و کلیدی&lt;/b&gt; در تمامی اسناد &lt;b data-end=\"392\" data-start=\"362\"&gt;یکسان‌سازی و استانداردسازی&lt;/b&gt; شده باشند.&lt;/p&gt;\r\n\t&lt;/li&gt;\r\n\t&lt;li data-end=\"527\" data-start=\"406\"&gt;\r\n\t&lt;p data-end=\"527\" data-start=\"409\" dir=\"auto\" style=\"text-align:right\"&gt;تمامی &lt;b data-end=\"461\" data-start=\"415\"&gt;فیدبک‌ها دریافت، بررسی و تأیید یا رد آن‌ها&lt;/b&gt; توسط آقای سمیعی، آقای محمدزاده و آقای دکتر بزاز انجام شده باشد.&lt;/p&gt;\r\n\t&lt;/li&gt;\r\n\t&lt;li data-end=\"619\" data-start=\"528\"&gt;\r\n\t&lt;p data-end=\"619\" data-start=\"531\" dir=\"auto\" style=\"text-align:right\"&gt;نسخه نهایی اسناد پس از اعمال اصلاحات، &lt;b data-end=\"600\" data-start=\"569\"&gt;مورد تأیید نهایی تیم ویرایش&lt;/b&gt; قرار گرفته باشد.&lt;/p&gt;\r\n\t&lt;/li&gt;\r\n&lt;/ol&gt;\r\n--></div><div class='je_cdata_js je_cgt' style='display:none'><!----></div><div class='je_cdata_styles je_cgt' style='display:none'><!----></div><div class='je_pr_rrj je_cgt' style='display:none'><!--[]--></div><div class='je_pr_ssj je_cgt' style='display:none'><!--{\"sf\":true,\"dir_auto\":true}--></div><div class='je_pr_atj je_cgt' style='display:none'><!--[]--></div><span class='jeditor_renderer' renderer='html' key='DS-976' name='8800329c2f0ac92042f4ffe503581efa' style='display:none'></span></div>",
+    "timetracking": {
+      "remainingEstimate": "0 minutes",
+      "timeSpent": "1 day, 1 hour, 45 minutes",
+      "remainingEstimateSeconds": 0,
+      "timeSpentSeconds": 35100
+    },
+    "archiveddate": null,
+    "customfield_10600": null,
+    "attachment": [],
+    "aggregatetimeestimate": "0 minutes",
+    "summary": null,
+    "creator": null,
+    "subtasks": null,
+    "reporter": null,
+    "customfield_10000": null,
+    "aggregateprogress": null,
+    "customfield_10200": null,
+    "customfield_10400": null,
+    "environment": "",
+    "duedate": null,
+    "progress": null,
+    "comment": {
+      "comments": [
+        {
+          "self": "https://jira.bz91.ir/rest/api/2/issue/19780/comment/20492",
+          "id": "20492",
+          "author": {
+            "self": "https://jira.bz91.ir/rest/api/2/user?username=ps",
+            "name": "ps",
+            "key": "JIRAUSER10605",
+            "emailAddress": "p.saemi@paya-local.net",
+            "avatarUrls": {
+              "48x48": "https://jira.bz91.ir/secure/useravatar?avatarId=10346",
+              "24x24": "https://jira.bz91.ir/secure/useravatar?size=small&avatarId=10346",
+              "16x16": "https://jira.bz91.ir/secure/useravatar?size=xsmall&avatarId=10346",
+              "32x32": "https://jira.bz91.ir/secure/useravatar?size=medium&avatarId=10346"
+            },
+            "displayName": "Payam Saemi",
+            "active": true,
+            "timeZone": "Asia/Tehran"
+          },
+          "body": "<div class='je_rdata_container je_html' style='text-align:start'><div class='je_preview'><p dir=\"auto\">در انتظار تایید یا رد فیدبک های داده شده</p></div><div class='je_sep' style='display:none'>&nbsp;&zwnj;</div><div class='je_cdata' style='display:none'><!--&lt;p dir=\"auto\"&gt;در انتظار تایید یا رد فیدبک های داده شده&lt;/p&gt;\r\n--></div><div class='je_cdata_js je_cgt' style='display:none'><!----></div><div class='je_cdata_styles je_cgt' style='display:none'><!----></div><div class='je_pr_rrj je_cgt' style='display:none'><!--[]--></div><div class='je_pr_ssj je_cgt' style='display:none'><!--{\"sf\":true,\"dir_auto\":true}--></div><div class='je_pr_atj je_cgt' style='display:none'><!--[]--></div><span class='jeditor_renderer' renderer='html' key='DS-976' name='8800329c2f0ac92042f4ffe503581efa' style='display:none'></span></div>",
+          "updateAuthor": {
+            "self": "https://jira.bz91.ir/rest/api/2/user?username=ps",
+            "name": "ps",
+            "key": "JIRAUSER10605",
+            "emailAddress": "p.saemi@paya-local.net",
+            "avatarUrls": {
+              "48x48": "https://jira.bz91.ir/secure/useravatar?avatarId=10346",
+              "24x24": "https://jira.bz91.ir/secure/useravatar?size=small&avatarId=10346",
+              "16x16": "https://jira.bz91.ir/secure/useravatar?size=xsmall&avatarId=10346",
+              "32x32": "https://jira.bz91.ir/secure/useravatar?size=medium&avatarId=10346"
+            },
+            "displayName": "Payam Saemi",
+            "active": true,
+            "timeZone": "Asia/Tehran"
+          },
+          "created": "6 days ago 3:55 PM",
+          "updated": "6 days ago 3:55 PM"
+        },
+        {
+          "self": "https://jira.bz91.ir/rest/api/2/issue/19780/comment/20536",
+          "id": "20536",
+          "author": {
+            "self": "https://jira.bz91.ir/rest/api/2/user?username=comment",
+            "name": "comment",
+            "key": "JIRAUSER11400",
+            "emailAddress": "Commenter@paya",
+            "avatarUrls": {
+              "48x48": "https://jira.bz91.ir/secure/useravatar?ownerId=JIRAUSER11400&avatarId=12100",
+              "24x24": "https://jira.bz91.ir/secure/useravatar?size=small&ownerId=JIRAUSER11400&avatarId=12100",
+              "16x16": "https://jira.bz91.ir/secure/useravatar?size=xsmall&ownerId=JIRAUSER11400&avatarId=12100",
+              "32x32": "https://jira.bz91.ir/secure/useravatar?size=medium&ownerId=JIRAUSER11400&avatarId=12100"
+            },
+            "displayName": "Commenter",
+            "active": true,
+            "timeZone": "Asia/Tehran"
+          },
+          "body": "<div class='je_rdata_container je_html' style='text-align:start'><div class='je_preview'>Worklog added by Payam Saemi:\n<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: تا حد امکان تمام کلمات هوش مصنوعی را به یادگیری ماشین تبدیل کردم (یه سری هاش به دلایلی انجام نشد به علت md بودن متن ها)</p>\r\n\r\n<p dir=\"auto\" style=\"text-align:right\">زمان صرف شد: 4 h</p></div><div class='je_sep' style='display:none'>&nbsp;&zwnj;</div><div class='je_cdata' style='display:none'><!--Worklog added by Payam Saemi:\n&lt;p dir=\"auto\" style=\"text-align:right\"&gt;کاری که کردم: تا حد امکان تمام کلمات هوش مصنوعی را به یادگیری ماشین تبدیل کردم (یه سری هاش به دلایلی انجام نشد به علت md بودن متن ها)&lt;/p&gt;\r\n\r\n&lt;p dir=\"auto\" style=\"text-align:right\"&gt;زمان صرف شد: 4 h&lt;/p&gt;\r\n--></div><div class='je_cdata_js je_cgt' style='display:none'><!----></div><div class='je_cdata_styles je_cgt' style='display:none'><!----></div><div class='je_pr_rrj je_cgt' style='display:none'><!--[]--></div><div class='je_pr_ssj je_cgt' style='display:none'><!--{\"sf\":true,\"dir_auto\":true}--></div><div class='je_pr_atj je_cgt' style='display:none'><!--[]--></div><span class='jeditor_renderer' renderer='html' key='DS-976' name='8800329c2f0ac92042f4ffe503581efa' style='display:none'></span></div>",
+          "updateAuthor": {
+            "self": "https://jira.bz91.ir/rest/api/2/user?username=comment",
+            "name": "comment",
+            "key": "JIRAUSER11400",
+            "emailAddress": "Commenter@paya",
+            "avatarUrls": {
+              "48x48": "https://jira.bz91.ir/secure/useravatar?ownerId=JIRAUSER11400&avatarId=12100",
+              "24x24": "https://jira.bz91.ir/secure/useravatar?size=small&ownerId=JIRAUSER11400&avatarId=12100",
+              "16x16": "https://jira.bz91.ir/secure/useravatar?size=xsmall&ownerId=JIRAUSER11400&avatarId=12100",
+              "32x32": "https://jira.bz91.ir/secure/useravatar?size=medium&ownerId=JIRAUSER11400&avatarId=12100"
+            },
+            "displayName": "Commenter",
+            "active": true,
+            "timeZone": "Asia/Tehran"
+          },
+          "created": "4 days ago 11:53 AM",
+          "updated": "4 days ago 11:53 AM"
+        },
+        {
+          "self": "https://jira.bz91.ir/rest/api/2/issue/19780/comment/20610",
+          "id": "20610",
+          "author": {
+            "self": "https://jira.bz91.ir/rest/api/2/user?username=comment",
+            "name": "comment",
+            "key": "JIRAUSER11400",
+            "emailAddress": "Commenter@paya",
+            "avatarUrls": {
+              "48x48": "https://jira.bz91.ir/secure/useravatar?ownerId=JIRAUSER11400&avatarId=12100",
+              "24x24": "https://jira.bz91.ir/secure/useravatar?size=small&ownerId=JIRAUSER11400&avatarId=12100",
+              "16x16": "https://jira.bz91.ir/secure/useravatar?size=xsmall&ownerId=JIRAUSER11400&avatarId=12100",
+              "32x32": "https://jira.bz91.ir/secure/useravatar?size=medium&ownerId=JIRAUSER11400&avatarId=12100"
+            },
+            "displayName": "Commenter",
+            "active": true,
+            "timeZone": "Asia/Tehran"
+          },
+          "body": "<div class='je_rdata_container je_html' style='text-align:start'><div class='je_preview'>Worklog added by Payam Saemi:\n<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: نوشتن ترجمه مناسب برای کلمات، نوشتن و اصلاح ایرادها<br>\r\nتبدیل کلمه پلتفرم به سکو</p></div><div class='je_sep' style='display:none'>&nbsp;&zwnj;</div><div class='je_cdata' style='display:none'><!--Worklog added by Payam Saemi:\n&lt;p dir=\"auto\" style=\"text-align:right\"&gt;کاری که کردم: نوشتن ترجمه مناسب برای کلمات، نوشتن و اصلاح ایرادها&lt;br&gt;\r\nتبدیل کلمه پلتفرم به سکو&lt;/p&gt;\r\n--></div><div class='je_cdata_js je_cgt' style='display:none'><!----></div><div class='je_cdata_styles je_cgt' style='display:none'><!----></div><div class='je_pr_rrj je_cgt' style='display:none'><!--[]--></div><div class='je_pr_ssj je_cgt' style='display:none'><!--{\"sf\":true,\"dir_auto\":true}--></div><div class='je_pr_atj je_cgt' style='display:none'><!--[]--></div><span class='jeditor_renderer' renderer='html' key='DS-976' name='8800329c2f0ac92042f4ffe503581efa' style='display:none'></span></div>",
+          "updateAuthor": {
+            "self": "https://jira.bz91.ir/rest/api/2/user?username=comment",
+            "name": "comment",
+            "key": "JIRAUSER11400",
+            "emailAddress": "Commenter@paya",
+            "avatarUrls": {
+              "48x48": "https://jira.bz91.ir/secure/useravatar?ownerId=JIRAUSER11400&avatarId=12100",
+              "24x24": "https://jira.bz91.ir/secure/useravatar?size=small&ownerId=JIRAUSER11400&avatarId=12100",
+              "16x16": "https://jira.bz91.ir/secure/useravatar?size=xsmall&ownerId=JIRAUSER11400&avatarId=12100",
+              "32x32": "https://jira.bz91.ir/secure/useravatar?size=medium&ownerId=JIRAUSER11400&avatarId=12100"
+            },
+            "displayName": "Commenter",
+            "active": true,
+            "timeZone": "Asia/Tehran"
+          },
+          "created": "Yesterday 2:08 PM",
+          "updated": "Yesterday 2:08 PM"
+        },
+        {
+          "self": "https://jira.bz91.ir/rest/api/2/issue/19780/comment/20623",
+          "id": "20623",
+          "author": {
+            "self": "https://jira.bz91.ir/rest/api/2/user?username=comment",
+            "name": "comment",
+            "key": "JIRAUSER11400",
+            "emailAddress": "Commenter@paya",
+            "avatarUrls": {
+              "48x48": "https://jira.bz91.ir/secure/useravatar?ownerId=JIRAUSER11400&avatarId=12100",
+              "24x24": "https://jira.bz91.ir/secure/useravatar?size=small&ownerId=JIRAUSER11400&avatarId=12100",
+              "16x16": "https://jira.bz91.ir/secure/useravatar?size=xsmall&ownerId=JIRAUSER11400&avatarId=12100",
+              "32x32": "https://jira.bz91.ir/secure/useravatar?size=medium&ownerId=JIRAUSER11400&avatarId=12100"
+            },
+            "displayName": "Commenter",
+            "active": true,
+            "timeZone": "Asia/Tehran"
+          },
+          "body": "<div class='je_rdata_container je_html' style='text-align:start'><div class='je_preview'>Worklog added by Payam Saemi:\n<p dir=\"auto\">کاری که کردم: تمام کلمه های پلتفرم به سکو تبدیل شد</p></div><div class='je_sep' style='display:none'>&nbsp;&zwnj;</div><div class='je_cdata' style='display:none'><!--Worklog added by Payam Saemi:\n&lt;p dir=\"auto\"&gt;کاری که کردم: تمام کلمه های پلتفرم به سکو تبدیل شد&lt;/p&gt;\r\n--></div><div class='je_cdata_js je_cgt' style='display:none'><!----></div><div class='je_cdata_styles je_cgt' style='display:none'><!----></div><div class='je_pr_rrj je_cgt' style='display:none'><!--[]--></div><div class='je_pr_ssj je_cgt' style='display:none'><!--{\"sf\":true,\"dir_auto\":true}--></div><div class='je_pr_atj je_cgt' style='display:none'><!--[]--></div><span class='jeditor_renderer' renderer='html' key='DS-976' name='8800329c2f0ac92042f4ffe503581efa' style='display:none'></span></div>",
+          "updateAuthor": {
+            "self": "https://jira.bz91.ir/rest/api/2/user?username=comment",
+            "name": "comment",
+            "key": "JIRAUSER11400",
+            "emailAddress": "Commenter@paya",
+            "avatarUrls": {
+              "48x48": "https://jira.bz91.ir/secure/useravatar?ownerId=JIRAUSER11400&avatarId=12100",
+              "24x24": "https://jira.bz91.ir/secure/useravatar?size=small&ownerId=JIRAUSER11400&avatarId=12100",
+              "16x16": "https://jira.bz91.ir/secure/useravatar?size=xsmall&ownerId=JIRAUSER11400&avatarId=12100",
+              "32x32": "https://jira.bz91.ir/secure/useravatar?size=medium&ownerId=JIRAUSER11400&avatarId=12100"
+            },
+            "displayName": "Commenter",
+            "active": true,
+            "timeZone": "Asia/Tehran"
+          },
+          "created": "6 hours ago",
+          "updated": "6 hours ago"
+        },
+        {
+          "self": "https://jira.bz91.ir/rest/api/2/issue/19780/comment/20625",
+          "id": "20625",
+          "author": {
+            "self": "https://jira.bz91.ir/rest/api/2/user?username=comment",
+            "name": "comment",
+            "key": "JIRAUSER11400",
+            "emailAddress": "Commenter@paya",
+            "avatarUrls": {
+              "48x48": "https://jira.bz91.ir/secure/useravatar?ownerId=JIRAUSER11400&avatarId=12100",
+              "24x24": "https://jira.bz91.ir/secure/useravatar?size=small&ownerId=JIRAUSER11400&avatarId=12100",
+              "16x16": "https://jira.bz91.ir/secure/useravatar?size=xsmall&ownerId=JIRAUSER11400&avatarId=12100",
+              "32x32": "https://jira.bz91.ir/secure/useravatar?size=medium&ownerId=JIRAUSER11400&avatarId=12100"
+            },
+            "displayName": "Commenter",
+            "active": true,
+            "timeZone": "Asia/Tehran"
+          },
+          "body": "<div class='je_rdata_container je_html' style='text-align:start'><div class='je_preview'>Worklog added by Payam Saemi:\n<p dir=\"auto\">کاری که کردم: اصلاح و تکمیل تعریف سکو و سامانه سجاد</p></div><div class='je_sep' style='display:none'>&nbsp;&zwnj;</div><div class='je_cdata' style='display:none'><!--Worklog added by Payam Saemi:\n&lt;p dir=\"auto\"&gt;کاری که کردم: اصلاح و تکمیل تعریف سکو و سامانه سجاد&lt;/p&gt;\r\n--></div><div class='je_cdata_js je_cgt' style='display:none'><!----></div><div class='je_cdata_styles je_cgt' style='display:none'><!----></div><div class='je_pr_rrj je_cgt' style='display:none'><!--[]--></div><div class='je_pr_ssj je_cgt' style='display:none'><!--{\"sf\":true,\"dir_auto\":true}--></div><div class='je_pr_atj je_cgt' style='display:none'><!--[]--></div><span class='jeditor_renderer' renderer='html' key='DS-976' name='8800329c2f0ac92042f4ffe503581efa' style='display:none'></span></div>",
+          "updateAuthor": {
+            "self": "https://jira.bz91.ir/rest/api/2/user?username=comment",
+            "name": "comment",
+            "key": "JIRAUSER11400",
+            "emailAddress": "Commenter@paya",
+            "avatarUrls": {
+              "48x48": "https://jira.bz91.ir/secure/useravatar?ownerId=JIRAUSER11400&avatarId=12100",
+              "24x24": "https://jira.bz91.ir/secure/useravatar?size=small&ownerId=JIRAUSER11400&avatarId=12100",
+              "16x16": "https://jira.bz91.ir/secure/useravatar?size=xsmall&ownerId=JIRAUSER11400&avatarId=12100",
+              "32x32": "https://jira.bz91.ir/secure/useravatar?size=medium&ownerId=JIRAUSER11400&avatarId=12100"
+            },
+            "displayName": "Commenter",
+            "active": true,
+            "timeZone": "Asia/Tehran"
+          },
+          "created": "5 hours ago",
+          "updated": "5 hours ago"
+        }
+      ],
+      "maxResults": 5,
+      "total": 5,
+      "startAt": 0
+    },
+    "votes": null,
+    "worklog": {
+      "startAt": 0,
+      "maxResults": 20,
+      "total": 4,
+      "worklogs": [
+        {
+          "self": "https://jira.bz91.ir/rest/api/2/issue/19780/worklog/22698",
+          "author": {
+            "name": "JIRAUSER10605",
+            "active": false
+          },
+          "updateAuthor": {
+            "name": "JIRAUSER10605",
+            "active": false
+          },
+          "comment": "<div class='je_rdata_container je_html' style='text-align:start'><div class='je_preview'><p dir=\"auto\" style=\"text-align:right\">کاری که کردم: تا حد امکان تمام کلمات هوش مصنوعی را به یادگیری ماشین تبدیل کردم (یه سری هاش به دلایلی انجام نشد به علت md بودن متن ها)</p>\r\n\r\n<p dir=\"auto\" style=\"text-align:right\">زمان صرف شد: 4 h</p></div><div class='je_sep' style='display:none'>&nbsp;&zwnj;</div><div class='je_cdata' style='display:none'><!--&lt;p dir=\"auto\" style=\"text-align:right\"&gt;کاری که کردم: تا حد امکان تمام کلمات هوش مصنوعی را به یادگیری ماشین تبدیل کردم (یه سری هاش به دلایلی انجام نشد به علت md بودن متن ها)&lt;/p&gt;\r\n\r\n&lt;p dir=\"auto\" style=\"text-align:right\"&gt;زمان صرف شد: 4 h&lt;/p&gt;\r\n--></div><div class='je_cdata_js je_cgt' style='display:none'><!----></div><div class='je_cdata_styles je_cgt' style='display:none'><!----></div><div class='je_pr_rrj je_cgt' style='display:none'><!--[]--></div><div class='je_pr_ssj je_cgt' style='display:none'><!--{\"sf\":true,\"dir_auto\":true}--></div><div class='je_pr_atj je_cgt' style='display:none'><!--[]--></div><span class='jeditor_renderer' renderer='html' key='DS-976' name='8800329c2f0ac92042f4ffe503581efa' style='display:none'></span></div>",
+          "created": "4 days ago 11:53 AM",
+          "updated": "4 days ago 11:53 AM",
+          "started": "4 days ago 11:52 AM",
+          "timeSpent": "4 hours",
+          "id": "22698",
+          "issueId": "19780"
+        },
+        {
+          "self": "https://jira.bz91.ir/rest/api/2/issue/19780/worklog/22721",
+          "author": {
+            "name": "JIRAUSER10605",
+            "active": false
+          },
+          "updateAuthor": {
+            "name": "JIRAUSER10605",
+            "active": false
+          },
+          "comment": "<div class='je_rdata_container je_html' style='text-align:start'><div class='je_preview'><p dir=\"auto\" style=\"text-align:right\">کاری که کردم: نوشتن ترجمه مناسب برای کلمات، نوشتن و اصلاح ایرادها<br>\r\nتبدیل کلمه پلتفرم به سکو</p></div><div class='je_sep' style='display:none'>&nbsp;&zwnj;</div><div class='je_cdata' style='display:none'><!--&lt;p dir=\"auto\" style=\"text-align:right\"&gt;کاری که کردم: نوشتن ترجمه مناسب برای کلمات، نوشتن و اصلاح ایرادها&lt;br&gt;\r\nتبدیل کلمه پلتفرم به سکو&lt;/p&gt;\r\n--></div><div class='je_cdata_js je_cgt' style='display:none'><!----></div><div class='je_cdata_styles je_cgt' style='display:none'><!----></div><div class='je_pr_rrj je_cgt' style='display:none'><!--[]--></div><div class='je_pr_ssj je_cgt' style='display:none'><!--{\"sf\":true,\"dir_auto\":true}--></div><div class='je_pr_atj je_cgt' style='display:none'><!--[]--></div><span class='jeditor_renderer' renderer='html' key='DS-976' name='8800329c2f0ac92042f4ffe503581efa' style='display:none'></span></div>",
+          "created": "Yesterday 2:08 PM",
+          "updated": "Yesterday 2:08 PM",
+          "started": "Yesterday 2:08 PM",
+          "timeSpent": "4 hours",
+          "id": "22721",
+          "issueId": "19780"
+        },
+        {
+          "self": "https://jira.bz91.ir/rest/api/2/issue/19780/worklog/22731",
+          "author": {
+            "name": "JIRAUSER10605",
+            "active": false
+          },
+          "updateAuthor": {
+            "name": "JIRAUSER10605",
+            "active": false
+          },
+          "comment": "<div class='je_rdata_container je_html' style='text-align:start'><div class='je_preview'><p dir=\"auto\">کاری که کردم: تمام کلمه های پلتفرم به سکو تبدیل شد</p></div><div class='je_sep' style='display:none'>&nbsp;&zwnj;</div><div class='je_cdata' style='display:none'><!--&lt;p dir=\"auto\"&gt;کاری که کردم: تمام کلمه های پلتفرم به سکو تبدیل شد&lt;/p&gt;\r\n--></div><div class='je_cdata_js je_cgt' style='display:none'><!----></div><div class='je_cdata_styles je_cgt' style='display:none'><!----></div><div class='je_pr_rrj je_cgt' style='display:none'><!--[]--></div><div class='je_pr_ssj je_cgt' style='display:none'><!--{\"sf\":true,\"dir_auto\":true}--></div><div class='je_pr_atj je_cgt' style='display:none'><!--[]--></div><span class='jeditor_renderer' renderer='html' key='DS-976' name='8800329c2f0ac92042f4ffe503581efa' style='display:none'></span></div>",
+          "created": "6 hours ago",
+          "updated": "6 hours ago",
+          "started": "6 hours ago",
+          "timeSpent": "1 hour, 15 minutes",
+          "id": "22731",
+          "issueId": "19780"
+        },
+        {
+          "self": "https://jira.bz91.ir/rest/api/2/issue/19780/worklog/22733",
+          "author": {
+            "name": "JIRAUSER10605",
+            "active": false
+          },
+          "updateAuthor": {
+            "name": "JIRAUSER10605",
+            "active": false
+          },
+          "comment": "<div class='je_rdata_container je_html' style='text-align:start'><div class='je_preview'><p dir=\"auto\">کاری که کردم: اصلاح و تکمیل تعریف سکو و سامانه سجاد</p></div><div class='je_sep' style='display:none'>&nbsp;&zwnj;</div><div class='je_cdata' style='display:none'><!--&lt;p dir=\"auto\"&gt;کاری که کردم: اصلاح و تکمیل تعریف سکو و سامانه سجاد&lt;/p&gt;\r\n--></div><div class='je_cdata_js je_cgt' style='display:none'><!----></div><div class='je_cdata_styles je_cgt' style='display:none'><!----></div><div class='je_pr_rrj je_cgt' style='display:none'><!--[]--></div><div class='je_pr_ssj je_cgt' style='display:none'><!--{\"sf\":true,\"dir_auto\":true}--></div><div class='je_pr_atj je_cgt' style='display:none'><!--[]--></div><span class='jeditor_renderer' renderer='html' key='DS-976' name='8800329c2f0ac92042f4ffe503581efa' style='display:none'></span></div>",
+          "created": "5 hours ago",
+          "updated": "5 hours ago",
+          "started": "5 hours ago",
+          "timeSpent": "30 minutes",
+          "id": "22733",
+          "issueId": "19780"
+        }
+      ]
+    },
+    "archivedby": null
+  },
+  "names": {
+    "issuetype": "Issue Type",
+    "timespent": "Time Spent",
+    "project": "Project",
+    "fixVersions": "Fix Version/s",
+    "customfield_10111": "Team",
+    "aggregatetimespent": "Σ Time Spent",
+    "resolution": "Resolution",
+    "customfield_10112": "issueFunction",
+    "customfield_10500": "GtmhubObjectID",
+    "customfield_10501": "GtmhubTaskParentType",
+    "customfield_10107": "Sprint",
+    "customfield_10108": "Epic Link",
+    "customfield_10109": "Rank",
+    "resolutiondate": "Resolved",
+    "workratio": "Work Ratio",
+    "lastViewed": "Last Viewed",
+    "watches": "Watchers",
+    "created": "Created",
+    "priority": "Priority",
+    "customfield_10100": "Parent Link",
+    "customfield_10101": "Target start",
+    "customfield_10102": "Target end",
+    "labels": "Labels",
+    "customfield_10103": "Original story points",
+    "customfield_10301": "Collaborators",
+    "timeestimate": "Remaining Estimate",
+    "aggregatetimeoriginalestimate": "Σ Original Estimate",
+    "versions": "Affects Version/s",
+    "issuelinks": "Linked Issues",
+    "assignee": "Assignee",
+    "updated": "Updated",
+    "status": "Status",
+    "components": "Component/s",
+    "timeoriginalestimate": "Original Estimate",
+    "description": "Description",
+    "timetracking": "Time Tracking",
+    "archiveddate": "Archived",
+    "customfield_10600": "Reviewer",
+    "attachment": "Attachment",
+    "aggregatetimeestimate": "Σ Remaining Estimate",
+    "summary": "Summary",
+    "creator": "Creator",
+    "subtasks": "Sub-Tasks",
+    "reporter": "Reporter",
+    "customfield_10000": "Development",
+    "aggregateprogress": "Σ Progress",
+    "customfield_10200": "Flagged",
+    "customfield_10400": "Reviewer",
+    "environment": "Environment",
+    "duedate": "Due Date",
+    "progress": "Progress",
+    "comment": "Comment",
+    "votes": "Votes",
+    "worklog": "Log Work",
+    "archivedby": "Archiver"
+  },
+  "schema": {
+    "issuetype": {
+      "type": "issuetype",
+      "system": "issuetype"
+    },
+    "timespent": {
+      "type": "number",
+      "system": "timespent"
+    },
+    "project": {
+      "type": "project",
+      "system": "project"
+    },
+    "fixVersions": {
+      "type": "array",
+      "items": "version",
+      "system": "fixVersions"
+    },
+    "customfield_10111": {
+      "type": "any",
+      "custom": "com.atlassian.teams:rm-teams-custom-field-team",
+      "customId": 10111
+    },
+    "aggregatetimespent": {
+      "type": "number",
+      "system": "aggregatetimespent"
+    },
+    "resolution": {
+      "type": "resolution",
+      "system": "resolution"
+    },
+    "customfield_10112": {
+      "type": "any",
+      "custom": "com.onresolve.jira.groovy.groovyrunner:jqlFunctionsCustomFieldType",
+      "customId": 10112
+    },
+    "customfield_10500": {
+      "type": "string",
+      "custom": "com.atlassian.jira.plugin.system.customfieldtypes:textfield",
+      "customId": 10500
+    },
+    "customfield_10501": {
+      "type": "string",
+      "custom": "com.atlassian.jira.plugin.system.customfieldtypes:textfield",
+      "customId": 10501
+    },
+    "customfield_10107": {
+      "type": "array",
+      "items": "string",
+      "custom": "com.pyxis.greenhopper.jira:gh-sprint",
+      "customId": 10107
+    },
+    "customfield_10108": {
+      "type": "any",
+      "custom": "com.pyxis.greenhopper.jira:gh-epic-link",
+      "customId": 10108
+    },
+    "customfield_10109": {
+      "type": "any",
+      "custom": "com.pyxis.greenhopper.jira:gh-lexo-rank",
+      "customId": 10109
+    },
+    "resolutiondate": {
+      "type": "datetime",
+      "system": "resolutiondate"
+    },
+    "workratio": {
+      "type": "number",
+      "system": "workratio"
+    },
+    "lastViewed": {
+      "type": "datetime",
+      "system": "lastViewed"
+    },
+    "watches": {
+      "type": "watches",
+      "system": "watches"
+    },
+    "created": {
+      "type": "datetime",
+      "system": "created"
+    },
+    "priority": {
+      "type": "priority",
+      "system": "priority"
+    },
+    "customfield_10100": {
+      "type": "any",
+      "custom": "com.atlassian.jpo:jpo-custom-field-parent",
+      "customId": 10100
+    },
+    "customfield_10101": {
+      "type": "date",
+      "custom": "com.atlassian.jpo:jpo-custom-field-baseline-start",
+      "customId": 10101
+    },
+    "customfield_10102": {
+      "type": "date",
+      "custom": "com.atlassian.jpo:jpo-custom-field-baseline-end",
+      "customId": 10102
+    },
+    "labels": {
+      "type": "array",
+      "items": "string",
+      "system": "labels"
+    },
+    "customfield_10103": {
+      "type": "number",
+      "custom": "com.atlassian.jpo:jpo-custom-field-original-story-points",
+      "customId": 10103
+    },
+    "customfield_10301": {
+      "type": "array",
+      "items": "user",
+      "custom": "com.atlassian.jira.plugin.system.customfieldtypes:multiuserpicker",
+      "customId": 10301
+    },
+    "timeestimate": {
+      "type": "number",
+      "system": "timeestimate"
+    },
+    "aggregatetimeoriginalestimate": {
+      "type": "number",
+      "system": "aggregatetimeoriginalestimate"
+    },
+    "versions": {
+      "type": "array",
+      "items": "version",
+      "system": "versions"
+    },
+    "issuelinks": {
+      "type": "array",
+      "items": "issuelinks",
+      "system": "issuelinks"
+    },
+    "assignee": {
+      "type": "user",
+      "system": "assignee"
+    },
+    "updated": {
+      "type": "datetime",
+      "system": "updated"
+    },
+    "status": {
+      "type": "status",
+      "system": "status"
+    },
+    "components": {
+      "type": "array",
+      "items": "component",
+      "system": "components"
+    },
+    "timeoriginalestimate": {
+      "type": "number",
+      "system": "timeoriginalestimate"
+    },
+    "description": {
+      "type": "string",
+      "system": "description"
+    },
+    "timetracking": {
+      "type": "timetracking",
+      "system": "timetracking"
+    },
+    "archiveddate": {
+      "type": "datetime",
+      "system": "archiveddate"
+    },
+    "customfield_10600": {
+      "type": "array",
+      "items": "user",
+      "custom": "com.atlassian.jira.plugin.system.customfieldtypes:multiuserpicker",
+      "customId": 10600
+    },
+    "attachment": {
+      "type": "array",
+      "items": "attachment",
+      "system": "attachment"
+    },
+    "aggregatetimeestimate": {
+      "type": "number",
+      "system": "aggregatetimeestimate"
+    },
+    "summary": {
+      "type": "string",
+      "system": "summary"
+    },
+    "creator": {
+      "type": "user",
+      "system": "creator"
+    },
+    "subtasks": {
+      "type": "array",
+      "items": "issuelinks",
+      "system": "subtasks"
+    },
+    "reporter": {
+      "type": "user",
+      "system": "reporter"
+    },
+    "customfield_10000": {
+      "type": "any",
+      "custom": "com.atlassian.jira.plugins.jira-development-integration-plugin:devsummary",
+      "customId": 10000
+    },
+    "aggregateprogress": {
+      "type": "progress",
+      "system": "aggregateprogress"
+    },
+    "customfield_10200": {
+      "type": "array",
+      "items": "option",
+      "custom": "com.atlassian.jira.plugin.system.customfieldtypes:multicheckboxes",
+      "customId": 10200
+    },
+    "customfield_10400": {
+      "type": "user",
+      "custom": "com.atlassian.jira.plugin.system.customfieldtypes:userpicker",
+      "customId": 10400
+    },
+    "environment": {
+      "type": "string",
+      "system": "environment"
+    },
+    "duedate": {
+      "type": "date",
+      "system": "duedate"
+    },
+    "progress": {
+      "type": "progress",
+      "system": "progress"
+    },
+    "comment": {
+      "type": "comments-page",
+      "system": "comment"
+    },
+    "votes": {
+      "type": "votes",
+      "system": "votes"
+    },
+    "worklog": {
+      "type": "array",
+      "items": "worklog",
+      "system": "worklog"
+    },
+    "archivedby": {
+      "type": "user",
+      "system": "archivedby"
+    }
+  }
+}

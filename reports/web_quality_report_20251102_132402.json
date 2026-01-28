@@ -1,0 +1,661 @@
+{
+  "metadata": {
+    "timestamp": "20251102_132402",
+    "project": "DS",
+    "sprint": "50279",
+    "user": "MRM",
+    "total_issues": 10,
+    "issues_with_problems": 4
+  },
+  "user_reports": [
+    {
+      "username": "MRM",
+      "email": null,
+      "total_issues": 10,
+      "issues_with_problems": 4,
+      "quality_issues": [
+        {
+          "issue_key": "DS-921",
+          "issue_summary": "Personal Study - Sprint 42",
+          "assignee": "MRM",
+          "reporter": "MRM",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": false,
+          "has_acceptance_criteria": true,
+          "missing_fields": [
+            "Reviewer"
+          ],
+          "quality_score": 80.0,
+          "issues_found": [
+            "Reviewer is not assigned"
+          ],
+          "created": "2025-10-06 10:53:58.700000+00:00",
+          "updated": "2025-10-27 05:07:51.597000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "DS-894",
+          "issue_summary": "Sajjad Design Meeting - Sprint 42",
+          "assignee": "MRM",
+          "reporter": "MRM",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": false,
+          "has_acceptance_criteria": true,
+          "missing_fields": [
+            "Reviewer"
+          ],
+          "quality_score": 80.0,
+          "issues_found": [
+            "Reviewer is not assigned"
+          ],
+          "created": "2025-09-22 11:18:46.960000+00:00",
+          "updated": "2025-10-27 05:07:41.997000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "DS-874",
+          "issue_summary": "Review Tasks and Codes - Spring 42",
+          "assignee": "MRM",
+          "reporter": "MRM",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": false,
+          "has_acceptance_criteria": true,
+          "missing_fields": [
+            "Reviewer"
+          ],
+          "quality_score": 80.0,
+          "issues_found": [
+            "Reviewer is not assigned"
+          ],
+          "created": "2025-09-21 08:48:42.573000+00:00",
+          "updated": "2025-10-27 11:15:07.393000+00:00",
+          "worklogs": [
+            {
+              "author": "MRM",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-27 10:06:00+00:00",
+              "comment": "<p dir=\"auto\">Review the code for DS-430 (the code is the same for DS-941)</p>\r\n"
+            },
+            {
+              "author": "MRM",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-27 11:14:00+00:00",
+              "comment": "<p dir=\"auto\">Review codes of DS-933</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\n<p dir=\"auto\">Review the code for DS-430 (the code is the same for DS-941)</p>\r\n",
+              "created": "2025-10-27 10:06:47.983000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\n<p dir=\"auto\">Review codes of DS-933</p>\r\n",
+              "created": "2025-10-27 11:15:07.393000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 14400,
+          "total_time_spent_formatted": "4h"
+        },
+        {
+          "issue_key": "DS-867",
+          "issue_summary": "Backlog Grooming - Sprint 42",
+          "assignee": "MRM",
+          "reporter": "MRM",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": false,
+          "has_acceptance_criteria": true,
+          "missing_fields": [
+            "Reviewer"
+          ],
+          "quality_score": 80.0,
+          "issues_found": [
+            "Reviewer is not assigned"
+          ],
+          "created": "2025-09-21 08:46:09.313000+00:00",
+          "updated": "2025-10-27 05:08:37.743000+00:00",
+          "worklogs": [
+            {
+              "author": "MRM",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-25 09:21:00+00:00",
+              "comment": "<p dir=\"auto\">Attend the meeting.</p>\r\n\r\n<p dir=\"auto\">Update Jira plan using the new status created.</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\n<p dir=\"auto\">Attend the meeting.</p>\r\n\r\n<p dir=\"auto\">Update Jira plan using the new status created.</p>\r\n",
+              "created": "2025-10-25 09:22:47.403000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 7200,
+          "total_time_spent_formatted": "2h"
+        }
+      ],
+      "all_issues": [
+        {
+          "issue_key": "DS-986",
+          "issue_summary": "Prepare Presentation for AI Module implementation using LLMs",
+          "assignee": "MRM",
+          "reporter": "MRM",
+          "status": "To Do",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": true,
+          "missing_fields": [],
+          "quality_score": 100.0,
+          "issues_found": [],
+          "created": "2025-10-20T10:22:29.177000+00:00",
+          "updated": "2025-10-27T05:07:35.230000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "DS-956",
+          "issue_summary": "Merge Swinface and FaceXFormer in FAR AI Module",
+          "assignee": "MRM",
+          "reporter": "MRM",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": true,
+          "missing_fields": [],
+          "quality_score": 100.0,
+          "issues_found": [],
+          "created": "2025-10-08T06:07:34.037000+00:00",
+          "updated": "2025-10-27T05:08:44.327000+00:00",
+          "worklogs": [
+            {
+              "author": "MRM",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-07T06:07:00+00:00",
+              "comment": "<p dir=\"auto\">Created a new ensembles to handle all the models and used it in the new AI Module.</p>\r\n\r\n<p dir=\"auto\">The default module for FAR is changed and uses this module.</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\n<p dir=\"auto\">Created a new ensembles to handle all the models and used it in the new AI Module.</p>\r\n\r\n<p dir=\"auto\">The default module for FAR is changed and uses this module.</p>\r\n",
+              "created": "2025-10-08T06:08:43.227000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Amir Hossein Masoum",
+              "body": "<p dir=\"auto\">مورد تایید است</p>\r\n",
+              "created": "2025-10-08T08:49:32.863000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Yaser Fathi",
+              "body": "<p dir=\"auto\">کد ریویو و تایید شد</p>\r\n",
+              "created": "2025-10-12T11:21:41.087000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 7200,
+          "total_time_spent_formatted": "2h"
+        },
+        {
+          "issue_key": "DS-955",
+          "issue_summary": "Update Sajjad Documents based on reports from Dr Bazzaz",
+          "assignee": "MRM",
+          "reporter": "Mostafa Bazzaz",
+          "status": "Done",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": true,
+          "missing_fields": [],
+          "quality_score": 100.0,
+          "issues_found": [],
+          "created": "2025-10-06T14:08:13.743000+00:00",
+          "updated": "2025-10-27T05:08:31.737000+00:00",
+          "worklogs": [
+            {
+              "author": "MRM",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-08T09:03:00+00:00",
+              "comment": "<p dir=\"auto\">Start to read the documentation of sajjad.</p>\r\n\r\n<p dir=\"auto\">The next step is to decide and design visualization for the document.</p>\r\n"
+            },
+            {
+              "author": "MRM",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-11T08:22:00+00:00",
+              "comment": "Add images and visualization to Sajjad document in KB"
+            },
+            {
+              "author": "MRM",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-21T09:46:00+00:00",
+              "comment": "<p dir=\"auto\">Meeting with <a class=\"user-hover\" data-context=\"\" data-issue=\"19653\" data-mention=\"Uypx7R57\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=samiei\" rel=\"samiei\" data-wiki=\"[~samiei]\">Saeed Samiei</a>&nbsp;about the visualizations needed in the documents.</p>\r\n"
+            },
+            {
+              "author": "MRM",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-22T09:46:00+00:00",
+              "comment": "<p dir=\"auto\">Add visalizations to Sajjad Persian Documents till chapter 3.</p>\r\n"
+            },
+            {
+              "author": "MRM",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-25T10:13:00+00:00",
+              "comment": "<p dir=\"auto\">Add visualization for the first 5 chapters.</p>\r\n\r\n<p dir=\"auto\">Updated the paya-v3 powerpoint file.</p>\r\n"
+            },
+            {
+              "author": "MRM",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-26T10:14:00+00:00",
+              "comment": "<p dir=\"auto\">Add visualizations to all the chapters.</p>\r\n\r\n<p dir=\"auto\">waiting for <a class=\"user-hover\" data-context=\"\" data-issue=\"19653\" data-mention=\"eB2l4JTe\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=samiei\" rel=\"samiei\" data-wiki=\"[~samiei]\">Saeed Samiei</a>&nbsp;to review...</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\n<p dir=\"auto\">Start to read the documentation of sajjad.</p>\r\n\r\n<p dir=\"auto\">The next step is to decide and design visualization for the document.</p>\r\n",
+              "created": "2025-10-10T21:09:13.953000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\nAdd images and visualization to Sajjad document in KB",
+              "created": "2025-10-12T08:22:45.247000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Saeed Samiei",
+              "body": "<p dir=\"auto\">کاش با من هماهنگ کنی DOD هات رو!<br>\r\nدوتا فصل اول نیازی به تصویر نداشت، چون مستندات مربوط به نیاز سنجی رو داره توضیح میده.</p>\r\n",
+              "created": "2025-10-19T14:53:09.557000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\n<p dir=\"auto\">Meeting with <a class=\"user-hover\" data-context=\"\" data-issue=\"19653\" data-mention=\"Uypx7R57\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=samiei\" rel=\"samiei\" data-wiki=\"[~samiei]\">Saeed Samiei</a>&nbsp;about the visualizations needed in the documents.</p>\r\n",
+              "created": "2025-10-22T09:46:43.647000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\n<p dir=\"auto\">Add visalizations to Sajjad Persian Documents till chapter 3.</p>\r\n",
+              "created": "2025-10-22T09:47:31.797000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\n<p dir=\"auto\">Add visualization for the first 5 chapters.</p>\r\n\r\n<p dir=\"auto\">Updated the paya-v3 powerpoint file.</p>\r\n",
+              "created": "2025-10-26T10:14:16.723000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\n<p dir=\"auto\">Add visualizations to all the chapters.</p>\r\n\r\n<p dir=\"auto\">waiting for <a class=\"user-hover\" data-context=\"\" data-issue=\"19653\" data-mention=\"eB2l4JTe\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=samiei\" rel=\"samiei\" data-wiki=\"[~samiei]\">Saeed Samiei</a>&nbsp;to review...</p>\r\n",
+              "created": "2025-10-26T10:14:54.267000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 43200,
+          "total_time_spent_formatted": "12h"
+        },
+        {
+          "issue_key": "DS-930",
+          "issue_summary": "Add a document to Confluence",
+          "assignee": "MRM",
+          "reporter": "MRM",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": true,
+          "missing_fields": [],
+          "quality_score": 100.0,
+          "issues_found": [],
+          "created": "2025-10-06T10:56:54.473000+00:00",
+          "updated": "2025-10-27T05:07:58.047000+00:00",
+          "worklogs": [],
+          "comments": [
+            {
+              "author": "Saeed Samiei",
+              "body": "<img class='emoticon' src='https://jira.bz91.ir/images/icons/emoticons/flag.png' height='16' width='16' align='absmiddle' alt='' border='0'> Flag added\n\n<p dir=\"auto\">Confluence is down.</p>",
+              "created": "2025-10-20T11:23:41.597000+00:00",
+              "updated": null
+            },
+            {
+              "author": "MRM",
+              "body": "<p dir=\"auto\">Confluence is up but I can not access to my account. This task is still blocked.</p>\r\n",
+              "created": "2025-10-25T06:51:12.263000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "DS-921",
+          "issue_summary": "Personal Study - Sprint 42",
+          "assignee": "MRM",
+          "reporter": "MRM",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": false,
+          "has_acceptance_criteria": true,
+          "missing_fields": [
+            "Reviewer"
+          ],
+          "quality_score": 80.0,
+          "issues_found": [
+            "Reviewer is not assigned"
+          ],
+          "created": "2025-10-06T10:53:58.700000+00:00",
+          "updated": "2025-10-27T05:07:51.597000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "DS-915",
+          "issue_summary": "Prepare AI Module Documents for Sharif",
+          "assignee": "MRM",
+          "reporter": "MRM",
+          "status": "In Review",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": true,
+          "missing_fields": [],
+          "quality_score": 100.0,
+          "issues_found": [],
+          "created": "2025-10-01T12:07:32.060000+00:00",
+          "updated": "2025-10-27T05:08:19.637000+00:00",
+          "worklogs": [
+            {
+              "author": "MRM",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-01T12:12:00+00:00",
+              "comment": "<p dir=\"auto\">Read documentation of AI Module creation.</p>\r\n\r\n<p dir=\"auto\">There was a problem in ai module documentation creation in docs.bz91.ir</p>\r\n\r\n<p dir=\"auto\">The bug was reported to Sina and is fixed by him.</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "MRM",
+              "body": "<p dir=\"auto\">This task was added mid sprint</p>\r\n",
+              "created": "2025-10-01T12:08:21.703000+00:00",
+              "updated": "2025-10-04T17:11:03.247000+00:00"
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\n<p dir=\"auto\">Read documentation of AI Module creation.</p>\r\n\r\n<p dir=\"auto\">There was a problem in ai module documentation creation in docs.bz91.ir</p>\r\n\r\n<p dir=\"auto\">The bug was reported to Sina and is fixed by him.</p>\r\n",
+              "created": "2025-10-01T12:13:33.300000+00:00",
+              "updated": null
+            },
+            {
+              "author": "MRM",
+              "body": "<p dir=\"auto\">This task's DoD is modified due to a meeting's result on Sajjad presentation.</p>\r\n\r\n<p dir=\"auto\">a new task named DS-916 is introduced and `AI Module Creation Slides in Presentation` is removed from DoD.</p>\r\n\r\n<p dir=\"auto\">It will remain in the description for tracability till removed by managers.</p>\r\n",
+              "created": "2025-10-14T07:08:15.113000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "The linked issue - DS-916 has been resolved",
+              "created": "2025-10-19T15:00:15+00:00",
+              "updated": null
+            },
+            {
+              "author": "Saeed Samiei",
+              "body": "<p dir=\"auto\">Add the PDF of the mentioned document.</p>\r\n",
+              "created": "2025-10-19T15:04:27.280000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mostafa Bazzaz",
+              "body": "<p dir=\"auto\">Where is the description?</p>\r\n",
+              "created": "2025-10-24T20:30:31.693000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 7200,
+          "total_time_spent_formatted": "2h"
+        },
+        {
+          "issue_key": "DS-894",
+          "issue_summary": "Sajjad Design Meeting - Sprint 42",
+          "assignee": "MRM",
+          "reporter": "MRM",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": false,
+          "has_acceptance_criteria": true,
+          "missing_fields": [
+            "Reviewer"
+          ],
+          "quality_score": 80.0,
+          "issues_found": [
+            "Reviewer is not assigned"
+          ],
+          "created": "2025-09-22T11:18:46.960000+00:00",
+          "updated": "2025-10-27T05:07:41.997000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "DS-874",
+          "issue_summary": "Review Tasks and Codes - Spring 42",
+          "assignee": "MRM",
+          "reporter": "MRM",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": false,
+          "has_acceptance_criteria": true,
+          "missing_fields": [
+            "Reviewer"
+          ],
+          "quality_score": 80.0,
+          "issues_found": [
+            "Reviewer is not assigned"
+          ],
+          "created": "2025-09-21T08:48:42.573000+00:00",
+          "updated": "2025-10-27T11:15:07.393000+00:00",
+          "worklogs": [
+            {
+              "author": "MRM",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-27T10:06:00+00:00",
+              "comment": "<p dir=\"auto\">Review the code for DS-430 (the code is the same for DS-941)</p>\r\n"
+            },
+            {
+              "author": "MRM",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-27T11:14:00+00:00",
+              "comment": "<p dir=\"auto\">Review codes of DS-933</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\n<p dir=\"auto\">Review the code for DS-430 (the code is the same for DS-941)</p>\r\n",
+              "created": "2025-10-27T10:06:47.983000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\n<p dir=\"auto\">Review codes of DS-933</p>\r\n",
+              "created": "2025-10-27T11:15:07.393000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 14400,
+          "total_time_spent_formatted": "4h"
+        },
+        {
+          "issue_key": "DS-867",
+          "issue_summary": "Backlog Grooming - Sprint 42",
+          "assignee": "MRM",
+          "reporter": "MRM",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": false,
+          "has_acceptance_criteria": true,
+          "missing_fields": [
+            "Reviewer"
+          ],
+          "quality_score": 80.0,
+          "issues_found": [
+            "Reviewer is not assigned"
+          ],
+          "created": "2025-09-21T08:46:09.313000+00:00",
+          "updated": "2025-10-27T05:08:37.743000+00:00",
+          "worklogs": [
+            {
+              "author": "MRM",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-25T09:21:00+00:00",
+              "comment": "<p dir=\"auto\">Attend the meeting.</p>\r\n\r\n<p dir=\"auto\">Update Jira plan using the new status created.</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\n<p dir=\"auto\">Attend the meeting.</p>\r\n\r\n<p dir=\"auto\">Update Jira plan using the new status created.</p>\r\n",
+              "created": "2025-10-25T09:22:47.403000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 7200,
+          "total_time_spent_formatted": "2h"
+        },
+        {
+          "issue_key": "DS-830",
+          "issue_summary": "Research on new features that could be used in Sajjad Platform",
+          "assignee": "MRM",
+          "reporter": "MRM",
+          "status": "In Review",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": true,
+          "missing_fields": [],
+          "quality_score": 100.0,
+          "issues_found": [],
+          "created": "2025-09-08T07:47:55.523000+00:00",
+          "updated": "2025-10-27T05:08:25.743000+00:00",
+          "worklogs": [
+            {
+              "author": "MRM",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-09-14T11:17:00+00:00",
+              "comment": "<p dir=\"auto\">Talk to <a class=\"user-hover\" data-context=\"\" data-issue=\"19436\" data-mention=\"TBQByMZD\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=a.masoum\" rel=\"a.masoum\">Amir Hossein Masoum</a>&nbsp;about what we may need and the future features of Sajjad Platform</p>\r\n"
+            },
+            {
+              "author": "MRM",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-09-16T10:43:00+00:00",
+              "comment": "<p dir=\"auto\">Finalize report for Sajjad Feature Proposal</p>\r\n"
+            },
+            {
+              "author": "MRM",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-21T08:19:00+00:00",
+              "comment": "<p dir=\"auto\">Update the document according to feedbacks of <a class=\"user-hover\" data-context=\"\" data-issue=\"19436\" data-mention=\"cwnXwOcY\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=samiei\" rel=\"samiei\" data-wiki=\"[~samiei]\">Saeed Samiei</a>&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\n<p dir=\"auto\">Talk to <a class=\"user-hover\" data-context=\"\" data-issue=\"19436\" data-mention=\"TBQByMZD\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=a.masoum\" rel=\"a.masoum\">Amir Hossein Masoum</a>&nbsp;about what we may need and the future features of Sajjad Platform</p>\r\n",
+              "created": "2025-09-14T11:17:52.263000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\n<p dir=\"auto\">Finalize report for Sajjad Feature Proposal</p>\r\n",
+              "created": "2025-09-16T10:43:36.357000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Saeed Samiei",
+              "body": "<p dir=\"auto\">موارد زیر رو هم اضافه کن:<br>\r\n- بخش مدیریت نسخه ماژول ها و سرویس های یادگیری ماشین<br>\r\n- بخش ارتباط بین سامانه های سجاد در سازمان های مختلف (ایجاد درگاه import و export استاندارد)</p>\r\n\r\n<p dir=\"auto\">- پشتیبانی نخ کشی اتوماتیک بین سرویس ها<br>\r\n- طراحی رابط گرافیکی برای نخ کشی&nbsp;</p>\r\n",
+              "created": "2025-10-19T15:21:42.380000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\n<p dir=\"auto\">Update the document according to feedbacks of <a class=\"user-hover\" data-context=\"\" data-issue=\"19436\" data-mention=\"cwnXwOcY\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=samiei\" rel=\"samiei\" data-wiki=\"[~samiei]\">Saeed Samiei</a>&nbsp;</p>\r\n",
+              "created": "2025-10-21T08:19:45.807000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mostafa Bazzaz",
+              "body": "<p dir=\"auto\">Where is the description?</p>\r\n",
+              "created": "2025-10-24T20:30:41.417000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 21600,
+          "total_time_spent_formatted": "6h"
+        }
+      ],
+      "overall_quality_score": 92.0,
+      "total_time_spent": 100800,
+      "total_time_spent_formatted": "28h"
+    }
+  ]
+}

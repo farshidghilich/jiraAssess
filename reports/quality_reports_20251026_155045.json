@@ -1,0 +1,58 @@
+[
+  {
+    "username": "MRM",
+    "email": null,
+    "total_issues": 10,
+    "issues_with_problems": 10,
+    "quality_issues": [
+      {
+        "issue_key": "DS-986",
+        "issue_summary": "Prepare Presentation for AI Module implementation using LLMs",
+        "assignee": "MRM",
+        "reporter": "MRM",
+        "status": "To Do",
+        "priority": "High",
+        "has_description": true,
+        "has_dod": true,
+        "has_reviewer": true,
+        "has_acceptance_criteria": false,
+        "missing_fields": [
+          "Acceptance Criteria"
+        ],
+        "quality_score": 90.0,
+        "issues_found": [
+          "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+        ],
+        "created": "2025-10-20T10:22:29.177000+00:00",
+        "updated": "2025-10-20T11:25:11.350000+00:00",
+        "worklogs": [],
+        "comments": [],
+        "total_time_spent": 0,
+        "total_time_spent_formatted": "0m"
+      },
+      {
+        "issue_key": "DS-956",
+        "issue_summary": "Merge Swinface and FaceXFormer in FAR AI Module",
+        "assignee": "MRM",
+        "reporter": "MRM",
+        "status": "In Review",
+        "priority": "Medium",
+        "has_description": true,
+        "has_dod": true,
+        "has_reviewer": true,
+        "has_acceptance_criteria": false,
+        "missing_fields": [
+          "Acceptance Criteria"
+        ],
+        "quality_score": 90.0,
+        "issues_found": [
+          "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+        ],
+        "created": "2025-10-08T06:07:34.037000+00:00",
+        "updated": "2025-10-20T08:44:49.957000+00:00",
+        "worklogs": [
+          {
+            "author": "MRM",
+            "time_spent": "2h",
+            "time_spent_seconds": 7200,
+            "started": 

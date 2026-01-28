@@ -1,0 +1,11 @@
+﻿کاربر,کلید تسک,عنوان تسک,وضعیت,اولویت,امتیاز کیفیت,توضیحات دارد,DoD دارد,Reviewer دارد,Acceptance Criteria دارد,فیلدهای گمشده,مشکلات
+MRM,DS-986,Prepare Presentation for AI Module implementation using LLMs,To Do,High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+MRM,DS-956,Merge Swinface and FaceXFormer in FAR AI Module,Done,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+MRM,DS-955,Update Sajjad Documents based on reports from Dr Bazzaz,Done,Very High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+MRM,DS-930,Add a document to Confluence,To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+MRM,DS-921,Personal Study - Sprint 42,To Do,Medium,70.0,بله,بله,خیر,خیر,"Reviewer, Acceptance Criteria",Reviewer is not assigned | Acceptance Criteria is not specified
+MRM,DS-915,Prepare AI Module Documents for Sharif,In Review,High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+MRM,DS-894,Sajjad Design Meeting - Sprint 42,To Do,Medium,70.0,بله,بله,خیر,خیر,"Reviewer, Acceptance Criteria",Reviewer is not assigned | Acceptance Criteria is not specified
+MRM,DS-874,Review Tasks and Codes - Spring 42,In Progress,Medium,70.0,بله,بله,خیر,خیر,"Reviewer, Acceptance Criteria",Reviewer is not assigned | Acceptance Criteria is not specified
+MRM,DS-867,Backlog Grooming - Sprint 42,Done,Medium,70.0,بله,بله,خیر,خیر,"Reviewer, Acceptance Criteria",Reviewer is not assigned | Acceptance Criteria is not specified
+MRM,DS-830,Research on new features that could be used in Sajjad Platform,In Review,High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified

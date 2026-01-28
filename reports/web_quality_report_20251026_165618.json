@@ -1,0 +1,2327 @@
+{
+  "metadata": {
+    "timestamp": "20251026_165618",
+    "project": "PLT",
+    "sprint": "50271",
+    "user": "Farshid GhelichKhani",
+    "total_issues": 18,
+    "issues_with_problems": 17
+  },
+  "user_reports": [
+    {
+      "username": "Farshid GhelichKhani",
+      "email": null,
+      "total_issues": 18,
+      "issues_with_problems": 17,
+      "quality_issues": [
+        {
+          "issue_key": "PLT-1014",
+          "issue_summary": "remove captcha for stage and dev environment",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "Done",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-20 12:16:40.233000+00:00",
+          "updated": "2025-10-21 12:51:21.300000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-20 12:16:00+00:00",
+              "comment": "<p dir=\"auto\">برای محیط های dev و stage برداشته شد&nbsp;&nbsp;<br>\r\nولی در پرتال بیرونی نمایش داده میشه&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">برای محیط های dev و stage برداشته شد&nbsp;&nbsp;<br>\r\nولی در پرتال بیرونی نمایش داده میشه&nbsp;</p>\r\n",
+              "created": "2025-10-20 12:17:56.017000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 3600,
+          "total_time_spent_formatted": "1h"
+        },
+        {
+          "issue_key": "PLT-1013",
+          "issue_summary": "sprint retro",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-20 11:42:48.787000+00:00",
+          "updated": "2025-10-20 11:43:26.140000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-10-20 11:43:00+00:00",
+              "comment": null
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n",
+              "created": "2025-10-20 11:43:26.140000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 5400,
+          "total_time_spent_formatted": "1h 30m"
+        },
+        {
+          "issue_key": "PLT-1012",
+          "issue_summary": "backlog grooming",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18 13:05:34.150000+00:00",
+          "updated": "2025-10-18 13:05:51.883000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-10-18 13:05:00+00:00",
+              "comment": null
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n",
+              "created": "2025-10-18 13:05:51.883000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 5400,
+          "total_time_spent_formatted": "1h 30m"
+        },
+        {
+          "issue_key": "PLT-980",
+          "issue_summary": "edit video for drBazaz",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 70.0,
+          "issues_found": [
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14 13:14:30.960000+00:00",
+          "updated": "2025-10-18 08:15:36.200000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-10-14 13:14:00+00:00",
+              "comment": "<p dir=\"auto\">یک ویدیو از دکتر دریافت شد باید همان روز ادیت و ارسال میشد&nbsp;<br>\r\nبا کمک ایثار ویدیو ادیت شد و به دکتر تحویل داده شده&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">یک ویدیو از دکتر دریافت شد باید همان روز ادیت و ارسال میشد&nbsp;<br>\r\nبا کمک ایثار ویدیو ادیت شد و به دکتر تحویل داده شده&nbsp;</p>\r\n",
+              "created": "2025-10-14 13:14:57.637000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 5400,
+          "total_time_spent_formatted": "1h 30m"
+        },
+        {
+          "issue_key": "PLT-949",
+          "issue_summary": "Build a Report: “Team members Blocked Time and why” ",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "In Review",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-13 11:39:50.130000+00:00",
+          "updated": "2025-10-21 10:13:02.833000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-15 11:48:00+00:00",
+              "comment": "<p dir=\"auto\">اکسل ساخته شد&nbsp;<br>\r\nبه تمام چه های تیم اطلاع رسانی شد که اعلام کنن به من مشکلشون رو<br>\r\n&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-18 13:06:00+00:00",
+              "comment": "<p dir=\"auto\">ساخت اکسل ریپورت و ارسال پیام به تک تک همکاران&nbsp;<br>\r\nاپلود اکسل در گوگل شیت برای ابدیت نگه داشتن ان&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-19 17:56:00+00:00",
+              "comment": "<p dir=\"auto\">بعد از ساخت اکسل فایل در گوگل شیت اپلود شد همه همکاران الان دسترسی دارند خودشون بلاکی های خودشون رو میزنن ولی مدیریتش با منه&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n",
+              "created": "2025-10-15 11:48:22.133000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">اکسل ساخته شد&nbsp;<br>\r\nبه تمام چه های تیم اطلاع رسانی شد که اعلام کنن به من مشکلشون رو<br>\r\n&nbsp;</p>\r\n",
+              "created": "2025-10-15 11:50:09.167000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">اکسل ساخته شد&nbsp;<br>\r\nبه تمام چه های تیم اطلاع رسانی شد که اعلام کنن به من مشکلشون رو<br>\r\n&nbsp;</p>\r\n",
+              "created": "2025-10-15 11:50:24.357000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">ساخت اکسل ریپورت و ارسال پیام به تک تک همکاران&nbsp;<br>\r\nاپلود اکسل در گوگل شیت برای ابدیت نگه داشتن ان&nbsp;</p>\r\n",
+              "created": "2025-10-18 13:07:02.407000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">بعد از ساخت اکسل فایل در گوگل شیت اپلود شد همه همکاران الان دسترسی دارند خودشون بلاکی های خودشون رو میزنن ولی مدیریتش با منه&nbsp;</p>\r\n",
+              "created": "2025-10-19 17:57:46.743000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "body": "<p dir=\"auto\"><a href=\"https://docs.google.com/spreadsheets/d/1oazraArzaz3ggOJfeSFxoqhjH15lvrJOp36VEkqnQKM/edit?gid=981281139#gid=981281139\">https://docs.google.com/spreadsheets/d/1oazraArzaz3ggOJfeSFxoqhjH15lvrJOp36VEkqnQKM/edit?gid=981281139#gid=981281139</a>&nbsp;</p>\r\n\r\n<p dir=\"auto\">ادرس اکسل&nbsp;</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-10-21 10:13:02.833000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 14400,
+          "total_time_spent_formatted": "4h"
+        },
+        {
+          "issue_key": "PLT-948",
+          "issue_summary": "portal BugFix",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "In Review",
+          "priority": "Highest",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-12 07:27:49.730000+00:00",
+          "updated": "2025-10-22 12:44:10.177000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-10-12 17:16:00+00:00",
+              "comment": "<p dir=\"auto\"><span style=\"color:#2ecc71\"><b><i>workdone:✅✅</i></b></span></p>\r\n\r\n<p dir=\"auto\">fixed ASR and ALSR bugs :</p>\r\n\r\n<ul dir=\"auto\">\r\n\t<li>downloader button&nbsp;</li>\r\n\t<li>file validation&nbsp;</li>\r\n</ul>\r\n\r\n<p dir=\"auto\"><span style=\"color:#f1c40f\"><i><b>nextstep:⏭️⏭️</b></i></span></p>\r\n\r\n<p dir=\"auto\">going to fix sct bugs&nbsp;</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#e67e22\"><b>blocker:❌❌❌❌</b></span></p>\r\n\r\n<p dir=\"auto\">❌❌❌</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-10-12 12:29:00+00:00",
+              "comment": "<p dir=\"auto\"><span style=\"color:#2ecc71\"><b><i>workdone:✅✅</i></b></span></p>\r\n\r\n<p dir=\"auto\">fixed SCT R bugs :</p>\r\n\r\n<ul dir=\"auto\">\r\n\t<li>downloader button&nbsp;</li>\r\n\t<li>file validation&nbsp;</li>\r\n\t<li><span class=\"image-wrap\" style=\"\"><img src=\"https://jira.bz91.ir/plugins/servlet/jeditor_file_provider?imgId=ckupload202510124613566471881058489&amp;fileName=pastedImage_10_12_2025__17_11_08_301.png\" alt=\"pastedImage_10_12_2025__17_11_08_301.png\" class=\"je-pasted-image\" width=\"555\" height=\"355\" style=\"border: 0px solid black;\"></span></li>\r\n</ul>\r\n\r\n<p dir=\"auto\"><span style=\"color:#f1c40f\"><i><b>nextstep:⏭️⏭️</b></i></span></p>\r\n\r\n<p dir=\"auto\">going to fix other services&nbsp;</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#e67e22\"><b>blocker:❌❌❌❌</b></span></p>\r\n\r\n<p dir=\"auto\">❌❌❌</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-10-12 13:40:00+00:00",
+              "comment": "<p dir=\"auto\"><span style=\"color:#2ecc71\"><b><i>workdone:✅✅</i></b></span></p>\r\n\r\n<p dir=\"auto\">fixed sse &nbsp;bugs :</p>\r\n\r\n<ul dir=\"auto\">\r\n\t<li>changed ui and fixed spaces and titles</li>\r\n\t<li>file validation&nbsp;</li>\r\n</ul>\r\n\r\n<p dir=\"auto\"><span style=\"color:#f1c40f\"><i><b>nextstep:⏭️⏭️</b></i></span></p>\r\n\r\n<p dir=\"auto\">going to fix other services&nbsp;</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#e67e22\"><b>blocker:❌❌❌❌</b></span></p>\r\n\r\n<p dir=\"auto\">❌❌❌</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-12 14:32:00+00:00",
+              "comment": "<p dir=\"auto\"><span style=\"color:#2ecc71\"><b><i>workdone:✅✅</i></b></span></p>\r\n\r\n<p dir=\"auto\">fixed all vision services bugs:</p>\r\n\r\n<ul dir=\"auto\">\r\n\t<li>file validation and button actions&nbsp;</li>\r\n</ul>\r\n\r\n<p dir=\"auto\"><span style=\"color:#f1c40f\"><i><b>nextstep:⏭️⏭️</b></i></span></p>\r\n\r\n<p dir=\"auto\">nlp services&nbsp;</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#e67e22\"><b>blocker:❌❌❌❌</b></span></p>\r\n\r\n<p dir=\"auto\">❌❌❌</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-12 14:49:00+00:00",
+              "comment": "<p dir=\"auto\">i checked reported error fromk dr bazaz about seving response afer get backward and get into sct again&nbsp;</p>\r\n\r\n<p dir=\"auto\">i didnt founded a bug related to this issue i will test it and ask about it from dr bazaz</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-15 13:12:00+00:00",
+              "comment": "<p dir=\"auto\"><span class=\"image-wrap\" style=\"\"><img src=\"https://jira.bz91.ir/plugins/servlet/jeditor_file_provider?imgId=ckupload2025101515451087512514246416&amp;fileName=pastedImage_10_15_2025__16_43_12_86.png\" alt=\"pastedImage_10_15_2025__16_43_12_86.png\" class=\"je-pasted-image\" width=\"570\" height=\"392\" style=\"border: 0px solid black;\"></span></p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#2ecc71\"><b><i>workdone:✅✅</i></b></span></p>\r\n\r\n<p dir=\"auto\">fixed ASR and ALSR bugs and updated ui and ux&nbsp;&nbsp;:</p>\r\n\r\n<p dir=\"auto\">ui updated and tested&nbsp;</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#f1c40f\"><i><b>nextstep:⏭️⏭️</b></i></span></p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#e67e22\"><b>blocker:❌❌❌❌</b></span></p>\r\n\r\n<p dir=\"auto\">❌❌❌</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-16 14:20:00+00:00",
+              "comment": "<p dir=\"auto\">بعد از 2 ساعت تست و ارسال درخواست های مختلف&nbsp; و امتحان همه سنایریو های تست به اون باگی که دکتر و نوید بهش برحوردن نرسیدم ولی :<br>\r\nبرای پیشگیری کار های زیر رو انجام دادم :<br>\r\n<b>سناریو مشکل قبلی:</b><br>\r\nکاربر فایل 6 دقیقه‌ای آپلود می‌کنه&nbsp;Back میزنه و فایل 2 دقیقه‌ای آپلود می‌کنه<br>\r\nدرخواست 6 دقیقه‌ای هنوز در حال اجراست<br>\r\nپاسخ 6 دقیقه‌ای میرسه و روی state فعلی می‌نشینه&nbsp;<br>\r\nراه‌حل فعلی:(پیشگیری در صورت احتمال و جود باگ)<br>\r\nکاربر فایل 6 دقیقه‌ای آپلود می‌کنهBack میزنه و فایل 2 دقیقه‌ای آپلود می‌کنه<br>\r\n✅ درخواست 6 دقیقه‌ای ABORT می‌شه<br>\r\n✅ اگر پاسخ 6 دقیقه‌ای بیاد، چک می‌شه که قدیمیه و IGNORE می‌شه<br>\r\n✅ فقط پاسخ 2 دقیقه‌ای (آخرین درخواست) اعمال می‌شه<br>\r\n🔍 مکانیزم‌های محافظتی:</p>\r\n\r\n<p dir=\"auto\">AbortController: لغو فیزیکی HTTP request<br>\r\nRequest ID Tracking: ignore کردن response های قدیمی که ممکنه بعد از abort برسن<br>\r\nCleanup on Unmount: لغو درخواست‌ها وقتی از صفحه خارج می‌شه<br>\r\n<br>\r\nاین تغییرات مشکل Race Condition رو 100% حل می‌کنه و:<br>\r\n✅ درخواست‌های قدیمی لغو می‌شن<br>\r\n✅ پاسخ‌های قدیمی ignore می‌شن<br>\r\n✅ فقط آخرین درخواست اثر داره و Memory leak نداریم</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-16 14:37:00+00:00",
+              "comment": "<p dir=\"auto\">پیرو توضیحات لاگ قبلی این کد ها برای تست اضافه میشود و نتیجه تست مجدد لاگی میشود:<br>\r\n<span class=\"image-wrap\" style=\"\"><img src=\"https://jira.bz91.ir/plugins/servlet/jeditor_file_provider?imgId=ckupload20251016490691508181151352&amp;fileName=pastedImage_10_16_2025__18_09_17_784.png\" alt=\"pastedImage_10_16_2025__18_09_17_784.png\" class=\"je-pasted-image\" width=\"570\" height=\"187\" style=\"border: 0px solid black;\"></span><span class=\"image-wrap\" style=\"\"><img src=\"https://jira.bz91.ir/plugins/servlet/jeditor_file_provider?imgId=ckupload202510165965245071593318592&amp;fileName=pastedImage_10_16_2025__18_09_54_734.png\" alt=\"pastedImage_10_16_2025__18_09_54_734.png\" class=\"je-pasted-image\" width=\"570\" height=\"83\" style=\"border: 0px solid black;\"></span></p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-10-16 16:00:00+00:00",
+              "comment": "<p dir=\"auto\">یه مشکلی قبلا وجود داشت اینکه کاربر میخواست پیام خطا رو ببینه نمیتونست کامل بخونه چون تایمش تموم میشد&nbsp;<br>\r\nتغیراتی که الان صورت گرفت اینکه اول ظاهر بهتر شد نسبت به قبل و&nbsp; یک تایمر اضافه شده و موس رو روی خطا بکشید پیام نا پدید نمیشود میتوان پیغام را کامل خوند&nbsp;<br>\r\n<span class=\"image-wrap\"><img alt=\"pastedImage_10_16_2025__19_32_40_279.png\" class=\"je-pasted-image\" height=\"217\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_file_provider?imgId=ckupload202510169136805755089556065&amp;fileName=pastedImage_10_16_2025__19_32_40_279.png\" style=\"border:0px solid black\" width=\"563\"></span></p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-16 16:06:00+00:00",
+              "comment": "<p dir=\"auto\">پیرو باگی که درخواست ها و پاسخ ها جا بجا نمایش داده میشدند :</p>\r\n\r\n<p dir=\"auto\">من مجدد سرویس sct و باقی سرویس های صوتی رو تست کردم ولی باز به این مشکل بر نخوردم&nbsp;<br>\r\nولی کدی که برای سرویس asr گزاشتم برای پیشگیری از این باگ رو به 4 تا سرویسص صوتی اضافه کردم&nbsp;<br>\r\nو تست کردم&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-18 13:07:00+00:00",
+              "comment": "<p dir=\"auto\">ASR &amp; ALSR<br>\r\nولیدیشن های میکروفن باگ های مربوط به اپلود فایل همه گی برطرف شدند حالا باید مجدد تست کنیم&nbsp;<br>\r\nاز سمت من دولوپر همه تست هاش پاس شده تا اینجا&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-20 11:38:00+00:00",
+              "comment": "<p dir=\"auto\"><span style=\"color:#2ecc71\"><b><i>workdone:✅✅</i></b></span></p>\r\n\r\n<p dir=\"auto\">تمامی موارد در اکسل برطرف شده&nbsp;</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#f1c40f\"><i><b>nextstep:⏭️⏭️</b></i></span></p>\r\n\r\n<p dir=\"auto\">باید خروجی جدید sct رو سینک کنم و بزارم روی stage</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#e67e22\"><b>blocker:❌❌❌❌</b></span></p>\r\n\r\n<p dir=\"auto\">❌❌❌</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-20 11:40:00+00:00",
+              "comment": "<p dir=\"auto\"><span style=\"color:#2ecc71\"><b><i>workdone:✅✅</i></b></span></p>\r\n\r\n<p dir=\"auto\">alsr به صورت خیلی زیادی تست شده و تقریبا تمام ایرادات و باگ های ممکن برطرف شده&nbsp;</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#f1c40f\"><i><b>nextstep:⏭️⏭️</b></i></span></p>\r\n\r\n<p dir=\"auto\">باید باگ های ui سرویس sct&nbsp; رو برطرف کنم&nbsp;</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#e67e22\"><b>blocker:❌❌❌❌</b></span></p>\r\n\r\n<p dir=\"auto\">❌❌❌</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-21 13:26:00+00:00",
+              "comment": "<p dir=\"auto\"><span style=\"color:#2ecc71\"><b><i>workdone:✅✅</i></b></span></p>\r\n\r\n<p dir=\"auto\">تست های بیشتری انجام شد و برطرف شدند&nbsp;<br>\r\nasr و sse تغیر در api name ها داشتند</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#f1c40f\"><i><b>nextstep:⏭️⏭️</b></i></span></p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#e67e22\"><b>blocker:❌❌❌❌</b></span></p>\r\n\r\n<p dir=\"auto\">❌❌❌</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-21 14:17:00+00:00",
+              "comment": "<p dir=\"auto\">سرویس جدید SCT تست شد تغیراتی در میکروفن اعمال شد دکمه دانلود فایل صوتی اعمال شد&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-22 12:42:00+00:00",
+              "comment": "<p dir=\"auto\">added filevalidation to all services&nbsp;</p>\r\n\r\n<p dir=\"auto\">changed erroe message ui and added copy button to copy the error message&nbsp;</p>\r\n\r\n<p dir=\"auto\">fixed mic some bugs like event handler&nbsp;</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\"><span style=\"color:#2ecc71\"><b><i>workdone:✅✅</i></b></span></p>\r\n\r\n<p dir=\"auto\">fixed ASR and ALSR bugs :</p>\r\n\r\n<ul dir=\"auto\">\r\n\t<li>downloader button&nbsp;</li>\r\n\t<li>file validation&nbsp;</li>\r\n</ul>\r\n\r\n<p dir=\"auto\"><span style=\"color:#f1c40f\"><i><b>nextstep:⏭️⏭️</b></i></span></p>\r\n\r\n<p dir=\"auto\">going to fix sct bugs&nbsp;</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#e67e22\"><b>blocker:❌❌❌❌</b></span></p>\r\n\r\n<p dir=\"auto\">❌❌❌</p>\r\n",
+              "created": "2025-10-12 12:18:06.703000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\"><span style=\"color:#2ecc71\"><b><i>workdone:✅✅</i></b></span></p>\r\n\r\n<p dir=\"auto\">fixed SCT R bugs :</p>\r\n\r\n<ul dir=\"auto\">\r\n\t<li>downloader button&nbsp;</li>\r\n\t<li>file validation&nbsp;</li>\r\n</ul>\r\n\r\n<p dir=\"auto\"><span style=\"color:#f1c40f\"><i><b>nextstep:⏭️⏭️</b></i></span></p>\r\n\r\n<p dir=\"auto\">going to fix sct bugs&nbsp;</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#e67e22\"><b>blocker:❌❌❌❌</b></span></p>\r\n\r\n<p dir=\"auto\">❌❌❌</p>\r\n",
+              "created": "2025-10-12 12:29:35.303000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\"><span style=\"color:#2ecc71\"><b><i>workdone:✅✅</i></b></span></p>\r\n\r\n<p dir=\"auto\">fixed SCT R bugs :</p>\r\n\r\n<ul dir=\"auto\">\r\n\t<li>downloader button&nbsp;</li>\r\n\t<li>file validation&nbsp;</li>\r\n</ul>\r\n\r\n<p dir=\"auto\"><span style=\"color:#f1c40f\"><i><b>nextstep:⏭️⏭️</b></i></span></p>\r\n\r\n<p dir=\"auto\">going to fix other services&nbsp;</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#e67e22\"><b>blocker:❌❌❌❌</b></span></p>\r\n\r\n<p dir=\"auto\">❌❌❌</p>\r\n",
+              "created": "2025-10-12 12:30:02.113000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\"><span style=\"color:#2ecc71\"><b><i>workdone:✅✅</i></b></span></p>\r\n\r\n<p dir=\"auto\">fixed sse &nbsp;bugs :</p>\r\n\r\n<ul dir=\"auto\">\r\n\t<li>changed ui and fixed spaces and titles</li>\r\n\t<li>file validation&nbsp;</li>\r\n</ul>\r\n\r\n<p dir=\"auto\"><span style=\"color:#f1c40f\"><i><b>nextstep:⏭️⏭️</b></i></span></p>\r\n\r\n<p dir=\"auto\">going to fix other services&nbsp;</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#e67e22\"><b>blocker:❌❌❌❌</b></span></p>\r\n\r\n<p dir=\"auto\">❌❌❌</p>\r\n",
+              "created": "2025-10-12 13:40:40.743000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\"><span style=\"color:#2ecc71\"><b><i>workdone:✅✅</i></b></span></p>\r\n\r\n<p dir=\"auto\">fixed SCT R bugs :</p>\r\n\r\n<ul dir=\"auto\">\r\n\t<li>downloader button&nbsp;</li>\r\n\t<li>file validation&nbsp;</li>\r\n\t<li><span class=\"image-wrap\" style=\"\"><img src=\"https://jira.bz91.ir/secure/attachment/13682/pastedImage_10_12_2025__17_11_08_301.png\" alt=\"pastedImage_10_12_2025__17_11_08_301.png\" class=\"je-pasted-image\" width=\"555\" height=\"355\" style=\"border: 0px solid black;\"></span></li>\r\n</ul>\r\n\r\n<p dir=\"auto\"><span style=\"color:#f1c40f\"><i><b>nextstep:⏭️⏭️</b></i></span></p>\r\n\r\n<p dir=\"auto\">going to fix other services&nbsp;</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#e67e22\"><b>blocker:❌❌❌❌</b></span></p>\r\n\r\n<p dir=\"auto\">❌❌❌</p>\r\n",
+              "created": "2025-10-12 13:41:12.157000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\"><span style=\"color:#2ecc71\"><b><i>workdone:✅✅</i></b></span></p>\r\n\r\n<p dir=\"auto\">fixed SCT R bugs :</p>\r\n\r\n<ul dir=\"auto\">\r\n\t<li>downloader button&nbsp;</li>\r\n\t<li>file validation&nbsp;</li>\r\n\t<li><span class=\"image-wrap\" style=\"\"><img src=\"https://jira.bz91.ir/secure/attachment/13682/pastedImage_10_12_2025__17_11_08_301.png\" alt=\"pastedImage_10_12_2025__17_11_08_301.png\" class=\"je-pasted-image\" width=\"555\" height=\"355\" style=\"border: 0px solid black;\"></span></li>\r\n</ul>\r\n\r\n<p dir=\"auto\"><span style=\"color:#f1c40f\"><i><b>nextstep:⏭️⏭️</b></i></span></p>\r\n\r\n<p dir=\"auto\">going to fix other services&nbsp;</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#e67e22\"><b>blocker:❌❌❌❌</b></span></p>\r\n\r\n<p dir=\"auto\">❌❌❌</p>\r\n",
+              "created": "2025-10-12 13:44:25.723000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\"><span style=\"color:#2ecc71\"><b><i>workdone:✅✅</i></b></span></p>\r\n\r\n<p dir=\"auto\">fixed all vision services bugs:</p>\r\n\r\n<ul dir=\"auto\">\r\n\t<li>file validation and button actions&nbsp;</li>\r\n</ul>\r\n\r\n<p dir=\"auto\"><span style=\"color:#f1c40f\"><i><b>nextstep:⏭️⏭️</b></i></span></p>\r\n\r\n<p dir=\"auto\">nlp services&nbsp;</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#e67e22\"><b>blocker:❌❌❌❌</b></span></p>\r\n\r\n<p dir=\"auto\">❌❌❌</p>\r\n",
+              "created": "2025-10-12 14:33:09.363000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">i checked reported error fromk dr bazaz about seving response afer get backward and get into sct again&nbsp;</p>\r\n\r\n<p dir=\"auto\">i didnt founded a bug related to this issue i will test it and ask about it from dr bazaz</p>\r\n",
+              "created": "2025-10-12 14:51:46.477000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\"><span class=\"image-wrap\" style=\"\"><img src=\"https://jira.bz91.ir/secure/attachment/13722/pastedImage_10_15_2025__16_43_12_86.png\" alt=\"pastedImage_10_15_2025__16_43_12_86.png\" class=\"je-pasted-image\" width=\"570\" height=\"392\" style=\"border: 0px solid black;\"></span></p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#2ecc71\"><b><i>workdone:✅✅</i></b></span></p>\r\n\r\n<p dir=\"auto\">fixed ASR and ALSR bugs and updated ui and ux&nbsp;&nbsp;:</p>\r\n\r\n<p dir=\"auto\">ui updated and tested&nbsp;</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#f1c40f\"><i><b>nextstep:⏭️⏭️</b></i></span></p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#e67e22\"><b>blocker:❌❌❌❌</b></span></p>\r\n\r\n<p dir=\"auto\">❌❌❌</p>\r\n",
+              "created": "2025-10-15 13:14:18.840000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">بعد از 2 ساعت تست و ارسال درخواست های مختلف&nbsp; و امتحان همه سنایریو های تست مشکل رو پیدا نشد&nbsp;<br>\r\nبرای پیشگیری کار های زیر رو انجام دادم :<br>\r\n<b>سناریو مشکل قبلی:</b><br>\r\nکاربر فایل 6 دقیقه‌ای آپلود می‌کنه&nbsp;Back میزنه و فایل 2 دقیقه‌ای آپلود می‌کنه<br>\r\nدرخواست 6 دقیقه‌ای هنوز در حال اجراست<br>\r\nپاسخ 6 دقیقه‌ای میرسه و روی state فعلی می‌نشینه&nbsp;<br>\r\nراه‌حل فعلی:(پیشگیری در صورت احتمال و جود باگ)<br>\r\nکاربر فایل 6 دقیقه‌ای آپلود می‌کنهBack میزنه و فایل 2 دقیقه‌ای آپلود می‌کنه<br>\r\n✅ درخواست 6 دقیقه‌ای ABORT می‌شه<br>\r\n✅ اگر پاسخ 6 دقیقه‌ای بیاد، چک می‌شه که قدیمیه و IGNORE می‌شه<br>\r\n✅ فقط پاسخ 2 دقیقه‌ای (آخرین درخواست) اعمال می‌شه<br>\r\n🔍 مکانیزم‌های محافظتی:</p>\r\n\r\n<p dir=\"auto\">AbortController: لغو فیزیکی HTTP request<br>\r\nRequest ID Tracking: ignore کردن response های قدیمی که ممکنه بعد از abort برسن<br>\r\nCleanup on Unmount: لغو درخواست‌ها وقتی از صفحه خارج می‌شه<br>\r\n<br>\r\nاین تغییرات مشکل Race Condition رو 100% حل می‌کنه و:<br>\r\n✅ درخواست‌های قدیمی لغو می‌شن<br>\r\n✅ پاسخ‌های قدیمی ignore می‌شن<br>\r\n✅ فقط آخرین درخواست اثر داره و Memory leak نداریم</p>\r\n",
+              "created": "2025-10-16 14:25:54.353000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">بعد از 2 ساعت تست و ارسال درخواست های مختلف&nbsp; و امتحان همه سنایریو های تست به اون باگی که دکتر و نوید بهش برحوردن نرسیدم ولی :<br>\r\nبرای پیشگیری کار های زیر رو انجام دادم :<br>\r\n<b>سناریو مشکل قبلی:</b><br>\r\nکاربر فایل 6 دقیقه‌ای آپلود می‌کنه&nbsp;Back میزنه و فایل 2 دقیقه‌ای آپلود می‌کنه<br>\r\nدرخواست 6 دقیقه‌ای هنوز در حال اجراست<br>\r\nپاسخ 6 دقیقه‌ای میرسه و روی state فعلی می‌نشینه&nbsp;<br>\r\nراه‌حل فعلی:(پیشگیری در صورت احتمال و جود باگ)<br>\r\nکاربر فایل 6 دقیقه‌ای آپلود می‌کنهBack میزنه و فایل 2 دقیقه‌ای آپلود می‌کنه<br>\r\n✅ درخواست 6 دقیقه‌ای ABORT می‌شه<br>\r\n✅ اگر پاسخ 6 دقیقه‌ای بیاد، چک می‌شه که قدیمیه و IGNORE می‌شه<br>\r\n✅ فقط پاسخ 2 دقیقه‌ای (آخرین درخواست) اعمال می‌شه<br>\r\n🔍 مکانیزم‌های محافظتی:</p>\r\n\r\n<p dir=\"auto\">AbortController: لغو فیزیکی HTTP request<br>\r\nRequest ID Tracking: ignore کردن response های قدیمی که ممکنه بعد از abort برسن<br>\r\nCleanup on Unmount: لغو درخواست‌ها وقتی از صفحه خارج می‌شه<br>\r\n<br>\r\nاین تغییرات مشکل Race Condition رو 100% حل می‌کنه و:<br>\r\n✅ درخواست‌های قدیمی لغو می‌شن<br>\r\n✅ پاسخ‌های قدیمی ignore می‌شن<br>\r\n✅ فقط آخرین درخواست اثر داره و Memory leak نداریم</p>\r\n",
+              "created": "2025-10-16 14:26:57.347000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">پیرو توضیحات لاگ قبلی این کد ها برای تست اضافه میشود و نتیجه تست مجدد لاگی میشود:<br>\r\n<span class=\"image-wrap\" style=\"\"><img src=\"https://jira.bz91.ir/secure/attachment/13723/pastedImage_10_16_2025__18_09_17_784.png\" alt=\"pastedImage_10_16_2025__18_09_17_784.png\" class=\"je-pasted-image\" width=\"570\" height=\"187\" style=\"border: 0px solid black;\"></span><span class=\"image-wrap\" style=\"\"><img src=\"https://jira.bz91.ir/secure/attachment/13724/pastedImage_10_16_2025__18_09_54_734.png\" alt=\"pastedImage_10_16_2025__18_09_54_734.png\" class=\"je-pasted-image\" width=\"570\" height=\"83\" style=\"border: 0px solid black;\"></span></p>\r\n",
+              "created": "2025-10-16 14:40:03.707000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">یه مشکلی قبلا وجود داشت اینکه کاربر میخواست پسام خطا رو ببینه نمیتونست کامنل بخونه چون تایمش تموم میشد&nbsp;<br>\r\nتغیراتی که الان صورت گرفت اینکه اول ظاهر بهتر شد نسبت به قبل و&nbsp; یک تایمر اضافه شده و موس رو روی خطا بکشید پیام نا پدید نمیشود میتوان پیغام را کامل خوند&nbsp;<br>\r\n<span class=\"image-wrap\" style=\"\"><img src=\"https://jira.bz91.ir/secure/attachment/13725/pastedImage_10_16_2025__19_32_40_279.png\" alt=\"pastedImage_10_16_2025__19_32_40_279.png\" class=\"je-pasted-image\" width=\"563\" height=\"217\" style=\"border: 0px solid black;\"></span></p>\r\n",
+              "created": "2025-10-16 16:02:45.270000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">یه مشکلی قبلا وجود داشت اینکه کاربر میخواست پیام خطا رو ببینه نمیتونست کامل بخونه چون تایمش تموم میشد&nbsp;<br>\r\nتغیراتی که الان صورت گرفت اینکه اول ظاهر بهتر شد نسبت به قبل و&nbsp; یک تایمر اضافه شده و موس رو روی خطا بکشید پیام نا پدید نمیشود میتوان پیغام را کامل خوند&nbsp;<br>\r\n<span class=\"image-wrap\"><img alt=\"pastedImage_10_16_2025__19_32_40_279.png\" class=\"je-pasted-image\" height=\"217\" src=\"https://jira.bz91.ir/secure/attachment/13725/pastedImage_10_16_2025__19_32_40_279.png\" style=\"border:0px solid black\" width=\"563\"></span></p>\r\n",
+              "created": "2025-10-16 16:03:20.750000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">پیرو باگی که درخواست ها و پاسخ ها جا بجا نمایش داده میشدند :</p>\r\n\r\n<p dir=\"auto\">من مجدد سرویس sct و باقی سرویس های صوتی رو تست کردم ولی باز به این مشکل بر نخوردم&nbsp;<br>\r\nولی کدی که برای سرویس asr گزاشتم برای پیشگیری از این باگ رو به 4 تا سرویسص صوتی اضافه کردم&nbsp;<br>\r\nو تست کردم&nbsp;</p>\r\n",
+              "created": "2025-10-16 16:08:40.587000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">ASR &amp; ALSR<br>\r\nولیدیشن های میکروفن باگ های مربوط به اپلود فایل همه گی برطرف شدند حالا باید مجدد تست کنیم&nbsp;<br>\r\nاز سمت من دولوپر همه تست هاش پاس شده تا اینجا&nbsp;</p>\r\n",
+              "created": "2025-10-18 13:08:43.167000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\"><span style=\"color:#2ecc71\"><b><i>workdone:✅✅</i></b></span></p>\r\n\r\n<p dir=\"auto\">تمامی موارد در اکسل برطرف شده&nbsp;</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#f1c40f\"><i><b>nextstep:⏭️⏭️</b></i></span></p>\r\n\r\n<p dir=\"auto\">باید خروجی جدید sct رو سینک کنم و بزارم روی stage</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#e67e22\"><b>blocker:❌❌❌❌</b></span></p>\r\n\r\n<p dir=\"auto\">❌❌❌</p>\r\n",
+              "created": "2025-10-20 11:40:23.757000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\"><span style=\"color:#2ecc71\"><b><i>workdone:✅✅</i></b></span></p>\r\n\r\n<p dir=\"auto\">alsr به صورت خیلی زیادی تست شده و تقریبا تمام ایرادات و باگ های ممکن برطرف شده&nbsp;</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#f1c40f\"><i><b>nextstep:⏭️⏭️</b></i></span></p>\r\n\r\n<p dir=\"auto\">باید باگ های ui سرویس sct&nbsp; رو برطرف کنم&nbsp;</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#e67e22\"><b>blocker:❌❌❌❌</b></span></p>\r\n\r\n<p dir=\"auto\">❌❌❌</p>\r\n",
+              "created": "2025-10-20 11:42:07.013000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\"><span style=\"color:#2ecc71\"><b><i>workdone:✅✅</i></b></span></p>\r\n\r\n<p dir=\"auto\">تست های بیشتری انجام شد و برطرف شدند&nbsp;<br>\r\nasr و sse تغیر در api name ها داشتند</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#f1c40f\"><i><b>nextstep:⏭️⏭️</b></i></span></p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#e67e22\"><b>blocker:❌❌❌❌</b></span></p>\r\n\r\n<p dir=\"auto\">❌❌❌</p>\r\n",
+              "created": "2025-10-21 13:27:19.560000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">سرویس جدید SCT تست شد تغیراتی در میکروفن اعمال شد دکمه دانلود فایل صوتی اعمال شد&nbsp;</p>\r\n",
+              "created": "2025-10-21 14:18:13.123000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">added filevalidation to all services&nbsp;</p>\r\n\r\n<p dir=\"auto\">changed erroe message ui and added copy button to copy the error message&nbsp;</p>\r\n\r\n<p dir=\"auto\">fixed mic some bugs like event handler&nbsp;</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-10-22 12:44:10.177000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 90000,
+          "total_time_spent_formatted": "25h"
+        },
+        {
+          "issue_key": "PLT-946",
+          "issue_summary": "Modify SCT service frontend UI",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-08 09:50:40.600000+00:00",
+          "updated": "2025-10-21 13:26:17.940000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-08 09:51:00+00:00",
+              "comment": "<p dir=\"auto\"><span style=\"color:#2ecc71\"><b><i>workdone:✅✅</i></b></span></p>\r\n\r\n<p dir=\"auto\">created a logic to make the sentences and word as grope by timestamp</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#f1c40f\"><i><b>nextstep:⏭️⏭️</b></i></span></p>\r\n\r\n<p dir=\"auto\">change colors and make ux better</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#e67e22\"><b>blocker:❌❌❌❌</b></span></p>\r\n\r\n<p dir=\"auto\">❌❌❌</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-15 11:52:00+00:00",
+              "comment": "<p dir=\"auto\"><span style=\"color:#2ecc71\"><b><i>workdone:✅✅</i></b></span></p>\r\n\r\n<p dir=\"auto\">created logic to show new response in front&nbsp;</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#f1c40f\"><i><b>nextstep:⏭️⏭️</b></i></span></p>\r\n\r\n<p dir=\"auto\">i created a branch i will merg it after new sct version&nbsp;</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#e67e22\"><b>blocker:❌❌❌❌</b></span></p>\r\n\r\n<p dir=\"auto\">❌❌❌</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-21 13:25:00+00:00",
+              "comment": "<p dir=\"auto\"><span style=\"color:#2ecc71\"><b><i>workdone:✅✅</i></b></span></p>\r\n\r\n<p dir=\"auto\">دکمه دانلودر فیکس شد با dev مرج شد&nbsp;</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#f1c40f\"><i><b>nextstep:⏭️⏭️</b></i></span></p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#e67e22\"><b>blocker:❌❌❌❌</b></span></p>\r\n\r\n<p dir=\"auto\">❌❌❌</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\"><span style=\"color:#2ecc71\"><b><i>workdone:✅✅</i></b></span></p>\r\n\r\n<p dir=\"auto\">created a logic to make the sentences and word as grope by timestamp</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#f1c40f\"><i><b>nextstep:⏭️⏭️</b></i></span></p>\r\n\r\n<p dir=\"auto\">change colors and make ux better</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#e67e22\"><b>blocker:❌❌❌❌</b></span></p>\r\n\r\n<p dir=\"auto\">❌❌❌</p>\r\n",
+              "created": "2025-10-08 09:55:00.923000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\"><span style=\"color:#2ecc71\"><b><i>workdone:✅✅</i></b></span></p>\r\n\r\n<p dir=\"auto\">created logic to show new response in front&nbsp;</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#f1c40f\"><i><b>nextstep:⏭️⏭️</b></i></span></p>\r\n\r\n<p dir=\"auto\">i created a branch i will merg it after new sct version&nbsp;</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#e67e22\"><b>blocker:❌❌❌❌</b></span></p>\r\n\r\n<p dir=\"auto\">❌❌❌</p>\r\n",
+              "created": "2025-10-15 11:53:44+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\"><span style=\"color:#2ecc71\"><b><i>workdone:✅✅</i></b></span></p>\r\n\r\n<p dir=\"auto\">دکمه دانلودر فیکس شد با dev مرج شد&nbsp;</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#f1c40f\"><i><b>nextstep:⏭️⏭️</b></i></span></p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#e67e22\"><b>blocker:❌❌❌❌</b></span></p>\r\n\r\n<p dir=\"auto\">❌❌❌</p>\r\n",
+              "created": "2025-10-21 13:26:17.940000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 14400,
+          "total_time_spent_formatted": "4h"
+        },
+        {
+          "issue_key": "PLT-921",
+          "issue_summary": "Design and Implement JWT Expiration & Refresh Token Mechanism",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-09-29 12:15:47.163000+00:00",
+          "updated": "2025-10-22 13:27:08.213000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-09-30 07:18:00+00:00",
+              "comment": "<p dir=\"auto\">i founded jwt builder fuction in portal backend&nbsp;</p>\r\n\r\n<p dir=\"auto\">i added this code for expiration the token&nbsp;<br>\r\ni just need to test it in front end&nbsp;</p>\r\n\r\n<p dir=\"auto\">a also need to check it in front end service caller fuction to redirect user to login page&nbsp;<br>\r\n&nbsp;</p>\r\n\r\n<div style=\"background-color:#23272e; color:#abb2bf; font-family:&quot;0xProto&quot;,vazir,Consolas,&quot;Courier New&quot;,monospace; font-size:13px; white-space:pre\">\r\n<div><span style=\"color:#abb2bf\">&nbsp;</span><span style=\"color:#c678dd\">async</span><span style=\"color:#abb2bf\"> </span><span style=\"color:#c678dd\">def</span><span style=\"color:#abb2bf\"> </span><span style=\"color:#61afef\">create_jwt</span><span style=\"color:#abb2bf\">(</span><span style=\"color:#d19a66\">user</span><span style=\"color:#abb2bf\">) -&gt; </span><span style=\"color:#d19a66\">JWT</span><span style=\"color:#abb2bf\">:</span></div>\r\n\r\n<div><span style=\"color:#abb2bf\">&nbsp; &nbsp; &nbsp; &nbsp; </span><span style=\"color:#98c379\">\"\"\"</span></div>\r\n\r\n<div><span style=\"color:#98c379\">&nbsp; &nbsp; &nbsp; &nbsp; Creates a JWT token for a given user.</span></div>\r\n&nbsp;\r\n\r\n<div><span style=\"color:#98c379\">&nbsp; &nbsp; &nbsp; &nbsp; :param user: The User instance for which the JWT is to be created.</span></div>\r\n\r\n<div><span style=\"color:#98c379\">&nbsp; &nbsp; &nbsp; &nbsp; :return: A JWT schema instance containing user details and token issue time.</span></div>\r\n\r\n<div><span style=\"color:#98c379\">&nbsp; &nbsp; &nbsp; &nbsp; \"\"\"</span></div>\r\n\r\n<div><span style=\"color:#abb2bf\">&nbsp; &nbsp; &nbsp; &nbsp; logger.</span><span style=\"color:#61afef\">info</span><span style=\"color:#abb2bf\">(</span><span style=\"color:#98c379\">\"Creating JWT\"</span><span style=\"color:#abb2bf\">, </span><span style=\"color:#e06c75\">username</span><span style=\"color:#56b6c2\">=</span><span style=\"color:#abb2bf\">user.username)</span></div>\r\n\r\n<div><span style=\"color:#abb2bf\">&nbsp; &nbsp; &nbsp; &nbsp; token </span><span style=\"color:#56b6c2\">=</span><span style=\"color:#abb2bf\"> </span><span style=\"color:#61afef\">JWT</span><span style=\"color:#abb2bf\">(</span></div>\r\n\r\n<div><span style=\"color:#abb2bf\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </span><span style=\"color:#e06c75\">iat</span><span style=\"color:#56b6c2\">=int</span><span style=\"color:#abb2bf\">(time.</span><span style=\"color:#61afef\">time</span><span style=\"color:#abb2bf\">()),</span></div>\r\n\r\n<div><span style=\"color:#abb2bf\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </span><span style=\"color:#e06c75\">exp</span><span style=\"color:#56b6c2\">=</span><span style=\"color:#abb2bf\"> </span><span style=\"color:#56b6c2\">int</span><span style=\"color:#abb2bf\">(time.</span><span style=\"color:#61afef\">time</span><span style=\"color:#abb2bf\">()) </span><span style=\"color:#56b6c2\">+</span><span style=\"color:#abb2bf\"> </span><span style=\"color:#d19a66\">TOKEN_EXPIRATION_MINUTES</span><span style=\"color:#abb2bf\"> </span><span style=\"color:#56b6c2\">*</span><span style=\"color:#abb2bf\"> </span><span style=\"color:#d19a66\">60</span></div>\r\n\r\n<div><span style=\"color:#abb2bf\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </span><span style=\"color:#e06c75\">first_name</span><span style=\"color:#56b6c2\">=</span><span style=\"color:#abb2bf\">user.first_name,</span></div>\r\n\r\n<div><span style=\"color:#abb2bf\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </span><span style=\"color:#e06c75\">last_name</span><span style=\"color:#56b6c2\">=</span><span style=\"color:#abb2bf\">user.last_name,</span></div>\r\n\r\n<div><span style=\"color:#abb2bf\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </span><span style=\"color:#e06c75\">username</span><span style=\"color:#56b6c2\">=</span><span style=\"color:#abb2bf\">user.username,</span></div>\r\n\r\n<div><span style=\"color:#abb2bf\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </span><span style=\"color:#e06c75\">scopes</span><span style=\"color:#56b6c2\">=</span><span style=\"color:#abb2bf\">user.scopes,</span></div>\r\n\r\n<div><span style=\"color:#abb2bf\">&nbsp; &nbsp; &nbsp; &nbsp; )</span></div>\r\n\r\n<div><span style=\"color:#abb2bf\">&nbsp; &nbsp; &nbsp; &nbsp; logger.</span><span style=\"color:#61afef\">info</span><span style=\"color:#abb2bf\">(</span><span style=\"color:#98c379\">\"JWT created successfully\"</span><span style=\"color:#abb2bf\">, </span><span style=\"color:#e06c75\">username</span><span style=\"color:#56b6c2\">=</span><span style=\"color:#abb2bf\">user.username)</span></div>\r\n\r\n<div><span style=\"color:#abb2bf\">&nbsp; &nbsp; &nbsp; &nbsp; </span><span style=\"color:#c678dd\">return</span><span style=\"color:#abb2bf\"> token</span></div>\r\n\r\n<div>&nbsp;</div>\r\n</div>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-22 13:23:00+00:00",
+              "comment": "<p dir=\"auto\"><br>\r\n<br>\r\nرفع مشکل انقضای توکن JWT و پیاده‌سازی سیستم Refresh Token<br>\r\nمشکلات حیاتی پیاده‌سازی توکن JWT شامل خطای نحوی (کاما گم‌شده در ایجاد توکن)، فیلد انقضای گم‌شده در schema و عدم وجود منطق تأیید توکن برطرف شد. مکانیزم انقضای توکن exp = int(time.time()) + TOKEN_EXPIRATION_MINUTES * 60 به دلیل این مشکلات ساختاری کار نمی‌کرد. تأیید جامع JWT با بررسی خودکار انقضا، مدیریت خطای مناسب که UnauthorizedErrorResponse (401) برای توکن‌های منقضی/نامعتبر برمی‌گرداند، و middleware احراز هویت برای محافظت از route های حساس پیاده‌سازی شد.<br>\r\nقابلیت کامل refresh token با چرخه انقضای جداگانه 7 روزه، endpoint جدید /refresh برای تجدید توکن، و ویژگی‌های امنیتی پیشرفته شامل اعتبارسنجی نوع توکن و کدهای وضعیت HTTP مناسب اضافه شد. سازگاری کامل با frontend موجود با حفظ فرمت پاسخ endpoint ورود بدون تغییر حفظ شد - فقط فیلدهای access_token و token_type مانند قبل برمی‌گرداند، در حالی که قابلیت‌های refresh token از طریق endpoint های اختصاصی در صورت نیاز در دسترس است.<br>\r\nتأثیر فنی: انقضای توکن اکنون به درستی کار می‌کند، route های محافظت‌شده به طور خودکار توکن‌های JWT را اعتبارسنجی می‌کنند، و سیستم قابلیت‌های امن تجدید توکن را بدون نیاز به تغییر کد frontend فراهم می‌کند. تمام جریان‌های احراز هویت با استانداردهای صنعتی JWT به درستی امن شده‌اند.</p>\r\n\r\n<p dir=\"auto\"><br>\r\nmerg request link :<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-back-end/-/merge_requests/81\">https://gitlab.bz91.ir/ai-market/ai-portal-back-end/-/merge_requests/81</a>&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">i founded jwt builder fuction in portal backend&nbsp;</p>\r\n\r\n<p dir=\"auto\">i added this code for expiration the token&nbsp;<br>\r\ni just need to test it in front end&nbsp;</p>\r\n\r\n<p dir=\"auto\">a also need to check it in front end service caller fuction to redirect user to login page&nbsp;<br>\r\n&nbsp;</p>\r\n\r\n<div style=\"background-color:#23272e; color:#abb2bf; font-family:&quot;0xProto&quot;,vazir,Consolas,&quot;Courier New&quot;,monospace; font-size:13px; white-space:pre\">\r\n<div><span style=\"color:#abb2bf\">&nbsp;</span><span style=\"color:#c678dd\">async</span><span style=\"color:#abb2bf\"> </span><span style=\"color:#c678dd\">def</span><span style=\"color:#abb2bf\"> </span><span style=\"color:#61afef\">create_jwt</span><span style=\"color:#abb2bf\">(</span><span style=\"color:#d19a66\">user</span><span style=\"color:#abb2bf\">) -&gt; </span><span style=\"color:#d19a66\">JWT</span><span style=\"color:#abb2bf\">:</span></div>\r\n\r\n<div><span style=\"color:#abb2bf\">&nbsp; &nbsp; &nbsp; &nbsp; </span><span style=\"color:#98c379\">\"\"\"</span></div>\r\n\r\n<div><span style=\"color:#98c379\">&nbsp; &nbsp; &nbsp; &nbsp; Creates a JWT token for a given user.</span></div>\r\n&nbsp;\r\n\r\n<div><span style=\"color:#98c379\">&nbsp; &nbsp; &nbsp; &nbsp; :param user: The User instance for which the JWT is to be created.</span></div>\r\n\r\n<div><span style=\"color:#98c379\">&nbsp; &nbsp; &nbsp; &nbsp; :return: A JWT schema instance containing user details and token issue time.</span></div>\r\n\r\n<div><span style=\"color:#98c379\">&nbsp; &nbsp; &nbsp; &nbsp; \"\"\"</span></div>\r\n\r\n<div><span style=\"color:#abb2bf\">&nbsp; &nbsp; &nbsp; &nbsp; logger.</span><span style=\"color:#61afef\">info</span><span style=\"color:#abb2bf\">(</span><span style=\"color:#98c379\">\"Creating JWT\"</span><span style=\"color:#abb2bf\">, </span><span style=\"color:#e06c75\">username</span><span style=\"color:#56b6c2\">=</span><span style=\"color:#abb2bf\">user.username)</span></div>\r\n\r\n<div><span style=\"color:#abb2bf\">&nbsp; &nbsp; &nbsp; &nbsp; token </span><span style=\"color:#56b6c2\">=</span><span style=\"color:#abb2bf\"> </span><span style=\"color:#61afef\">JWT</span><span style=\"color:#abb2bf\">(</span></div>\r\n\r\n<div><span style=\"color:#abb2bf\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </span><span style=\"color:#e06c75\">iat</span><span style=\"color:#56b6c2\">=int</span><span style=\"color:#abb2bf\">(time.</span><span style=\"color:#61afef\">time</span><span style=\"color:#abb2bf\">()),</span></div>\r\n\r\n<div><span style=\"color:#abb2bf\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </span><span style=\"color:#e06c75\">exp</span><span style=\"color:#56b6c2\">=</span><span style=\"color:#abb2bf\"> </span><span style=\"color:#56b6c2\">int</span><span style=\"color:#abb2bf\">(time.</span><span style=\"color:#61afef\">time</span><span style=\"color:#abb2bf\">()) </span><span style=\"color:#56b6c2\">+</span><span style=\"color:#abb2bf\"> </span><span style=\"color:#d19a66\">TOKEN_EXPIRATION_MINUTES</span><span style=\"color:#abb2bf\"> </span><span style=\"color:#56b6c2\">*</span><span style=\"color:#abb2bf\"> </span><span style=\"color:#d19a66\">60</span></div>\r\n\r\n<div><span style=\"color:#abb2bf\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </span><span style=\"color:#e06c75\">first_name</span><span style=\"color:#56b6c2\">=</span><span style=\"color:#abb2bf\">user.first_name,</span></div>\r\n\r\n<div><span style=\"color:#abb2bf\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </span><span style=\"color:#e06c75\">last_name</span><span style=\"color:#56b6c2\">=</span><span style=\"color:#abb2bf\">user.last_name,</span></div>\r\n\r\n<div><span style=\"color:#abb2bf\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </span><span style=\"color:#e06c75\">username</span><span style=\"color:#56b6c2\">=</span><span style=\"color:#abb2bf\">user.username,</span></div>\r\n\r\n<div><span style=\"color:#abb2bf\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </span><span style=\"color:#e06c75\">scopes</span><span style=\"color:#56b6c2\">=</span><span style=\"color:#abb2bf\">user.scopes,</span></div>\r\n\r\n<div><span style=\"color:#abb2bf\">&nbsp; &nbsp; &nbsp; &nbsp; )</span></div>\r\n\r\n<div><span style=\"color:#abb2bf\">&nbsp; &nbsp; &nbsp; &nbsp; logger.</span><span style=\"color:#61afef\">info</span><span style=\"color:#abb2bf\">(</span><span style=\"color:#98c379\">\"JWT created successfully\"</span><span style=\"color:#abb2bf\">, </span><span style=\"color:#e06c75\">username</span><span style=\"color:#56b6c2\">=</span><span style=\"color:#abb2bf\">user.username)</span></div>\r\n\r\n<div><span style=\"color:#abb2bf\">&nbsp; &nbsp; &nbsp; &nbsp; </span><span style=\"color:#c678dd\">return</span><span style=\"color:#abb2bf\"> token</span></div>\r\n\r\n<div>&nbsp;</div>\r\n</div>\r\n",
+              "created": "2025-09-30 07:28:15.243000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\"><br>\r\n<br>\r\nرفع مشکل انقضای توکن JWT و پیاده‌سازی سیستم Refresh Token<br>\r\nمشکلات حیاتی پیاده‌سازی توکن JWT شامل خطای نحوی (کاما گم‌شده در ایجاد توکن)، فیلد انقضای گم‌شده در schema و عدم وجود منطق تأیید توکن برطرف شد. مکانیزم انقضای توکن exp = int(time.time()) + TOKEN_EXPIRATION_MINUTES * 60 به دلیل این مشکلات ساختاری کار نمی‌کرد. تأیید جامع JWT با بررسی خودکار انقضا، مدیریت خطای مناسب که UnauthorizedErrorResponse (401) برای توکن‌های منقضی/نامعتبر برمی‌گرداند، و middleware احراز هویت برای محافظت از route های حساس پیاده‌سازی شد.<br>\r\nقابلیت کامل refresh token با چرخه انقضای جداگانه 7 روزه، endpoint جدید /refresh برای تجدید توکن، و ویژگی‌های امنیتی پیشرفته شامل اعتبارسنجی نوع توکن و کدهای وضعیت HTTP مناسب اضافه شد. سازگاری کامل با frontend موجود با حفظ فرمت پاسخ endpoint ورود بدون تغییر حفظ شد - فقط فیلدهای access_token و token_type مانند قبل برمی‌گرداند، در حالی که قابلیت‌های refresh token از طریق endpoint های اختصاصی در صورت نیاز در دسترس است.<br>\r\nتأثیر فنی: انقضای توکن اکنون به درستی کار می‌کند، route های محافظت‌شده به طور خودکار توکن‌های JWT را اعتبارسنجی می‌کنند، و سیستم قابلیت‌های امن تجدید توکن را بدون نیاز به تغییر کد frontend فراهم می‌کند. تمام جریان‌های احراز هویت با استانداردهای صنعتی JWT به درستی امن شده‌اند.</p>\r\n",
+              "created": "2025-10-22 13:23:49.463000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\"><br>\r\n<br>\r\nرفع مشکل انقضای توکن JWT و پیاده‌سازی سیستم Refresh Token<br>\r\nمشکلات حیاتی پیاده‌سازی توکن JWT شامل خطای نحوی (کاما گم‌شده در ایجاد توکن)، فیلد انقضای گم‌شده در schema و عدم وجود منطق تأیید توکن برطرف شد. مکانیزم انقضای توکن exp = int(time.time()) + TOKEN_EXPIRATION_MINUTES * 60 به دلیل این مشکلات ساختاری کار نمی‌کرد. تأیید جامع JWT با بررسی خودکار انقضا، مدیریت خطای مناسب که UnauthorizedErrorResponse (401) برای توکن‌های منقضی/نامعتبر برمی‌گرداند، و middleware احراز هویت برای محافظت از route های حساس پیاده‌سازی شد.<br>\r\nقابلیت کامل refresh token با چرخه انقضای جداگانه 7 روزه، endpoint جدید /refresh برای تجدید توکن، و ویژگی‌های امنیتی پیشرفته شامل اعتبارسنجی نوع توکن و کدهای وضعیت HTTP مناسب اضافه شد. سازگاری کامل با frontend موجود با حفظ فرمت پاسخ endpoint ورود بدون تغییر حفظ شد - فقط فیلدهای access_token و token_type مانند قبل برمی‌گرداند، در حالی که قابلیت‌های refresh token از طریق endpoint های اختصاصی در صورت نیاز در دسترس است.<br>\r\nتأثیر فنی: انقضای توکن اکنون به درستی کار می‌کند، route های محافظت‌شده به طور خودکار توکن‌های JWT را اعتبارسنجی می‌کنند، و سیستم قابلیت‌های امن تجدید توکن را بدون نیاز به تغییر کد frontend فراهم می‌کند. تمام جریان‌های احراز هویت با استانداردهای صنعتی JWT به درستی امن شده‌اند.</p>\r\n\r\n<p dir=\"auto\"><br>\r\nmerg request link :<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-back-end/-/merge_requests/81\">https://gitlab.bz91.ir/ai-market/ai-portal-back-end/-/merge_requests/81</a>&nbsp;</p>\r\n",
+              "created": "2025-10-22 13:27:08.213000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 10800,
+          "total_time_spent_formatted": "3h"
+        },
+        {
+          "issue_key": "PLT-906",
+          "issue_summary": "Update API selector options to use clear and understandable names in the portal.",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "In Review",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-09-29 10:45:42.423000+00:00",
+          "updated": "2025-10-24 20:06:34.557000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-01 10:16:00+00:00",
+              "comment": "<p dir=\"auto\">updates and changes :</p>\r\n\r\n<p dir=\"auto\">i created a box to show the discription of model name&nbsp; also i deleted model name&nbsp;<br>\r\n<span class=\"image-wrap\" style=\"\"><img src=\"https://jira.bz91.ir/plugins/servlet/jeditor_file_provider?imgId=ckupload202510016691741525769144000&amp;fileName=pastedImage_10_1_2025__13_48_13_99.png\" alt=\"pastedImage_10_1_2025__13_48_13_99.png\" class=\"je-pasted-image\" width=\"570\" height=\"323\" style=\"border: 0px solid black;\"></span><br>\r\n<br>\r\n<span class=\"image-wrap\" style=\"\"><img src=\"https://jira.bz91.ir/plugins/servlet/jeditor_file_provider?imgId=ckupload2025100111028128237241741817&amp;fileName=pastedImage_10_1_2025__13_48_51_223.png\" alt=\"pastedImage_10_1_2025__13_48_51_223.png\" class=\"je-pasted-image\" width=\"555\" height=\"435\" style=\"border: 0px solid black;\"></span></p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-04 11:43:00+00:00",
+              "comment": "<p dir=\"auto\">changes and updates :&nbsp;</p>\r\n\r\n<p dir=\"auto\">removed api selection from sse and lpr service becuse we dont need it&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-07 06:47:00+00:00",
+              "comment": "<p dir=\"auto\">changes and updates :</p>\r\n\r\n<p dir=\"auto\">ive removed other api selector option&nbsp;</p>\r\n\r\n<p dir=\"auto\">they will both merged as mrm said</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">updates and changes :</p>\r\n\r\n<p dir=\"auto\">i created a box to show the discription of model name&nbsp; also i deleted model name&nbsp;<br>\r\n<span class=\"image-wrap\" style=\"\"><img src=\"https://jira.bz91.ir/secure/attachment/13638/pastedImage_10_1_2025__13_48_13_99.png\" alt=\"pastedImage_10_1_2025__13_48_13_99.png\" class=\"je-pasted-image\" width=\"570\" height=\"323\" style=\"border: 0px solid black;\"></span><br>\r\n<br>\r\n<span class=\"image-wrap\" style=\"\"><img src=\"https://jira.bz91.ir/secure/attachment/13639/pastedImage_10_1_2025__13_48_51_223.png\" alt=\"pastedImage_10_1_2025__13_48_51_223.png\" class=\"je-pasted-image\" width=\"555\" height=\"435\" style=\"border: 0px solid black;\"></span></p>\r\n",
+              "created": "2025-10-01 10:19:26.140000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">changes and updates :&nbsp;</p>\r\n\r\n<p dir=\"auto\">removed api selection from sse and lpr service becuse we dont need it&nbsp;</p>\r\n",
+              "created": "2025-10-04 11:45:20.207000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">changes and updates :</p>\r\n\r\n<p dir=\"auto\">ive removed other api selector option&nbsp;</p>\r\n\r\n<p dir=\"auto\">they will both merged as mrm said</p>\r\n",
+              "created": "2025-10-07 06:49:35.667000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mostafa Bazzaz",
+              "body": "<p dir=\"auto\">Where is the description?</p>\r\n",
+              "created": "2025-10-24 20:06:34.557000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 10800,
+          "total_time_spent_formatted": "3h"
+        },
+        {
+          "issue_key": "PLT-896",
+          "issue_summary": "implement IFC module backend ",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "To Do",
+          "priority": "Low",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-09-28 07:34:23.997000+00:00",
+          "updated": "2025-10-14 11:22:01.820000+00:00",
+          "worklogs": [],
+          "comments": [
+            {
+              "author": "Farshid GhelichKhani",
+              "body": "<img class='emoticon' src='https://jira.bz91.ir/images/icons/emoticons/flag.png' height='16' width='16' align='absmiddle' alt='' border='0'> Flag added\n\n<p dir=\"auto\">the micro service is not ready&nbsp;</p>",
+              "created": "2025-10-07 10:31:58.250000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-895",
+          "issue_summary": "implement IFC module frontend",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "To Do",
+          "priority": "Low",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-09-28 07:33:04.680000+00:00",
+          "updated": "2025-10-24 20:24:54.943000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-07 12:50:00+00:00",
+              "comment": "<p dir=\"auto\">changes and updates:</p>\r\n\r\n<p dir=\"auto\">created ifc page and all logic now its need to test with backend<br>\r\n<span class=\"image-wrap\" style=\"\"><img src=\"https://jira.bz91.ir/plugins/servlet/jeditor_file_provider?imgId=ckupload202510075682472936724278424&amp;fileName=pastedImage_10_7_2025__16_21_40_595.png\" alt=\"pastedImage_10_7_2025__16_21_40_595.png\" class=\"je-pasted-image\" width=\"555\" height=\"262\" style=\"border: 0px solid black;\"></span></p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-08 10:01:00+00:00",
+              "comment": "<h3 dir=\"auto\"><i><b><span style=\"color:#2ecc71\">workdone✅</span></b></i></h3>\r\n\r\n<p dir=\"auto\">created api call logics and frontend routes and scope in user access control&nbsp;</p>\r\n\r\n<p dir=\"auto\">also make ui better</p>\r\n\r\n<h3 dir=\"auto\"><i><b><span style=\"color:#f1c40f\">nextstep⏭️</span></b></i></h3>\r\n\r\n<p dir=\"auto\">call the api and show the results</p>\r\n\r\n<h3 dir=\"auto\"><i><b><span style=\"color:#c0392b\">blocker❌</span></b></i></h3>\r\n\r\n<p dir=\"auto\"><i><b><span style=\"color:#c0392b\">backend</span></b></i></p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">changes and updates:</p>\r\n\r\n<p dir=\"auto\">created ifc page and all logic now its need to test with backend<br>\r\n<span class=\"image-wrap\" style=\"\"><img src=\"https://jira.bz91.ir/secure/attachment/13672/pastedImage_10_7_2025__16_21_40_595.png\" alt=\"pastedImage_10_7_2025__16_21_40_595.png\" class=\"je-pasted-image\" width=\"555\" height=\"262\" style=\"border: 0px solid black;\"></span></p>\r\n",
+              "created": "2025-10-07 12:51:45.790000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<h3 dir=\"auto\"><i><b><span style=\"color:#2ecc71\">workdone✅</span></b></i></h3>\r\n\r\n<p dir=\"auto\">created api call logics and frontend routes and scope in user access control&nbsp;</p>\r\n\r\n<p dir=\"auto\">also make ui better</p>\r\n\r\n<h3 dir=\"auto\"><i><b><span style=\"color:#f1c40f\">nextstep⏭️</span></b></i></h3>\r\n\r\n<p dir=\"auto\">call the api and show the results</p>\r\n\r\n<h3 dir=\"auto\"><i><b><span style=\"color:#c0392b\">blocker❌</span></b></i></h3>\r\n\r\n<p dir=\"auto\"><i><b><span style=\"color:#c0392b\">backend</span></b></i></p>\r\n",
+              "created": "2025-10-08 10:02:05.897000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mostafa Bazzaz",
+              "body": "<p dir=\"auto\">Where is the description?</p>\r\n",
+              "created": "2025-10-24 20:24:54.943000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 7200,
+          "total_time_spent_formatted": "2h"
+        },
+        {
+          "issue_key": "PLT-894",
+          "issue_summary": "implement ATT module backend",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "To Do",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-09-28 07:31:10.613000+00:00",
+          "updated": "2025-10-14 11:21:49.890000+00:00",
+          "worklogs": [],
+          "comments": [
+            {
+              "author": "Farshid GhelichKhani",
+              "body": "<img class='emoticon' src='https://jira.bz91.ir/images/icons/emoticons/flag.png' height='16' width='16' align='absmiddle' alt='' border='0'> Flag added\n\n<p dir=\"auto\">the microservice is not ready yet</p>",
+              "created": "2025-10-07 10:32:34.667000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-893",
+          "issue_summary": "implement ATT module frontend",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "To Do",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-09-28 07:29:42.480000+00:00",
+          "updated": "2025-10-14 11:21:49.900000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h 10m",
+              "time_spent_seconds": 4200,
+              "started": "2025-10-07 10:40:00+00:00",
+              "comment": "<p dir=\"auto\">changes and updates&nbsp; :</p>\r\n\r\n<p dir=\"auto\">created att page and component&nbsp;</p>\r\n\r\n<p dir=\"auto\">added tests&nbsp;</p>\r\n\r\n<p dir=\"auto\">but it dosent have backend yet</p>\r\n\r\n<p dir=\"auto\"><span class=\"image-wrap\" style=\"\"><img src=\"https://jira.bz91.ir/plugins/servlet/jeditor_file_provider?imgId=ckupload202510071881338884493234586&amp;fileName=pastedImage_10_7_2025__14_12_23_972.png\" alt=\"pastedImage_10_7_2025__14_12_23_972.png\" class=\"je-pasted-image\" width=\"555\" height=\"260\" style=\"border: 0px solid black;\"></span></p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-08 09:57:00+00:00",
+              "comment": "<h3 dir=\"auto\"><i><b><span style=\"color:#2ecc71\">workdone✅</span></b></i></h3>\r\n\r\n<p dir=\"auto\">created api call logics and frontend routes and scope in user access control&nbsp;</p>\r\n\r\n<p dir=\"auto\">also make ui better</p>\r\n\r\n<h3 dir=\"auto\"><i><b><span style=\"color:#f1c40f\">nextstep⏭️</span></b></i></h3>\r\n\r\n<p dir=\"auto\">call the api and show the results</p>\r\n\r\n<h3 dir=\"auto\"><i><b><span style=\"color:#c0392b\">blocker❌</span></b></i></h3>\r\n\r\n<p dir=\"auto\"><i><b><span style=\"color:#c0392b\">backend</span></b></i></p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">changes and updates&nbsp; :</p>\r\n\r\n<p dir=\"auto\">created att page and component&nbsp;</p>\r\n\r\n<p dir=\"auto\">added tests&nbsp;</p>\r\n\r\n<p dir=\"auto\">but it dosent have backend yet</p>\r\n\r\n<p dir=\"auto\"><span class=\"image-wrap\" style=\"\"><img src=\"https://jira.bz91.ir/secure/attachment/13660/pastedImage_10_7_2025__14_12_23_972.png\" alt=\"pastedImage_10_7_2025__14_12_23_972.png\" class=\"je-pasted-image\" width=\"555\" height=\"260\" style=\"border: 0px solid black;\"></span></p>\r\n",
+              "created": "2025-10-07 10:42:30.980000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<h3 dir=\"auto\"><i><b><span style=\"color:#2ecc71\">workdone✅</span></b></i></h3>\r\n\r\n<p dir=\"auto\">created api call logics and frontend routes and scope in user access control&nbsp;</p>\r\n\r\n<p dir=\"auto\">also make ui better</p>\r\n\r\n<h3 dir=\"auto\"><i><b><span style=\"color:#f1c40f\">nextstep⏭️</span></b></i></h3>\r\n\r\n<p dir=\"auto\">call the api and show the results</p>\r\n\r\n<h3 dir=\"auto\"><i><b><span style=\"color:#c0392b\">blocker❌</span></b></i></h3>\r\n\r\n<p dir=\"auto\"><i><b><span style=\"color:#c0392b\">backend</span></b></i></p>\r\n",
+              "created": "2025-10-08 10:01:11.060000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 7800,
+          "total_time_spent_formatted": "2h 10m"
+        },
+        {
+          "issue_key": "PLT-891",
+          "issue_summary": "As a potential customer, I want to enter text in a source language and select a target language, so that the system translates my text accurately and fluently into the desired language.(ATT)",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "To Do",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 70.0,
+          "issues_found": [
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-09-28 05:20:03.440000+00:00",
+          "updated": "2025-10-26 12:26:28.010000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-890",
+          "issue_summary": "As a potential customer, I want to input my informal Persian (colloquial/chat text), so that the system automatically converts it into formal written Persian.(IFC)",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "To Do",
+          "priority": "Low",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-09-28 05:10:03.757000+00:00",
+          "updated": "2025-10-15 09:47:25.047000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-875",
+          "issue_summary": "create initial design and ui ",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "In Progress",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 70.0,
+          "issues_found": [
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-09-20 07:02:52.957000+00:00",
+          "updated": "2025-10-22 14:03:03.787000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-09-20 12:00:00+00:00",
+              "comment": "<p dir=\"auto\">changes and updates :</p>\r\n\r\n<p dir=\"auto\">created react project&nbsp;</p>\r\n\r\n<p dir=\"auto\">install nedded librarys</p>\r\n\r\n<p dir=\"auto\">create cicd file for gitlab</p>\r\n\r\n<p dir=\"auto\">dockerized project&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-22 14:02:00+00:00",
+              "comment": "<p dir=\"auto\">synced application with new sct ai servivce response&nbsp;</p>\r\n\r\n<p dir=\"auto\">added mic to the app&nbsp;</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">changes and updates :</p>\r\n\r\n<p dir=\"auto\">created react project&nbsp;</p>\r\n\r\n<p dir=\"auto\">install nedded librarys</p>\r\n\r\n<p dir=\"auto\">create cicd file for gitlab</p>\r\n\r\n<p dir=\"auto\">dockerized project&nbsp;</p>\r\n",
+              "created": "2025-09-20 12:02:27.550000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">synced application with new sct ai servivce response&nbsp;</p>\r\n\r\n<p dir=\"auto\">added mic to the app&nbsp;</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-10-22 14:03:03.787000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 18000,
+          "total_time_spent_formatted": "5h"
+        },
+        {
+          "issue_key": "PLT-738",
+          "issue_summary": "Performing HR tasks",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-07-07 20:06:41.770000+00:00",
+          "updated": "2025-10-24 20:04:25.483000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-14 13:10:00+00:00",
+              "comment": "<p dir=\"auto\">بعد از پلنینگ کار های HR انجام شد&nbsp;<br>\r\nتماس با تایید شدگان گرفته شد&nbsp;<br>\r\nاکسلی که دکتر درخواست داره بود برای تعین وضعیت کارجویان ساخته شده و فردا تکمیل میشود<br>\r\nرزومه ها پرینت گرفته شد&nbsp;</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-10-18 13:03:00+00:00",
+              "comment": "<p dir=\"auto\">جدا کردن ساعت کاری همکاران و ارسال به تک تک همکاران به درخواست اقای دکتر</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-18 13:04:00+00:00",
+              "comment": "<p dir=\"auto\">تماس با رزومه های تایید شده جدید و ابدیت اکسل رزومه ها&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-19 17:58:00+00:00",
+              "comment": "<p dir=\"auto\">کارجویانی که تایید شده بودند تماس گرفتم با هماهنگی اقای دکتر 3 شنبه تایم مصاحبه فنی ست کردم و فایل اکسل مصاحبه های اقای دکتر رو در گوگل شیت گزاشتم&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-20 11:44:00+00:00",
+              "comment": "<p dir=\"auto\">کار های مربوط به دسترسی اقای فعلی پیگیری شد اقای حسین میگه به اقای افراد ایمیل زده که انجام بده من با اقای فعلی تماس گرفتم ولی هنوز براش نرفته ایمیل&nbsp; یوزرپس<br>\r\n&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-21 13:27:00+00:00",
+              "comment": "<p dir=\"auto\">یکسری تماس ها گرفته شد و اکسل ابدیت شد&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Navid Nouri",
+              "body": "<p dir=\"auto\">follow up about Scrum master job vacancy&nbsp;</p>\r\n",
+              "created": "2025-07-08 07:25:43.347000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">بعد از پلنینگ کار های HR انجام شد&nbsp;<br>\r\nتماس با تایید شدگان گرفته شد&nbsp;<br>\r\nاکسلی که دکتر درخواست داره بود برای تعین وضعیت کارجویان ساخته شده و فردا تکمیل میشود<br>\r\nرزومه ها پرینت گرفته شد&nbsp;</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-10-14 13:12:02.677000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">جدا کردن ساعت کاری همکاران و ارسال به تک تک همکاران به درخواست اقای دکتر</p>\r\n",
+              "created": "2025-10-18 13:04:10.023000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">تماس با رزومه های تایید شده جدید و ابدیت اکسل رزومه ها&nbsp;</p>\r\n",
+              "created": "2025-10-18 13:04:55.740000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">کارجویانی که تایید شده بودند تماس گرفتم با هماهنگی اقای دکتر 3 شنبه تایم مصاحبه فنی ست کردم و فایل اکسل مصاحبه های اقای دکتر رو در گوگل شیت گزاشتم&nbsp;</p>\r\n",
+              "created": "2025-10-19 18:00:08.320000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">کار های مربوط به دسترسی اقای فعلی پیگیری شد اقای حسین میگه به اقای افراد ایمیل زده که انجام بده من با اقای فعلی تماس گرفتم ولی هنوز براش نرفته ایمیل&nbsp; یوزرپس<br>\r\n&nbsp;</p>\r\n",
+              "created": "2025-10-20 11:45:43.467000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">یکسری تماس ها گرفته شد و اکسل ابدیت شد&nbsp;</p>\r\n",
+              "created": "2025-10-21 13:27:41.757000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mostafa Bazzaz",
+              "body": "<p dir=\"auto\">Where is the description?</p>\r\n",
+              "created": "2025-10-24 20:04:25.483000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 30600,
+          "total_time_spent_formatted": "8h 30m"
+        }
+      ],
+      "all_issues": [
+        {
+          "issue_key": "PLT-1014",
+          "issue_summary": "remove captcha for stage and dev environment",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "Done",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-20T12:16:40.233000+00:00",
+          "updated": "2025-10-21T12:51:21.300000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-20T12:16:00+00:00",
+              "comment": "<p dir=\"auto\">برای محیط های dev و stage برداشته شد&nbsp;&nbsp;<br>\r\nولی در پرتال بیرونی نمایش داده میشه&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">برای محیط های dev و stage برداشته شد&nbsp;&nbsp;<br>\r\nولی در پرتال بیرونی نمایش داده میشه&nbsp;</p>\r\n",
+              "created": "2025-10-20T12:17:56.017000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 3600,
+          "total_time_spent_formatted": "1h"
+        },
+        {
+          "issue_key": "PLT-1013",
+          "issue_summary": "sprint retro",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-20T11:42:48.787000+00:00",
+          "updated": "2025-10-20T11:43:26.140000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-10-20T11:43:00+00:00",
+              "comment": null
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n",
+              "created": "2025-10-20T11:43:26.140000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 5400,
+          "total_time_spent_formatted": "1h 30m"
+        },
+        {
+          "issue_key": "PLT-1012",
+          "issue_summary": "backlog grooming",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18T13:05:34.150000+00:00",
+          "updated": "2025-10-18T13:05:51.883000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-10-18T13:05:00+00:00",
+              "comment": null
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n",
+              "created": "2025-10-18T13:05:51.883000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 5400,
+          "total_time_spent_formatted": "1h 30m"
+        },
+        {
+          "issue_key": "PLT-980",
+          "issue_summary": "edit video for drBazaz",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 70.0,
+          "issues_found": [
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14T13:14:30.960000+00:00",
+          "updated": "2025-10-18T08:15:36.200000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-10-14T13:14:00+00:00",
+              "comment": "<p dir=\"auto\">یک ویدیو از دکتر دریافت شد باید همان روز ادیت و ارسال میشد&nbsp;<br>\r\nبا کمک ایثار ویدیو ادیت شد و به دکتر تحویل داده شده&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">یک ویدیو از دکتر دریافت شد باید همان روز ادیت و ارسال میشد&nbsp;<br>\r\nبا کمک ایثار ویدیو ادیت شد و به دکتر تحویل داده شده&nbsp;</p>\r\n",
+              "created": "2025-10-14T13:14:57.637000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 5400,
+          "total_time_spent_formatted": "1h 30m"
+        },
+        {
+          "issue_key": "PLT-949",
+          "issue_summary": "Build a Report: “Team members Blocked Time and why” ",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "In Review",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-13T11:39:50.130000+00:00",
+          "updated": "2025-10-21T10:13:02.833000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-15T11:48:00+00:00",
+              "comment": "<p dir=\"auto\">اکسل ساخته شد&nbsp;<br>\r\nبه تمام چه های تیم اطلاع رسانی شد که اعلام کنن به من مشکلشون رو<br>\r\n&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-18T13:06:00+00:00",
+              "comment": "<p dir=\"auto\">ساخت اکسل ریپورت و ارسال پیام به تک تک همکاران&nbsp;<br>\r\nاپلود اکسل در گوگل شیت برای ابدیت نگه داشتن ان&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-19T17:56:00+00:00",
+              "comment": "<p dir=\"auto\">بعد از ساخت اکسل فایل در گوگل شیت اپلود شد همه همکاران الان دسترسی دارند خودشون بلاکی های خودشون رو میزنن ولی مدیریتش با منه&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n",
+              "created": "2025-10-15T11:48:22.133000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">اکسل ساخته شد&nbsp;<br>\r\nبه تمام چه های تیم اطلاع رسانی شد که اعلام کنن به من مشکلشون رو<br>\r\n&nbsp;</p>\r\n",
+              "created": "2025-10-15T11:50:09.167000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">اکسل ساخته شد&nbsp;<br>\r\nبه تمام چه های تیم اطلاع رسانی شد که اعلام کنن به من مشکلشون رو<br>\r\n&nbsp;</p>\r\n",
+              "created": "2025-10-15T11:50:24.357000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">ساخت اکسل ریپورت و ارسال پیام به تک تک همکاران&nbsp;<br>\r\nاپلود اکسل در گوگل شیت برای ابدیت نگه داشتن ان&nbsp;</p>\r\n",
+              "created": "2025-10-18T13:07:02.407000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">بعد از ساخت اکسل فایل در گوگل شیت اپلود شد همه همکاران الان دسترسی دارند خودشون بلاکی های خودشون رو میزنن ولی مدیریتش با منه&nbsp;</p>\r\n",
+              "created": "2025-10-19T17:57:46.743000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "body": "<p dir=\"auto\"><a href=\"https://docs.google.com/spreadsheets/d/1oazraArzaz3ggOJfeSFxoqhjH15lvrJOp36VEkqnQKM/edit?gid=981281139#gid=981281139\">https://docs.google.com/spreadsheets/d/1oazraArzaz3ggOJfeSFxoqhjH15lvrJOp36VEkqnQKM/edit?gid=981281139#gid=981281139</a>&nbsp;</p>\r\n\r\n<p dir=\"auto\">ادرس اکسل&nbsp;</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-10-21T10:13:02.833000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 14400,
+          "total_time_spent_formatted": "4h"
+        },
+        {
+          "issue_key": "PLT-948",
+          "issue_summary": "portal BugFix",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "In Review",
+          "priority": "Highest",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-12T07:27:49.730000+00:00",
+          "updated": "2025-10-22T12:44:10.177000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-10-12T17:16:00+00:00",
+              "comment": "<p dir=\"auto\"><span style=\"color:#2ecc71\"><b><i>workdone:✅✅</i></b></span></p>\r\n\r\n<p dir=\"auto\">fixed ASR and ALSR bugs :</p>\r\n\r\n<ul dir=\"auto\">\r\n\t<li>downloader button&nbsp;</li>\r\n\t<li>file validation&nbsp;</li>\r\n</ul>\r\n\r\n<p dir=\"auto\"><span style=\"color:#f1c40f\"><i><b>nextstep:⏭️⏭️</b></i></span></p>\r\n\r\n<p dir=\"auto\">going to fix sct bugs&nbsp;</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#e67e22\"><b>blocker:❌❌❌❌</b></span></p>\r\n\r\n<p dir=\"auto\">❌❌❌</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-10-12T12:29:00+00:00",
+              "comment": "<p dir=\"auto\"><span style=\"color:#2ecc71\"><b><i>workdone:✅✅</i></b></span></p>\r\n\r\n<p dir=\"auto\">fixed SCT R bugs :</p>\r\n\r\n<ul dir=\"auto\">\r\n\t<li>downloader button&nbsp;</li>\r\n\t<li>file validation&nbsp;</li>\r\n\t<li><span class=\"image-wrap\" style=\"\"><img src=\"https://jira.bz91.ir/plugins/servlet/jeditor_file_provider?imgId=ckupload202510124613566471881058489&amp;fileName=pastedImage_10_12_2025__17_11_08_301.png\" alt=\"pastedImage_10_12_2025__17_11_08_301.png\" class=\"je-pasted-image\" width=\"555\" height=\"355\" style=\"border: 0px solid black;\"></span></li>\r\n</ul>\r\n\r\n<p dir=\"auto\"><span style=\"color:#f1c40f\"><i><b>nextstep:⏭️⏭️</b></i></span></p>\r\n\r\n<p dir=\"auto\">going to fix other services&nbsp;</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#e67e22\"><b>blocker:❌❌❌❌</b></span></p>\r\n\r\n<p dir=\"auto\">❌❌❌</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-10-12T13:40:00+00:00",
+              "comment": "<p dir=\"auto\"><span style=\"color:#2ecc71\"><b><i>workdone:✅✅</i></b></span></p>\r\n\r\n<p dir=\"auto\">fixed sse &nbsp;bugs :</p>\r\n\r\n<ul dir=\"auto\">\r\n\t<li>changed ui and fixed spaces and titles</li>\r\n\t<li>file validation&nbsp;</li>\r\n</ul>\r\n\r\n<p dir=\"auto\"><span style=\"color:#f1c40f\"><i><b>nextstep:⏭️⏭️</b></i></span></p>\r\n\r\n<p dir=\"auto\">going to fix other services&nbsp;</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#e67e22\"><b>blocker:❌❌❌❌</b></span></p>\r\n\r\n<p dir=\"auto\">❌❌❌</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-12T14:32:00+00:00",
+              "comment": "<p dir=\"auto\"><span style=\"color:#2ecc71\"><b><i>workdone:✅✅</i></b></span></p>\r\n\r\n<p dir=\"auto\">fixed all vision services bugs:</p>\r\n\r\n<ul dir=\"auto\">\r\n\t<li>file validation and button actions&nbsp;</li>\r\n</ul>\r\n\r\n<p dir=\"auto\"><span style=\"color:#f1c40f\"><i><b>nextstep:⏭️⏭️</b></i></span></p>\r\n\r\n<p dir=\"auto\">nlp services&nbsp;</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#e67e22\"><b>blocker:❌❌❌❌</b></span></p>\r\n\r\n<p dir=\"auto\">❌❌❌</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-12T14:49:00+00:00",
+              "comment": "<p dir=\"auto\">i checked reported error fromk dr bazaz about seving response afer get backward and get into sct again&nbsp;</p>\r\n\r\n<p dir=\"auto\">i didnt founded a bug related to this issue i will test it and ask about it from dr bazaz</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-15T13:12:00+00:00",
+              "comment": "<p dir=\"auto\"><span class=\"image-wrap\" style=\"\"><img src=\"https://jira.bz91.ir/plugins/servlet/jeditor_file_provider?imgId=ckupload2025101515451087512514246416&amp;fileName=pastedImage_10_15_2025__16_43_12_86.png\" alt=\"pastedImage_10_15_2025__16_43_12_86.png\" class=\"je-pasted-image\" width=\"570\" height=\"392\" style=\"border: 0px solid black;\"></span></p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#2ecc71\"><b><i>workdone:✅✅</i></b></span></p>\r\n\r\n<p dir=\"auto\">fixed ASR and ALSR bugs and updated ui and ux&nbsp;&nbsp;:</p>\r\n\r\n<p dir=\"auto\">ui updated and tested&nbsp;</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#f1c40f\"><i><b>nextstep:⏭️⏭️</b></i></span></p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#e67e22\"><b>blocker:❌❌❌❌</b></span></p>\r\n\r\n<p dir=\"auto\">❌❌❌</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-16T14:20:00+00:00",
+              "comment": "<p dir=\"auto\">بعد از 2 ساعت تست و ارسال درخواست های مختلف&nbsp; و امتحان همه سنایریو های تست به اون باگی که دکتر و نوید بهش برحوردن نرسیدم ولی :<br>\r\nبرای پیشگیری کار های زیر رو انجام دادم :<br>\r\n<b>سناریو مشکل قبلی:</b><br>\r\nکاربر فایل 6 دقیقه‌ای آپلود می‌کنه&nbsp;Back میزنه و فایل 2 دقیقه‌ای آپلود می‌کنه<br>\r\nدرخواست 6 دقیقه‌ای هنوز در حال اجراست<br>\r\nپاسخ 6 دقیقه‌ای میرسه و روی state فعلی می‌نشینه&nbsp;<br>\r\nراه‌حل فعلی:(پیشگیری در صورت احتمال و جود باگ)<br>\r\nکاربر فایل 6 دقیقه‌ای آپلود می‌کنهBack میزنه و فایل 2 دقیقه‌ای آپلود می‌کنه<br>\r\n✅ درخواست 6 دقیقه‌ای ABORT می‌شه<br>\r\n✅ اگر پاسخ 6 دقیقه‌ای بیاد، چک می‌شه که قدیمیه و IGNORE می‌شه<br>\r\n✅ فقط پاسخ 2 دقیقه‌ای (آخرین درخواست) اعمال می‌شه<br>\r\n🔍 مکانیزم‌های محافظتی:</p>\r\n\r\n<p dir=\"auto\">AbortController: لغو فیزیکی HTTP request<br>\r\nRequest ID Tracking: ignore کردن response های قدیمی که ممکنه بعد از abort برسن<br>\r\nCleanup on Unmount: لغو درخواست‌ها وقتی از صفحه خارج می‌شه<br>\r\n<br>\r\nاین تغییرات مشکل Race Condition رو 100% حل می‌کنه و:<br>\r\n✅ درخواست‌های قدیمی لغو می‌شن<br>\r\n✅ پاسخ‌های قدیمی ignore می‌شن<br>\r\n✅ فقط آخرین درخواست اثر داره و Memory leak نداریم</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-16T14:37:00+00:00",
+              "comment": "<p dir=\"auto\">پیرو توضیحات لاگ قبلی این کد ها برای تست اضافه میشود و نتیجه تست مجدد لاگی میشود:<br>\r\n<span class=\"image-wrap\" style=\"\"><img src=\"https://jira.bz91.ir/plugins/servlet/jeditor_file_provider?imgId=ckupload20251016490691508181151352&amp;fileName=pastedImage_10_16_2025__18_09_17_784.png\" alt=\"pastedImage_10_16_2025__18_09_17_784.png\" class=\"je-pasted-image\" width=\"570\" height=\"187\" style=\"border: 0px solid black;\"></span><span class=\"image-wrap\" style=\"\"><img src=\"https://jira.bz91.ir/plugins/servlet/jeditor_file_provider?imgId=ckupload202510165965245071593318592&amp;fileName=pastedImage_10_16_2025__18_09_54_734.png\" alt=\"pastedImage_10_16_2025__18_09_54_734.png\" class=\"je-pasted-image\" width=\"570\" height=\"83\" style=\"border: 0px solid black;\"></span></p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-10-16T16:00:00+00:00",
+              "comment": "<p dir=\"auto\">یه مشکلی قبلا وجود داشت اینکه کاربر میخواست پیام خطا رو ببینه نمیتونست کامل بخونه چون تایمش تموم میشد&nbsp;<br>\r\nتغیراتی که الان صورت گرفت اینکه اول ظاهر بهتر شد نسبت به قبل و&nbsp; یک تایمر اضافه شده و موس رو روی خطا بکشید پیام نا پدید نمیشود میتوان پیغام را کامل خوند&nbsp;<br>\r\n<span class=\"image-wrap\"><img alt=\"pastedImage_10_16_2025__19_32_40_279.png\" class=\"je-pasted-image\" height=\"217\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_file_provider?imgId=ckupload202510169136805755089556065&amp;fileName=pastedImage_10_16_2025__19_32_40_279.png\" style=\"border:0px solid black\" width=\"563\"></span></p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-16T16:06:00+00:00",
+              "comment": "<p dir=\"auto\">پیرو باگی که درخواست ها و پاسخ ها جا بجا نمایش داده میشدند :</p>\r\n\r\n<p dir=\"auto\">من مجدد سرویس sct و باقی سرویس های صوتی رو تست کردم ولی باز به این مشکل بر نخوردم&nbsp;<br>\r\nولی کدی که برای سرویس asr گزاشتم برای پیشگیری از این باگ رو به 4 تا سرویسص صوتی اضافه کردم&nbsp;<br>\r\nو تست کردم&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-18T13:07:00+00:00",
+              "comment": "<p dir=\"auto\">ASR &amp; ALSR<br>\r\nولیدیشن های میکروفن باگ های مربوط به اپلود فایل همه گی برطرف شدند حالا باید مجدد تست کنیم&nbsp;<br>\r\nاز سمت من دولوپر همه تست هاش پاس شده تا اینجا&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-20T11:38:00+00:00",
+              "comment": "<p dir=\"auto\"><span style=\"color:#2ecc71\"><b><i>workdone:✅✅</i></b></span></p>\r\n\r\n<p dir=\"auto\">تمامی موارد در اکسل برطرف شده&nbsp;</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#f1c40f\"><i><b>nextstep:⏭️⏭️</b></i></span></p>\r\n\r\n<p dir=\"auto\">باید خروجی جدید sct رو سینک کنم و بزارم روی stage</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#e67e22\"><b>blocker:❌❌❌❌</b></span></p>\r\n\r\n<p dir=\"auto\">❌❌❌</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-20T11:40:00+00:00",
+              "comment": "<p dir=\"auto\"><span style=\"color:#2ecc71\"><b><i>workdone:✅✅</i></b></span></p>\r\n\r\n<p dir=\"auto\">alsr به صورت خیلی زیادی تست شده و تقریبا تمام ایرادات و باگ های ممکن برطرف شده&nbsp;</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#f1c40f\"><i><b>nextstep:⏭️⏭️</b></i></span></p>\r\n\r\n<p dir=\"auto\">باید باگ های ui سرویس sct&nbsp; رو برطرف کنم&nbsp;</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#e67e22\"><b>blocker:❌❌❌❌</b></span></p>\r\n\r\n<p dir=\"auto\">❌❌❌</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-21T13:26:00+00:00",
+              "comment": "<p dir=\"auto\"><span style=\"color:#2ecc71\"><b><i>workdone:✅✅</i></b></span></p>\r\n\r\n<p dir=\"auto\">تست های بیشتری انجام شد و برطرف شدند&nbsp;<br>\r\nasr و sse تغیر در api name ها داشتند</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#f1c40f\"><i><b>nextstep:⏭️⏭️</b></i></span></p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#e67e22\"><b>blocker:❌❌❌❌</b></span></p>\r\n\r\n<p dir=\"auto\">❌❌❌</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-21T14:17:00+00:00",
+              "comment": "<p dir=\"auto\">سرویس جدید SCT تست شد تغیراتی در میکروفن اعمال شد دکمه دانلود فایل صوتی اعمال شد&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-22T12:42:00+00:00",
+              "comment": "<p dir=\"auto\">added filevalidation to all services&nbsp;</p>\r\n\r\n<p dir=\"auto\">changed erroe message ui and added copy button to copy the error message&nbsp;</p>\r\n\r\n<p dir=\"auto\">fixed mic some bugs like event handler&nbsp;</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\"><span style=\"color:#2ecc71\"><b><i>workdone:✅✅</i></b></span></p>\r\n\r\n<p dir=\"auto\">fixed ASR and ALSR bugs :</p>\r\n\r\n<ul dir=\"auto\">\r\n\t<li>downloader button&nbsp;</li>\r\n\t<li>file validation&nbsp;</li>\r\n</ul>\r\n\r\n<p dir=\"auto\"><span style=\"color:#f1c40f\"><i><b>nextstep:⏭️⏭️</b></i></span></p>\r\n\r\n<p dir=\"auto\">going to fix sct bugs&nbsp;</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#e67e22\"><b>blocker:❌❌❌❌</b></span></p>\r\n\r\n<p dir=\"auto\">❌❌❌</p>\r\n",
+              "created": "2025-10-12T12:18:06.703000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\"><span style=\"color:#2ecc71\"><b><i>workdone:✅✅</i></b></span></p>\r\n\r\n<p dir=\"auto\">fixed SCT R bugs :</p>\r\n\r\n<ul dir=\"auto\">\r\n\t<li>downloader button&nbsp;</li>\r\n\t<li>file validation&nbsp;</li>\r\n</ul>\r\n\r\n<p dir=\"auto\"><span style=\"color:#f1c40f\"><i><b>nextstep:⏭️⏭️</b></i></span></p>\r\n\r\n<p dir=\"auto\">going to fix sct bugs&nbsp;</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#e67e22\"><b>blocker:❌❌❌❌</b></span></p>\r\n\r\n<p dir=\"auto\">❌❌❌</p>\r\n",
+              "created": "2025-10-12T12:29:35.303000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\"><span style=\"color:#2ecc71\"><b><i>workdone:✅✅</i></b></span></p>\r\n\r\n<p dir=\"auto\">fixed SCT R bugs :</p>\r\n\r\n<ul dir=\"auto\">\r\n\t<li>downloader button&nbsp;</li>\r\n\t<li>file validation&nbsp;</li>\r\n</ul>\r\n\r\n<p dir=\"auto\"><span style=\"color:#f1c40f\"><i><b>nextstep:⏭️⏭️</b></i></span></p>\r\n\r\n<p dir=\"auto\">going to fix other services&nbsp;</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#e67e22\"><b>blocker:❌❌❌❌</b></span></p>\r\n\r\n<p dir=\"auto\">❌❌❌</p>\r\n",
+              "created": "2025-10-12T12:30:02.113000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\"><span style=\"color:#2ecc71\"><b><i>workdone:✅✅</i></b></span></p>\r\n\r\n<p dir=\"auto\">fixed sse &nbsp;bugs :</p>\r\n\r\n<ul dir=\"auto\">\r\n\t<li>changed ui and fixed spaces and titles</li>\r\n\t<li>file validation&nbsp;</li>\r\n</ul>\r\n\r\n<p dir=\"auto\"><span style=\"color:#f1c40f\"><i><b>nextstep:⏭️⏭️</b></i></span></p>\r\n\r\n<p dir=\"auto\">going to fix other services&nbsp;</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#e67e22\"><b>blocker:❌❌❌❌</b></span></p>\r\n\r\n<p dir=\"auto\">❌❌❌</p>\r\n",
+              "created": "2025-10-12T13:40:40.743000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\"><span style=\"color:#2ecc71\"><b><i>workdone:✅✅</i></b></span></p>\r\n\r\n<p dir=\"auto\">fixed SCT R bugs :</p>\r\n\r\n<ul dir=\"auto\">\r\n\t<li>downloader button&nbsp;</li>\r\n\t<li>file validation&nbsp;</li>\r\n\t<li><span class=\"image-wrap\" style=\"\"><img src=\"https://jira.bz91.ir/secure/attachment/13682/pastedImage_10_12_2025__17_11_08_301.png\" alt=\"pastedImage_10_12_2025__17_11_08_301.png\" class=\"je-pasted-image\" width=\"555\" height=\"355\" style=\"border: 0px solid black;\"></span></li>\r\n</ul>\r\n\r\n<p dir=\"auto\"><span style=\"color:#f1c40f\"><i><b>nextstep:⏭️⏭️</b></i></span></p>\r\n\r\n<p dir=\"auto\">going to fix other services&nbsp;</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#e67e22\"><b>blocker:❌❌❌❌</b></span></p>\r\n\r\n<p dir=\"auto\">❌❌❌</p>\r\n",
+              "created": "2025-10-12T13:41:12.157000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\"><span style=\"color:#2ecc71\"><b><i>workdone:✅✅</i></b></span></p>\r\n\r\n<p dir=\"auto\">fixed SCT R bugs :</p>\r\n\r\n<ul dir=\"auto\">\r\n\t<li>downloader button&nbsp;</li>\r\n\t<li>file validation&nbsp;</li>\r\n\t<li><span class=\"image-wrap\" style=\"\"><img src=\"https://jira.bz91.ir/secure/attachment/13682/pastedImage_10_12_2025__17_11_08_301.png\" alt=\"pastedImage_10_12_2025__17_11_08_301.png\" class=\"je-pasted-image\" width=\"555\" height=\"355\" style=\"border: 0px solid black;\"></span></li>\r\n</ul>\r\n\r\n<p dir=\"auto\"><span style=\"color:#f1c40f\"><i><b>nextstep:⏭️⏭️</b></i></span></p>\r\n\r\n<p dir=\"auto\">going to fix other services&nbsp;</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#e67e22\"><b>blocker:❌❌❌❌</b></span></p>\r\n\r\n<p dir=\"auto\">❌❌❌</p>\r\n",
+              "created": "2025-10-12T13:44:25.723000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\"><span style=\"color:#2ecc71\"><b><i>workdone:✅✅</i></b></span></p>\r\n\r\n<p dir=\"auto\">fixed all vision services bugs:</p>\r\n\r\n<ul dir=\"auto\">\r\n\t<li>file validation and button actions&nbsp;</li>\r\n</ul>\r\n\r\n<p dir=\"auto\"><span style=\"color:#f1c40f\"><i><b>nextstep:⏭️⏭️</b></i></span></p>\r\n\r\n<p dir=\"auto\">nlp services&nbsp;</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#e67e22\"><b>blocker:❌❌❌❌</b></span></p>\r\n\r\n<p dir=\"auto\">❌❌❌</p>\r\n",
+              "created": "2025-10-12T14:33:09.363000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">i checked reported error fromk dr bazaz about seving response afer get backward and get into sct again&nbsp;</p>\r\n\r\n<p dir=\"auto\">i didnt founded a bug related to this issue i will test it and ask about it from dr bazaz</p>\r\n",
+              "created": "2025-10-12T14:51:46.477000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\"><span class=\"image-wrap\" style=\"\"><img src=\"https://jira.bz91.ir/secure/attachment/13722/pastedImage_10_15_2025__16_43_12_86.png\" alt=\"pastedImage_10_15_2025__16_43_12_86.png\" class=\"je-pasted-image\" width=\"570\" height=\"392\" style=\"border: 0px solid black;\"></span></p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#2ecc71\"><b><i>workdone:✅✅</i></b></span></p>\r\n\r\n<p dir=\"auto\">fixed ASR and ALSR bugs and updated ui and ux&nbsp;&nbsp;:</p>\r\n\r\n<p dir=\"auto\">ui updated and tested&nbsp;</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#f1c40f\"><i><b>nextstep:⏭️⏭️</b></i></span></p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#e67e22\"><b>blocker:❌❌❌❌</b></span></p>\r\n\r\n<p dir=\"auto\">❌❌❌</p>\r\n",
+              "created": "2025-10-15T13:14:18.840000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">بعد از 2 ساعت تست و ارسال درخواست های مختلف&nbsp; و امتحان همه سنایریو های تست مشکل رو پیدا نشد&nbsp;<br>\r\nبرای پیشگیری کار های زیر رو انجام دادم :<br>\r\n<b>سناریو مشکل قبلی:</b><br>\r\nکاربر فایل 6 دقیقه‌ای آپلود می‌کنه&nbsp;Back میزنه و فایل 2 دقیقه‌ای آپلود می‌کنه<br>\r\nدرخواست 6 دقیقه‌ای هنوز در حال اجراست<br>\r\nپاسخ 6 دقیقه‌ای میرسه و روی state فعلی می‌نشینه&nbsp;<br>\r\nراه‌حل فعلی:(پیشگیری در صورت احتمال و جود باگ)<br>\r\nکاربر فایل 6 دقیقه‌ای آپلود می‌کنهBack میزنه و فایل 2 دقیقه‌ای آپلود می‌کنه<br>\r\n✅ درخواست 6 دقیقه‌ای ABORT می‌شه<br>\r\n✅ اگر پاسخ 6 دقیقه‌ای بیاد، چک می‌شه که قدیمیه و IGNORE می‌شه<br>\r\n✅ فقط پاسخ 2 دقیقه‌ای (آخرین درخواست) اعمال می‌شه<br>\r\n🔍 مکانیزم‌های محافظتی:</p>\r\n\r\n<p dir=\"auto\">AbortController: لغو فیزیکی HTTP request<br>\r\nRequest ID Tracking: ignore کردن response های قدیمی که ممکنه بعد از abort برسن<br>\r\nCleanup on Unmount: لغو درخواست‌ها وقتی از صفحه خارج می‌شه<br>\r\n<br>\r\nاین تغییرات مشکل Race Condition رو 100% حل می‌کنه و:<br>\r\n✅ درخواست‌های قدیمی لغو می‌شن<br>\r\n✅ پاسخ‌های قدیمی ignore می‌شن<br>\r\n✅ فقط آخرین درخواست اثر داره و Memory leak نداریم</p>\r\n",
+              "created": "2025-10-16T14:25:54.353000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">بعد از 2 ساعت تست و ارسال درخواست های مختلف&nbsp; و امتحان همه سنایریو های تست به اون باگی که دکتر و نوید بهش برحوردن نرسیدم ولی :<br>\r\nبرای پیشگیری کار های زیر رو انجام دادم :<br>\r\n<b>سناریو مشکل قبلی:</b><br>\r\nکاربر فایل 6 دقیقه‌ای آپلود می‌کنه&nbsp;Back میزنه و فایل 2 دقیقه‌ای آپلود می‌کنه<br>\r\nدرخواست 6 دقیقه‌ای هنوز در حال اجراست<br>\r\nپاسخ 6 دقیقه‌ای میرسه و روی state فعلی می‌نشینه&nbsp;<br>\r\nراه‌حل فعلی:(پیشگیری در صورت احتمال و جود باگ)<br>\r\nکاربر فایل 6 دقیقه‌ای آپلود می‌کنهBack میزنه و فایل 2 دقیقه‌ای آپلود می‌کنه<br>\r\n✅ درخواست 6 دقیقه‌ای ABORT می‌شه<br>\r\n✅ اگر پاسخ 6 دقیقه‌ای بیاد، چک می‌شه که قدیمیه و IGNORE می‌شه<br>\r\n✅ فقط پاسخ 2 دقیقه‌ای (آخرین درخواست) اعمال می‌شه<br>\r\n🔍 مکانیزم‌های محافظتی:</p>\r\n\r\n<p dir=\"auto\">AbortController: لغو فیزیکی HTTP request<br>\r\nRequest ID Tracking: ignore کردن response های قدیمی که ممکنه بعد از abort برسن<br>\r\nCleanup on Unmount: لغو درخواست‌ها وقتی از صفحه خارج می‌شه<br>\r\n<br>\r\nاین تغییرات مشکل Race Condition رو 100% حل می‌کنه و:<br>\r\n✅ درخواست‌های قدیمی لغو می‌شن<br>\r\n✅ پاسخ‌های قدیمی ignore می‌شن<br>\r\n✅ فقط آخرین درخواست اثر داره و Memory leak نداریم</p>\r\n",
+              "created": "2025-10-16T14:26:57.347000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">پیرو توضیحات لاگ قبلی این کد ها برای تست اضافه میشود و نتیجه تست مجدد لاگی میشود:<br>\r\n<span class=\"image-wrap\" style=\"\"><img src=\"https://jira.bz91.ir/secure/attachment/13723/pastedImage_10_16_2025__18_09_17_784.png\" alt=\"pastedImage_10_16_2025__18_09_17_784.png\" class=\"je-pasted-image\" width=\"570\" height=\"187\" style=\"border: 0px solid black;\"></span><span class=\"image-wrap\" style=\"\"><img src=\"https://jira.bz91.ir/secure/attachment/13724/pastedImage_10_16_2025__18_09_54_734.png\" alt=\"pastedImage_10_16_2025__18_09_54_734.png\" class=\"je-pasted-image\" width=\"570\" height=\"83\" style=\"border: 0px solid black;\"></span></p>\r\n",
+              "created": "2025-10-16T14:40:03.707000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">یه مشکلی قبلا وجود داشت اینکه کاربر میخواست پسام خطا رو ببینه نمیتونست کامنل بخونه چون تایمش تموم میشد&nbsp;<br>\r\nتغیراتی که الان صورت گرفت اینکه اول ظاهر بهتر شد نسبت به قبل و&nbsp; یک تایمر اضافه شده و موس رو روی خطا بکشید پیام نا پدید نمیشود میتوان پیغام را کامل خوند&nbsp;<br>\r\n<span class=\"image-wrap\" style=\"\"><img src=\"https://jira.bz91.ir/secure/attachment/13725/pastedImage_10_16_2025__19_32_40_279.png\" alt=\"pastedImage_10_16_2025__19_32_40_279.png\" class=\"je-pasted-image\" width=\"563\" height=\"217\" style=\"border: 0px solid black;\"></span></p>\r\n",
+              "created": "2025-10-16T16:02:45.270000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">یه مشکلی قبلا وجود داشت اینکه کاربر میخواست پیام خطا رو ببینه نمیتونست کامل بخونه چون تایمش تموم میشد&nbsp;<br>\r\nتغیراتی که الان صورت گرفت اینکه اول ظاهر بهتر شد نسبت به قبل و&nbsp; یک تایمر اضافه شده و موس رو روی خطا بکشید پیام نا پدید نمیشود میتوان پیغام را کامل خوند&nbsp;<br>\r\n<span class=\"image-wrap\"><img alt=\"pastedImage_10_16_2025__19_32_40_279.png\" class=\"je-pasted-image\" height=\"217\" src=\"https://jira.bz91.ir/secure/attachment/13725/pastedImage_10_16_2025__19_32_40_279.png\" style=\"border:0px solid black\" width=\"563\"></span></p>\r\n",
+              "created": "2025-10-16T16:03:20.750000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">پیرو باگی که درخواست ها و پاسخ ها جا بجا نمایش داده میشدند :</p>\r\n\r\n<p dir=\"auto\">من مجدد سرویس sct و باقی سرویس های صوتی رو تست کردم ولی باز به این مشکل بر نخوردم&nbsp;<br>\r\nولی کدی که برای سرویس asr گزاشتم برای پیشگیری از این باگ رو به 4 تا سرویسص صوتی اضافه کردم&nbsp;<br>\r\nو تست کردم&nbsp;</p>\r\n",
+              "created": "2025-10-16T16:08:40.587000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">ASR &amp; ALSR<br>\r\nولیدیشن های میکروفن باگ های مربوط به اپلود فایل همه گی برطرف شدند حالا باید مجدد تست کنیم&nbsp;<br>\r\nاز سمت من دولوپر همه تست هاش پاس شده تا اینجا&nbsp;</p>\r\n",
+              "created": "2025-10-18T13:08:43.167000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\"><span style=\"color:#2ecc71\"><b><i>workdone:✅✅</i></b></span></p>\r\n\r\n<p dir=\"auto\">تمامی موارد در اکسل برطرف شده&nbsp;</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#f1c40f\"><i><b>nextstep:⏭️⏭️</b></i></span></p>\r\n\r\n<p dir=\"auto\">باید خروجی جدید sct رو سینک کنم و بزارم روی stage</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#e67e22\"><b>blocker:❌❌❌❌</b></span></p>\r\n\r\n<p dir=\"auto\">❌❌❌</p>\r\n",
+              "created": "2025-10-20T11:40:23.757000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\"><span style=\"color:#2ecc71\"><b><i>workdone:✅✅</i></b></span></p>\r\n\r\n<p dir=\"auto\">alsr به صورت خیلی زیادی تست شده و تقریبا تمام ایرادات و باگ های ممکن برطرف شده&nbsp;</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#f1c40f\"><i><b>nextstep:⏭️⏭️</b></i></span></p>\r\n\r\n<p dir=\"auto\">باید باگ های ui سرویس sct&nbsp; رو برطرف کنم&nbsp;</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#e67e22\"><b>blocker:❌❌❌❌</b></span></p>\r\n\r\n<p dir=\"auto\">❌❌❌</p>\r\n",
+              "created": "2025-10-20T11:42:07.013000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\"><span style=\"color:#2ecc71\"><b><i>workdone:✅✅</i></b></span></p>\r\n\r\n<p dir=\"auto\">تست های بیشتری انجام شد و برطرف شدند&nbsp;<br>\r\nasr و sse تغیر در api name ها داشتند</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#f1c40f\"><i><b>nextstep:⏭️⏭️</b></i></span></p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#e67e22\"><b>blocker:❌❌❌❌</b></span></p>\r\n\r\n<p dir=\"auto\">❌❌❌</p>\r\n",
+              "created": "2025-10-21T13:27:19.560000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">سرویس جدید SCT تست شد تغیراتی در میکروفن اعمال شد دکمه دانلود فایل صوتی اعمال شد&nbsp;</p>\r\n",
+              "created": "2025-10-21T14:18:13.123000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">added filevalidation to all services&nbsp;</p>\r\n\r\n<p dir=\"auto\">changed erroe message ui and added copy button to copy the error message&nbsp;</p>\r\n\r\n<p dir=\"auto\">fixed mic some bugs like event handler&nbsp;</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-10-22T12:44:10.177000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 90000,
+          "total_time_spent_formatted": "25h"
+        },
+        {
+          "issue_key": "PLT-946",
+          "issue_summary": "Modify SCT service frontend UI",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-08T09:50:40.600000+00:00",
+          "updated": "2025-10-21T13:26:17.940000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-08T09:51:00+00:00",
+              "comment": "<p dir=\"auto\"><span style=\"color:#2ecc71\"><b><i>workdone:✅✅</i></b></span></p>\r\n\r\n<p dir=\"auto\">created a logic to make the sentences and word as grope by timestamp</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#f1c40f\"><i><b>nextstep:⏭️⏭️</b></i></span></p>\r\n\r\n<p dir=\"auto\">change colors and make ux better</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#e67e22\"><b>blocker:❌❌❌❌</b></span></p>\r\n\r\n<p dir=\"auto\">❌❌❌</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-15T11:52:00+00:00",
+              "comment": "<p dir=\"auto\"><span style=\"color:#2ecc71\"><b><i>workdone:✅✅</i></b></span></p>\r\n\r\n<p dir=\"auto\">created logic to show new response in front&nbsp;</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#f1c40f\"><i><b>nextstep:⏭️⏭️</b></i></span></p>\r\n\r\n<p dir=\"auto\">i created a branch i will merg it after new sct version&nbsp;</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#e67e22\"><b>blocker:❌❌❌❌</b></span></p>\r\n\r\n<p dir=\"auto\">❌❌❌</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-21T13:25:00+00:00",
+              "comment": "<p dir=\"auto\"><span style=\"color:#2ecc71\"><b><i>workdone:✅✅</i></b></span></p>\r\n\r\n<p dir=\"auto\">دکمه دانلودر فیکس شد با dev مرج شد&nbsp;</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#f1c40f\"><i><b>nextstep:⏭️⏭️</b></i></span></p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#e67e22\"><b>blocker:❌❌❌❌</b></span></p>\r\n\r\n<p dir=\"auto\">❌❌❌</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\"><span style=\"color:#2ecc71\"><b><i>workdone:✅✅</i></b></span></p>\r\n\r\n<p dir=\"auto\">created a logic to make the sentences and word as grope by timestamp</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#f1c40f\"><i><b>nextstep:⏭️⏭️</b></i></span></p>\r\n\r\n<p dir=\"auto\">change colors and make ux better</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#e67e22\"><b>blocker:❌❌❌❌</b></span></p>\r\n\r\n<p dir=\"auto\">❌❌❌</p>\r\n",
+              "created": "2025-10-08T09:55:00.923000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\"><span style=\"color:#2ecc71\"><b><i>workdone:✅✅</i></b></span></p>\r\n\r\n<p dir=\"auto\">created logic to show new response in front&nbsp;</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#f1c40f\"><i><b>nextstep:⏭️⏭️</b></i></span></p>\r\n\r\n<p dir=\"auto\">i created a branch i will merg it after new sct version&nbsp;</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#e67e22\"><b>blocker:❌❌❌❌</b></span></p>\r\n\r\n<p dir=\"auto\">❌❌❌</p>\r\n",
+              "created": "2025-10-15T11:53:44+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\"><span style=\"color:#2ecc71\"><b><i>workdone:✅✅</i></b></span></p>\r\n\r\n<p dir=\"auto\">دکمه دانلودر فیکس شد با dev مرج شد&nbsp;</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#f1c40f\"><i><b>nextstep:⏭️⏭️</b></i></span></p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n\r\n<p dir=\"auto\"><span style=\"color:#e67e22\"><b>blocker:❌❌❌❌</b></span></p>\r\n\r\n<p dir=\"auto\">❌❌❌</p>\r\n",
+              "created": "2025-10-21T13:26:17.940000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 14400,
+          "total_time_spent_formatted": "4h"
+        },
+        {
+          "issue_key": "PLT-921",
+          "issue_summary": "Design and Implement JWT Expiration & Refresh Token Mechanism",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-09-29T12:15:47.163000+00:00",
+          "updated": "2025-10-22T13:27:08.213000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-09-30T07:18:00+00:00",
+              "comment": "<p dir=\"auto\">i founded jwt builder fuction in portal backend&nbsp;</p>\r\n\r\n<p dir=\"auto\">i added this code for expiration the token&nbsp;<br>\r\ni just need to test it in front end&nbsp;</p>\r\n\r\n<p dir=\"auto\">a also need to check it in front end service caller fuction to redirect user to login page&nbsp;<br>\r\n&nbsp;</p>\r\n\r\n<div style=\"background-color:#23272e; color:#abb2bf; font-family:&quot;0xProto&quot;,vazir,Consolas,&quot;Courier New&quot;,monospace; font-size:13px; white-space:pre\">\r\n<div><span style=\"color:#abb2bf\">&nbsp;</span><span style=\"color:#c678dd\">async</span><span style=\"color:#abb2bf\"> </span><span style=\"color:#c678dd\">def</span><span style=\"color:#abb2bf\"> </span><span style=\"color:#61afef\">create_jwt</span><span style=\"color:#abb2bf\">(</span><span style=\"color:#d19a66\">user</span><span style=\"color:#abb2bf\">) -&gt; </span><span style=\"color:#d19a66\">JWT</span><span style=\"color:#abb2bf\">:</span></div>\r\n\r\n<div><span style=\"color:#abb2bf\">&nbsp; &nbsp; &nbsp; &nbsp; </span><span style=\"color:#98c379\">\"\"\"</span></div>\r\n\r\n<div><span style=\"color:#98c379\">&nbsp; &nbsp; &nbsp; &nbsp; Creates a JWT token for a given user.</span></div>\r\n&nbsp;\r\n\r\n<div><span style=\"color:#98c379\">&nbsp; &nbsp; &nbsp; &nbsp; :param user: The User instance for which the JWT is to be created.</span></div>\r\n\r\n<div><span style=\"color:#98c379\">&nbsp; &nbsp; &nbsp; &nbsp; :return: A JWT schema instance containing user details and token issue time.</span></div>\r\n\r\n<div><span style=\"color:#98c379\">&nbsp; &nbsp; &nbsp; &nbsp; \"\"\"</span></div>\r\n\r\n<div><span style=\"color:#abb2bf\">&nbsp; &nbsp; &nbsp; &nbsp; logger.</span><span style=\"color:#61afef\">info</span><span style=\"color:#abb2bf\">(</span><span style=\"color:#98c379\">\"Creating JWT\"</span><span style=\"color:#abb2bf\">, </span><span style=\"color:#e06c75\">username</span><span style=\"color:#56b6c2\">=</span><span style=\"color:#abb2bf\">user.username)</span></div>\r\n\r\n<div><span style=\"color:#abb2bf\">&nbsp; &nbsp; &nbsp; &nbsp; token </span><span style=\"color:#56b6c2\">=</span><span style=\"color:#abb2bf\"> </span><span style=\"color:#61afef\">JWT</span><span style=\"color:#abb2bf\">(</span></div>\r\n\r\n<div><span style=\"color:#abb2bf\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </span><span style=\"color:#e06c75\">iat</span><span style=\"color:#56b6c2\">=int</span><span style=\"color:#abb2bf\">(time.</span><span style=\"color:#61afef\">time</span><span style=\"color:#abb2bf\">()),</span></div>\r\n\r\n<div><span style=\"color:#abb2bf\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </span><span style=\"color:#e06c75\">exp</span><span style=\"color:#56b6c2\">=</span><span style=\"color:#abb2bf\"> </span><span style=\"color:#56b6c2\">int</span><span style=\"color:#abb2bf\">(time.</span><span style=\"color:#61afef\">time</span><span style=\"color:#abb2bf\">()) </span><span style=\"color:#56b6c2\">+</span><span style=\"color:#abb2bf\"> </span><span style=\"color:#d19a66\">TOKEN_EXPIRATION_MINUTES</span><span style=\"color:#abb2bf\"> </span><span style=\"color:#56b6c2\">*</span><span style=\"color:#abb2bf\"> </span><span style=\"color:#d19a66\">60</span></div>\r\n\r\n<div><span style=\"color:#abb2bf\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </span><span style=\"color:#e06c75\">first_name</span><span style=\"color:#56b6c2\">=</span><span style=\"color:#abb2bf\">user.first_name,</span></div>\r\n\r\n<div><span style=\"color:#abb2bf\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </span><span style=\"color:#e06c75\">last_name</span><span style=\"color:#56b6c2\">=</span><span style=\"color:#abb2bf\">user.last_name,</span></div>\r\n\r\n<div><span style=\"color:#abb2bf\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </span><span style=\"color:#e06c75\">username</span><span style=\"color:#56b6c2\">=</span><span style=\"color:#abb2bf\">user.username,</span></div>\r\n\r\n<div><span style=\"color:#abb2bf\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </span><span style=\"color:#e06c75\">scopes</span><span style=\"color:#56b6c2\">=</span><span style=\"color:#abb2bf\">user.scopes,</span></div>\r\n\r\n<div><span style=\"color:#abb2bf\">&nbsp; &nbsp; &nbsp; &nbsp; )</span></div>\r\n\r\n<div><span style=\"color:#abb2bf\">&nbsp; &nbsp; &nbsp; &nbsp; logger.</span><span style=\"color:#61afef\">info</span><span style=\"color:#abb2bf\">(</span><span style=\"color:#98c379\">\"JWT created successfully\"</span><span style=\"color:#abb2bf\">, </span><span style=\"color:#e06c75\">username</span><span style=\"color:#56b6c2\">=</span><span style=\"color:#abb2bf\">user.username)</span></div>\r\n\r\n<div><span style=\"color:#abb2bf\">&nbsp; &nbsp; &nbsp; &nbsp; </span><span style=\"color:#c678dd\">return</span><span style=\"color:#abb2bf\"> token</span></div>\r\n\r\n<div>&nbsp;</div>\r\n</div>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-22T13:23:00+00:00",
+              "comment": "<p dir=\"auto\"><br>\r\n<br>\r\nرفع مشکل انقضای توکن JWT و پیاده‌سازی سیستم Refresh Token<br>\r\nمشکلات حیاتی پیاده‌سازی توکن JWT شامل خطای نحوی (کاما گم‌شده در ایجاد توکن)، فیلد انقضای گم‌شده در schema و عدم وجود منطق تأیید توکن برطرف شد. مکانیزم انقضای توکن exp = int(time.time()) + TOKEN_EXPIRATION_MINUTES * 60 به دلیل این مشکلات ساختاری کار نمی‌کرد. تأیید جامع JWT با بررسی خودکار انقضا، مدیریت خطای مناسب که UnauthorizedErrorResponse (401) برای توکن‌های منقضی/نامعتبر برمی‌گرداند، و middleware احراز هویت برای محافظت از route های حساس پیاده‌سازی شد.<br>\r\nقابلیت کامل refresh token با چرخه انقضای جداگانه 7 روزه، endpoint جدید /refresh برای تجدید توکن، و ویژگی‌های امنیتی پیشرفته شامل اعتبارسنجی نوع توکن و کدهای وضعیت HTTP مناسب اضافه شد. سازگاری کامل با frontend موجود با حفظ فرمت پاسخ endpoint ورود بدون تغییر حفظ شد - فقط فیلدهای access_token و token_type مانند قبل برمی‌گرداند، در حالی که قابلیت‌های refresh token از طریق endpoint های اختصاصی در صورت نیاز در دسترس است.<br>\r\nتأثیر فنی: انقضای توکن اکنون به درستی کار می‌کند، route های محافظت‌شده به طور خودکار توکن‌های JWT را اعتبارسنجی می‌کنند، و سیستم قابلیت‌های امن تجدید توکن را بدون نیاز به تغییر کد frontend فراهم می‌کند. تمام جریان‌های احراز هویت با استانداردهای صنعتی JWT به درستی امن شده‌اند.</p>\r\n\r\n<p dir=\"auto\"><br>\r\nmerg request link :<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-back-end/-/merge_requests/81\">https://gitlab.bz91.ir/ai-market/ai-portal-back-end/-/merge_requests/81</a>&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">i founded jwt builder fuction in portal backend&nbsp;</p>\r\n\r\n<p dir=\"auto\">i added this code for expiration the token&nbsp;<br>\r\ni just need to test it in front end&nbsp;</p>\r\n\r\n<p dir=\"auto\">a also need to check it in front end service caller fuction to redirect user to login page&nbsp;<br>\r\n&nbsp;</p>\r\n\r\n<div style=\"background-color:#23272e; color:#abb2bf; font-family:&quot;0xProto&quot;,vazir,Consolas,&quot;Courier New&quot;,monospace; font-size:13px; white-space:pre\">\r\n<div><span style=\"color:#abb2bf\">&nbsp;</span><span style=\"color:#c678dd\">async</span><span style=\"color:#abb2bf\"> </span><span style=\"color:#c678dd\">def</span><span style=\"color:#abb2bf\"> </span><span style=\"color:#61afef\">create_jwt</span><span style=\"color:#abb2bf\">(</span><span style=\"color:#d19a66\">user</span><span style=\"color:#abb2bf\">) -&gt; </span><span style=\"color:#d19a66\">JWT</span><span style=\"color:#abb2bf\">:</span></div>\r\n\r\n<div><span style=\"color:#abb2bf\">&nbsp; &nbsp; &nbsp; &nbsp; </span><span style=\"color:#98c379\">\"\"\"</span></div>\r\n\r\n<div><span style=\"color:#98c379\">&nbsp; &nbsp; &nbsp; &nbsp; Creates a JWT token for a given user.</span></div>\r\n&nbsp;\r\n\r\n<div><span style=\"color:#98c379\">&nbsp; &nbsp; &nbsp; &nbsp; :param user: The User instance for which the JWT is to be created.</span></div>\r\n\r\n<div><span style=\"color:#98c379\">&nbsp; &nbsp; &nbsp; &nbsp; :return: A JWT schema instance containing user details and token issue time.</span></div>\r\n\r\n<div><span style=\"color:#98c379\">&nbsp; &nbsp; &nbsp; &nbsp; \"\"\"</span></div>\r\n\r\n<div><span style=\"color:#abb2bf\">&nbsp; &nbsp; &nbsp; &nbsp; logger.</span><span style=\"color:#61afef\">info</span><span style=\"color:#abb2bf\">(</span><span style=\"color:#98c379\">\"Creating JWT\"</span><span style=\"color:#abb2bf\">, </span><span style=\"color:#e06c75\">username</span><span style=\"color:#56b6c2\">=</span><span style=\"color:#abb2bf\">user.username)</span></div>\r\n\r\n<div><span style=\"color:#abb2bf\">&nbsp; &nbsp; &nbsp; &nbsp; token </span><span style=\"color:#56b6c2\">=</span><span style=\"color:#abb2bf\"> </span><span style=\"color:#61afef\">JWT</span><span style=\"color:#abb2bf\">(</span></div>\r\n\r\n<div><span style=\"color:#abb2bf\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </span><span style=\"color:#e06c75\">iat</span><span style=\"color:#56b6c2\">=int</span><span style=\"color:#abb2bf\">(time.</span><span style=\"color:#61afef\">time</span><span style=\"color:#abb2bf\">()),</span></div>\r\n\r\n<div><span style=\"color:#abb2bf\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </span><span style=\"color:#e06c75\">exp</span><span style=\"color:#56b6c2\">=</span><span style=\"color:#abb2bf\"> </span><span style=\"color:#56b6c2\">int</span><span style=\"color:#abb2bf\">(time.</span><span style=\"color:#61afef\">time</span><span style=\"color:#abb2bf\">()) </span><span style=\"color:#56b6c2\">+</span><span style=\"color:#abb2bf\"> </span><span style=\"color:#d19a66\">TOKEN_EXPIRATION_MINUTES</span><span style=\"color:#abb2bf\"> </span><span style=\"color:#56b6c2\">*</span><span style=\"color:#abb2bf\"> </span><span style=\"color:#d19a66\">60</span></div>\r\n\r\n<div><span style=\"color:#abb2bf\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </span><span style=\"color:#e06c75\">first_name</span><span style=\"color:#56b6c2\">=</span><span style=\"color:#abb2bf\">user.first_name,</span></div>\r\n\r\n<div><span style=\"color:#abb2bf\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </span><span style=\"color:#e06c75\">last_name</span><span style=\"color:#56b6c2\">=</span><span style=\"color:#abb2bf\">user.last_name,</span></div>\r\n\r\n<div><span style=\"color:#abb2bf\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </span><span style=\"color:#e06c75\">username</span><span style=\"color:#56b6c2\">=</span><span style=\"color:#abb2bf\">user.username,</span></div>\r\n\r\n<div><span style=\"color:#abb2bf\">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </span><span style=\"color:#e06c75\">scopes</span><span style=\"color:#56b6c2\">=</span><span style=\"color:#abb2bf\">user.scopes,</span></div>\r\n\r\n<div><span style=\"color:#abb2bf\">&nbsp; &nbsp; &nbsp; &nbsp; )</span></div>\r\n\r\n<div><span style=\"color:#abb2bf\">&nbsp; &nbsp; &nbsp; &nbsp; logger.</span><span style=\"color:#61afef\">info</span><span style=\"color:#abb2bf\">(</span><span style=\"color:#98c379\">\"JWT created successfully\"</span><span style=\"color:#abb2bf\">, </span><span style=\"color:#e06c75\">username</span><span style=\"color:#56b6c2\">=</span><span style=\"color:#abb2bf\">user.username)</span></div>\r\n\r\n<div><span style=\"color:#abb2bf\">&nbsp; &nbsp; &nbsp; &nbsp; </span><span style=\"color:#c678dd\">return</span><span style=\"color:#abb2bf\"> token</span></div>\r\n\r\n<div>&nbsp;</div>\r\n</div>\r\n",
+              "created": "2025-09-30T07:28:15.243000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\"><br>\r\n<br>\r\nرفع مشکل انقضای توکن JWT و پیاده‌سازی سیستم Refresh Token<br>\r\nمشکلات حیاتی پیاده‌سازی توکن JWT شامل خطای نحوی (کاما گم‌شده در ایجاد توکن)، فیلد انقضای گم‌شده در schema و عدم وجود منطق تأیید توکن برطرف شد. مکانیزم انقضای توکن exp = int(time.time()) + TOKEN_EXPIRATION_MINUTES * 60 به دلیل این مشکلات ساختاری کار نمی‌کرد. تأیید جامع JWT با بررسی خودکار انقضا، مدیریت خطای مناسب که UnauthorizedErrorResponse (401) برای توکن‌های منقضی/نامعتبر برمی‌گرداند، و middleware احراز هویت برای محافظت از route های حساس پیاده‌سازی شد.<br>\r\nقابلیت کامل refresh token با چرخه انقضای جداگانه 7 روزه، endpoint جدید /refresh برای تجدید توکن، و ویژگی‌های امنیتی پیشرفته شامل اعتبارسنجی نوع توکن و کدهای وضعیت HTTP مناسب اضافه شد. سازگاری کامل با frontend موجود با حفظ فرمت پاسخ endpoint ورود بدون تغییر حفظ شد - فقط فیلدهای access_token و token_type مانند قبل برمی‌گرداند، در حالی که قابلیت‌های refresh token از طریق endpoint های اختصاصی در صورت نیاز در دسترس است.<br>\r\nتأثیر فنی: انقضای توکن اکنون به درستی کار می‌کند، route های محافظت‌شده به طور خودکار توکن‌های JWT را اعتبارسنجی می‌کنند، و سیستم قابلیت‌های امن تجدید توکن را بدون نیاز به تغییر کد frontend فراهم می‌کند. تمام جریان‌های احراز هویت با استانداردهای صنعتی JWT به درستی امن شده‌اند.</p>\r\n",
+              "created": "2025-10-22T13:23:49.463000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\"><br>\r\n<br>\r\nرفع مشکل انقضای توکن JWT و پیاده‌سازی سیستم Refresh Token<br>\r\nمشکلات حیاتی پیاده‌سازی توکن JWT شامل خطای نحوی (کاما گم‌شده در ایجاد توکن)، فیلد انقضای گم‌شده در schema و عدم وجود منطق تأیید توکن برطرف شد. مکانیزم انقضای توکن exp = int(time.time()) + TOKEN_EXPIRATION_MINUTES * 60 به دلیل این مشکلات ساختاری کار نمی‌کرد. تأیید جامع JWT با بررسی خودکار انقضا، مدیریت خطای مناسب که UnauthorizedErrorResponse (401) برای توکن‌های منقضی/نامعتبر برمی‌گرداند، و middleware احراز هویت برای محافظت از route های حساس پیاده‌سازی شد.<br>\r\nقابلیت کامل refresh token با چرخه انقضای جداگانه 7 روزه، endpoint جدید /refresh برای تجدید توکن، و ویژگی‌های امنیتی پیشرفته شامل اعتبارسنجی نوع توکن و کدهای وضعیت HTTP مناسب اضافه شد. سازگاری کامل با frontend موجود با حفظ فرمت پاسخ endpoint ورود بدون تغییر حفظ شد - فقط فیلدهای access_token و token_type مانند قبل برمی‌گرداند، در حالی که قابلیت‌های refresh token از طریق endpoint های اختصاصی در صورت نیاز در دسترس است.<br>\r\nتأثیر فنی: انقضای توکن اکنون به درستی کار می‌کند، route های محافظت‌شده به طور خودکار توکن‌های JWT را اعتبارسنجی می‌کنند، و سیستم قابلیت‌های امن تجدید توکن را بدون نیاز به تغییر کد frontend فراهم می‌کند. تمام جریان‌های احراز هویت با استانداردهای صنعتی JWT به درستی امن شده‌اند.</p>\r\n\r\n<p dir=\"auto\"><br>\r\nmerg request link :<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-back-end/-/merge_requests/81\">https://gitlab.bz91.ir/ai-market/ai-portal-back-end/-/merge_requests/81</a>&nbsp;</p>\r\n",
+              "created": "2025-10-22T13:27:08.213000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 10800,
+          "total_time_spent_formatted": "3h"
+        },
+        {
+          "issue_key": "PLT-906",
+          "issue_summary": "Update API selector options to use clear and understandable names in the portal.",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "In Review",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-09-29T10:45:42.423000+00:00",
+          "updated": "2025-10-24T20:06:34.557000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-01T10:16:00+00:00",
+              "comment": "<p dir=\"auto\">updates and changes :</p>\r\n\r\n<p dir=\"auto\">i created a box to show the discription of model name&nbsp; also i deleted model name&nbsp;<br>\r\n<span class=\"image-wrap\" style=\"\"><img src=\"https://jira.bz91.ir/plugins/servlet/jeditor_file_provider?imgId=ckupload202510016691741525769144000&amp;fileName=pastedImage_10_1_2025__13_48_13_99.png\" alt=\"pastedImage_10_1_2025__13_48_13_99.png\" class=\"je-pasted-image\" width=\"570\" height=\"323\" style=\"border: 0px solid black;\"></span><br>\r\n<br>\r\n<span class=\"image-wrap\" style=\"\"><img src=\"https://jira.bz91.ir/plugins/servlet/jeditor_file_provider?imgId=ckupload2025100111028128237241741817&amp;fileName=pastedImage_10_1_2025__13_48_51_223.png\" alt=\"pastedImage_10_1_2025__13_48_51_223.png\" class=\"je-pasted-image\" width=\"555\" height=\"435\" style=\"border: 0px solid black;\"></span></p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-04T11:43:00+00:00",
+              "comment": "<p dir=\"auto\">changes and updates :&nbsp;</p>\r\n\r\n<p dir=\"auto\">removed api selection from sse and lpr service becuse we dont need it&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-07T06:47:00+00:00",
+              "comment": "<p dir=\"auto\">changes and updates :</p>\r\n\r\n<p dir=\"auto\">ive removed other api selector option&nbsp;</p>\r\n\r\n<p dir=\"auto\">they will both merged as mrm said</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">updates and changes :</p>\r\n\r\n<p dir=\"auto\">i created a box to show the discription of model name&nbsp; also i deleted model name&nbsp;<br>\r\n<span class=\"image-wrap\" style=\"\"><img src=\"https://jira.bz91.ir/secure/attachment/13638/pastedImage_10_1_2025__13_48_13_99.png\" alt=\"pastedImage_10_1_2025__13_48_13_99.png\" class=\"je-pasted-image\" width=\"570\" height=\"323\" style=\"border: 0px solid black;\"></span><br>\r\n<br>\r\n<span class=\"image-wrap\" style=\"\"><img src=\"https://jira.bz91.ir/secure/attachment/13639/pastedImage_10_1_2025__13_48_51_223.png\" alt=\"pastedImage_10_1_2025__13_48_51_223.png\" class=\"je-pasted-image\" width=\"555\" height=\"435\" style=\"border: 0px solid black;\"></span></p>\r\n",
+              "created": "2025-10-01T10:19:26.140000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">changes and updates :&nbsp;</p>\r\n\r\n<p dir=\"auto\">removed api selection from sse and lpr service becuse we dont need it&nbsp;</p>\r\n",
+              "created": "2025-10-04T11:45:20.207000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">changes and updates :</p>\r\n\r\n<p dir=\"auto\">ive removed other api selector option&nbsp;</p>\r\n\r\n<p dir=\"auto\">they will both merged as mrm said</p>\r\n",
+              "created": "2025-10-07T06:49:35.667000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mostafa Bazzaz",
+              "body": "<p dir=\"auto\">Where is the description?</p>\r\n",
+              "created": "2025-10-24T20:06:34.557000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 10800,
+          "total_time_spent_formatted": "3h"
+        },
+        {
+          "issue_key": "PLT-896",
+          "issue_summary": "implement IFC module backend ",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "To Do",
+          "priority": "Low",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-09-28T07:34:23.997000+00:00",
+          "updated": "2025-10-14T11:22:01.820000+00:00",
+          "worklogs": [],
+          "comments": [
+            {
+              "author": "Farshid GhelichKhani",
+              "body": "<img class='emoticon' src='https://jira.bz91.ir/images/icons/emoticons/flag.png' height='16' width='16' align='absmiddle' alt='' border='0'> Flag added\n\n<p dir=\"auto\">the micro service is not ready&nbsp;</p>",
+              "created": "2025-10-07T10:31:58.250000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-895",
+          "issue_summary": "implement IFC module frontend",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "To Do",
+          "priority": "Low",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-09-28T07:33:04.680000+00:00",
+          "updated": "2025-10-24T20:24:54.943000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-07T12:50:00+00:00",
+              "comment": "<p dir=\"auto\">changes and updates:</p>\r\n\r\n<p dir=\"auto\">created ifc page and all logic now its need to test with backend<br>\r\n<span class=\"image-wrap\" style=\"\"><img src=\"https://jira.bz91.ir/plugins/servlet/jeditor_file_provider?imgId=ckupload202510075682472936724278424&amp;fileName=pastedImage_10_7_2025__16_21_40_595.png\" alt=\"pastedImage_10_7_2025__16_21_40_595.png\" class=\"je-pasted-image\" width=\"555\" height=\"262\" style=\"border: 0px solid black;\"></span></p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-08T10:01:00+00:00",
+              "comment": "<h3 dir=\"auto\"><i><b><span style=\"color:#2ecc71\">workdone✅</span></b></i></h3>\r\n\r\n<p dir=\"auto\">created api call logics and frontend routes and scope in user access control&nbsp;</p>\r\n\r\n<p dir=\"auto\">also make ui better</p>\r\n\r\n<h3 dir=\"auto\"><i><b><span style=\"color:#f1c40f\">nextstep⏭️</span></b></i></h3>\r\n\r\n<p dir=\"auto\">call the api and show the results</p>\r\n\r\n<h3 dir=\"auto\"><i><b><span style=\"color:#c0392b\">blocker❌</span></b></i></h3>\r\n\r\n<p dir=\"auto\"><i><b><span style=\"color:#c0392b\">backend</span></b></i></p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">changes and updates:</p>\r\n\r\n<p dir=\"auto\">created ifc page and all logic now its need to test with backend<br>\r\n<span class=\"image-wrap\" style=\"\"><img src=\"https://jira.bz91.ir/secure/attachment/13672/pastedImage_10_7_2025__16_21_40_595.png\" alt=\"pastedImage_10_7_2025__16_21_40_595.png\" class=\"je-pasted-image\" width=\"555\" height=\"262\" style=\"border: 0px solid black;\"></span></p>\r\n",
+              "created": "2025-10-07T12:51:45.790000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<h3 dir=\"auto\"><i><b><span style=\"color:#2ecc71\">workdone✅</span></b></i></h3>\r\n\r\n<p dir=\"auto\">created api call logics and frontend routes and scope in user access control&nbsp;</p>\r\n\r\n<p dir=\"auto\">also make ui better</p>\r\n\r\n<h3 dir=\"auto\"><i><b><span style=\"color:#f1c40f\">nextstep⏭️</span></b></i></h3>\r\n\r\n<p dir=\"auto\">call the api and show the results</p>\r\n\r\n<h3 dir=\"auto\"><i><b><span style=\"color:#c0392b\">blocker❌</span></b></i></h3>\r\n\r\n<p dir=\"auto\"><i><b><span style=\"color:#c0392b\">backend</span></b></i></p>\r\n",
+              "created": "2025-10-08T10:02:05.897000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mostafa Bazzaz",
+              "body": "<p dir=\"auto\">Where is the description?</p>\r\n",
+              "created": "2025-10-24T20:24:54.943000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 7200,
+          "total_time_spent_formatted": "2h"
+        },
+        {
+          "issue_key": "PLT-894",
+          "issue_summary": "implement ATT module backend",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "To Do",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-09-28T07:31:10.613000+00:00",
+          "updated": "2025-10-14T11:21:49.890000+00:00",
+          "worklogs": [],
+          "comments": [
+            {
+              "author": "Farshid GhelichKhani",
+              "body": "<img class='emoticon' src='https://jira.bz91.ir/images/icons/emoticons/flag.png' height='16' width='16' align='absmiddle' alt='' border='0'> Flag added\n\n<p dir=\"auto\">the microservice is not ready yet</p>",
+              "created": "2025-10-07T10:32:34.667000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-893",
+          "issue_summary": "implement ATT module frontend",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "To Do",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-09-28T07:29:42.480000+00:00",
+          "updated": "2025-10-14T11:21:49.900000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h 10m",
+              "time_spent_seconds": 4200,
+              "started": "2025-10-07T10:40:00+00:00",
+              "comment": "<p dir=\"auto\">changes and updates&nbsp; :</p>\r\n\r\n<p dir=\"auto\">created att page and component&nbsp;</p>\r\n\r\n<p dir=\"auto\">added tests&nbsp;</p>\r\n\r\n<p dir=\"auto\">but it dosent have backend yet</p>\r\n\r\n<p dir=\"auto\"><span class=\"image-wrap\" style=\"\"><img src=\"https://jira.bz91.ir/plugins/servlet/jeditor_file_provider?imgId=ckupload202510071881338884493234586&amp;fileName=pastedImage_10_7_2025__14_12_23_972.png\" alt=\"pastedImage_10_7_2025__14_12_23_972.png\" class=\"je-pasted-image\" width=\"555\" height=\"260\" style=\"border: 0px solid black;\"></span></p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-08T09:57:00+00:00",
+              "comment": "<h3 dir=\"auto\"><i><b><span style=\"color:#2ecc71\">workdone✅</span></b></i></h3>\r\n\r\n<p dir=\"auto\">created api call logics and frontend routes and scope in user access control&nbsp;</p>\r\n\r\n<p dir=\"auto\">also make ui better</p>\r\n\r\n<h3 dir=\"auto\"><i><b><span style=\"color:#f1c40f\">nextstep⏭️</span></b></i></h3>\r\n\r\n<p dir=\"auto\">call the api and show the results</p>\r\n\r\n<h3 dir=\"auto\"><i><b><span style=\"color:#c0392b\">blocker❌</span></b></i></h3>\r\n\r\n<p dir=\"auto\"><i><b><span style=\"color:#c0392b\">backend</span></b></i></p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">changes and updates&nbsp; :</p>\r\n\r\n<p dir=\"auto\">created att page and component&nbsp;</p>\r\n\r\n<p dir=\"auto\">added tests&nbsp;</p>\r\n\r\n<p dir=\"auto\">but it dosent have backend yet</p>\r\n\r\n<p dir=\"auto\"><span class=\"image-wrap\" style=\"\"><img src=\"https://jira.bz91.ir/secure/attachment/13660/pastedImage_10_7_2025__14_12_23_972.png\" alt=\"pastedImage_10_7_2025__14_12_23_972.png\" class=\"je-pasted-image\" width=\"555\" height=\"260\" style=\"border: 0px solid black;\"></span></p>\r\n",
+              "created": "2025-10-07T10:42:30.980000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<h3 dir=\"auto\"><i><b><span style=\"color:#2ecc71\">workdone✅</span></b></i></h3>\r\n\r\n<p dir=\"auto\">created api call logics and frontend routes and scope in user access control&nbsp;</p>\r\n\r\n<p dir=\"auto\">also make ui better</p>\r\n\r\n<h3 dir=\"auto\"><i><b><span style=\"color:#f1c40f\">nextstep⏭️</span></b></i></h3>\r\n\r\n<p dir=\"auto\">call the api and show the results</p>\r\n\r\n<h3 dir=\"auto\"><i><b><span style=\"color:#c0392b\">blocker❌</span></b></i></h3>\r\n\r\n<p dir=\"auto\"><i><b><span style=\"color:#c0392b\">backend</span></b></i></p>\r\n",
+              "created": "2025-10-08T10:01:11.060000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 7800,
+          "total_time_spent_formatted": "2h 10m"
+        },
+        {
+          "issue_key": "PLT-891",
+          "issue_summary": "As a potential customer, I want to enter text in a source language and select a target language, so that the system translates my text accurately and fluently into the desired language.(ATT)",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "To Do",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 70.0,
+          "issues_found": [
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-09-28T05:20:03.440000+00:00",
+          "updated": "2025-10-26T12:26:28.010000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-890",
+          "issue_summary": "As a potential customer, I want to input my informal Persian (colloquial/chat text), so that the system automatically converts it into formal written Persian.(IFC)",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "To Do",
+          "priority": "Low",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-09-28T05:10:03.757000+00:00",
+          "updated": "2025-10-15T09:47:25.047000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-875",
+          "issue_summary": "create initial design and ui ",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "In Progress",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 70.0,
+          "issues_found": [
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-09-20T07:02:52.957000+00:00",
+          "updated": "2025-10-22T14:03:03.787000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-09-20T12:00:00+00:00",
+              "comment": "<p dir=\"auto\">changes and updates :</p>\r\n\r\n<p dir=\"auto\">created react project&nbsp;</p>\r\n\r\n<p dir=\"auto\">install nedded librarys</p>\r\n\r\n<p dir=\"auto\">create cicd file for gitlab</p>\r\n\r\n<p dir=\"auto\">dockerized project&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-22T14:02:00+00:00",
+              "comment": "<p dir=\"auto\">synced application with new sct ai servivce response&nbsp;</p>\r\n\r\n<p dir=\"auto\">added mic to the app&nbsp;</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">changes and updates :</p>\r\n\r\n<p dir=\"auto\">created react project&nbsp;</p>\r\n\r\n<p dir=\"auto\">install nedded librarys</p>\r\n\r\n<p dir=\"auto\">create cicd file for gitlab</p>\r\n\r\n<p dir=\"auto\">dockerized project&nbsp;</p>\r\n",
+              "created": "2025-09-20T12:02:27.550000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">synced application with new sct ai servivce response&nbsp;</p>\r\n\r\n<p dir=\"auto\">added mic to the app&nbsp;</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-10-22T14:03:03.787000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 18000,
+          "total_time_spent_formatted": "5h"
+        },
+        {
+          "issue_key": "PLT-852",
+          "issue_summary": "Potential customer, upload files to see the chat in text",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "In Progress",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": true,
+          "missing_fields": [],
+          "quality_score": 100.0,
+          "issues_found": [],
+          "created": "2025-09-16T10:58:06.487000+00:00",
+          "updated": "2025-10-25T13:19:45.620000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-09-23T05:26:00+00:00",
+              "comment": "<p dir=\"auto\">changes and updates :</p>\r\n\r\n<p dir=\"auto\">create poject and impliment frontend is complited&nbsp;</p>\r\n\r\n<p dir=\"auto\">now i need new sct model to test the response to test&nbsp;</p>\r\n\r\n<p dir=\"auto\">also i need backend for user auth&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-09-28T04:24:00+00:00",
+              "comment": "<p dir=\"auto\">changes and updates :</p>\r\n\r\n<p dir=\"auto\">added downloader function&nbsp;</p>\r\n\r\n<p dir=\"auto\">application using portal backend api for mocking&nbsp;</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-25T13:19:00+00:00",
+              "comment": "<p dir=\"auto\">fixed new founded bugs&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">changes and updates :</p>\r\n\r\n<p dir=\"auto\">create poject and impliment frontend is complited&nbsp;</p>\r\n\r\n<p dir=\"auto\">now i need new sct model to test the response to test&nbsp;</p>\r\n\r\n<p dir=\"auto\">also i need backend for user auth&nbsp;</p>\r\n",
+              "created": "2025-09-23T05:29:28.840000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">changes and updates :</p>\r\n\r\n<p dir=\"auto\">added downloader function&nbsp;</p>\r\n\r\n<p dir=\"auto\">application using portal backend api for mocking&nbsp;</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-09-28T04:25:47.837000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">fixed new founded bugs&nbsp;</p>\r\n",
+              "created": "2025-10-25T13:19:45.620000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 14400,
+          "total_time_spent_formatted": "4h"
+        },
+        {
+          "issue_key": "PLT-738",
+          "issue_summary": "Performing HR tasks",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-07-07T20:06:41.770000+00:00",
+          "updated": "2025-10-24T20:04:25.483000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-14T13:10:00+00:00",
+              "comment": "<p dir=\"auto\">بعد از پلنینگ کار های HR انجام شد&nbsp;<br>\r\nتماس با تایید شدگان گرفته شد&nbsp;<br>\r\nاکسلی که دکتر درخواست داره بود برای تعین وضعیت کارجویان ساخته شده و فردا تکمیل میشود<br>\r\nرزومه ها پرینت گرفته شد&nbsp;</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-10-18T13:03:00+00:00",
+              "comment": "<p dir=\"auto\">جدا کردن ساعت کاری همکاران و ارسال به تک تک همکاران به درخواست اقای دکتر</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-18T13:04:00+00:00",
+              "comment": "<p dir=\"auto\">تماس با رزومه های تایید شده جدید و ابدیت اکسل رزومه ها&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-19T17:58:00+00:00",
+              "comment": "<p dir=\"auto\">کارجویانی که تایید شده بودند تماس گرفتم با هماهنگی اقای دکتر 3 شنبه تایم مصاحبه فنی ست کردم و فایل اکسل مصاحبه های اقای دکتر رو در گوگل شیت گزاشتم&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-20T11:44:00+00:00",
+              "comment": "<p dir=\"auto\">کار های مربوط به دسترسی اقای فعلی پیگیری شد اقای حسین میگه به اقای افراد ایمیل زده که انجام بده من با اقای فعلی تماس گرفتم ولی هنوز براش نرفته ایمیل&nbsp; یوزرپس<br>\r\n&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-21T13:27:00+00:00",
+              "comment": "<p dir=\"auto\">یکسری تماس ها گرفته شد و اکسل ابدیت شد&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Navid Nouri",
+              "body": "<p dir=\"auto\">follow up about Scrum master job vacancy&nbsp;</p>\r\n",
+              "created": "2025-07-08T07:25:43.347000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">بعد از پلنینگ کار های HR انجام شد&nbsp;<br>\r\nتماس با تایید شدگان گرفته شد&nbsp;<br>\r\nاکسلی که دکتر درخواست داره بود برای تعین وضعیت کارجویان ساخته شده و فردا تکمیل میشود<br>\r\nرزومه ها پرینت گرفته شد&nbsp;</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-10-14T13:12:02.677000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">جدا کردن ساعت کاری همکاران و ارسال به تک تک همکاران به درخواست اقای دکتر</p>\r\n",
+              "created": "2025-10-18T13:04:10.023000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">تماس با رزومه های تایید شده جدید و ابدیت اکسل رزومه ها&nbsp;</p>\r\n",
+              "created": "2025-10-18T13:04:55.740000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">کارجویانی که تایید شده بودند تماس گرفتم با هماهنگی اقای دکتر 3 شنبه تایم مصاحبه فنی ست کردم و فایل اکسل مصاحبه های اقای دکتر رو در گوگل شیت گزاشتم&nbsp;</p>\r\n",
+              "created": "2025-10-19T18:00:08.320000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">کار های مربوط به دسترسی اقای فعلی پیگیری شد اقای حسین میگه به اقای افراد ایمیل زده که انجام بده من با اقای فعلی تماس گرفتم ولی هنوز براش نرفته ایمیل&nbsp; یوزرپس<br>\r\n&nbsp;</p>\r\n",
+              "created": "2025-10-20T11:45:43.467000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">یکسری تماس ها گرفته شد و اکسل ابدیت شد&nbsp;</p>\r\n",
+              "created": "2025-10-21T13:27:41.757000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mostafa Bazzaz",
+              "body": "<p dir=\"auto\">Where is the description?</p>\r\n",
+              "created": "2025-10-24T20:04:25.483000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 30600,
+          "total_time_spent_formatted": "8h 30m"
+        }
+      ],
+      "overall_quality_score": 77.22222222222223,
+      "total_time_spent": 238200,
+      "total_time_spent_formatted": "66h 10m"
+    }
+  ]
+}

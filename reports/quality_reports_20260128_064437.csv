@@ -1,0 +1,11 @@
+﻿کاربر,کلید تسک,عنوان تسک,وضعیت,اولویت,امتیاز کیفیت,توضیحات دارد,DoD دارد,Reviewer دارد,Acceptance Criteria دارد,فیلدهای گمشده,مشکلات
+Yaser Fathi,DS-1252,حل مشکل درایور انویدیای سیستم لوکال,Done,Very High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Yaser Fathi,DS-1251,راه‌اندازی ماژول صورتجلسه,In Review,Very High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Yaser Fathi,DS-1245,جلسات غیرمنتظره,In Progress,Medium,0.0,خیر,خیر,خیر,خیر,"Description, Definition of Done, Reviewer, Acceptance Criteria",Description is missing or too short | Definition of Done (DoD) is not specified | Reviewer is not assigned | Acceptance Criteria is not specified
+Yaser Fathi,DS-1240,Investigating the possibility of replacing file reading with a MinIo client,In Review,Very High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Yaser Fathi,DS-1223,Fetch KB's docs,In Progress,Very High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Yaser Fathi,DS-1219,Handle batch process in IFC,In Review,High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Yaser Fathi,DS-1156,Review and Edit Sajjad Docs,To Do,Very High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Yaser Fathi,DS-1141,One on One meeting with PM - Fathi,Done,Medium,60.0,بله,خیر,بله,خیر,"Definition of Done, Acceptance Criteria",Definition of Done (DoD) is not specified | Acceptance Criteria is not specified
+Yaser Fathi,DS-1068,write proposal for potential custormer,To Do,Highest,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Yaser Fathi,DS-897,"As Sajjad's product owner, I want a RAG-based system built using Sajjad’s documentation stored in the KB, so that the team can leverage it for internal usage and later use it as the MVP version for client demonstrations.",In Progress,Highest,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified

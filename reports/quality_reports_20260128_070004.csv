@@ -1,0 +1,20 @@
+﻿کاربر,کلید تسک,عنوان تسک,وضعیت,اولویت,امتیاز کیفیت,توضیحات دارد,DoD دارد,Reviewer دارد,Acceptance Criteria دارد,فیلدهای گمشده,مشکلات
+Fatemeh Samadi,APP-211,تست عملکردی سرویسهای تحویل به ناظر-صمدی,In Review,Highest,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+mohsen khorasani,APP-210,تغییر سمپل های ALSR در NIMORA و ساخت Image,In Review,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+mohsen khorasani,APP-192,باز نویسی سیستم route پروژه با TanStack,To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+mohsen khorasani,APP-190,"بهبود تست نویسی (Unit Test, Integration)",To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+mohammad baybordi,APP-209,برگزاری جلسه Grooming (Refinement) بک‌لاگ در روز شنبه,To Do,Medium,0.0,خیر,خیر,خیر,خیر,"Description, Definition of Done, Reviewer, Acceptance Criteria",Description is missing or too short | Definition of Done (DoD) is not specified | Reviewer is not assigned | Acceptance Criteria is not specified
+mohammad baybordi,APP-201,تست عملکردی سرویسهای تحویل به ناظر,To Do,Highest,70.0,بله,بله,خیر,خیر,"Reviewer, Acceptance Criteria",Reviewer is not assigned | Acceptance Criteria is not specified
+mohammad baybordi,APP-198,تست جامع drz,To Do,High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+mohammad baybordi,APP-196,تست جامع Speech emotion classifiar,To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+mohammad baybordi,APP-195,تست جامع Speech Enhancement,To Do,Medium,70.0,بله,بله,خیر,خیر,"Reviewer, Acceptance Criteria",Reviewer is not assigned | Acceptance Criteria is not specified
+mohammad baybordi,APP-193,تست جامع NER,To Do,High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Mamad,APP-208,برگزاری جلسه Grooming (Refinement) بک‌لاگ در روز شنبه,To Do,Medium,0.0,خیر,خیر,خیر,خیر,"Description, Definition of Done, Reviewer, Acceptance Criteria",Description is missing or too short | Definition of Done (DoD) is not specified | Reviewer is not assigned | Acceptance Criteria is not specified
+Farshid GhelichKhani,APP-207,افزودن لینتر biome به پروژه,In Progress,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Farshid GhelichKhani,APP-206,برگزاری جلسه Grooming (Refinement) بک‌لاگ در روز شنبه,To Do,Medium,80.0,بله,بله,خیر,بله,Reviewer,Reviewer is not assigned
+Farshid GhelichKhani,APP-205,حضور مستمر در Dailyها به عنوان Scrum Associate و تهیه گزارش وضعیت برای نوید,In Progress,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Farshid GhelichKhani,APP-204,بررسی قابلیت‌های Jira Automation و تهیه پیشنهاد اتومیشن‌های قابل استفاده برای تیم,To Do,High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Farshid GhelichKhani,APP-200,upgrate react to version 19,In Progress,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Farshid GhelichKhani,APP-191,بازنویسی و یک دست کردن سیستم استایل دهی و کامپوننت پرتال,In Progress,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Mohammad Hossein Afrad,APP-203,Block By Gitlab runner Pipelines,To Do,Medium,60.0,بله,خیر,بله,خیر,"Definition of Done, Acceptance Criteria",Definition of Done (DoD) is not specified | Acceptance Criteria is not specified
+Mohammad Hossein Afrad,APP-202,Blocked By Internet,To Do,Medium,60.0,بله,خیر,بله,خیر,"Definition of Done, Acceptance Criteria",Definition of Done (DoD) is not specified | Acceptance Criteria is not specified

@@ -1,0 +1,1436 @@
+{
+  "metadata": {
+    "timestamp": "20251103_083310",
+    "project": "DS",
+    "sprint": "50279",
+    "user": "Parisa Absavaran",
+    "total_issues": 7,
+    "issues_with_problems": 3
+  },
+  "user_reports": [
+    {
+      "username": "Parisa Absavaran",
+      "email": null,
+      "total_issues": 7,
+      "issues_with_problems": 3,
+      "quality_issues": [
+        {
+          "issue_key": "DS-978",
+          "issue_summary": "Backlog Grooming- Absavaran",
+          "assignee": "Parisa Absavaran",
+          "reporter": "Parisa Absavaran",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-19 11:27:04.803000+00:00",
+          "updated": "2025-10-26 06:44:12.547000+00:00",
+          "worklogs": [
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "25m",
+              "time_spent_seconds": 1500,
+              "started": "2025-10-25 07:26:00+00:00",
+              "comment": "<p dir=\"auto\">شرکت در جلسه گرومینگ، اپدیت پلن و دادن استوری پوینت به تسک های اسپرینت بعدی</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-10-25 08:14:00+00:00",
+              "comment": "<p dir=\"auto\">اپدیت پلن با توجه به دو فلگ جدید freeze و won't do</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">شرکت در جلسه گرومینگ، اپدیت پلن و دادن استوری پوینت به تسک های اسپرینت بعدی</p>\r\n",
+              "created": "2025-10-25 07:27:11.507000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">اپدیت پلن با توجه به دو فلگ جدید freeze و won't do</p>\r\n",
+              "created": "2025-10-25 08:15:12.833000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 3300,
+          "total_time_spent_formatted": "55m"
+        },
+        {
+          "issue_key": "DS-977",
+          "issue_summary": "Daily study - Sprint 42",
+          "assignee": "Parisa Absavaran",
+          "reporter": "Parisa Absavaran",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-19 11:26:11.477000+00:00",
+          "updated": "2025-11-02 13:19:18.097000+00:00",
+          "worklogs": [
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "3h 15m",
+              "time_spent_seconds": 11700,
+              "started": "2025-10-29 11:22:00+00:00",
+              "comment": "<p dir=\"auto\">بخشی از باقی مانده ی کورس مربوط به plotly و dash مشاهده شد.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "2h 40m",
+              "time_spent_seconds": 9600,
+              "started": "2025-11-01 11:30:00+00:00",
+              "comment": "<p dir=\"auto\">I learned how to design and style complete dashboard layouts in Dash using HTML, Markdown, and Dash Bootstrap Components (DBC). I can now organize visuals and filters into grid-based layouts with multiple tabs, making dashboards structured and user-friendly. I also learned how to apply themes for a cohesive look and add custom styles to individual components to match specific design needs. Overall, this section helped me understand how to make dashboards both functional and visually consistent.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "2h 30m",
+              "time_spent_seconds": 9000,
+              "started": "2025-11-01 11:31:00+00:00",
+              "comment": "<p dir=\"auto\">I learned how to extend Dash applications with advanced interactivity and deployment techniques. I can now embed data tables that allow users to sort, filter, and export data, and create advanced callback functions such as conditional, chained, cross-filtered, manual, and periodic callbacks for more dynamic user experiences. Finally, I learned how to deploy Dash apps on platforms like PythonAnywhere or Heroku, making them accessible for end users or teams.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "35m",
+              "time_spent_seconds": 2100,
+              "started": "2025-11-02 10:36:00+00:00",
+              "comment": "<p dir=\"auto\">watch the final video (final project and its code)</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">بخشی از باقی مانده ی کورس مربوط به plotly و dash مشاهده شد.</p>\r\n",
+              "created": "2025-10-29 11:23:11.983000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Parisa Absavaran",
+              "body": "<p dir=\"auto\">I learned how to enhance Dash applications using different interactive elements based on data types and filtering needs. I can now choose the right components — using dropdowns, checklists, and radio buttons for categorical data, and sliders or date pickers for numeric and date values. I also learned how to use callbacks with multiple inputs and outputs to connect several interactive elements and visuals, making dashboards more dynamic and user-friendly.</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-10-29 11:23:46.677000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">I learned how to design and style complete dashboard layouts in Dash using HTML, Markdown, and Dash Bootstrap Components (DBC). I can now organize visuals and filters into grid-based layouts with multiple tabs, making dashboards structured and user-friendly. I also learned how to apply themes for a cohesive look and add custom styles to individual components to match specific design needs. Overall, this section helped me understand how to make dashboards both functional and visually consistent.</p>\r\n",
+              "created": "2025-11-01 11:31:16.163000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">I learned how to extend Dash applications with advanced interactivity and deployment techniques. I can now embed data tables that allow users to sort, filter, and export data, and create advanced callback functions such as conditional, chained, cross-filtered, manual, and periodic callbacks for more dynamic user experiences. Finally, I learned how to deploy Dash apps on platforms like PythonAnywhere or Heroku, making them accessible for end users or teams.</p>\r\n",
+              "created": "2025-11-01 11:31:34.563000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">watch the final video (final project and its code)</p>\r\n",
+              "created": "2025-11-02 10:36:55.913000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 32400,
+          "total_time_spent_formatted": "9h"
+        },
+        {
+          "issue_key": "DS-910",
+          "issue_summary": "Generate Dataset for Analyzing SSE Model",
+          "assignee": "Parisa Absavaran",
+          "reporter": "Parisa Absavaran",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-09-28 11:33:14.040000+00:00",
+          "updated": "2025-10-18 09:54:22.510000+00:00",
+          "worklogs": [
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "2h 30m",
+              "time_spent_seconds": 9000,
+              "started": "2025-09-29 12:43:00+00:00",
+              "comment": "<p dir=\"auto\">تغییر فایل های جیسون برای هر لیبل و readable کردنشون</p>\r\n\r\n<p dir=\"auto\">تغییر فولدربندی براساس گوینده برای deepmine و deepmine tel</p>\r\n\r\n<p dir=\"auto\">بررسی جنسیت و تعداد گویندگان برای هر سه فولدر mrm12, deepmine و deepmine tel</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "5h 5m",
+              "time_spent_seconds": 18300,
+              "started": "2025-10-01 10:30:00+00:00",
+              "comment": "<p dir=\"auto\">کاری که انجام دادم:</p>\r\n\r\n<p dir=\"auto\">من اومدم و براساس اینکه تعداد گویندگانمون یکی هستش داده ها رو فیلتر کردم به نوعی که duration اشون حتما بالای 10 ثانیه باشه و اینکه بعد از اینکه دیتاها فیلتر شدن (یعنی جنسیتشون مشخصه و تعداد گویندگانش یکی عه و طولش هم بیشتر از 10 ثانیه ست) یک کدی نوشتم که بیاد به صورت رندوم داده های mrm12 و deepmine رو با هم ترکیب کنه برای سه حالت مرد-مرد، مرد-زن&nbsp; و زن-زن و برای 4 حالت اورلپ (بدون همپوشانی (با فاصله سکوت رندوم بینش)، با همپوشانی کامل و 20 % و 80% همپوشانی) و بعد داده ها رو تولید کنه</p>\r\n\r\n<p dir=\"auto\">یعنی باید در کل 12 حالت میداشتیم</p>\r\n\r\n<p dir=\"auto\">بعد از اینکه این کار تموم شد و شروع کردم گوش دادن چند نمونه برای مطمئن شدن و متاسفانه دیدم که خروجی inaspeechsegmenter که همان ابتدای کار برای تعداد گوینده و جنسیت استفاده میشد وقتی که یک فایل دو تا خانم صحبت میکنن، نمیتونه تشخیص بده که دو نفرن و یک نفر محسوبشون میکنه.</p>\r\n\r\n<p dir=\"auto\">چالش:</p>\r\n\r\n<p dir=\"auto\">الان چالشی که خوردم اینه که مدلی که دقتش اونقدر خوب باشه که بشه همون اول بهش اعتماد کرد رو باید بگردم دوباره پیدا کنم و مجدد این کارهارو انجام بدم براش.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "1h 45m",
+              "time_spent_seconds": 6300,
+              "started": "2025-10-01 12:17:00+00:00",
+              "comment": "<p dir=\"auto\">برای رفع خطای قبلی (که مدل inaspeech ممکن بود در یک فایلی که دو تا گوینده خانم داره یک گوینده بگیره) یک فکری که به ذهنم رسید این بود که با speaker diarization هم بررسیش کنیم&nbsp;</p>\r\n\r\n<p dir=\"auto\">اولش سعی کردم با pyannote کار کنم که به خطاهای زیادی میخورد (من قبلا با pyannote کار کردم تو تحلیل دیتاست asr ولی مثل اینکه اپدیت دادن و توکن جدید و اکسس جدید میخواد که درخواست دادم ج نداد)&nbsp;</p>\r\n\r\n<p dir=\"auto\">سر همین رفتم سراغ مدل شرکت و گرفتن اون مدل و نصبش و اجرای یک دونه فایل روش</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n\r\n<p dir=\"auto\">چالشی که داشتیم این بود که روی env 3.10 با توجه به readme گیت لب speaker diarization نصب نمیشد و در نهایت فهمیدیم که --extra-index رو باید بزنیم که در read me نوشته نشده بود</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n\r\n<p dir=\"auto\">کاری که باید در ادامه انجام بدم ران کردن این مدل روی اون داده های بدست اومده قبلیه که اون خطاها هم از بین بره و بعد مجدد داده های ترکیبی، ترکیب بشن.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "2h 30m",
+              "time_spent_seconds": 9000,
+              "started": "2025-10-04 12:07:00+00:00",
+              "comment": "<p dir=\"auto\">مدل دیاریزیشن برروی دیتاهای هر سه پوشه اجرا شد. هنوز اجرای پوشه mrm12 تموم نشده که شروع به ترکیب داده های اورلپ و بدون اورلپ بکنم. (در حین انتظار برای نتیجه به سراغ تسک های دیگر رفتم)</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-05 09:15:00+00:00",
+              "comment": "<p dir=\"auto\">خروجی دیاریزیشن گرفته شد و مجدد فایل های overlap بدست اومد. با بررسی فایل های متفاوت متوجه شدم به جز این موردی که ذکر میکنم بقیه اش اوکیه.</p>\r\n\r\n<p dir=\"auto\">یکی از گویندگان پوشه deepmine که یک پسر بچه است لیبل خانم خورده و برای اطمینان باید از minio و لیبل های deepmine مطمئن بشم (اینو دیروز متوجه شدم که گویا اونا لیبل جنسیت هم دارن)</p>\r\n\r\n<p dir=\"auto\">اولا که minio پایینه</p>\r\n\r\n<p dir=\"auto\">دوما در حین انجام این کار تسک درست کردن پاورپوینت برای جلسه ارائه بهم محول شد که بسیار اولویتش بالاتره.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "55m",
+              "time_spent_seconds": 3300,
+              "started": "2025-10-07 05:44:00+00:00",
+              "comment": "<p dir=\"auto\">کاری که انجام دادم: بدست آوردن لیبل جنسیت دیتاهای mrm12, deepmine و deepmine_tel با استفاده از <a href=\"https://huggingface.co/prithivMLmods/Common-Voice-Gender-Detection\">مدل</a>&nbsp;معرفی شده توسط آقای رودباری.</p>\r\n\r\n<p dir=\"auto\">چالش: یک مورد از دیتاست deepmine کماکان مشکوک است. نیاز به&nbsp;لیبل جنسیتش در minio داریم.</p>\r\n\r\n<p dir=\"auto\">بلاک: از دیروز minio مشکل داره و نتونستیم بهش وصل بشیم که دیتا رو بردارم.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "1h 40m",
+              "time_spent_seconds": 6000,
+              "started": "2025-10-07 09:18:00+00:00",
+              "comment": "<p dir=\"auto\">دریافت لیبل جنسیت داده های deepmine از اقای معصوم&nbsp;</p>\r\n\r\n<p dir=\"auto\">دریافت مدل GRE، راه اندازی env مربوطه و اجرای این مدل برروی mrm12 برای وریفای کردن جنسیت این پوشه.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "1h 20m",
+              "time_spent_seconds": 4800,
+              "started": "2025-10-07 10:37:00+00:00",
+              "comment": "<p dir=\"auto\">با استفاده از لیبل های پوشه deepmine و خروجی مدل GRE برروی پوشه mrm12، داده های غیر تلفنی در هر 12 حالت تولید شدند.&nbsp;</p>\r\n\r\n<p dir=\"auto\">(با توجه به عدم تطابق ولوم صدای دو گوینده یک نرمالایزر هم نسبت به هر دو گوینده صورت گرفت).</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "1h 25m",
+              "time_spent_seconds": 5100,
+              "started": "2025-10-07 11:58:00+00:00",
+              "comment": "<p dir=\"auto\">داده های تلفنی نیز ترکیب شدند.</p>\r\n\r\n<p dir=\"auto\">کماکان بعد از عبور از مدل inaspeech و driarization شرکت، دیدم که یکی از فایل های mrm12 هنوز با وجود دو تا گوینده، یک گوینده تشخیص داده شده.</p>\r\n\r\n<p dir=\"auto\">از sce خودمون هم استفاده کردم و اونم نتونست درست تشخیص بده. قرار شده اینا در انالیز بدست بیان.</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">تغییر فایل های جیسون برای هر لیبل و readable کردنشون</p>\r\n\r\n<p dir=\"auto\">تغییر فولدربندی براساس گوینده برای deepmine و deepmine tel</p>\r\n\r\n<p dir=\"auto\">بررسی جنسیت و تعداد گویندگان برای هر سه فولدر mrm12, deepmine و deepmine tel</p>\r\n",
+              "created": "2025-09-29 12:45:18.280000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">کاری که انجام دادم:</p>\r\n\r\n<p dir=\"auto\">من اومدم و براساس اینکه تعداد گویندگانمون یکی هستش داده ها رو فیلتر کردم به نوعی که duration اشون حتما بالای 10 ثانیه باشه و اینکه بعد از اینکه دیتاها فیلتر شدن (یعنی جنسیتشون مشخصه و تعداد گویندگانش یکی عه و طولش هم بیشتر از 10 ثانیه ست) یک کدی نوشتم که بیاد به صورت رندوم داده های mrm12 و deepmine رو با هم ترکیب کنه برای سه حالت مرد-مرد، مرد-زن&nbsp; و زن-زن و برای 4 حالت اورلپ (بدون همپوشانی (با فاصله سکوت رندوم بینش)، با همپوشانی کامل و 20 % و 80% همپوشانی) و بعد داده ها رو تولید کنه</p>\r\n\r\n<p dir=\"auto\">یعنی باید در کل 12 حالت میداشتیم</p>\r\n\r\n<p dir=\"auto\">بعد از اینکه این کار تموم شد و شروع کردم گوش دادن چند نمونه برای مطمئن شدن و متاسفانه دیدم که خروجی inaspeechsegmenter که همان ابتدای کار برای تعداد گوینده و جنسیت استفاده میشد وقتی که یک فایل دو تا خانم صحبت میکنن، نمیتونه تشخیص بده که دو نفرن و یک نفر محسوبشون میکنه.</p>\r\n\r\n<p dir=\"auto\">چالش:</p>\r\n\r\n<p dir=\"auto\">الان چالشی که خوردم اینه که مدلی که دقتش اونقدر خوب باشه که بشه همون اول بهش اعتماد کرد رو باید بگردم دوباره پیدا کنم و مجدد این کارهارو انجام بدم براش.</p>\r\n",
+              "created": "2025-10-01 10:37:32.030000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">برای رفع خطای قبلی (که مدل inaspeech ممکن بود در یک فایلی که دو تا گوینده خانم داره یک گوینده بگیره) یک فکری که به ذهنم رسید این بود که با speaker diarization هم بررسیش کنیم&nbsp;</p>\r\n\r\n<p dir=\"auto\">اولش سعی کردم با pyannote کار کنم که به خطاهای زیادی میخورد (من قبلا با pyannote کار کردم تو تحلیل دیتاست asr ولی مثل اینکه اپدیت دادن و توکن جدید و اکسس جدید میخواد که درخواست دادم ج نداد)&nbsp;</p>\r\n\r\n<p dir=\"auto\">سر همین رفتم سراغ مدل شرکت و گرفتن اون مدل و نصبش و اجرای یک دونه فایل روش</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n\r\n<p dir=\"auto\">چالشی که داشتیم این بود که روی env 3.10 با توجه به readme گیت لب speaker diarization نصب نمیشد و در نهایت فهمیدیم که --extra-index رو باید بزنیم که در read me نوشته نشده بود</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n\r\n<p dir=\"auto\">کاری که باید در ادامه انجام بدم ران کردن این مدل روی اون داده های بدست اومده قبلیه که اون خطاها هم از بین بره و بعد مجدد داده های ترکیبی، ترکیب بشن.</p>\r\n",
+              "created": "2025-10-01 12:22:09.627000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">مدل دیاریزیشن برروی دیتاهای هر سه پوشه اجرا شد. هنوز اجرای پوشه mrm12 تموم نشده که شروع به ترکیب داده های اورلپ و بدون اورلپ بکنم. (در حین انتظار برای نتیجه به سراغ تسک های دیگر رفتم)</p>\r\n",
+              "created": "2025-10-04 12:08:45.973000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">خروجی دیاریزیشن گرفته شد و مجدد فایل های overlap بدست اومد. با بررسی فایل های متفاوت متوجه شدم به جز این موردی که ذکر میکنم بقیه اش اوکیه.</p>\r\n\r\n<p dir=\"auto\">یکی از گویندگان پوشه deepmine که یک پسر بچه است لیبل خانم خورده و برای اطمینان باید از minio و لیبل های deepmine مطمئن بشم (اینو دیروز متوجه شدم که گویا اونا لیبل جنسیت هم دارن)</p>\r\n\r\n<p dir=\"auto\">اولا که minio پایینه</p>\r\n\r\n<p dir=\"auto\">دوما در حین انجام این کار تسک درست کردن پاورپوینت برای جلسه ارائه بهم محول شد که بسیار اولویتش بالاتره.</p>\r\n",
+              "created": "2025-10-05 09:18:43.297000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Parisa Absavaran",
+              "body": "<p dir=\"auto\">با حذف اون گوینده بازم گویا مدل inaspeechدر بعضی از موارد مشکل داره یک مدل دگ از hugging faceمیخوام بررسی کنم ببینم دقت اون چقدره</p>\r\n",
+              "created": "2025-10-06 04:59:34.943000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">کاری که انجام دادم: بدست آوردن لیبل جنسیت دیتاهای mrm12, deepmine و deepmine_tel با استفاده از <a href=\"https://huggingface.co/prithivMLmods/Common-Voice-Gender-Detection\">مدل</a>&nbsp;معرفی شده توسط آقای رودباری.</p>\r\n\r\n<p dir=\"auto\">چالش: یک مورد از دیتاست deepmine کماکان مشکوک است. نیاز به&nbsp;لیبل جنسیتش در minio داریم.</p>\r\n\r\n<p dir=\"auto\">بلاک: از دیروز minio مشکل داره و نتونستیم بهش وصل بشیم که دیتا رو بردارم.</p>\r\n",
+              "created": "2025-10-07 06:01:40.507000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">دریافت لیبل جنسیت داده های deepmine</p>\r\n\r\n<p dir=\"auto\">دریافت مدل GRE، راه اندازی env مربوطه و اجرای این مدل برروی mrm12 برای وریفای کردن جنسیت این پوشه.</p>\r\n",
+              "created": "2025-10-07 09:19:17.150000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">دریافت لیبل جنسیت داده های deepmine از اقای معصوم&nbsp;</p>\r\n\r\n<p dir=\"auto\">دریافت مدل GRE، راه اندازی env مربوطه و اجرای این مدل برروی mrm12 برای وریفای کردن جنسیت این پوشه.</p>\r\n",
+              "created": "2025-10-07 09:19:52.407000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">با استفاده از لیبل های پوشه deepmine و خروجی مدل GRE برروی پوشه mrm12، داده های غیر تلفنی در هر 12 حالت تولید شدند.&nbsp;</p>\r\n\r\n<p dir=\"auto\">(با توجه به عدم تطابق ولوم صدای دو گوینده یک نرمالایزر هم نسبت به هر دو گوینده صورت گرفت).</p>\r\n",
+              "created": "2025-10-07 10:39:10.523000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">داده های تلفنی نیز ترکیب شدند.</p>\r\n\r\n<p dir=\"auto\">کماکان بعد از عبور از مدل inaspeech و driarization شرکت، دیدم که یکی از فایل های mrm12 هنوز با وجود دو تا گوینده، یک گوینده تشخیص داده شده.</p>\r\n\r\n<p dir=\"auto\">از sce خودمون هم استفاده کردم و اونم نتونست درست تشخیص بده. قرار شده اینا در انالیز بدست بیان.</p>\r\n",
+              "created": "2025-10-07 12:00:50.470000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Parisa Absavaran",
+              "body": "<p dir=\"auto\">داده ها به طور کامل ترکیب شده اند. مشکل دو گوینده در برخی از نمونه های دیتاست mrm12 باید در حین انالیز detect شود. در نتیجه دیتا برای ریویو آماده است.</p>\r\n",
+              "created": "2025-10-15 13:17:13.933000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mohammad Roodbari",
+              "body": "<p dir=\"auto\">مورد تایید است.</p>\r\n",
+              "created": "2025-10-18 09:54:03.837000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 65400,
+          "total_time_spent_formatted": "18h 10m"
+        }
+      ],
+      "all_issues": [
+        {
+          "issue_key": "DS-1002",
+          "issue_summary": "Literature Review: How to Analyze ATS (Automatic Text Summarization) Models",
+          "assignee": "Parisa Absavaran",
+          "reporter": "Parisa Absavaran",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": true,
+          "missing_fields": [],
+          "quality_score": 100.0,
+          "issues_found": [],
+          "created": "2025-11-02T09:29:26.973000+00:00",
+          "updated": "2025-11-03T05:00:09.787000+00:00",
+          "worklogs": [
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "3h 25m",
+              "time_spent_seconds": 12300,
+              "started": "2025-11-02T09:30:00+00:00",
+              "comment": "<p dir=\"auto\">بررسی اجمالی ماژول ATS</p>\r\n\r\n<p dir=\"auto\">جلسه با آقای فتحی برای بررسی روش آنالیز.</p>\r\n\r\n<p dir=\"auto\">نوشتن گزارش مربوطه در KB</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">بررسی اجمالی ماژول ATS</p>\r\n\r\n<p dir=\"auto\">جلسه با آقای فتحی برای بررسی روش آنالیز.</p>\r\n\r\n<p dir=\"auto\">نوشتن گزارش مربوطه در KB</p>\r\n",
+              "created": "2025-11-02T09:31:22.040000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">بررسی اجمالی ماژول ATS</p>\r\n\r\n<p dir=\"auto\">جلسه با آقای فتحی برای بررسی روش آنالیز.</p>\r\n\r\n<p dir=\"auto\">نوشتن گزارش مربوطه در KB</p>\r\n",
+              "created": "2025-11-02T09:50:29.733000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Yaser Fathi",
+              "body": "<p dir=\"auto\">گزارش مربوط به مرور ادبیات ریویو&nbsp; و تایید شد</p>\r\n",
+              "created": "2025-11-03T05:00:05.283000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 12300,
+          "total_time_spent_formatted": "3h 25m"
+        },
+        {
+          "issue_key": "DS-978",
+          "issue_summary": "Backlog Grooming- Absavaran",
+          "assignee": "Parisa Absavaran",
+          "reporter": "Parisa Absavaran",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-19T11:27:04.803000+00:00",
+          "updated": "2025-10-26T06:44:12.547000+00:00",
+          "worklogs": [
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "25m",
+              "time_spent_seconds": 1500,
+              "started": "2025-10-25T07:26:00+00:00",
+              "comment": "<p dir=\"auto\">شرکت در جلسه گرومینگ، اپدیت پلن و دادن استوری پوینت به تسک های اسپرینت بعدی</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-10-25T08:14:00+00:00",
+              "comment": "<p dir=\"auto\">اپدیت پلن با توجه به دو فلگ جدید freeze و won't do</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">شرکت در جلسه گرومینگ، اپدیت پلن و دادن استوری پوینت به تسک های اسپرینت بعدی</p>\r\n",
+              "created": "2025-10-25T07:27:11.507000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">اپدیت پلن با توجه به دو فلگ جدید freeze و won't do</p>\r\n",
+              "created": "2025-10-25T08:15:12.833000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 3300,
+          "total_time_spent_formatted": "55m"
+        },
+        {
+          "issue_key": "DS-977",
+          "issue_summary": "Daily study - Sprint 42",
+          "assignee": "Parisa Absavaran",
+          "reporter": "Parisa Absavaran",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-19T11:26:11.477000+00:00",
+          "updated": "2025-11-02T13:19:18.097000+00:00",
+          "worklogs": [
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "3h 15m",
+              "time_spent_seconds": 11700,
+              "started": "2025-10-29T11:22:00+00:00",
+              "comment": "<p dir=\"auto\">بخشی از باقی مانده ی کورس مربوط به plotly و dash مشاهده شد.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "2h 40m",
+              "time_spent_seconds": 9600,
+              "started": "2025-11-01T11:30:00+00:00",
+              "comment": "<p dir=\"auto\">I learned how to design and style complete dashboard layouts in Dash using HTML, Markdown, and Dash Bootstrap Components (DBC). I can now organize visuals and filters into grid-based layouts with multiple tabs, making dashboards structured and user-friendly. I also learned how to apply themes for a cohesive look and add custom styles to individual components to match specific design needs. Overall, this section helped me understand how to make dashboards both functional and visually consistent.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "2h 30m",
+              "time_spent_seconds": 9000,
+              "started": "2025-11-01T11:31:00+00:00",
+              "comment": "<p dir=\"auto\">I learned how to extend Dash applications with advanced interactivity and deployment techniques. I can now embed data tables that allow users to sort, filter, and export data, and create advanced callback functions such as conditional, chained, cross-filtered, manual, and periodic callbacks for more dynamic user experiences. Finally, I learned how to deploy Dash apps on platforms like PythonAnywhere or Heroku, making them accessible for end users or teams.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "35m",
+              "time_spent_seconds": 2100,
+              "started": "2025-11-02T10:36:00+00:00",
+              "comment": "<p dir=\"auto\">watch the final video (final project and its code)</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">بخشی از باقی مانده ی کورس مربوط به plotly و dash مشاهده شد.</p>\r\n",
+              "created": "2025-10-29T11:23:11.983000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Parisa Absavaran",
+              "body": "<p dir=\"auto\">I learned how to enhance Dash applications using different interactive elements based on data types and filtering needs. I can now choose the right components — using dropdowns, checklists, and radio buttons for categorical data, and sliders or date pickers for numeric and date values. I also learned how to use callbacks with multiple inputs and outputs to connect several interactive elements and visuals, making dashboards more dynamic and user-friendly.</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-10-29T11:23:46.677000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">I learned how to design and style complete dashboard layouts in Dash using HTML, Markdown, and Dash Bootstrap Components (DBC). I can now organize visuals and filters into grid-based layouts with multiple tabs, making dashboards structured and user-friendly. I also learned how to apply themes for a cohesive look and add custom styles to individual components to match specific design needs. Overall, this section helped me understand how to make dashboards both functional and visually consistent.</p>\r\n",
+              "created": "2025-11-01T11:31:16.163000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">I learned how to extend Dash applications with advanced interactivity and deployment techniques. I can now embed data tables that allow users to sort, filter, and export data, and create advanced callback functions such as conditional, chained, cross-filtered, manual, and periodic callbacks for more dynamic user experiences. Finally, I learned how to deploy Dash apps on platforms like PythonAnywhere or Heroku, making them accessible for end users or teams.</p>\r\n",
+              "created": "2025-11-01T11:31:34.563000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">watch the final video (final project and its code)</p>\r\n",
+              "created": "2025-11-02T10:36:55.913000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 32400,
+          "total_time_spent_formatted": "9h"
+        },
+        {
+          "issue_key": "DS-941",
+          "issue_summary": "As Sajjad data scientist, I want to read the model analysis for SSE model so that I can understand where the model performs well and where it has weaknesses",
+          "assignee": "Parisa Absavaran",
+          "reporter": "Parisa Absavaran",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": true,
+          "missing_fields": [],
+          "quality_score": 100.0,
+          "issues_found": [],
+          "created": "2025-10-06T12:09:22.260000+00:00",
+          "updated": "2025-10-29T05:47:34.333000+00:00",
+          "worklogs": [
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-08T06:52:00+00:00",
+              "comment": "<ul dir=\"auto\">\r\n\t<li>یک سمپل در هر 4 حالت مختلف انتخاب شد و به sse داده شد.</li>\r\n\t<li>نتایج sse به webartcvad داده شد و خروجی اون و هر 4 سمپل اصلی به see داده شد.</li>\r\n\t<li>شباهت بین فایل ها بدست اومد.</li>\r\n\t<li>در ادامه حالت windowing نیز باید بررسی بشه تا نتایج بدست آمده از اون روش هم بررسی بشه.</li>\r\n</ul>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "2h 45m",
+              "time_spent_seconds": 9900,
+              "started": "2025-10-08T10:04:00+00:00",
+              "comment": "<p dir=\"auto\">برای embedding های خروجی see، visualization نوشته شد و به نمایش درامد.</p>\r\n\r\n<p dir=\"auto\">بعد از اعمال windowing برروی خروجی های sse، نتایج مدل see رو بدست آوردم تا شباهت بین هر دو پنجره در هر فایل مشخص شود.</p>\r\n\r\n<p dir=\"auto\">هر دو window متوالی با هم مقایسه شدند.</p>\r\n\r\n<p dir=\"auto\">یک نمونه از داده های یوتیوبی تست شد.</p>\r\n\r\n<p dir=\"auto\">به نظر ترکیب هردوروش باید اعمال شود. (در این باره باید بیشتر فکر کرد)</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "55m",
+              "time_spent_seconds": 3300,
+              "started": "2025-10-08T11:32:00+00:00",
+              "comment": "<p dir=\"auto\">دیتای یوتیوبی دریافت شد</p>\r\n\r\n<p dir=\"auto\">یک نمونه از دیتای یوتیوبی نیز بررسی و تحلیل شد (برای انتخاب روش مناسب)</p>\r\n\r\n<p dir=\"auto\">کارهایی که تا الان انجام داده بودم گزارشش (به صورت درفت) نوشته شد (تا بخش همین داده یویتوبی)</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-11T05:29:00+00:00",
+              "comment": "<p dir=\"auto\">گزارشی از نحوه انجام کار و انتخاب روش تحلیل نوشتم (فعلا رسمی نیست) و برای خانم خالقی ارسال کردم تا نظر ایشون رو هم بدونیم.</p>\r\n\r\n<p dir=\"auto\">فعلا اینطور که به نظر میاد حتما باید webartcvad بعد از خروجی sse اعمال بشه و روش windowing نتایج بهتری رو به ما میده از نظر تحلیل.&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "5h 10m",
+              "time_spent_seconds": 18600,
+              "started": "2025-10-11T11:29:00+00:00",
+              "comment": "<p dir=\"auto\">جلسه با خانم خالقی برای توضیح روش کار.</p>\r\n\r\n<p dir=\"auto\">نوشتن کد مناسب برای پایپلاین آنالیز مدل با استفاده از نتایج بدست آمده از تحقیقات و مدل های sse و see</p>\r\n\r\n<p dir=\"auto\">کدهای بدست به صورت کلاس نوشته شدند. (نیاز به نوشتن docstring و logging داره)</p>\r\n\r\n<p dir=\"auto\">در حال حاضر پایپلاین به این صورت کار میکند (ورودی: فولدر ویس ها و نتایج و تحلیل ها (تعداد فایل های مشکل دار و اسامی اشون، تعداد فایل های مشکوک و نمایش embedding اشون) در خروجی ارائه داده می شود)</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "3h 45m",
+              "time_spent_seconds": 13500,
+              "started": "2025-10-12T08:33:00+00:00",
+              "comment": "<p dir=\"auto\">docstring و unittest به کد ها اضافه شد و فایل ها در گیت پوش شدند</p>\r\n\r\n<p dir=\"auto\">readme نوشته شد</p>\r\n\r\n<p dir=\"auto\">milestone, isseue, meerge request&nbsp; به صورت فرمت تعیین شده نوشته شد</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-12T12:04:00+00:00",
+              "comment": "<ul dir=\"auto\">\r\n\t<li>یکی از پوشه های یوتیوبی برای تست گذاشته شد. در قسمت see به ارور میخورد (duration&gt;see_max_duration) بود. max_duration_see=30.0 است. با صحبت با اقای معصوم قرار شد فایل هایی که duartion اشون بالای 30 است در پایپلاین استفاده نشوند در نتیجه کد و تست های مربوطه اپدیت شد و در گیت پوش شد.</li>\r\n\t<li>فایل های دیتای مورد بررسی انالیز اولیه شد و در فایل پیوست شده اطلاعات انها قرار گرفت.</li>\r\n\t<li>با توجه به مشکل ذکر شده، حتما باید یکی از داده های یوتیوبی (long) توسط اقای صائمی به چانک های کوچکتر (ماکسیمم 30 ثانیه) تقسیم شوند.</li>\r\n</ul>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<ul dir=\"auto\">\r\n\t<li>یک سمپل در هر 4 حالت مختلف انتخاب شد و به sse داده شد.</li>\r\n\t<li>نتایج sse به webartcvad داده شد و خروجی اون و هر 4 سمپل اصلی به see داده شد.</li>\r\n\t<li>شباهت بین فایل ها بدست اومد.</li>\r\n\t<li>در ادامه حالت windowing نیز باید بررسی بشه تا نتایج بدست آمده از اون روش هم بررسی بشه.</li>\r\n</ul>\r\n",
+              "created": "2025-10-08T06:55:59.593000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">برای embedding های خروجی see، visualization نوشته شد و به نمایش درامد.</p>\r\n\r\n<p dir=\"auto\">بعد از اعمال windowing برروی خروجی های sse، نتایج مدل see رو بدست آوردم تا شباهت بین هر دو پنجره در هر فایل مشخص شود.</p>\r\n\r\n<p dir=\"auto\">هر دو window متوالی با هم مقایسه شدند.</p>\r\n\r\n<p dir=\"auto\">یک نمونه از داده های یوتیوبی تست شد.</p>\r\n\r\n<p dir=\"auto\">به نظر ترکیب هردوروش باید اعمال شود. (در این باره باید بیشتر فکر کرد)</p>\r\n",
+              "created": "2025-10-08T10:11:02.880000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">دیتای یوتیوبی دریافت شد</p>\r\n\r\n<p dir=\"auto\">یک نمونه از دیتای یوتیوبی نیز بررسی و تحلیل شد (برای انتخاب روش مناسب)</p>\r\n\r\n<p dir=\"auto\">کارهایی که تا الان انجام داده بودم گزارشش (به صورت درفت) نوشته شد (تا بخش همین داده یویتوبی)</p>\r\n",
+              "created": "2025-10-08T11:33:31.410000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">گزارشی از نحوه انجام کار و انتخاب روش تحلیل نوشتم (فعلا رسمی نیست) و برای خانم خالقی ارسال کردم تا نظر ایشون رو هم بدونیم.</p>\r\n\r\n<p dir=\"auto\">فعلا اینطور که به نظر میاد حتما باید webartcvad بعد از خروجی sse اعمال بشه و روش windowing نتایج بهتری رو به ما میده از نظر تحلیل.&nbsp;</p>\r\n",
+              "created": "2025-10-11T05:31:07.973000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">جلسه با خانم خالقی برای توضیح روش کار.</p>\r\n\r\n<p dir=\"auto\">نوشتن کد مناسب برای پایپلاین آنالیز مدل با استفاده از نتایج بدست آمده از تحقیقات و مدل های sse و see</p>\r\n\r\n<p dir=\"auto\">کدهای بدست به صورت کلاس نوشته شدند. (نیاز به نوشتن docstring و logging داره)</p>\r\n\r\n<p dir=\"auto\">در حال حاضر پایپلاین به این صورت کار میکند (ورودی: فولدر ویس ها و نتایج و تحلیل ها (تعداد فایل های مشکل دار و اسامی اشون، تعداد فایل های مشکوک و نمایش embedding اشون) در خروجی ارائه داده می شود)</p>\r\n",
+              "created": "2025-10-11T11:33:00.380000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">docstring و unittest به کد ها اضافه شد و فایل ها در گیت پوش شدند</p>\r\n\r\n<p dir=\"auto\">readme نوشته شد</p>\r\n\r\n<p dir=\"auto\">milestone, isseue, meerge request&nbsp; به صورت فرمت تعیین شده نوشته شد</p>\r\n",
+              "created": "2025-10-12T08:36:04.253000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<ul dir=\"auto\">\r\n\t<li>یکی از پوشه های یوتیوبی برای تست گذاشته شد. در قسمت see به ارور میخورد (duration&gt;see_max_duration) بود. max_duration_see=30.0 است. با صحبت با اقای معصوم قرار شد فایل هایی که duartion اشون بالای 30 است در پایپلاین استفاده نشوند در نتیجه کد و تست های مربوطه اپدیت شد و در گیت پوش شد.</li>\r\n\t<li>فایل های دیتای مورد بررسی انالیز اولیه شد و در فایل پیوست شده اطلاعات انها قرار گرفت.</li>\r\n\t<li>با توجه به مشکل ذکر شده، حتما باید یکی از داده های یوتیوبی (long) توسط اقای صائمی به چانک های کوچکتر (ماکسیمم 30 ثانیه) تقسیم شوند.</li>\r\n</ul>\r\n",
+              "created": "2025-10-12T12:08:27.657000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Parisa Absavaran",
+              "body": "<p dir=\"auto\">کد در گیت پوش شد و با کاورج بالا (98%) پاس شد و آماده ریویو است. دقت شود که کد این تسک و تسک ds-430 به طوری نوشته شده است که هر دو حالت را پوشش دهد.</p>\r\n",
+              "created": "2025-10-15T13:19:09.937000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mohammad Roodbari",
+              "body": "<p dir=\"auto\">مورد تایید است</p>\r\n",
+              "created": "2025-10-19T07:25:14.733000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 70500,
+          "total_time_spent_formatted": "19h 35m"
+        },
+        {
+          "issue_key": "DS-910",
+          "issue_summary": "Generate Dataset for Analyzing SSE Model",
+          "assignee": "Parisa Absavaran",
+          "reporter": "Parisa Absavaran",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-09-28T11:33:14.040000+00:00",
+          "updated": "2025-10-18T09:54:22.510000+00:00",
+          "worklogs": [
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "2h 30m",
+              "time_spent_seconds": 9000,
+              "started": "2025-09-29T12:43:00+00:00",
+              "comment": "<p dir=\"auto\">تغییر فایل های جیسون برای هر لیبل و readable کردنشون</p>\r\n\r\n<p dir=\"auto\">تغییر فولدربندی براساس گوینده برای deepmine و deepmine tel</p>\r\n\r\n<p dir=\"auto\">بررسی جنسیت و تعداد گویندگان برای هر سه فولدر mrm12, deepmine و deepmine tel</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "5h 5m",
+              "time_spent_seconds": 18300,
+              "started": "2025-10-01T10:30:00+00:00",
+              "comment": "<p dir=\"auto\">کاری که انجام دادم:</p>\r\n\r\n<p dir=\"auto\">من اومدم و براساس اینکه تعداد گویندگانمون یکی هستش داده ها رو فیلتر کردم به نوعی که duration اشون حتما بالای 10 ثانیه باشه و اینکه بعد از اینکه دیتاها فیلتر شدن (یعنی جنسیتشون مشخصه و تعداد گویندگانش یکی عه و طولش هم بیشتر از 10 ثانیه ست) یک کدی نوشتم که بیاد به صورت رندوم داده های mrm12 و deepmine رو با هم ترکیب کنه برای سه حالت مرد-مرد، مرد-زن&nbsp; و زن-زن و برای 4 حالت اورلپ (بدون همپوشانی (با فاصله سکوت رندوم بینش)، با همپوشانی کامل و 20 % و 80% همپوشانی) و بعد داده ها رو تولید کنه</p>\r\n\r\n<p dir=\"auto\">یعنی باید در کل 12 حالت میداشتیم</p>\r\n\r\n<p dir=\"auto\">بعد از اینکه این کار تموم شد و شروع کردم گوش دادن چند نمونه برای مطمئن شدن و متاسفانه دیدم که خروجی inaspeechsegmenter که همان ابتدای کار برای تعداد گوینده و جنسیت استفاده میشد وقتی که یک فایل دو تا خانم صحبت میکنن، نمیتونه تشخیص بده که دو نفرن و یک نفر محسوبشون میکنه.</p>\r\n\r\n<p dir=\"auto\">چالش:</p>\r\n\r\n<p dir=\"auto\">الان چالشی که خوردم اینه که مدلی که دقتش اونقدر خوب باشه که بشه همون اول بهش اعتماد کرد رو باید بگردم دوباره پیدا کنم و مجدد این کارهارو انجام بدم براش.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "1h 45m",
+              "time_spent_seconds": 6300,
+              "started": "2025-10-01T12:17:00+00:00",
+              "comment": "<p dir=\"auto\">برای رفع خطای قبلی (که مدل inaspeech ممکن بود در یک فایلی که دو تا گوینده خانم داره یک گوینده بگیره) یک فکری که به ذهنم رسید این بود که با speaker diarization هم بررسیش کنیم&nbsp;</p>\r\n\r\n<p dir=\"auto\">اولش سعی کردم با pyannote کار کنم که به خطاهای زیادی میخورد (من قبلا با pyannote کار کردم تو تحلیل دیتاست asr ولی مثل اینکه اپدیت دادن و توکن جدید و اکسس جدید میخواد که درخواست دادم ج نداد)&nbsp;</p>\r\n\r\n<p dir=\"auto\">سر همین رفتم سراغ مدل شرکت و گرفتن اون مدل و نصبش و اجرای یک دونه فایل روش</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n\r\n<p dir=\"auto\">چالشی که داشتیم این بود که روی env 3.10 با توجه به readme گیت لب speaker diarization نصب نمیشد و در نهایت فهمیدیم که --extra-index رو باید بزنیم که در read me نوشته نشده بود</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n\r\n<p dir=\"auto\">کاری که باید در ادامه انجام بدم ران کردن این مدل روی اون داده های بدست اومده قبلیه که اون خطاها هم از بین بره و بعد مجدد داده های ترکیبی، ترکیب بشن.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "2h 30m",
+              "time_spent_seconds": 9000,
+              "started": "2025-10-04T12:07:00+00:00",
+              "comment": "<p dir=\"auto\">مدل دیاریزیشن برروی دیتاهای هر سه پوشه اجرا شد. هنوز اجرای پوشه mrm12 تموم نشده که شروع به ترکیب داده های اورلپ و بدون اورلپ بکنم. (در حین انتظار برای نتیجه به سراغ تسک های دیگر رفتم)</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-05T09:15:00+00:00",
+              "comment": "<p dir=\"auto\">خروجی دیاریزیشن گرفته شد و مجدد فایل های overlap بدست اومد. با بررسی فایل های متفاوت متوجه شدم به جز این موردی که ذکر میکنم بقیه اش اوکیه.</p>\r\n\r\n<p dir=\"auto\">یکی از گویندگان پوشه deepmine که یک پسر بچه است لیبل خانم خورده و برای اطمینان باید از minio و لیبل های deepmine مطمئن بشم (اینو دیروز متوجه شدم که گویا اونا لیبل جنسیت هم دارن)</p>\r\n\r\n<p dir=\"auto\">اولا که minio پایینه</p>\r\n\r\n<p dir=\"auto\">دوما در حین انجام این کار تسک درست کردن پاورپوینت برای جلسه ارائه بهم محول شد که بسیار اولویتش بالاتره.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "55m",
+              "time_spent_seconds": 3300,
+              "started": "2025-10-07T05:44:00+00:00",
+              "comment": "<p dir=\"auto\">کاری که انجام دادم: بدست آوردن لیبل جنسیت دیتاهای mrm12, deepmine و deepmine_tel با استفاده از <a href=\"https://huggingface.co/prithivMLmods/Common-Voice-Gender-Detection\">مدل</a>&nbsp;معرفی شده توسط آقای رودباری.</p>\r\n\r\n<p dir=\"auto\">چالش: یک مورد از دیتاست deepmine کماکان مشکوک است. نیاز به&nbsp;لیبل جنسیتش در minio داریم.</p>\r\n\r\n<p dir=\"auto\">بلاک: از دیروز minio مشکل داره و نتونستیم بهش وصل بشیم که دیتا رو بردارم.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "1h 40m",
+              "time_spent_seconds": 6000,
+              "started": "2025-10-07T09:18:00+00:00",
+              "comment": "<p dir=\"auto\">دریافت لیبل جنسیت داده های deepmine از اقای معصوم&nbsp;</p>\r\n\r\n<p dir=\"auto\">دریافت مدل GRE، راه اندازی env مربوطه و اجرای این مدل برروی mrm12 برای وریفای کردن جنسیت این پوشه.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "1h 20m",
+              "time_spent_seconds": 4800,
+              "started": "2025-10-07T10:37:00+00:00",
+              "comment": "<p dir=\"auto\">با استفاده از لیبل های پوشه deepmine و خروجی مدل GRE برروی پوشه mrm12، داده های غیر تلفنی در هر 12 حالت تولید شدند.&nbsp;</p>\r\n\r\n<p dir=\"auto\">(با توجه به عدم تطابق ولوم صدای دو گوینده یک نرمالایزر هم نسبت به هر دو گوینده صورت گرفت).</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "1h 25m",
+              "time_spent_seconds": 5100,
+              "started": "2025-10-07T11:58:00+00:00",
+              "comment": "<p dir=\"auto\">داده های تلفنی نیز ترکیب شدند.</p>\r\n\r\n<p dir=\"auto\">کماکان بعد از عبور از مدل inaspeech و driarization شرکت، دیدم که یکی از فایل های mrm12 هنوز با وجود دو تا گوینده، یک گوینده تشخیص داده شده.</p>\r\n\r\n<p dir=\"auto\">از sce خودمون هم استفاده کردم و اونم نتونست درست تشخیص بده. قرار شده اینا در انالیز بدست بیان.</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">تغییر فایل های جیسون برای هر لیبل و readable کردنشون</p>\r\n\r\n<p dir=\"auto\">تغییر فولدربندی براساس گوینده برای deepmine و deepmine tel</p>\r\n\r\n<p dir=\"auto\">بررسی جنسیت و تعداد گویندگان برای هر سه فولدر mrm12, deepmine و deepmine tel</p>\r\n",
+              "created": "2025-09-29T12:45:18.280000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">کاری که انجام دادم:</p>\r\n\r\n<p dir=\"auto\">من اومدم و براساس اینکه تعداد گویندگانمون یکی هستش داده ها رو فیلتر کردم به نوعی که duration اشون حتما بالای 10 ثانیه باشه و اینکه بعد از اینکه دیتاها فیلتر شدن (یعنی جنسیتشون مشخصه و تعداد گویندگانش یکی عه و طولش هم بیشتر از 10 ثانیه ست) یک کدی نوشتم که بیاد به صورت رندوم داده های mrm12 و deepmine رو با هم ترکیب کنه برای سه حالت مرد-مرد، مرد-زن&nbsp; و زن-زن و برای 4 حالت اورلپ (بدون همپوشانی (با فاصله سکوت رندوم بینش)، با همپوشانی کامل و 20 % و 80% همپوشانی) و بعد داده ها رو تولید کنه</p>\r\n\r\n<p dir=\"auto\">یعنی باید در کل 12 حالت میداشتیم</p>\r\n\r\n<p dir=\"auto\">بعد از اینکه این کار تموم شد و شروع کردم گوش دادن چند نمونه برای مطمئن شدن و متاسفانه دیدم که خروجی inaspeechsegmenter که همان ابتدای کار برای تعداد گوینده و جنسیت استفاده میشد وقتی که یک فایل دو تا خانم صحبت میکنن، نمیتونه تشخیص بده که دو نفرن و یک نفر محسوبشون میکنه.</p>\r\n\r\n<p dir=\"auto\">چالش:</p>\r\n\r\n<p dir=\"auto\">الان چالشی که خوردم اینه که مدلی که دقتش اونقدر خوب باشه که بشه همون اول بهش اعتماد کرد رو باید بگردم دوباره پیدا کنم و مجدد این کارهارو انجام بدم براش.</p>\r\n",
+              "created": "2025-10-01T10:37:32.030000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">برای رفع خطای قبلی (که مدل inaspeech ممکن بود در یک فایلی که دو تا گوینده خانم داره یک گوینده بگیره) یک فکری که به ذهنم رسید این بود که با speaker diarization هم بررسیش کنیم&nbsp;</p>\r\n\r\n<p dir=\"auto\">اولش سعی کردم با pyannote کار کنم که به خطاهای زیادی میخورد (من قبلا با pyannote کار کردم تو تحلیل دیتاست asr ولی مثل اینکه اپدیت دادن و توکن جدید و اکسس جدید میخواد که درخواست دادم ج نداد)&nbsp;</p>\r\n\r\n<p dir=\"auto\">سر همین رفتم سراغ مدل شرکت و گرفتن اون مدل و نصبش و اجرای یک دونه فایل روش</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n\r\n<p dir=\"auto\">چالشی که داشتیم این بود که روی env 3.10 با توجه به readme گیت لب speaker diarization نصب نمیشد و در نهایت فهمیدیم که --extra-index رو باید بزنیم که در read me نوشته نشده بود</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n\r\n<p dir=\"auto\">کاری که باید در ادامه انجام بدم ران کردن این مدل روی اون داده های بدست اومده قبلیه که اون خطاها هم از بین بره و بعد مجدد داده های ترکیبی، ترکیب بشن.</p>\r\n",
+              "created": "2025-10-01T12:22:09.627000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">مدل دیاریزیشن برروی دیتاهای هر سه پوشه اجرا شد. هنوز اجرای پوشه mrm12 تموم نشده که شروع به ترکیب داده های اورلپ و بدون اورلپ بکنم. (در حین انتظار برای نتیجه به سراغ تسک های دیگر رفتم)</p>\r\n",
+              "created": "2025-10-04T12:08:45.973000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">خروجی دیاریزیشن گرفته شد و مجدد فایل های overlap بدست اومد. با بررسی فایل های متفاوت متوجه شدم به جز این موردی که ذکر میکنم بقیه اش اوکیه.</p>\r\n\r\n<p dir=\"auto\">یکی از گویندگان پوشه deepmine که یک پسر بچه است لیبل خانم خورده و برای اطمینان باید از minio و لیبل های deepmine مطمئن بشم (اینو دیروز متوجه شدم که گویا اونا لیبل جنسیت هم دارن)</p>\r\n\r\n<p dir=\"auto\">اولا که minio پایینه</p>\r\n\r\n<p dir=\"auto\">دوما در حین انجام این کار تسک درست کردن پاورپوینت برای جلسه ارائه بهم محول شد که بسیار اولویتش بالاتره.</p>\r\n",
+              "created": "2025-10-05T09:18:43.297000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Parisa Absavaran",
+              "body": "<p dir=\"auto\">با حذف اون گوینده بازم گویا مدل inaspeechدر بعضی از موارد مشکل داره یک مدل دگ از hugging faceمیخوام بررسی کنم ببینم دقت اون چقدره</p>\r\n",
+              "created": "2025-10-06T04:59:34.943000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">کاری که انجام دادم: بدست آوردن لیبل جنسیت دیتاهای mrm12, deepmine و deepmine_tel با استفاده از <a href=\"https://huggingface.co/prithivMLmods/Common-Voice-Gender-Detection\">مدل</a>&nbsp;معرفی شده توسط آقای رودباری.</p>\r\n\r\n<p dir=\"auto\">چالش: یک مورد از دیتاست deepmine کماکان مشکوک است. نیاز به&nbsp;لیبل جنسیتش در minio داریم.</p>\r\n\r\n<p dir=\"auto\">بلاک: از دیروز minio مشکل داره و نتونستیم بهش وصل بشیم که دیتا رو بردارم.</p>\r\n",
+              "created": "2025-10-07T06:01:40.507000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">دریافت لیبل جنسیت داده های deepmine</p>\r\n\r\n<p dir=\"auto\">دریافت مدل GRE، راه اندازی env مربوطه و اجرای این مدل برروی mrm12 برای وریفای کردن جنسیت این پوشه.</p>\r\n",
+              "created": "2025-10-07T09:19:17.150000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">دریافت لیبل جنسیت داده های deepmine از اقای معصوم&nbsp;</p>\r\n\r\n<p dir=\"auto\">دریافت مدل GRE، راه اندازی env مربوطه و اجرای این مدل برروی mrm12 برای وریفای کردن جنسیت این پوشه.</p>\r\n",
+              "created": "2025-10-07T09:19:52.407000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">با استفاده از لیبل های پوشه deepmine و خروجی مدل GRE برروی پوشه mrm12، داده های غیر تلفنی در هر 12 حالت تولید شدند.&nbsp;</p>\r\n\r\n<p dir=\"auto\">(با توجه به عدم تطابق ولوم صدای دو گوینده یک نرمالایزر هم نسبت به هر دو گوینده صورت گرفت).</p>\r\n",
+              "created": "2025-10-07T10:39:10.523000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">داده های تلفنی نیز ترکیب شدند.</p>\r\n\r\n<p dir=\"auto\">کماکان بعد از عبور از مدل inaspeech و driarization شرکت، دیدم که یکی از فایل های mrm12 هنوز با وجود دو تا گوینده، یک گوینده تشخیص داده شده.</p>\r\n\r\n<p dir=\"auto\">از sce خودمون هم استفاده کردم و اونم نتونست درست تشخیص بده. قرار شده اینا در انالیز بدست بیان.</p>\r\n",
+              "created": "2025-10-07T12:00:50.470000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Parisa Absavaran",
+              "body": "<p dir=\"auto\">داده ها به طور کامل ترکیب شده اند. مشکل دو گوینده در برخی از نمونه های دیتاست mrm12 باید در حین انالیز detect شود. در نتیجه دیتا برای ریویو آماده است.</p>\r\n",
+              "created": "2025-10-15T13:17:13.933000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mohammad Roodbari",
+              "body": "<p dir=\"auto\">مورد تایید است.</p>\r\n",
+              "created": "2025-10-18T09:54:03.837000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 65400,
+          "total_time_spent_formatted": "18h 10m"
+        },
+        {
+          "issue_key": "DS-906",
+          "issue_summary": "Split - As Sajjad data scientist, I want to read the model analysis for SSE model so that I can understand where the model performs well and where it has weaknesses",
+          "assignee": "Parisa Absavaran",
+          "reporter": "MRM",
+          "status": "Done",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": true,
+          "missing_fields": [],
+          "quality_score": 100.0,
+          "issues_found": [],
+          "created": "2025-09-27T07:46:27.557000+00:00",
+          "updated": "2025-11-03T04:55:15.910000+00:00",
+          "worklogs": [
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "2h 15m",
+              "time_spent_seconds": 8100,
+              "started": "2025-10-25T06:07:00+00:00",
+              "comment": "<p dir=\"auto\">کاری که انجام دادم:</p>\r\n\r\n<p dir=\"auto\">بخش مقدمه و هدف گزارش اپدیت شد.</p>\r\n\r\n<p dir=\"auto\">توصیف و ارزیابی دیتاست ها برای هر 24 حالت داده های ترکیبی و دو حالت دیتای یوتیوبی نوشته شد.</p>\r\n\r\n<p dir=\"auto\">مرحله بعد: نوشتن روش ارزیابی</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-25T08:29:00+00:00",
+              "comment": "<p dir=\"auto\">بخش روش ارزیابی نیز نوشته شد.</p>\r\n\r\n<p dir=\"auto\">(در این میان خروجی پوشه ها با استفاده از پایپلاین انالیز مدل در حال بدست امدن است)</p>\r\n\r\n<p dir=\"auto\">مرحله بعدی: شروع انالیز پوشه ها</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "1h 45m",
+              "time_spent_seconds": 6300,
+              "started": "2025-10-25T11:32:00+00:00",
+              "comment": "<p dir=\"auto\">انالیز پوشه زن-زن با تماما همپوشانی اغاز شد. تا بخش خوبی تحلیل شد.&nbsp;</p>\r\n\r\n<p dir=\"auto\">در ادامه به باقی پوشه های با درصد های مختلف همپوشانی پرداخته می شود.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "1h 45m",
+              "time_spent_seconds": 6300,
+              "started": "2025-10-26T06:17:00+00:00",
+              "comment": "<p dir=\"auto\">تحلیل پوشه زن-زن با همپوشانی 100% تکمیل شد. تحلیل پوشه بدون همپوشانی نیز تحلیل شد.&nbsp;</p>\r\n\r\n<p dir=\"auto\">در ادامه به تحلیل پوشه 20% همپوشانی و 80% همپوشانی پرداخته می شود.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "2h 15m",
+              "time_spent_seconds": 8100,
+              "started": "2025-10-26T09:31:00+00:00",
+              "comment": "<p dir=\"auto\">تحلیل پوشه زن-زن با 20% همپوشانی و 80% همپوشانی نوشته شد.</p>\r\n\r\n<p dir=\"auto\">نتیجه گیری کلی و پیشنهادات برای این پوشه نیز بدست آمد.</p>\r\n\r\n<p dir=\"auto\">مرحله بعدی: شروع انالیز پوشه مرد-مرد</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "2h 30m",
+              "time_spent_seconds": 9000,
+              "started": "2025-10-26T12:08:00+00:00",
+              "comment": "<p dir=\"auto\">نوشتن تحلیل برای دو پوشه بدون همپوشانی و 20% همپوشانی از پوشه مرد-مرد.</p>\r\n\r\n<p dir=\"auto\">در ادامه باید پوشه 80% و 100% نوشته شود.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "1h 45m",
+              "time_spent_seconds": 6300,
+              "started": "2025-10-27T06:25:00+00:00",
+              "comment": "<p dir=\"auto\">تحلیل پوشه مرد-مرد برای حالت همپوشانی 80% و 100% نوشته شد. همچنین نتیجه گیری کلی برای این پوشه نیز نوشته شد.</p>\r\n\r\n<p dir=\"auto\">مرحله بعدی: تحلیل پوشه مرد-زن می باشد.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "1h 55m",
+              "time_spent_seconds": 6900,
+              "started": "2025-10-27T09:09:00+00:00",
+              "comment": "<p dir=\"auto\">تحلیل پوشه مرد-زن حالت بدون همپوشانی. در این مورد به نکته جالبی در راستای فایل شماره 42 برخوردم که می تواند باعث ایجاد و ارائه سرویس جدیدی گردد.</p>\r\n\r\n<p dir=\"auto\">مرحله بعدی: باقی حالت های همپوشانی</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "1h 50m",
+              "time_spent_seconds": 6600,
+              "started": "2025-10-27T12:01:00+00:00",
+              "comment": "<p dir=\"auto\">نوشتن تحلیل پوشه همپوشانی 20% و همینطور نوشتن بخشی از پوشه همپوشانی 80%.&nbsp;</p>\r\n\r\n<p dir=\"auto\">با توجه با صحبتی با دکتر بزاز پروپوزالی دررابطه با ماژول حذف موسیقی پس زمینه نوشته شد و به دکتر تحویل داده شد.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "1h 50m",
+              "time_spent_seconds": 6600,
+              "started": "2025-10-28T06:19:00+00:00",
+              "comment": "<p dir=\"auto\">باقی تحلیل پوشه مرد-زن برای همپوشانی 80% نوشته شد. همچنین تحلیل پوشه 100% همپوشانی نیز نوشته شد. نتیجه گیری برای این پوشه نوشته شد.</p>\r\n\r\n<p dir=\"auto\">نتیجه کلی برای داده های غیر تلفنی در تمامی حالت ها نوشته شد و تسک برای ریویو آماده گردید.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "15m",
+              "time_spent_seconds": 900,
+              "started": "2025-10-29T09:48:00+00:00",
+              "comment": "<p dir=\"auto\">جلسه با اقای صائمی برای بررسی گزارشی که برای انالیز مدل SSE نوشته بودند.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "50m",
+              "time_spent_seconds": 3000,
+              "started": "2025-11-02T12:41:00+00:00",
+              "comment": "<p dir=\"auto\">فیدبک اقای رودباری اعمال شد و دقت ها اپدیت شدند.</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">کاری که انجام دادم:</p>\r\n\r\n<p dir=\"auto\">بخش مقدمه و هدف گزارش اپدیت شد.</p>\r\n\r\n<p dir=\"auto\">توصیف و ارزیابی دیتاست ها برای هر 24 حالت داده های ترکیبی و دو حالت دیتای یوتیوبی نوشته شد.</p>\r\n\r\n<p dir=\"auto\">مرحله بعد: نوشتن روش ارزیابی</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-10-25T06:08:10.693000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">بخش روش ارزیابی نیز نوشته شد.</p>\r\n\r\n<p dir=\"auto\">(در این میان خروجی پوشه ها با استفاده از پایپلاین انالیز مدل در حال بدست امدن است)</p>\r\n\r\n<p dir=\"auto\">مرحله بعدی: شروع انالیز پوشه ها</p>\r\n",
+              "created": "2025-10-25T08:30:24.577000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">انالیز پوشه زن-زن با تماما همپوشانی اغاز شد. تا بخش خوبی تحلیل شد.&nbsp;</p>\r\n\r\n<p dir=\"auto\">در ادامه به باقی پوشه های با درصد های مختلف همپوشانی پرداخته می شود.</p>\r\n",
+              "created": "2025-10-25T11:34:08.363000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">تحلیل پوشه زن-زن با همپوشانی 100% تکمیل شد. تحلیل پوشه بدون همپوشانی نیز تحلیل شد.&nbsp;</p>\r\n\r\n<p dir=\"auto\">در ادامه به تحلیل پوشه 20% همپوشانی و 80% همپوشانی پرداخته می شود.</p>\r\n",
+              "created": "2025-10-26T06:18:47.380000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">تحلیل پوشه زن-زن با 20% همپوشانی و 80% همپوشانی نوشته شد.</p>\r\n\r\n<p dir=\"auto\">نتیجه گیری کلی و پیشنهادات برای این پوشه نیز بدست آمد.</p>\r\n\r\n<p dir=\"auto\">مرحله بعدی: شروع انالیز پوشه مرد-مرد</p>\r\n",
+              "created": "2025-10-26T09:33:18.480000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">نوشتن تحلیل برای دو پوشه بدون همپوشانی و 20% همپوشانی از پوشه مرد-مرد.</p>\r\n\r\n<p dir=\"auto\">در ادامه باید پوشه 80% و 100% نوشته شود.</p>\r\n",
+              "created": "2025-10-26T12:09:48.877000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">تحلیل پوشه مرد-مرد برای حالت همپوشانی 80% و 100% نوشته شد. همچنین نتیجه گیری کلی برای این پوشه نیز نوشته شد.</p>\r\n\r\n<p dir=\"auto\">مرحله بعدی: تحلیل پوشه مرد-زن می باشد.</p>\r\n",
+              "created": "2025-10-27T06:26:37.613000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">تحلیل پوشه مرد-زن حالت بدون همپوشانی. در این مورد به نکته جالبی در راستای فایل شماره 42 برخوردم که می تواند باعث ایجاد و ارائه سرویس جدیدی گردد.</p>\r\n\r\n<p dir=\"auto\">مرحله بعدی: باقی حالت های همپوشانی</p>\r\n",
+              "created": "2025-10-27T09:10:37.093000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">نوشتن تحلیل پوشه همپوشانی 20% و همینطور نوشتن بخشی از پوشه همپوشانی 80%.&nbsp;</p>\r\n\r\n<p dir=\"auto\">با توجه با صحبتی با دکتر بزاز پروپوزالی دررابطه با ماژول حذف موسیقی پس زمینه نوشته شد و به دکتر تحویل داده شد.</p>\r\n",
+              "created": "2025-10-27T12:04:13.260000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">باقی تحلیل پوشه مرد-زن برای همپوشانی 80% نوشته شد. همچنین تحلیل پوشه 100% همپوشانی نیز نوشته شد. نتیجه گیری برای این پوشه نوشته شد.</p>\r\n\r\n<p dir=\"auto\">نتیجه کلی برای داده های غیر تلفنی در تمامی حالت ها نوشته شد و تسک برای ریویو آماده گردید.</p>\r\n",
+              "created": "2025-10-28T06:20:35.047000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">جلسه با اقای صائمی برای بررسی گزارشی که برای انالیز مدل SSE نوشته بودند.</p>\r\n",
+              "created": "2025-10-29T09:49:10.617000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mohammad Roodbari",
+              "body": "<p dir=\"auto\">لطفا دقت مدل بعد از حذف داده هایی که مشکل داشتند هم ریپورت شود که ارزیابی دقیق تر باشد.</p>\r\n",
+              "created": "2025-11-02T12:08:32.877000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">فیدبک اقای رودباری اعمال شد و دقت ها اپدیت شدند.</p>\r\n",
+              "created": "2025-11-02T12:41:56.367000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mohammad Roodbari",
+              "body": "<p dir=\"auto\">مورد تایید است</p>\r\n",
+              "created": "2025-11-03T04:55:07.850000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 71700,
+          "total_time_spent_formatted": "19h 55m"
+        },
+        {
+          "issue_key": "DS-430",
+          "issue_summary": "As Sajjad data scientist, I want to read the model analysis for SSE model so that I can understand where the model performs well and where it has weaknesses",
+          "assignee": "Parisa Absavaran",
+          "reporter": "Navid Nouri",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": true,
+          "missing_fields": [],
+          "quality_score": 100.0,
+          "issues_found": [],
+          "created": "2025-03-01T08:10:15.903000+00:00",
+          "updated": "2025-11-03T04:55:16.747000+00:00",
+          "worklogs": [
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-09-16T07:29:00+00:00",
+              "comment": "<p dir=\"auto\">تلاش برای بالاآوردن ترایتون sse روی سرور 178. موفق نبود.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-09-16T11:28:00+00:00",
+              "comment": "<p dir=\"auto\">اجرای sse برروی دیتاست های تلفنی و یوتیوب</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-09-17T11:15:00+00:00",
+              "comment": "<p dir=\"auto\">اجرای مدل sse (جدید) برروی داده های بنچمارک</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-09-17T12:01:00+00:00",
+              "comment": "<p dir=\"auto\">بررسی یکی از فایل های تلفنی و خروجی sse متناظر آن.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-09-20T07:01:00+00:00",
+              "comment": "<p dir=\"auto\">تمامی ویس های تلفنی گوش داده شد و بررسی شد که ایا sse دچار خطا شده است یا خیر.</p>\r\n\r\n<p dir=\"auto\">در ادامه باید گزارشی در این زمینه تهیه شود.</p>\r\n\r\n<p dir=\"auto\">همچنین با مدل جدید هم باید داده های مصنوعی مجدد ران شوند.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "3h 30m",
+              "time_spent_seconds": 12600,
+              "started": "2025-09-20T11:33:00+00:00",
+              "comment": "<p dir=\"auto\">تحلیل های آماری دیتاهای مورد استفاده بدست آمد. (برای اینکار نیاز بود تا جیسون مربوط به هر پوشه تهیه گردد تا بتونم به کلاس مورد نظر AudioStatisticalAnalyzer بدم)<br>\r\nگزارش اولیه دیتاهای تافنی جمع آوری شده نوشته شد که نیاز به ویرایش دارد.</p>\r\n\r\n<p dir=\"auto\">بخش مقدمه گزارش نوشته شد.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-09-21T11:08:00+00:00",
+              "comment": "<p dir=\"auto\">نوشتن گزارش مربوط به داده ای تلفنی در kb</p>\r\n\r\n<p dir=\"auto\">مجدد ران گرفتن sse برروی داده های ترکیبی که باید نام گذاری هاش برای ارائه به مدل asr درست شود که اینکار بسیار زمان بر است چون الگوریتم مشخصی ندارد (مثل اینکه همه part1 ها بره تو پوشه اول)</p>\r\n\r\n<p dir=\"auto\">داده های یوتیوبی بررسی شد و فیدبک مد نظر به آقای صائمی داده شد.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-09-21T11:49:00+00:00",
+              "comment": "<p dir=\"auto\">بررسی فایل های خروجی sse و جداسازی برای ارائه به مدل asr (این امر ادامه دارد)</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "5h 25m",
+              "time_spent_seconds": 19500,
+              "started": "2025-09-23T11:49:00+00:00",
+              "comment": "<p dir=\"auto\">برای تهیه داده های sse صحبت هایی با اقای صائمی انجام شد.</p>\r\n\r\n<p dir=\"auto\">کدی برای انالیز یکسره sse و asr نوشته شد که به صورت end to end، WER صوت های خروجی sse بدست بیاد و outlierهای نهایی بدست بیاد و نمودارهای آن رسم بشه.</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "2h 20m",
+              "time_spent_seconds": 8400,
+              "started": "2025-09-24T08:46:00+00:00",
+              "comment": "<p dir=\"auto\">setup سرویس see و اجرای چند نمونه برروی آن</p>\r\n\r\n<p dir=\"auto\">متوجه شدم با پایلاینی که میخوام اجرا کنم بهتره از مدل استفاده کنم و به همین دلیل setup model رو انجام دادم.</p>\r\n\r\n<p dir=\"auto\">بررسی کارهایی که باید انجام بدم و road map پیش رو برای انالیز اتومات sse و در این زمینه نیز جلسه ای با آقایان رودباری و معصوم برگزار شد.</p>\r\n\r\n<p dir=\"auto\">در این جلسه چند مورد دیگه هم مطرح شد که آنالیز شود که قبلا براش پلن نشده بود:</p>\r\n\r\n<ul dir=\"auto\">\r\n\t<li>تحلیل روی شرایط مختلف overlap (4 سناریو بدون همپوشانی، همپوشانی کامل، همپوشانی از 20% اخر صوت و همپوشانی از 20% اول صوت به بعد)</li>\r\n\t<li>همچنین انالیز برروی داده های ترکیبی (زن-زن، مرد-زن و مرد-مرد) ،</li>\r\n\t<li>همچنین انالیز برروی داده های تولید شده جدید که گوینده تکراری نباشد (که برای این مورد نیاز به دسترسی به داده های deepmine و deepmine tel دارم که ببینم هر پوشه برای کدوم گوینده است)</li>\r\n</ul>\r\n\r\n<p dir=\"rtl\">همچنین مواردی از قبل بود که پلن شده بود:</p>\r\n\r\n<ul dir=\"rtl\">\r\n\t<li>تحلیل برروی decoding window size های متفاوت</li>\r\n\t<li>معیارهای sse در حین و بعد از train</li>\r\n\t<li>داده های یوتیوبی که قرار است آقای صائمی به من بدهند</li>\r\n\t<li>استفاده از sse و asr در انالیز sse برای اتومات کردن بیشتر این انالیز</li>\r\n</ul>\r\n\r\n<p dir=\"rtl\">با توجه به موارد مطرح شده به نظر می آید هم وقت تخمین زده شده برای انجام این تسک بیشتر شود و هم استوری پوینت در نظر گرفته شده. در فرصت نزدیک و مناسب این مطالب با آقای سمیعی مطرح می شود.</p>\r\n\r\n<p dir=\"rtl\">&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "2h 5m",
+              "time_spent_seconds": 7500,
+              "started": "2025-09-24T12:04:00+00:00",
+              "comment": "<p dir=\"auto\">کدی نوشته شد تا هم از asr استفاده کند و هم از see استفاده کند. هنوز تموم نشده و ارور میخورد نیاز هست که روش وقت گذاشته بشه.&nbsp;</p>\r\n\r\n<p dir=\"auto\">(بخش asr رو دارم ترکیبش با see مونده) احتمالا شنبه جدا هر کدومو به نتیجه برسونم بعد وصلش کنم چون همزمان با هم پیچیده میشه.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "4h 30m",
+              "time_spent_seconds": 16200,
+              "started": "2025-09-29T12:45:00+00:00",
+              "comment": "<p dir=\"auto\">نوشتن کدی که بتونه همزمان sse, asr, see رو روی فایل ها اجرا کنه و خروجی اشو ذخیره کنه</p>\r\n\r\n<p dir=\"auto\">یک سری ارور برای connection و طول صوت ها و مشکلات سرور و اینا خوردم که نیاز به برطرف کردن داشت</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "15m",
+              "time_spent_seconds": 900,
+              "started": "2025-10-07T09:15:00+00:00",
+              "comment": "<p dir=\"auto\">برگزاری جلسه با خانم خالقی در رابطه با روند انالیز sse با دیتای بدون لیبل.&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "1h 5m",
+              "time_spent_seconds": 3900,
+              "started": "2025-10-12T12:08:00+00:00",
+              "comment": "<p dir=\"auto\">در حال نوشتن کد مربوط به استفاده از مدل asr با توجه به خروجی های sse، برای انالیز مدل sse هستم. (بخش ابتدایی نوشته شد، WER محاسبه شده قسمت نتیجه گیری برای انتخاب روش تحلیل هنوز باقی مانده است)</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "4h 15m",
+              "time_spent_seconds": 15300,
+              "started": "2025-10-13T11:44:00+00:00",
+              "comment": "<p dir=\"auto\">کد بخش asr نوشته شد و با توجه به اینکه manifest&nbsp; وجود داشته باشد یا نداشته باشد، کار میکند؛</p>\r\n\r\n<p dir=\"auto\">ولی نیاز به اصلاح docstraing و باقی اصلاحات این چنینی دارد و بعد روی گیت پوش بشه.</p>\r\n\r\n<p dir=\"auto\">یکی از پوشه ها برای تست کد، اجرا گذاشته شد تا اگر کد باگی داره بدست بیارم.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-15T12:51:00+00:00",
+              "comment": "<p dir=\"auto\">با توجه به خروجی ای که از پایلاین بدست اومد، یک سری موارد نیاز به اصلاح داشتند؛ درنتیجه، اصلاح شدند.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "2h 15m",
+              "time_spent_seconds": 8100,
+              "started": "2025-10-15T12:53:00+00:00",
+              "comment": "<p dir=\"auto\">کد با توجه به اضافه شدن asr و همینطور max_duration برای see به صورت استاندارد نوشته شد. (refactor شد در اصل)</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-15T12:54:00+00:00",
+              "comment": "<p dir=\"auto\">یونیت تست ها و docstring ها با توجه به تغییرات جدید اپدیت شدند.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "20m",
+              "time_spent_seconds": 1200,
+              "started": "2025-10-15T13:13:00+00:00",
+              "comment": "<p dir=\"auto\">issue و merge request اپدیت شد و کد آماده ریویو قرار گرفته است.</p>\r\n\r\n<p dir=\"auto\">قبلا پایلاین با ده سمپل تست شده است؛ اما یکی از پوشه های اصلی (285 نمونه) با این پایلاین به اجرا گذاشته شده تا اگر مشکلی پیش اومد اصلاح کنم.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "15m",
+              "time_spent_seconds": 900,
+              "started": "2025-10-18T03:34:00+00:00",
+              "comment": "<p dir=\"auto\">پایپلاین به درستی برروی پوشه غیر تلفنی female-female با 20 درصد همپوشانی اجرا شد.</p>\r\n\r\n<p dir=\"auto\">همچنین پایپلاین برروی پوشه 80 درصد همپوشانی نیز در حال اجرا می باشد.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-10-18T11:27:00+00:00",
+              "comment": "<p dir=\"auto\">نتایج پوشه غیر تلفنی female-female برای هر 4 حالت بدست آمد.</p>\r\n\r\n<p dir=\"auto\">نتایج پوشه غیر تلفنی male-male نیز برای حالت همپوشانی کامل بدست آمد. در حالت بدون همپوشانی به یک اروری میخوره در مدل see به این صورت که گویا webrtcvad یکی از فایل هایی که sse خراب خروجی داده و خالی است رو به طور کامل قطع کرده در نتیجه ورودی see خالی است. این ارور باید حل شود.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-10-19T05:48:00+00:00",
+              "comment": "<p dir=\"auto\">با توجه به ارور دریافت شده یک سری تغییرات انجام دادم. پایلاین اجرا شده تا ببینم تغییرات مشکل رو حل کرد یا نه.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-10-19T11:17:00+00:00",
+              "comment": "<p dir=\"auto\">کد مربوط به چک کردن فایل های صوتی قبل از see اپدیت شد و در گیت پوش شد.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "1h 45m",
+              "time_spent_seconds": 6300,
+              "started": "2025-10-28T08:31:00+00:00",
+              "comment": "<p dir=\"auto\">اعمال برخی از نکات و فیدبک های دریافت شده از آقای محمدزاده برروی کد.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "3h 10m",
+              "time_spent_seconds": 11400,
+              "started": "2025-10-28T12:19:00+00:00",
+              "comment": "<p dir=\"auto\">اپدیت کد با توجه به فیدبک های آقای محمدزاده در گیت.</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "1h 40m",
+              "time_spent_seconds": 6000,
+              "started": "2025-10-29T05:09:00+00:00",
+              "comment": "<p dir=\"auto\">یونیت تست ها اپدیت شد و کد برروی گیت پوش شد. مشکلی در پایلاین در رابطه با بک اند وجود داره که در گروه دواپس گذاشته شد.</p>\r\n\r\n<p dir=\"auto\">کد آماده ریویو</p>\r\n"
+            },
+            {
+              "author": "Parisa Absavaran",
+              "time_spent": "15m",
+              "time_spent_seconds": 900,
+              "started": "2025-10-29T09:08:00+00:00",
+              "comment": "<p dir=\"auto\">مشکل پایلاین رو حل کردم و پایلاین به درستی پاس شد. کاورج 95%</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Parisa Absavaran",
+              "body": "<p dir=\"auto\">دیتاست تحویل گرفته شد. نام های دیتاست دارای spaceمی باشد و نیاز است که rename شود و با _ جایگزین شود.</p>\r\n\r\n<p dir=\"auto\">مدل sse روی سرور 178 بالا نیست روی سیستم خودم هم دسترسی ندارم.</p>\r\n",
+              "created": "2025-09-16T07:29:27.230000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">تلاش برای بالاآوردن ترایتون sse روی سرور 178. موفق نبود.</p>\r\n",
+              "created": "2025-09-16T07:30:17.973000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Parisa Absavaran",
+              "body": "<p dir=\"auto\">یک سری از دیتاهای تلفنی خالی است یا در حد 30 ثانیه است.</p>\r\n",
+              "created": "2025-09-16T07:32:45.890000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">اجرای sse برروی دیتاست های تلفنی و یوتیوب</p>\r\n",
+              "created": "2025-09-16T11:29:04.880000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Parisa Absavaran",
+              "body": "<p dir=\"auto\">&nbsp;برای آماده سازی مدل sse به image triton&nbsp;نیاز بود که روی سیستم خودم داشته باشم ولی به دلیل پایین بودن nexus و پروکسی، امکان انتقال دادن اون نبود حتی به صورت دستی همین دو ساعت زمان برد و در نهایت هم روی 178 اوردیمش بالا.</p>\r\n",
+              "created": "2025-09-17T06:52:16.727000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">اجرای مدل sse (جدید) برروی داده های بنچمارک</p>\r\n",
+              "created": "2025-09-17T11:16:30.023000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">بررسی یکی از فایل های تلفنی و خروجی sse متناظر آن.</p>\r\n",
+              "created": "2025-09-17T12:01:50.133000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">تمامی ویس های تلفنی گوش داده شد و بررسی شد که ایا sse دچار خطا شده است یا خیر.</p>\r\n\r\n<p dir=\"auto\">در ادامه باید گزارشی در این زمینه تهیه شود.</p>\r\n\r\n<p dir=\"auto\">همچنین با مدل جدید هم باید داده های مصنوعی مجدد ران شوند.</p>\r\n",
+              "created": "2025-09-20T07:01:55.187000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">تحلیل های آماری دیتاهای مورد استفاده بدست آمد. (برای اینکار نیاز بود تا جیسون مربوط به هر پوشه تهیه گردد تا بتونم به کلاس مورد نظر AudioStatisticalAnalyzer بدم)<br>\r\nگزارش اولیه دیتاهای تافنی جمع آوری شده نوشته شد که نیاز به ویرایش دارد.</p>\r\n\r\n<p dir=\"auto\">بخش مقدمه گزارش نوشته شد.</p>\r\n",
+              "created": "2025-09-20T11:35:14.537000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">نوشتن گزارش مربوط به داده ای تلفنی در kb</p>\r\n\r\n<p dir=\"auto\">مجدد ران گرفتن sse برروی داده های ترکیبی که باید نام گذاری هاش برای ارائه به مدل asr درست شود که اینکار بسیار زمان بر است چون الگوریتم مشخصی ندارد (مثل اینکه همه part1 ها بره تو پوشه اول)</p>\r\n\r\n<p dir=\"auto\">داده های یوتیوبی بررسی شد و فیدبک مد نظر به آقای صائمی داده شد.</p>\r\n",
+              "created": "2025-09-21T11:09:57.163000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">بررسی فایل های خروجی sse و جداسازی برای ارائه به مدل asr (این امر ادامه دارد)</p>\r\n",
+              "created": "2025-09-21T11:50:32.187000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Parisa Absavaran",
+              "body": "<p dir=\"auto\">انالیز داده های تلفنی انجام شده و در kb نوشته شده</p>\r\n\r\n<p dir=\"auto\">انالیز داده های ترکیبی مصنوعی با مدل قبلی sse انجام شده بود ولی مدل فعلیش هم نیازه و در حال انجامه</p>\r\n\r\n<p dir=\"auto\">انالیز داده های یوتیوبی شروع شده بود و متوجه خطا در داده های یوتیوبی شدم و به اقای صائمی فیدبک دادم. منتظر دریافت داده های یوتیوبی هستم تا مجدد انالیز اغاز گردد.</p>\r\n",
+              "created": "2025-09-21T11:55:18.957000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">برای تهیه داده های sse صحبت هایی با اقای صائمی انجام شد.</p>\r\n\r\n<p dir=\"auto\">کدی برای انالیز یکسره sse و asr نوشته شد که به صورت end to end، WER صوت های خروجی sse بدست بیاد و outlierهای نهایی بدست بیاد و نمودارهای آن رسم بشه.</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-09-23T11:52:37.437000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">setup سرویس see و اجرای چند نمونه برروی آن</p>\r\n\r\n<p dir=\"auto\">متوجه شدم با پایلاینی که میخوام اجرا کنم بهتره از مدل استفاده کنم و به همین دلیل setup model رو انجام دادم.</p>\r\n\r\n<p dir=\"auto\">بررسی کارهایی که باید انجام بدم و road map پیش رو برای انالیز اتومات sse و در این زمینه نیز جلسه ای با آقایان رودباری و معصوم برگزار شد.</p>\r\n\r\n<p dir=\"auto\">در این جلسه چند مورد دیگه هم مطرح شد که آنالیز شود که قبلا براش پلن نشده بود:</p>\r\n\r\n<ul dir=\"auto\">\r\n\t<li>تحلیل روی شرایط مختلف overlap (4 سناریو بدون همپوشانی، همپوشانی کامل، همپوشانی از 20% اخر صوت و همپوشانی از 20% اول صوت به بعد)</li>\r\n\t<li>همچنین انالیز برروی داده های ترکیبی (زن-زن، مرد-زن و مرد-مرد) ،</li>\r\n\t<li>همچنین انالیز برروی داده های تولید شده جدید که گوینده تکراری نباشد (که برای این مورد نیاز به دسترسی به داده های deepmine و deepmine tel دارم که ببینم هر پوشه برای کدوم گوینده است)</li>\r\n</ul>\r\n\r\n<p dir=\"rtl\">همچنین مواردی از قبل بود که پلن شده بود:</p>\r\n\r\n<ul dir=\"rtl\">\r\n\t<li>تحلیل برروی decoding window size های متفاوت</li>\r\n\t<li>معیارهای sse در حین و بعد از train</li>\r\n\t<li>داده های یوتیوبی که قرار است آقای صائمی به من بدهند</li>\r\n\t<li>استفاده از sse و asr در انالیز sse برای اتومات کردن بیشتر این انالیز</li>\r\n</ul>\r\n\r\n<p dir=\"rtl\">با توجه به موارد مطرح شده به نظر می آید هم وقت تخمین زده شده برای انجام این تسک بیشتر شود و هم استوری پوینت در نظر گرفته شده. در فرصت نزدیک و مناسب این مطالب با آقای سمیعی مطرح می شود.</p>\r\n\r\n<p dir=\"rtl\">&nbsp;</p>\r\n",
+              "created": "2025-09-24T08:54:54.900000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">کدی نوشته شد تا هم از asr استفاده کند و هم از see استفاده کند. هنوز تموم نشده و ارور میخورد نیاز هست که روش وقت گذاشته بشه.&nbsp;</p>\r\n\r\n<p dir=\"auto\">(بخش asr رو دارم ترکیبش با see مونده) احتمالا شنبه جدا هر کدومو به نتیجه برسونم بعد وصلش کنم چون همزمان با هم پیچیده میشه.</p>\r\n",
+              "created": "2025-09-24T12:06:28.930000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">نوشتن کدی که بتونه همزمان sse, asr, see رو روی فایل ها اجرا کنه و خروجی اشو ذخیره کنه</p>\r\n\r\n<p dir=\"auto\">یک سری ارور برای connection و طول صوت ها و مشکلات سرور و اینا خوردم که نیاز به برطرف کردن داشت</p>\r\n",
+              "created": "2025-09-29T12:47:04.887000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Parisa Absavaran",
+              "body": "<p dir=\"auto\">این تسک کدش تا حدی که دیتا داشتم نوشته شد ولی برای ارزیابی اساسی نیاز به داده های ترکیب شده (با معیارهایی که ذکر کردیم در ساب تسکش) داره و همچنین داده های یوتیوبی که اقای صائمی قراره برسونن. و بخش داده های تلفنی اش انجام شده.</p>\r\n",
+              "created": "2025-10-05T09:19:59.957000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">برگزاری جلسه با خانم خالقی در رابطه با روند انالیز sse با دیتای بدون لیبل.&nbsp;</p>\r\n",
+              "created": "2025-10-07T09:17:48.213000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">در حال نوشتن کد مربوط به استفاده از مدل asr با توجه به خروجی های sse، برای انالیز مدل sse هستم. (بخش ابتدایی نوشته شد، WER محاسبه شده قسمت نتیجه گیری برای انتخاب روش تحلیل هنوز باقی مانده است)</p>\r\n",
+              "created": "2025-10-12T12:10:22.640000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">کد بخش asr نوشته شد و با توجه به اینکه manifest&nbsp; وجود داشته باشد یا نداشته باشد، کار میکند؛</p>\r\n\r\n<p dir=\"auto\">ولی نیاز به اصلاح docstraing و باقی اصلاحات این چنینی دارد و بعد روی گیت پوش بشه.</p>\r\n",
+              "created": "2025-10-13T11:45:59.227000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">کد بخش asr نوشته شد و با توجه به اینکه manifest&nbsp; وجود داشته باشد یا نداشته باشد، کار میکند؛</p>\r\n\r\n<p dir=\"auto\">ولی نیاز به اصلاح docstraing و باقی اصلاحات این چنینی دارد و بعد روی گیت پوش بشه.</p>\r\n\r\n<p dir=\"auto\">یکی از پوشه ها برای تست کد، اجرا گذاشته شد تا اگر کد باگی داره بدست بیارم.</p>\r\n",
+              "created": "2025-10-13T11:48:35.380000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">با توجه به خروجی ای که از پایلاین بدست اومد، یک سری موارد نیاز به اصلاح داشتند؛ درنتیجه، اصلاح شدند.</p>\r\n",
+              "created": "2025-10-15T12:53:21.580000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">کد با توجه به اضافه شدن asr و همینطور max_duration برای see به صورت استاندارد نوشته شد. (refactor شد در اصل)</p>\r\n",
+              "created": "2025-10-15T12:54:25.257000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">یونیت تست ها و docstring ها با توجه به تغییرات جدید اپدیت شدند.</p>\r\n",
+              "created": "2025-10-15T12:55:09.220000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">issue و merge request اپدیت شد و کد آماده ریویو قرار گرفته است.</p>\r\n\r\n<p dir=\"auto\">قبلا پایلاین با ده سمپل تست شده است؛ اما یکی از پوشه های اصلی (285 نمونه) با این پایلاین به اجرا گذاشته شده تا اگر مشکلی پیش اومد اصلاح کنم.</p>\r\n",
+              "created": "2025-10-15T13:16:01+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">پایپلاین به درستی برروی پوشه غیر تلفنی female-female با 20 درصد همپوشانی اجرا شد.</p>\r\n\r\n<p dir=\"auto\">همچنین پایپلاین برروی پوشه 80 درصد همپوشانی نیز در حال اجرا می باشد.</p>\r\n",
+              "created": "2025-10-18T03:36:06.510000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">نتایج پوشه غیر تلفنی female-female برای هر 4 حالت بدست آمد.</p>\r\n\r\n<p dir=\"auto\">نتایج پوشه غیر تلفنی male-male نیز برای حالت همپوشانی کامل بدست آمد. در حالت بدون همپوشانی به یک اروری میخوره در مدل see به این صورت که گویا webrtcvad یکی از فایل هایی که sse خراب خروجی داده و خالی است رو به طور کامل قطع کرده در نتیجه ورودی see خالی است. این ارور باید حل شود.</p>\r\n",
+              "created": "2025-10-18T11:29:37.617000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">با توجه به ارور دریافت شده یک سری تغییرات انجام دادم. پایلاین اجرا شده تا ببینم تغییرات مشکل رو حل کرد یا نه.</p>\r\n",
+              "created": "2025-10-19T05:49:15.490000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">کد مربوط به چک کردن فایل های صوتی قبل از see اپدیت شد و در گیت پوش شد.</p>\r\n",
+              "created": "2025-10-19T11:17:46.800000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mohammad Roodbari",
+              "body": "<p dir=\"auto\">مورد تایید است</p>\r\n",
+              "created": "2025-10-20T04:25:27.553000+00:00",
+              "updated": null
+            },
+            {
+              "author": "MRM",
+              "body": "<p dir=\"auto\">The code for this task is the same as DS-941.</p>\r\n\r\n<p dir=\"auto\">The code is reviewed and comments are given on <a href=\"https://gitlab.bz91.ir/ai/voice-processing/sse/speech-seperation-model-analyzer/-/merge_requests/1\">gitlab</a>.</p>\r\n",
+              "created": "2025-10-27T09:35:01.810000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">اعمال برخی از نکات و فیدبک های دریافت شده از آقای محمدزاده برروی کد.</p>\r\n",
+              "created": "2025-10-28T08:31:35.523000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">اپدیت کد با توجه به فیدبک های آقای محمدزاده در گیت.</p>\r\n",
+              "created": "2025-10-28T12:20:44.170000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">یونیت تست ها اپدیت شد و کد برروی گیت پوش شد. مشکلی در پایلاین در رابطه با بک اند وجود داره که در گروه دواپس گذاشته شد.</p>\r\n\r\n<p dir=\"auto\">کد آماده ریویو</p>\r\n",
+              "created": "2025-10-29T05:10:49.563000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Parisa Absavaran:\n<p dir=\"auto\">مشکل پایلاین رو حل کردم و پایلاین به درستی پاس شد. کاورج 95%</p>\r\n",
+              "created": "2025-10-29T09:09:29.007000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "The linked issue - DS-906 has been resolved",
+              "created": "2025-11-02T11:35:43.357000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "The linked issue - DS-906 has been resolved",
+              "created": "2025-11-03T04:55:16.747000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 183900,
+          "total_time_spent_formatted": "51h 5m"
+        }
+      ],
+      "overall_quality_score": 95.71428571428571,
+      "total_time_spent": 439500,
+      "total_time_spent_formatted": "122h 5m"
+    }
+  ]
+}

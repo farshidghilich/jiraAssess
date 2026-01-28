@@ -1,0 +1,3 @@
+﻿کاربر,کلید تسک,عنوان تسک,وضعیت,اولویت,امتیاز کیفیت,توضیحات دارد,DoD دارد,Reviewer دارد,Acceptance Criteria دارد,فیلدهای گمشده,مشکلات
+Isar Afzali,PLT-976,Define evaluation task for new Devops ,To Do,Medium,20.0,خیر,خیر,بله,خیر,"Description, Definition of Done, Acceptance Criteria",Description is missing or too short | Definition of Done (DoD) is not specified | Acceptance Criteria is not specified
+Isar Afzali,PLT-975,repair-sp-41,In Progress,Medium,0.0,خیر,خیر,خیر,خیر,"Description, Definition of Done, Reviewer, Acceptance Criteria",Description is missing or too short | Definition of Done (DoD) is not specified | Reviewer is not assigned | Acceptance Criteria is not specified

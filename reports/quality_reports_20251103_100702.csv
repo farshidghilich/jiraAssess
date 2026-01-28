@@ -1,0 +1,15 @@
+﻿کاربر,کلید تسک,عنوان تسک,وضعیت,اولویت,امتیاز کیفیت,توضیحات دارد,DoD دارد,Reviewer دارد,Acceptance Criteria دارد,فیلدهای گمشده,مشکلات
+Farshid GhelichKhani,PLT-1057,Implement Refresh Token Handling in Frontend ,In Review,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Farshid GhelichKhani,PLT-1055,"Inference ATS Output for Mr. Sayyadi's Word File at Three Levels (Low, Medium, High)",To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Farshid GhelichKhani,PLT-949,Build a Report: “Team members Blocked Time and why” ,In Progress,High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Farshid GhelichKhani,PLT-948,portal BugFix,In Review,Highest,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Farshid GhelichKhani,PLT-946,Modify SCT service frontend UI in Portal,Done,High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Farshid GhelichKhani,PLT-921,Design and Implement JWT Expiration & Refresh Token Mechanism(portal backend),In Review,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Farshid GhelichKhani,PLT-896,implement IFC module backend ,To Do,Low,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Farshid GhelichKhani,PLT-895,implement IFC module frontend,To Do,Low,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Farshid GhelichKhani,PLT-894,implement ATT module backend,To Do,High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Farshid GhelichKhani,PLT-893,implement ATT module frontend,To Do,High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Farshid GhelichKhani,PLT-891,"As a potential customer, I want to enter text in a source language and select a target language, so that the system translates my text accurately and fluently into the desired language.(ATT)",To Do,High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Farshid GhelichKhani,PLT-890,"As a potential customer, I want to input my informal Persian (colloquial/chat text), so that the system automatically converts it into formal written Persian.(IFC)",To Do,Low,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Farshid GhelichKhani,PLT-875,create initial design and ui ,To Do,Very High,70.0,بله,بله,خیر,خیر,"Reviewer, Acceptance Criteria",Reviewer is not assigned | Acceptance Criteria is not specified
+Farshid GhelichKhani,PLT-738,Performing HR tasks,In Progress,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified

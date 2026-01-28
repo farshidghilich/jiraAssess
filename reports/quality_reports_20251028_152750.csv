@@ -1,0 +1,7 @@
+﻿کاربر,کلید تسک,عنوان تسک,وضعیت,اولویت,امتیاز کیفیت,توضیحات دارد,DoD دارد,Reviewer دارد,Acceptance Criteria دارد,فیلدهای گمشده,مشکلات
+Amir Hossein Masoum,DS-998,solve problem of asr module version 1.10.1,In Review,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Amir Hossein Masoum,DS-988,Backlog Grooming - masoum,Done,Medium,40.0,بله,خیر,خیر,خیر,"Definition of Done, Reviewer, Acceptance Criteria",Definition of Done (DoD) is not specified | Reviewer is not assigned | Acceptance Criteria is not specified
+Amir Hossein Masoum,DS-984,research about improvment of sct service and find new applicable,To Do,Low,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Amir Hossein Masoum,DS-983,daily study,To Do,Medium,0.0,خیر,خیر,خیر,خیر,"Description, Definition of Done, Reviewer, Acceptance Criteria",Description is missing or too short | Definition of Done (DoD) is not specified | Reviewer is not assigned | Acceptance Criteria is not specified
+Amir Hossein Masoum,DS-982,"as a sajad data scientist i want to implement new version of  sct module, so that i can get meeting minutes from speech files",To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Amir Hossein Masoum,DS-967,"as a sajad data scientist i want to implement minutes extractor module, so that i can get the informations of my meeting",In Progress,Very High,70.0,بله,بله,خیر,خیر,"Reviewer, Acceptance Criteria",Reviewer is not assigned | Acceptance Criteria is not specified

@@ -1,0 +1,21 @@
+﻿کاربر,کلید تسک,عنوان تسک,وضعیت,اولویت,امتیاز کیفیت,توضیحات دارد,DoD دارد,Reviewer دارد,Acceptance Criteria دارد,فیلدهای گمشده,مشکلات
+Mohammad Farahani,PLT-1302,پیگیری تحویل انسیبل,To Do,High,20.0,خیر,خیر,بله,خیر,"Description, Definition of Done, Acceptance Criteria",Description is missing or too short | Definition of Done (DoD) is not specified | Acceptance Criteria is not specified
+Mohammad Farahani,PLT-1299,بهبود داکر کامپوز در dynamic packaging,To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Mohammad Farahani,PLT-1296,پیگیری مشکل کار نکردن ترایتون بر روی مدل‌های onnx,To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Mohammad Farahani,PLT-1290,تعمیر و نگهداری MLOps - اسپرینت 48,In Progress,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Mohammad Farahani,PLT-1282,استقرار APISIX به ماشین 4060 دادمان جهت تست ناظران,In Progress,Very High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Mohammad Farahani,PLT-1280,بررسی سند نوشته شده,Done,Highest,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Mohammad Farahani,PLT-1276,اضافه کردن داکیومنت (طراحی زیرساخت سامانه سجاد) به استقرار و پیکربندی,In Review,Highest,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Mohammad Farahani,PLT-1274,اضافه کردن داکیومنت (ساختار پیشنهادی برای زیرساخت و پلتفرم هوش مصنوعی) به استقرار و پیکربندی,In Review,Highest,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Mohammad Farahani,PLT-1272,اضافه کردن داکیومنت ETL به استقرار و پیکربندی,In Review,Highest,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Mohammad Farahani,PLT-1270,آپدیت استفاده از سرویس‌های یادگیری ماشین,In Review,Highest,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Mohammad Farahani,PLT-1269,آپدیت سند استقرار سرویس‌ها به صورت داکری,In Review,Highest,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Mohammad Farahani,PLT-1228,مرور مستندات پلتفرم سجاد,In Review,High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Mohammad Farahani,PLT-1147,جایگزینی ماژول شناسایی ویژگی‌های چهره با نسخه قبلی,Done,Very High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Mohammad Farahani,PLT-1145,اضافه کردن سرویس‌های متنی جدید به سرور امین,Done,Highest,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Mohammad Farahani,PLT-1107,آماده‌سازی مستندات مربوط به استقرار میکروسرویس‌ها,In Review,Very High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Mohammad Farahani,PLT-1106,پیگیری ارائه نسخه جدید پورتال روی سرور امین,To Do,Highest,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Mohammad Farahani,PLT-1087,اضافه کردن سرویس Gateway به پروژه Dynamic Packaging,To Do,High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Mohammad Farahani,PLT-1084,تست sonarQube روی پروژه Dynamic Packaging,In Review,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Mohammad Farahani,PLT-1083,اضافه کردن SonarQube به عنوان یک مرحله جدید به CI/CD,In Review,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Mohammad Farahani,PLT-1029,آماده‌سازی بسته‌ مربوط به نسخه جدید میکروسرویس‌های سجاد,In Progress,Very High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified

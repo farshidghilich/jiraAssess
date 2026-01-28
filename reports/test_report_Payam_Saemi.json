@@ -1,0 +1,2804 @@
+[
+  {
+    "issue_key": "DS-980",
+    "issue_summary": "Split - As Sajjad data scientist, I want to read the model analysis for SSE model so that I can understand where the model performs well and where it has weaknesses",
+    "assignee": "Payam Saemi",
+    "reporter": "Parisa Absavaran",
+    "status": "To Do",
+    "priority": "High",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": true,
+    "has_acceptance_criteria": true,
+    "missing_fields": [],
+    "quality_score": 100.0,
+    "issues_found": [],
+    "created": "2025-10-19 11:52:49.137000+00:00",
+    "updated": "2025-10-26 12:14:25.513000+00:00"
+  },
+  {
+    "issue_key": "DS-976",
+    "issue_summary": "Correction of Persian documents of Sajjad",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "In Progress",
+    "priority": "Very High",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": true,
+    "has_acceptance_criteria": true,
+    "missing_fields": [],
+    "quality_score": 100.0,
+    "issues_found": [],
+    "created": "2025-10-19 11:22:50.577000+00:00",
+    "updated": "2025-10-26 12:13:40.793000+00:00"
+  },
+  {
+    "issue_key": "DS-966",
+    "issue_summary": "review sajad documents",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "Done",
+    "priority": "Highest",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": true,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Acceptance Criteria"
+    ],
+    "quality_score": 90.0,
+    "issues_found": [
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-10-13 12:49:07.563000+00:00",
+    "updated": "2025-10-20 05:09:47.497000+00:00"
+  },
+  {
+    "issue_key": "DS-947",
+    "issue_summary": "Backlog Grooming- saemi",
+    "assignee": "Payam Saemi",
+    "reporter": "Parisa Absavaran",
+    "status": "Done",
+    "priority": "Medium",
+    "has_description": false,
+    "has_dod": false,
+    "has_reviewer": true,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Description",
+      "Definition of Done",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 20.0,
+    "issues_found": [
+      "توضیحات (Description) وجود ندارد یا بسیار کوتاه است",
+      "تعریف انجام شده (DoD) مشخص نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-10-06 12:14:36.237000+00:00",
+    "updated": "2025-10-19 07:14:57.473000+00:00"
+  },
+  {
+    "issue_key": "DS-919",
+    "issue_summary": "create Data Engineering slides in powerpoint for meeting",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "Done",
+    "priority": "Highest",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": true,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Acceptance Criteria"
+    ],
+    "quality_score": 90.0,
+    "issues_found": [
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-10-06 04:37:01.920000+00:00",
+    "updated": "2025-10-06 05:46:02.193000+00:00"
+  },
+  {
+    "issue_key": "DS-904",
+    "issue_summary": "Backlog Grooming - payam",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "Done",
+    "priority": "Medium",
+    "has_description": false,
+    "has_dod": false,
+    "has_reviewer": false,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Description",
+      "Definition of Done",
+      "Reviewer",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 0.0,
+    "issues_found": [
+      "توضیحات (Description) وجود ندارد یا بسیار کوتاه است",
+      "تعریف انجام شده (DoD) مشخص نشده است",
+      "بازبین (Reviewer) تعیین نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-09-22 12:19:07.227000+00:00",
+    "updated": "2025-09-28 07:32:24.743000+00:00"
+  },
+  {
+    "issue_key": "DS-891",
+    "issue_summary": "Evaluation and analysis of collected SEC Data",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "To Do",
+    "priority": "High",
+    "has_description": true,
+    "has_dod": false,
+    "has_reviewer": true,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Definition of Done",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 60.0,
+    "issues_found": [
+      "تعریف انجام شده (DoD) مشخص نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-09-22 11:17:09.753000+00:00",
+    "updated": "2025-10-20 11:17:48.173000+00:00"
+  },
+  {
+    "issue_key": "DS-890",
+    "issue_summary": "Collect - Download SEC",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "Done",
+    "priority": "High",
+    "has_description": true,
+    "has_dod": false,
+    "has_reviewer": true,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Definition of Done",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 60.0,
+    "issues_found": [
+      "تعریف انجام شده (DoD) مشخص نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-09-22 11:15:45.010000+00:00",
+    "updated": "2025-10-06 08:03:57.547000+00:00"
+  },
+  {
+    "issue_key": "DS-889",
+    "issue_summary": "Evaluation and analysis of collected SSE data",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "Done",
+    "priority": "Very High",
+    "has_description": true,
+    "has_dod": false,
+    "has_reviewer": true,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Definition of Done",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 60.0,
+    "issues_found": [
+      "تعریف انجام شده (DoD) مشخص نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-09-22 11:14:45.450000+00:00",
+    "updated": "2025-10-06 08:05:49.787000+00:00"
+  },
+  {
+    "issue_key": "DS-887",
+    "issue_summary": "Collect - Download SSE Data",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "Done",
+    "priority": "Very High",
+    "has_description": true,
+    "has_dod": false,
+    "has_reviewer": true,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Definition of Done",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 60.0,
+    "issues_found": [
+      "تعریف انجام شده (DoD) مشخص نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-09-22 11:11:21.550000+00:00",
+    "updated": "2025-10-06 08:04:01.423000+00:00"
+  },
+  {
+    "issue_key": "DS-824",
+    "issue_summary": "evaluating tagger",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "To Do",
+    "priority": "Medium",
+    "has_description": true,
+    "has_dod": false,
+    "has_reviewer": true,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Definition of Done",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 60.0,
+    "issues_found": [
+      "تعریف انجام شده (DoD) مشخص نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-09-08 06:48:34.220000+00:00",
+    "updated": "2025-09-22 11:08:19.150000+00:00"
+  },
+  {
+    "issue_key": "DS-823",
+    "issue_summary": "Collecting emotion recognition data",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "To Do",
+    "priority": "Medium",
+    "has_description": true,
+    "has_dod": false,
+    "has_reviewer": true,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Definition of Done",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 60.0,
+    "issues_found": [
+      "تعریف انجام شده (DoD) مشخص نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-09-08 06:46:55.873000+00:00",
+    "updated": "2025-09-22 11:08:19.093000+00:00"
+  },
+  {
+    "issue_key": "DS-771",
+    "issue_summary": "Implement ETL generator code ",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "Done",
+    "priority": "Medium",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": true,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Acceptance Criteria"
+    ],
+    "quality_score": 90.0,
+    "issues_found": [
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-08-11 10:53:27.547000+00:00",
+    "updated": "2025-10-06 05:26:13.180000+00:00"
+  },
+  {
+    "issue_key": "DS-768",
+    "issue_summary": "onboard new tagger/intern",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "Done",
+    "priority": "Medium",
+    "has_description": false,
+    "has_dod": false,
+    "has_reviewer": false,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Description",
+      "Definition of Done",
+      "Reviewer",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 0.0,
+    "issues_found": [
+      "توضیحات (Description) وجود ندارد یا بسیار کوتاه است",
+      "تعریف انجام شده (DoD) مشخص نشده است",
+      "بازبین (Reviewer) تعیین نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-08-11 10:11:21.600000+00:00",
+    "updated": "2025-09-07 21:47:26.837000+00:00"
+  },
+  {
+    "issue_key": "DS-761",
+    "issue_summary": "Writing a document on how to name Minio datasets",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "In Review",
+    "priority": "Medium",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": true,
+    "has_acceptance_criteria": true,
+    "missing_fields": [],
+    "quality_score": 100.0,
+    "issues_found": [],
+    "created": "2025-08-11 07:13:18.893000+00:00",
+    "updated": "2025-10-26 12:11:48.657000+00:00"
+  },
+  {
+    "issue_key": "DS-754",
+    "issue_summary": "Backlog Grooming - Sprint 36",
+    "assignee": "Payam Saemi",
+    "reporter": "MRM",
+    "status": "Done",
+    "priority": "Medium",
+    "has_description": false,
+    "has_dod": false,
+    "has_reviewer": false,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Description",
+      "Definition of Done",
+      "Reviewer",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 0.0,
+    "issues_found": [
+      "توضیحات (Description) وجود ندارد یا بسیار کوتاه است",
+      "تعریف انجام شده (DoD) مشخص نشده است",
+      "بازبین (Reviewer) تعیین نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-08-03 06:43:47.183000+00:00",
+    "updated": "2025-08-11 04:35:27.987000+00:00"
+  },
+  {
+    "issue_key": "DS-744",
+    "issue_summary": "documenting new naming format of minio",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "To Do",
+    "priority": "Medium",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": false,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Reviewer",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 70.0,
+    "issues_found": [
+      "بازبین (Reviewer) تعیین نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-07-29 04:03:40.473000+00:00",
+    "updated": "2025-08-11 07:25:48.640000+00:00"
+  },
+  {
+    "issue_key": "DS-743",
+    "issue_summary": "As a data engineer, I want to implement ETL so that I can change the names and naming formats of datasets in Minio with high efficiency and speed.",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "To Do",
+    "priority": "Medium",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": false,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Reviewer",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 70.0,
+    "issues_found": [
+      "بازبین (Reviewer) تعیین نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-07-29 04:01:27.677000+00:00",
+    "updated": "2025-08-11 07:25:17.190000+00:00"
+  },
+  {
+    "issue_key": "DS-742",
+    "issue_summary": "Impelement Load code to organize Minio",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "To Do",
+    "priority": "Medium",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": false,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Reviewer",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 70.0,
+    "issues_found": [
+      "بازبین (Reviewer) تعیین نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-07-29 03:57:31.993000+00:00",
+    "updated": "2025-08-11 07:24:40.207000+00:00"
+  },
+  {
+    "issue_key": "DS-741",
+    "issue_summary": "Impelement Transformation code to organize Minio",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "To Do",
+    "priority": "Medium",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": false,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Reviewer",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 70.0,
+    "issues_found": [
+      "بازبین (Reviewer) تعیین نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-07-29 03:57:03.117000+00:00",
+    "updated": "2025-08-11 07:24:10.863000+00:00"
+  },
+  {
+    "issue_key": "DS-740",
+    "issue_summary": "Impelement Extraction code to organize Minio",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "To Do",
+    "priority": "Medium",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": false,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Reviewer",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 70.0,
+    "issues_found": [
+      "بازبین (Reviewer) تعیین نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-07-29 03:55:01.750000+00:00",
+    "updated": "2025-08-11 07:21:04.763000+00:00"
+  },
+  {
+    "issue_key": "DS-739",
+    "issue_summary": "final meeting about standard naming for datasets",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "To Do",
+    "priority": "Medium",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": false,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Reviewer",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 70.0,
+    "issues_found": [
+      "بازبین (Reviewer) تعیین نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-07-29 03:51:14.637000+00:00",
+    "updated": "2025-08-11 07:26:06.477000+00:00"
+  },
+  {
+    "issue_key": "DS-738",
+    "issue_summary": "Data: Establish a Standard Naming Convention for All Datasets",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "To Do",
+    "priority": "Medium",
+    "has_description": false,
+    "has_dod": true,
+    "has_reviewer": false,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Description",
+      "Reviewer",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 30.0,
+    "issues_found": [
+      "توضیحات (Description) وجود ندارد یا بسیار کوتاه است",
+      "بازبین (Reviewer) تعیین نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-07-29 03:43:05.357000+00:00",
+    "updated": "2025-10-20 06:03:58.087000+00:00"
+  },
+  {
+    "issue_key": "DS-713",
+    "issue_summary": "presentation meeting - saemi",
+    "assignee": "Payam Saemi",
+    "reporter": "Mohammad Roodbari",
+    "status": "Done",
+    "priority": "Medium",
+    "has_description": false,
+    "has_dod": false,
+    "has_reviewer": false,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Description",
+      "Definition of Done",
+      "Reviewer",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 0.0,
+    "issues_found": [
+      "توضیحات (Description) وجود ندارد یا بسیار کوتاه است",
+      "تعریف انجام شده (DoD) مشخص نشده است",
+      "بازبین (Reviewer) تعیین نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-07-14 07:20:08.070000+00:00",
+    "updated": "2025-07-26 08:01:15.553000+00:00"
+  },
+  {
+    "issue_key": "DS-692",
+    "issue_summary": "As a data scientist,I want to train an emotion recognition model using the SEC dataset,So that the system can automatically detect emotional states (e.g., happy, sad, angry) from speech recordings.",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "To Do",
+    "priority": "High",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": true,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Acceptance Criteria"
+    ],
+    "quality_score": 90.0,
+    "issues_found": [
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-06-30 07:59:22.540000+00:00",
+    "updated": "2025-10-20 11:17:48.063000+00:00"
+  },
+  {
+    "issue_key": "DS-691",
+    "issue_summary": "Data: SEC Dataset",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "In Progress",
+    "priority": "Medium",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": false,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Reviewer",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 70.0,
+    "issues_found": [
+      "بازبین (Reviewer) تعیین نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-06-30 07:54:10.583000+00:00",
+    "updated": "2025-10-20 06:03:57.087000+00:00"
+  },
+  {
+    "issue_key": "DS-674",
+    "issue_summary": "Review Mr. Mohamadian and Mr. Dezhankar",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "Done",
+    "priority": "Medium",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": false,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Reviewer",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 70.0,
+    "issues_found": [
+      "بازبین (Reviewer) تعیین نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-06-02 09:36:44.677000+00:00",
+    "updated": "2025-06-11 09:10:19.200000+00:00"
+  },
+  {
+    "issue_key": "DS-673",
+    "issue_summary": "meeting with Mr. Samiei about how to fix gcc",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "Done",
+    "priority": "Very High",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": false,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Reviewer",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 70.0,
+    "issues_found": [
+      "بازبین (Reviewer) تعیین نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-06-02 09:10:10.120000+00:00",
+    "updated": "2025-06-30 04:08:36.517000+00:00"
+  },
+  {
+    "issue_key": "DS-672",
+    "issue_summary": "solving fasttext language detection model installation",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "To Do",
+    "priority": "Very High",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": false,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Reviewer",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 70.0,
+    "issues_found": [
+      "بازبین (Reviewer) تعیین نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-06-02 09:04:45.483000+00:00",
+    "updated": "2025-07-28 11:51:47.987000+00:00"
+  },
+  {
+    "issue_key": "DS-663",
+    "issue_summary": "attending meeting - Saemi",
+    "assignee": "Payam Saemi",
+    "reporter": "Yaser Fathi",
+    "status": "Done",
+    "priority": "Medium",
+    "has_description": false,
+    "has_dod": false,
+    "has_reviewer": false,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Description",
+      "Definition of Done",
+      "Reviewer",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 0.0,
+    "issues_found": [
+      "توضیحات (Description) وجود ندارد یا بسیار کوتاه است",
+      "تعریف انجام شده (DoD) مشخص نشده است",
+      "بازبین (Reviewer) تعیین نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-06-01 11:08:34.533000+00:00",
+    "updated": "2025-06-11 09:07:31.600000+00:00"
+  },
+  {
+    "issue_key": "DS-626",
+    "issue_summary": "meeting about analyze pipeline",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "Done",
+    "priority": "Medium",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": false,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Reviewer",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 70.0,
+    "issues_found": [
+      "بازبین (Reviewer) تعیین نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-05-18 12:10:47.097000+00:00",
+    "updated": "2025-07-14 04:10:29.250000+00:00"
+  },
+  {
+    "issue_key": "DS-589",
+    "issue_summary": "Documenting Datasets in Minio",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "To Do",
+    "priority": "Highest",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": true,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Acceptance Criteria"
+    ],
+    "quality_score": 90.0,
+    "issues_found": [
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-05-03 06:28:16.167000+00:00",
+    "updated": "2025-10-20 05:52:02.370000+00:00"
+  },
+  {
+    "issue_key": "DS-586",
+    "issue_summary": "Preparing DataSet Template",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "To Do",
+    "priority": "Medium",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": true,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Acceptance Criteria"
+    ],
+    "quality_score": 90.0,
+    "issues_found": [
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-04-27 11:38:46.857000+00:00",
+    "updated": "2025-05-04 06:38:26.133000+00:00"
+  },
+  {
+    "issue_key": "DS-585",
+    "issue_summary": "Documenting Dataset Preparation Process",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "Done",
+    "priority": "Highest",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": true,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Acceptance Criteria"
+    ],
+    "quality_score": 90.0,
+    "issues_found": [
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-04-27 10:29:00.697000+00:00",
+    "updated": "2025-07-27 20:40:20.657000+00:00"
+  },
+  {
+    "issue_key": "DS-584",
+    "issue_summary": "Documenting Dataset Preparation Tools",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "Done",
+    "priority": "Highest",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": true,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Acceptance Criteria"
+    ],
+    "quality_score": 90.0,
+    "issues_found": [
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-04-27 10:25:24.927000+00:00",
+    "updated": "2025-07-28 05:43:33.047000+00:00"
+  },
+  {
+    "issue_key": "DS-581",
+    "issue_summary": "As Sajad Data Scientist i want to evaluate model using SSR dataset so that prepare SSR model report ",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "To Do",
+    "priority": "Medium",
+    "has_description": false,
+    "has_dod": false,
+    "has_reviewer": true,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Description",
+      "Definition of Done",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 20.0,
+    "issues_found": [
+      "توضیحات (Description) وجود ندارد یا بسیار کوتاه است",
+      "تعریف انجام شده (DoD) مشخص نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-04-26 08:53:38.570000+00:00",
+    "updated": "2025-04-26 08:53:38.570000+00:00"
+  },
+  {
+    "issue_key": "DS-580",
+    "issue_summary": "As Sajad Data Scientist I want to evaluate model using SSE dataset so that prepare SSE model report ",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "In Progress",
+    "priority": "Very High",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": true,
+    "has_acceptance_criteria": true,
+    "missing_fields": [],
+    "quality_score": 100.0,
+    "issues_found": [],
+    "created": "2025-04-26 08:52:58.710000+00:00",
+    "updated": "2025-10-26 12:12:54.613000+00:00"
+  },
+  {
+    "issue_key": "DS-579",
+    "issue_summary": "As Sajad Data Scientist i want to evaluate model using SEN dataset so that prepare SEN model report ",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "Done",
+    "priority": "Medium",
+    "has_description": false,
+    "has_dod": false,
+    "has_reviewer": true,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Description",
+      "Definition of Done",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 20.0,
+    "issues_found": [
+      "توضیحات (Description) وجود ندارد یا بسیار کوتاه است",
+      "تعریف انجام شده (DoD) مشخص نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-04-26 08:52:33.483000+00:00",
+    "updated": "2025-05-10 08:09:15.327000+00:00"
+  },
+  {
+    "issue_key": "DS-576",
+    "issue_summary": "As Sajjad Data Scientist, I want to train a Face Character Feature Recognition model so that I can accurately extract and analyze distinct facial attributes such as age, gender, emotions, and other defining features",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "To Do",
+    "priority": "Medium",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": true,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Acceptance Criteria"
+    ],
+    "quality_score": 90.0,
+    "issues_found": [
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-04-26 08:35:55.910000+00:00",
+    "updated": "2025-05-10 07:38:44.203000+00:00"
+  },
+  {
+    "issue_key": "DS-568",
+    "issue_summary": "As a Sajjad Data Scientist, I want to have a benchmark dataset so that I can evaluate the unlimited-length summarization module",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "To Do",
+    "priority": "Medium",
+    "has_description": false,
+    "has_dod": false,
+    "has_reviewer": true,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Description",
+      "Definition of Done",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 20.0,
+    "issues_found": [
+      "توضیحات (Description) وجود ندارد یا بسیار کوتاه است",
+      "تعریف انجام شده (DoD) مشخص نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-04-26 08:21:17.003000+00:00",
+    "updated": "2025-04-26 08:21:25.687000+00:00"
+  },
+  {
+    "issue_key": "DS-546",
+    "issue_summary": "Diagram design for ETL pipeline",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "Done",
+    "priority": "Highest",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": true,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Acceptance Criteria"
+    ],
+    "quality_score": 90.0,
+    "issues_found": [
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-04-20 10:47:53.713000+00:00",
+    "updated": "2025-05-03 12:50:11.977000+00:00"
+  },
+  {
+    "issue_key": "DS-543",
+    "issue_summary": "Data: unlimited-lengh summarization",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "To Do",
+    "priority": "Medium",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": false,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Reviewer",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 70.0,
+    "issues_found": [
+      "بازبین (Reviewer) تعیین نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-04-20 10:39:05.097000+00:00",
+    "updated": "2025-10-20 06:03:56.673000+00:00"
+  },
+  {
+    "issue_key": "DS-541",
+    "issue_summary": "attendance",
+    "assignee": "Payam Saemi",
+    "reporter": "Navid Nouri",
+    "status": "Done",
+    "priority": "Medium",
+    "has_description": false,
+    "has_dod": false,
+    "has_reviewer": false,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Description",
+      "Definition of Done",
+      "Reviewer",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 0.0,
+    "issues_found": [
+      "توضیحات (Description) وجود ندارد یا بسیار کوتاه است",
+      "تعریف انجام شده (DoD) مشخص نشده است",
+      "بازبین (Reviewer) تعیین نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-04-20 10:34:24.683000+00:00",
+    "updated": "2025-05-04 06:26:56.487000+00:00"
+  },
+  {
+    "issue_key": "DS-536",
+    "issue_summary": "Review of Python libraries for language recognition",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "Done",
+    "priority": "High",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": true,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Acceptance Criteria"
+    ],
+    "quality_score": 90.0,
+    "issues_found": [
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-04-20 10:30:30.473000+00:00",
+    "updated": "2025-05-31 06:46:43.160000+00:00"
+  },
+  {
+    "issue_key": "DS-534",
+    "issue_summary": "Research on the availability of data sources for the summarization dataset",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "Done",
+    "priority": "Very High",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": true,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Acceptance Criteria"
+    ],
+    "quality_score": 90.0,
+    "issues_found": [
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-04-20 10:25:44.957000+00:00",
+    "updated": "2025-05-31 07:21:25.867000+00:00"
+  },
+  {
+    "issue_key": "DS-529",
+    "issue_summary": "Review of prefect policies and mechanisms regarding flow and task failures",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "Done",
+    "priority": "Medium",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": true,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Acceptance Criteria"
+    ],
+    "quality_score": 90.0,
+    "issues_found": [
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-04-20 10:20:18.367000+00:00",
+    "updated": "2025-10-19 12:19:32.487000+00:00"
+  },
+  {
+    "issue_key": "DS-525",
+    "issue_summary": "Grooming",
+    "assignee": "Payam Saemi",
+    "reporter": "Navid Nouri",
+    "status": "Done",
+    "priority": "Medium",
+    "has_description": false,
+    "has_dod": false,
+    "has_reviewer": false,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Description",
+      "Definition of Done",
+      "Reviewer",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 0.0,
+    "issues_found": [
+      "توضیحات (Description) وجود ندارد یا بسیار کوتاه است",
+      "تعریف انجام شده (DoD) مشخص نشده است",
+      "بازبین (Reviewer) تعیین نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-04-20 10:17:32.463000+00:00",
+    "updated": "2025-04-26 08:48:33.063000+00:00"
+  },
+  {
+    "issue_key": "DS-497",
+    "issue_summary": "Data: Establish a Standard Naming Convention for All Datasets",
+    "assignee": "Payam Saemi",
+    "reporter": "MRM",
+    "status": "Done",
+    "priority": "Very High",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": true,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Acceptance Criteria"
+    ],
+    "quality_score": 90.0,
+    "issues_found": [
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-04-08 06:19:29.160000+00:00",
+    "updated": "2025-08-11 04:25:50.317000+00:00"
+  },
+  {
+    "issue_key": "DS-493",
+    "issue_summary": "Attend the mitting ",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "Done",
+    "priority": "Medium",
+    "has_description": false,
+    "has_dod": false,
+    "has_reviewer": false,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Description",
+      "Definition of Done",
+      "Reviewer",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 0.0,
+    "issues_found": [
+      "توضیحات (Description) وجود ندارد یا بسیار کوتاه است",
+      "تعریف انجام شده (DoD) مشخص نشده است",
+      "بازبین (Reviewer) تعیین نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-04-06 11:47:09.017000+00:00",
+    "updated": "2025-04-14 06:11:20.247000+00:00"
+  },
+  {
+    "issue_key": "DS-492",
+    "issue_summary": "Fill KB - payam",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "Done",
+    "priority": "Medium",
+    "has_description": false,
+    "has_dod": false,
+    "has_reviewer": true,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Description",
+      "Definition of Done",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 20.0,
+    "issues_found": [
+      "توضیحات (Description) وجود ندارد یا بسیار کوتاه است",
+      "تعریف انجام شده (DoD) مشخص نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-04-06 11:46:11.820000+00:00",
+    "updated": "2025-04-20 06:34:16.403000+00:00"
+  },
+  {
+    "issue_key": "DS-482",
+    "issue_summary": "As a Data Engineer, I want to implement an ETL pipeline so that I can prepare the lexicon dataset in a consistent and accurate manner.",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "To Do",
+    "priority": "Medium",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": true,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Acceptance Criteria"
+    ],
+    "quality_score": 90.0,
+    "issues_found": [
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-04-06 10:33:48.623000+00:00",
+    "updated": "2025-09-22 05:55:27.827000+00:00"
+  },
+  {
+    "issue_key": "DS-468",
+    "issue_summary": "design of interfaces for ETL pipelines to improve pipeline implementation, facilitate test writing, and ensure pipeline integration",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "Done",
+    "priority": "Medium",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": true,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Acceptance Criteria"
+    ],
+    "quality_score": 90.0,
+    "issues_found": [
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-03-09 09:44:45.507000+00:00",
+    "updated": "2025-09-22 05:55:26.973000+00:00"
+  },
+  {
+    "issue_key": "DS-466",
+    "issue_summary": "Prepare LPR data as dataset",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "Done",
+    "priority": "Medium",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": true,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Acceptance Criteria"
+    ],
+    "quality_score": 90.0,
+    "issues_found": [
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-03-09 09:07:07.597000+00:00",
+    "updated": "2025-04-14 13:10:59.927000+00:00"
+  },
+  {
+    "issue_key": "DS-464",
+    "issue_summary": "Preparing Google Sheets for Data Scientists Needs",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "To Do",
+    "priority": "Medium",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": true,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Acceptance Criteria"
+    ],
+    "quality_score": 90.0,
+    "issues_found": [
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-03-09 08:46:51.553000+00:00",
+    "updated": "2025-03-09 09:10:31.323000+00:00"
+  },
+  {
+    "issue_key": "DS-463",
+    "issue_summary": "meeting with Mr.samiei about using Prefect in BenchmarkApp",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "Done",
+    "priority": "Very High",
+    "has_description": false,
+    "has_dod": false,
+    "has_reviewer": false,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Description",
+      "Definition of Done",
+      "Reviewer",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 0.0,
+    "issues_found": [
+      "توضیحات (Description) وجود ندارد یا بسیار کوتاه است",
+      "تعریف انجام شده (DoD) مشخص نشده است",
+      "بازبین (Reviewer) تعیین نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-03-09 08:41:34.803000+00:00",
+    "updated": "2025-09-22 05:55:27.820000+00:00"
+  },
+  {
+    "issue_key": "DS-462",
+    "issue_summary": "Data: Dataset Preparing Pipeline and tools",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "Freeze",
+    "priority": "Medium",
+    "has_description": false,
+    "has_dod": true,
+    "has_reviewer": false,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Description",
+      "Reviewer",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 30.0,
+    "issues_found": [
+      "توضیحات (Description) وجود ندارد یا بسیار کوتاه است",
+      "بازبین (Reviewer) تعیین نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-03-09 08:33:25.743000+00:00",
+    "updated": "2025-10-25 09:22:08.627000+00:00"
+  },
+  {
+    "issue_key": "DS-458",
+    "issue_summary": "As a Data Engineer, I want to implement interfaces for ETL pipelines to improve pipeline implementation, facilitate test writing, and ensure pipeline integration",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "Done",
+    "priority": "Very High",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": true,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Acceptance Criteria"
+    ],
+    "quality_score": 90.0,
+    "issues_found": [
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-03-09 05:33:21.727000+00:00",
+    "updated": "2025-09-22 05:55:27.803000+00:00"
+  },
+  {
+    "issue_key": "DS-456",
+    "issue_summary": "As a Data ٍEngineer, I want to build interfaces for analysis projects to improve analytical workflows, facilitate test writing, and ensure pipeline integration.",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "To Do",
+    "priority": "Medium",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": false,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Reviewer",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 70.0,
+    "issues_found": [
+      "بازبین (Reviewer) تعیین نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-03-09 05:30:26.197000+00:00",
+    "updated": "2025-08-11 10:09:09.370000+00:00"
+  },
+  {
+    "issue_key": "DS-455",
+    "issue_summary": "Meeting with data analysts",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "To Do",
+    "priority": "Medium",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": true,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Acceptance Criteria"
+    ],
+    "quality_score": 90.0,
+    "issues_found": [
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-03-09 05:22:32.830000+00:00",
+    "updated": "2025-03-09 09:48:17.610000+00:00"
+  },
+  {
+    "issue_key": "DS-452",
+    "issue_summary": "recording video",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "Done",
+    "priority": "Highest",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": true,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Acceptance Criteria"
+    ],
+    "quality_score": 90.0,
+    "issues_found": [
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-03-04 04:53:16.237000+00:00",
+    "updated": "2025-04-08 06:21:34.787000+00:00"
+  },
+  {
+    "issue_key": "DS-451",
+    "issue_summary": "managing tagger to prepare ISIS flag dataset",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "Done",
+    "priority": "High",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": true,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Acceptance Criteria"
+    ],
+    "quality_score": 90.0,
+    "issues_found": [
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-03-04 04:49:07.583000+00:00",
+    "updated": "2025-03-09 04:54:31.977000+00:00"
+  },
+  {
+    "issue_key": "DS-446",
+    "issue_summary": "Data: Conversation Chain Dataset",
+    "assignee": "Payam Saemi",
+    "reporter": "Amir Hossein Masoum",
+    "status": "To Do",
+    "priority": "Medium",
+    "has_description": false,
+    "has_dod": true,
+    "has_reviewer": false,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Description",
+      "Reviewer",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 30.0,
+    "issues_found": [
+      "توضیحات (Description) وجود ندارد یا بسیار کوتاه است",
+      "بازبین (Reviewer) تعیین نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-03-01 08:39:09.790000+00:00",
+    "updated": "2025-10-20 06:03:57.483000+00:00"
+  },
+  {
+    "issue_key": "DS-435",
+    "issue_summary": "As a Sajjad Data Scientist, I want to convert graphemes to phonemes using a lexicon dataset so that I can improve the accuracy and consistency of phonetic transcription, handle irregular pronunciations, and enhance the performance",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "Done",
+    "priority": "Medium",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": false,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Reviewer",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 70.0,
+    "issues_found": [
+      "بازبین (Reviewer) تعیین نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-03-01 08:17:20.143000+00:00",
+    "updated": "2025-05-24 07:09:24.120000+00:00"
+  },
+  {
+    "issue_key": "DS-416",
+    "issue_summary": "Create a spreadsheet for all datasets",
+    "assignee": "Payam Saemi",
+    "reporter": "MRM",
+    "status": "Done",
+    "priority": "High",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": true,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Acceptance Criteria"
+    ],
+    "quality_score": 90.0,
+    "issues_found": [
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-02-26 07:53:29.877000+00:00",
+    "updated": "2025-04-16 10:11:15.790000+00:00"
+  },
+  {
+    "issue_key": "DS-410",
+    "issue_summary": "Checking CVs in Job Vision",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "Done",
+    "priority": "Medium",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": true,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Acceptance Criteria"
+    ],
+    "quality_score": 90.0,
+    "issues_found": [
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-02-23 13:19:48.727000+00:00",
+    "updated": "2025-03-08 09:19:47.020000+00:00"
+  },
+  {
+    "issue_key": "DS-406",
+    "issue_summary": "meeting about ASR analyze code",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "Done",
+    "priority": "Medium",
+    "has_description": false,
+    "has_dod": false,
+    "has_reviewer": true,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Description",
+      "Definition of Done",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 20.0,
+    "issues_found": [
+      "توضیحات (Description) وجود ندارد یا بسیار کوتاه است",
+      "تعریف انجام شده (DoD) مشخص نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-02-23 12:53:40.930000+00:00",
+    "updated": "2025-07-13 21:25:14.137000+00:00"
+  },
+  {
+    "issue_key": "DS-403",
+    "issue_summary": "Data: ISIS flag data",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "Done",
+    "priority": "Medium",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": false,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Reviewer",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 70.0,
+    "issues_found": [
+      "بازبین (Reviewer) تعیین نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-02-23 11:34:33.317000+00:00",
+    "updated": "2025-03-09 08:31:32.537000+00:00"
+  },
+  {
+    "issue_key": "DS-401",
+    "issue_summary": "meeting about flag data",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "Done",
+    "priority": "Medium",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": true,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Acceptance Criteria"
+    ],
+    "quality_score": 90.0,
+    "issues_found": [
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-02-23 11:19:19.867000+00:00",
+    "updated": "2025-02-26 08:46:02.703000+00:00"
+  },
+  {
+    "issue_key": "DS-394",
+    "issue_summary": "attend presentation - payam",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "Done",
+    "priority": "Medium",
+    "has_description": false,
+    "has_dod": false,
+    "has_reviewer": false,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Description",
+      "Definition of Done",
+      "Reviewer",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 0.0,
+    "issues_found": [
+      "توضیحات (Description) وجود ندارد یا بسیار کوتاه است",
+      "تعریف انجام شده (DoD) مشخص نشده است",
+      "بازبین (Reviewer) تعیین نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-02-23 11:15:18.620000+00:00",
+    "updated": "2025-03-09 05:08:42.660000+00:00"
+  },
+  {
+    "issue_key": "DS-377",
+    "issue_summary": "Examining how to use prefect according to our needs",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "To Do",
+    "priority": "Low",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": true,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Acceptance Criteria"
+    ],
+    "quality_score": 90.0,
+    "issues_found": [
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-02-23 10:46:42.577000+00:00",
+    "updated": "2025-03-09 05:05:21.967000+00:00"
+  },
+  {
+    "issue_key": "DS-375",
+    "issue_summary": "Checking prefect in line with the necessary changes in AI module and platform architecture to use prefect",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "Done",
+    "priority": "Medium",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": true,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Acceptance Criteria"
+    ],
+    "quality_score": 90.0,
+    "issues_found": [
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-02-23 10:37:08.653000+00:00",
+    "updated": "2025-03-09 04:40:53.117000+00:00"
+  },
+  {
+    "issue_key": "DS-373",
+    "issue_summary": "Examining prefect and its role in teamwork and platforms",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "Done",
+    "priority": "Medium",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": true,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Acceptance Criteria"
+    ],
+    "quality_score": 90.0,
+    "issues_found": [
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-02-23 10:28:06.023000+00:00",
+    "updated": "2025-03-03 06:43:00.647000+00:00"
+  },
+  {
+    "issue_key": "DS-372",
+    "issue_summary": "KB filling",
+    "assignee": "Payam Saemi",
+    "reporter": "Navid Nouri",
+    "status": "Done",
+    "priority": "Medium",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": true,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Acceptance Criteria"
+    ],
+    "quality_score": 90.0,
+    "issues_found": [
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-02-23 10:17:12.493000+00:00",
+    "updated": "2025-04-06 07:20:33.447000+00:00"
+  },
+  {
+    "issue_key": "DS-332",
+    "issue_summary": "Attending Meeting",
+    "assignee": "Payam Saemi",
+    "reporter": "Navid Nouri",
+    "status": "Done",
+    "priority": "Medium",
+    "has_description": false,
+    "has_dod": false,
+    "has_reviewer": false,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Description",
+      "Definition of Done",
+      "Reviewer",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 0.0,
+    "issues_found": [
+      "توضیحات (Description) وجود ندارد یا بسیار کوتاه است",
+      "تعریف انجام شده (DoD) مشخص نشده است",
+      "بازبین (Reviewer) تعیین نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-02-09 12:07:43.970000+00:00",
+    "updated": "2025-02-22 11:40:05.657000+00:00"
+  },
+  {
+    "issue_key": "DS-318",
+    "issue_summary": "Attending Meeting",
+    "assignee": "Payam Saemi",
+    "reporter": "Navid Nouri",
+    "status": "Done",
+    "priority": "Medium",
+    "has_description": false,
+    "has_dod": false,
+    "has_reviewer": false,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Description",
+      "Definition of Done",
+      "Reviewer",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 0.0,
+    "issues_found": [
+      "توضیحات (Description) وجود ندارد یا بسیار کوتاه است",
+      "تعریف انجام شده (DoD) مشخص نشده است",
+      "بازبین (Reviewer) تعیین نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-02-09 11:42:13.893000+00:00",
+    "updated": "2025-02-16 07:30:13.247000+00:00"
+  },
+  {
+    "issue_key": "DS-312",
+    "issue_summary": "As Sajjad data scientist i want to use face recognition dataset so that i can benchmark the FaReBAS system",
+    "assignee": "Payam Saemi",
+    "reporter": "MRM",
+    "status": "To Do",
+    "priority": "Very High",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": false,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Reviewer",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 70.0,
+    "issues_found": [
+      "بازبین (Reviewer) تعیین نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-02-09 11:37:05.157000+00:00",
+    "updated": "2025-02-23 11:40:07.530000+00:00"
+  },
+  {
+    "issue_key": "DS-299",
+    "issue_summary": "As a customer data scientist I want to use ASR Extractor pipeline so that I can prepare data for new dataset",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "To Do",
+    "priority": "Medium",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": false,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Reviewer",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 70.0,
+    "issues_found": [
+      "بازبین (Reviewer) تعیین نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-02-01 09:01:34.353000+00:00",
+    "updated": "2025-05-10 07:26:08.903000+00:00"
+  },
+  {
+    "issue_key": "DS-283",
+    "issue_summary": "Meetting about Labeling Tools",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "To Do",
+    "priority": "Medium",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": false,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Reviewer",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 70.0,
+    "issues_found": [
+      "بازبین (Reviewer) تعیین نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-01-26 11:39:39.280000+00:00",
+    "updated": "2025-04-16 10:22:58.860000+00:00"
+  },
+  {
+    "issue_key": "DS-281",
+    "issue_summary": "Meeting with data analysts",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "To Do",
+    "priority": "Medium",
+    "has_description": true,
+    "has_dod": false,
+    "has_reviewer": false,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Definition of Done",
+      "Reviewer",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 40.0,
+    "issues_found": [
+      "تعریف انجام شده (DoD) مشخص نشده است",
+      "بازبین (Reviewer) تعیین نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-01-26 11:37:09.840000+00:00",
+    "updated": "2025-04-16 10:22:48.407000+00:00"
+  },
+  {
+    "issue_key": "DS-278",
+    "issue_summary": "Examining the G2P labeling process",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "To Do",
+    "priority": "Medium",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": true,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Acceptance Criteria"
+    ],
+    "quality_score": 90.0,
+    "issues_found": [
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-01-26 11:34:38.217000+00:00",
+    "updated": "2025-04-16 10:22:20.153000+00:00"
+  },
+  {
+    "issue_key": "DS-269",
+    "issue_summary": "Attending Meeting",
+    "assignee": "Payam Saemi",
+    "reporter": "Navid Nouri",
+    "status": "Done",
+    "priority": "Medium",
+    "has_description": false,
+    "has_dod": false,
+    "has_reviewer": false,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Description",
+      "Definition of Done",
+      "Reviewer",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 0.0,
+    "issues_found": [
+      "توضیحات (Description) وجود ندارد یا بسیار کوتاه است",
+      "تعریف انجام شده (DoD) مشخص نشده است",
+      "بازبین (Reviewer) تعیین نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-01-26 11:29:53.927000+00:00",
+    "updated": "2025-02-08 12:42:39.987000+00:00"
+  },
+  {
+    "issue_key": "DS-254",
+    "issue_summary": "attend presentation - payam",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "Done",
+    "priority": "Medium",
+    "has_description": false,
+    "has_dod": false,
+    "has_reviewer": false,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Description",
+      "Definition of Done",
+      "Reviewer",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 0.0,
+    "issues_found": [
+      "توضیحات (Description) وجود ندارد یا بسیار کوتاه است",
+      "تعریف انجام شده (DoD) مشخص نشده است",
+      "بازبین (Reviewer) تعیین نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-01-26 11:11:17.540000+00:00",
+    "updated": "2025-02-08 12:42:35.083000+00:00"
+  },
+  {
+    "issue_key": "DS-216",
+    "issue_summary": "G2P data preparing supervision",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "Done",
+    "priority": "Very High",
+    "has_description": false,
+    "has_dod": false,
+    "has_reviewer": false,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Description",
+      "Definition of Done",
+      "Reviewer",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 0.0,
+    "issues_found": [
+      "توضیحات (Description) وجود ندارد یا بسیار کوتاه است",
+      "تعریف انجام شده (DoD) مشخص نشده است",
+      "بازبین (Reviewer) تعیین نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-01-12 12:49:55.883000+00:00",
+    "updated": "2025-01-26 06:22:08.300000+00:00"
+  },
+  {
+    "issue_key": "DS-215",
+    "issue_summary": "LPR data preparing supervision ",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "Done",
+    "priority": "Medium",
+    "has_description": false,
+    "has_dod": false,
+    "has_reviewer": false,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Description",
+      "Definition of Done",
+      "Reviewer",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 0.0,
+    "issues_found": [
+      "توضیحات (Description) وجود ندارد یا بسیار کوتاه است",
+      "تعریف انجام شده (DoD) مشخص نشده است",
+      "بازبین (Reviewer) تعیین نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-01-12 12:48:54.487000+00:00",
+    "updated": "2025-01-26 06:25:07.037000+00:00"
+  },
+  {
+    "issue_key": "DS-214",
+    "issue_summary": "Data: Formal/Informal Detection Data",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "Done",
+    "priority": "Medium",
+    "has_description": false,
+    "has_dod": true,
+    "has_reviewer": false,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Description",
+      "Reviewer",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 30.0,
+    "issues_found": [
+      "توضیحات (Description) وجود ندارد یا بسیار کوتاه است",
+      "بازبین (Reviewer) تعیین نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-01-12 12:47:36.670000+00:00",
+    "updated": "2025-03-01 07:44:46.613000+00:00"
+  },
+  {
+    "issue_key": "DS-209",
+    "issue_summary": "managing tagger-team-managers",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "To Do",
+    "priority": "Medium",
+    "has_description": false,
+    "has_dod": false,
+    "has_reviewer": false,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Description",
+      "Definition of Done",
+      "Reviewer",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 0.0,
+    "issues_found": [
+      "توضیحات (Description) وجود ندارد یا بسیار کوتاه است",
+      "تعریف انجام شده (DoD) مشخص نشده است",
+      "بازبین (Reviewer) تعیین نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-01-12 12:20:00.877000+00:00",
+    "updated": "2025-02-09 11:40:47.300000+00:00"
+  },
+  {
+    "issue_key": "DS-208",
+    "issue_summary": "As Sajjad Data Engineer I want to use ETL of LPR so that I can gather LPR datasets from new videos more efficiently",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "To Do",
+    "priority": "High",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": true,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Acceptance Criteria"
+    ],
+    "quality_score": 90.0,
+    "issues_found": [
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-01-12 12:04:10.533000+00:00",
+    "updated": "2025-10-25 09:21:35.077000+00:00"
+  },
+  {
+    "issue_key": "DS-207",
+    "issue_summary": "As Sajjad Data Scientist/Engineer I want to train G2P model so that i able to convert persian text to phonem form",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "Done",
+    "priority": "Highest",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": true,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Acceptance Criteria"
+    ],
+    "quality_score": 90.0,
+    "issues_found": [
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-01-12 11:49:37.017000+00:00",
+    "updated": "2025-03-03 09:30:21.157000+00:00"
+  },
+  {
+    "issue_key": "DS-206",
+    "issue_summary": "As Sajjad/Customer Data Scientist I want to evaluate model so that i can select better model",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "Done",
+    "priority": "Medium",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": true,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Acceptance Criteria"
+    ],
+    "quality_score": 90.0,
+    "issues_found": [
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2025-01-12 11:46:51.337000+00:00",
+    "updated": "2025-02-23 06:10:06.950000+00:00"
+  },
+  {
+    "issue_key": "DS-163",
+    "issue_summary": "Work Assessment by McKinsey 7S Model - payamsaemi",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "Done",
+    "priority": "Medium",
+    "has_description": false,
+    "has_dod": false,
+    "has_reviewer": true,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Description",
+      "Definition of Done",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 20.0,
+    "issues_found": [
+      "توضیحات (Description) وجود ندارد یا بسیار کوتاه است",
+      "تعریف انجام شده (DoD) مشخص نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2024-12-29 09:06:36.803000+00:00",
+    "updated": "2025-01-12 04:58:01.667000+00:00"
+  },
+  {
+    "issue_key": "DS-162",
+    "issue_summary": "User Story/Epic Planning - payamsaemi",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "Done",
+    "priority": "Highest",
+    "has_description": false,
+    "has_dod": false,
+    "has_reviewer": false,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Description",
+      "Definition of Done",
+      "Reviewer",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 0.0,
+    "issues_found": [
+      "توضیحات (Description) وجود ندارد یا بسیار کوتاه است",
+      "تعریف انجام شده (DoD) مشخص نشده است",
+      "بازبین (Reviewer) تعیین نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2024-12-29 09:05:58.047000+00:00",
+    "updated": "2025-02-09 07:51:02.883000+00:00"
+  },
+  {
+    "issue_key": "DS-161",
+    "issue_summary": "Knowledge Base Review - payamsaemi",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "Done",
+    "priority": "Medium",
+    "has_description": false,
+    "has_dod": false,
+    "has_reviewer": true,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Description",
+      "Definition of Done",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 20.0,
+    "issues_found": [
+      "توضیحات (Description) وجود ندارد یا بسیار کوتاه است",
+      "تعریف انجام شده (DoD) مشخص نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2024-12-29 09:05:14.937000+00:00",
+    "updated": "2025-01-12 04:57:55.773000+00:00"
+  },
+  {
+    "issue_key": "DS-160",
+    "issue_summary": "Agile Workshop - payamsaemi",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "Done",
+    "priority": "Medium",
+    "has_description": false,
+    "has_dod": false,
+    "has_reviewer": false,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Description",
+      "Definition of Done",
+      "Reviewer",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 0.0,
+    "issues_found": [
+      "توضیحات (Description) وجود ندارد یا بسیار کوتاه است",
+      "تعریف انجام شده (DoD) مشخص نشده است",
+      "بازبین (Reviewer) تعیین نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2024-12-29 09:03:54.347000+00:00",
+    "updated": "2025-01-10 14:39:54.613000+00:00"
+  },
+  {
+    "issue_key": "DS-121",
+    "issue_summary": "As a data engineer, I want to prepare a workflow so that data scientists can train AI models accurately",
+    "assignee": "Payam Saemi",
+    "reporter": "MRM",
+    "status": "Done",
+    "priority": "Medium",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": true,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Acceptance Criteria"
+    ],
+    "quality_score": 90.0,
+    "issues_found": [
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2024-11-18 11:20:26.090000+00:00",
+    "updated": "2025-02-19 10:25:29.083000+00:00"
+  },
+  {
+    "issue_key": "DS-106",
+    "issue_summary": "As a Sajjad data scientist, I want to have a report so that I can understand Language detection module performance",
+    "assignee": "Payam Saemi",
+    "reporter": "Yaser Fathi",
+    "status": "To Do",
+    "priority": "High",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": true,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Acceptance Criteria"
+    ],
+    "quality_score": 90.0,
+    "issues_found": [
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2024-12-15 10:41:52.910000+00:00",
+    "updated": "2025-05-18 12:19:48.210000+00:00"
+  },
+  {
+    "issue_key": "DS-105",
+    "issue_summary": "As a Customer Data Scientist, I want to have a service so that I can detect text language",
+    "assignee": "Payam Saemi",
+    "reporter": "Yaser Fathi",
+    "status": "To Do",
+    "priority": "High",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": true,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Acceptance Criteria"
+    ],
+    "quality_score": 90.0,
+    "issues_found": [
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2024-12-15 10:35:37.227000+00:00",
+    "updated": "2025-07-28 11:51:48.103000+00:00"
+  },
+  {
+    "issue_key": "DS-104",
+    "issue_summary": "As a Sajjad data scientist, I want to benchmark language detection module so that I can understand model performance",
+    "assignee": "Payam Saemi",
+    "reporter": "Yaser Fathi",
+    "status": "To Do",
+    "priority": "High",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": true,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Acceptance Criteria"
+    ],
+    "quality_score": 90.0,
+    "issues_found": [
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2024-12-15 10:27:03.540000+00:00",
+    "updated": "2025-05-18 12:19:48.070000+00:00"
+  },
+  {
+    "issue_key": "DS-88",
+    "issue_summary": "As a data engineer, I want to use video data analysis to extract images from videos for prepare license plate recognition data.",
+    "assignee": "Payam Saemi",
+    "reporter": "Mitra Esmaeili",
+    "status": "In Progress",
+    "priority": "High",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": true,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Acceptance Criteria"
+    ],
+    "quality_score": 90.0,
+    "issues_found": [
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2024-11-25 11:32:47.293000+00:00",
+    "updated": "2025-02-23 11:23:42.283000+00:00"
+  },
+  {
+    "issue_key": "DS-75",
+    "issue_summary": "research about ETL pipeline Best Practices",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "Done",
+    "priority": "Medium",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": true,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Acceptance Criteria"
+    ],
+    "quality_score": 90.0,
+    "issues_found": [
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2024-12-15 10:17:58.097000+00:00",
+    "updated": "2025-02-19 10:10:37.250000+00:00"
+  },
+  {
+    "issue_key": "DS-74",
+    "issue_summary": "Download and check Dataset Face",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "Done",
+    "priority": "Medium",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": false,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Reviewer",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 70.0,
+    "issues_found": [
+      "بازبین (Reviewer) تعیین نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2024-12-01 09:55:55.680000+00:00",
+    "updated": "2025-01-12 05:05:00.930000+00:00"
+  },
+  {
+    "issue_key": "DS-73",
+    "issue_summary": "write docs for LPR labelling",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "Done",
+    "priority": "Medium",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": true,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Acceptance Criteria"
+    ],
+    "quality_score": 90.0,
+    "issues_found": [
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2024-12-01 09:47:56.423000+00:00",
+    "updated": "2025-02-02 11:32:40.657000+00:00"
+  },
+  {
+    "issue_key": "DS-72",
+    "issue_summary": "Sharing data between taggers for car model recognition service",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "To Do",
+    "priority": "Medium",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": false,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Reviewer",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 70.0,
+    "issues_found": [
+      "بازبین (Reviewer) تعیین نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2024-12-01 09:46:04.383000+00:00",
+    "updated": "2025-01-26 13:06:41.007000+00:00"
+  },
+  {
+    "issue_key": "DS-71",
+    "issue_summary": "Create/Update Gitlab Project",
+    "assignee": "Payam Saemi",
+    "reporter": "Navid Nouri",
+    "status": "To Do",
+    "priority": "Very High",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": true,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Acceptance Criteria"
+    ],
+    "quality_score": 90.0,
+    "issues_found": [
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2024-12-01 10:40:04.917000+00:00",
+    "updated": "2025-03-09 09:08:33.013000+00:00"
+  },
+  {
+    "issue_key": "DS-70",
+    "issue_summary": "extract face image and annotate data for benchmark",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "Done",
+    "priority": "Medium",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": false,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Reviewer",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 70.0,
+    "issues_found": [
+      "بازبین (Reviewer) تعیین نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2024-12-15 10:05:57.650000+00:00",
+    "updated": "2025-01-26 13:08:37.070000+00:00"
+  },
+  {
+    "issue_key": "DS-69",
+    "issue_summary": "Label Studio: G2P Data preparation and creation",
+    "assignee": "Payam Saemi",
+    "reporter": "Navid Nouri",
+    "status": "To Do",
+    "priority": "Medium",
+    "has_description": true,
+    "has_dod": false,
+    "has_reviewer": false,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Definition of Done",
+      "Reviewer",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 40.0,
+    "issues_found": [
+      "تعریف انجام شده (DoD) مشخص نشده است",
+      "بازبین (Reviewer) تعیین نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2024-12-01 11:59:50.350000+00:00",
+    "updated": "2025-05-04 07:06:17.860000+00:00"
+  },
+  {
+    "issue_key": "DS-68",
+    "issue_summary": "G2P Data Supervision",
+    "assignee": "Payam Saemi",
+    "reporter": "Navid Nouri",
+    "status": "Done",
+    "priority": "Medium",
+    "has_description": false,
+    "has_dod": false,
+    "has_reviewer": false,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Description",
+      "Definition of Done",
+      "Reviewer",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 0.0,
+    "issues_found": [
+      "توضیحات (Description) وجود ندارد یا بسیار کوتاه است",
+      "تعریف انجام شده (DoD) مشخص نشده است",
+      "بازبین (Reviewer) تعیین نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2024-12-01 11:57:55.130000+00:00",
+    "updated": "2025-01-26 06:20:16.877000+00:00"
+  },
+  {
+    "issue_key": "DS-67",
+    "issue_summary": "prepare G2P data for taggers ",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "Done",
+    "priority": "High",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": false,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Reviewer",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 70.0,
+    "issues_found": [
+      "بازبین (Reviewer) تعیین نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2024-12-29 06:57:47.067000+00:00",
+    "updated": "2025-01-12 05:41:50.403000+00:00"
+  },
+  {
+    "issue_key": "DS-66",
+    "issue_summary": "Investigating the cost of collecting and preparing G2P dataset",
+    "assignee": "Payam Saemi",
+    "reporter": "Navid Nouri",
+    "status": "Done",
+    "priority": "Medium",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": false,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Reviewer",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 70.0,
+    "issues_found": [
+      "بازبین (Reviewer) تعیین نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2024-11-04 11:59:00.703000+00:00",
+    "updated": "2025-01-26 06:20:43.480000+00:00"
+  },
+  {
+    "issue_key": "DS-65",
+    "issue_summary": "research about all labeling tool",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "Done",
+    "priority": "Highest",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": true,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Acceptance Criteria"
+    ],
+    "quality_score": 90.0,
+    "issues_found": [
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2024-12-29 06:51:59.817000+00:00",
+    "updated": "2025-02-16 10:29:39.390000+00:00"
+  },
+  {
+    "issue_key": "DS-64",
+    "issue_summary": "Gathered Data statistics report with FaReBAS Data",
+    "assignee": "Payam Saemi",
+    "reporter": "MRM",
+    "status": "Done",
+    "priority": "Medium",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": true,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Acceptance Criteria"
+    ],
+    "quality_score": 90.0,
+    "issues_found": [
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2024-12-28 08:09:42.023000+00:00",
+    "updated": "2025-01-22 06:48:06.010000+00:00"
+  },
+  {
+    "issue_key": "DS-63",
+    "issue_summary": "read G2P document",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "Done",
+    "priority": "Very High",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": false,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Reviewer",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 70.0,
+    "issues_found": [
+      "بازبین (Reviewer) تعیین نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2024-12-29 06:34:53.273000+00:00",
+    "updated": "2025-01-10 18:09:51.370000+00:00"
+  },
+  {
+    "issue_key": "DS-62",
+    "issue_summary": "Develop  pipeline for image preparing for vision services",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "Done",
+    "priority": "Medium",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": false,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Reviewer",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 70.0,
+    "issues_found": [
+      "بازبین (Reviewer) تعیین نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2024-12-01 09:59:32.123000+00:00",
+    "updated": "2025-01-26 13:08:38.270000+00:00"
+  },
+  {
+    "issue_key": "DS-61",
+    "issue_summary": "Importing feature for pre-annotated data",
+    "assignee": "Payam Saemi",
+    "reporter": "Navid Nouri",
+    "status": "To Do",
+    "priority": "High",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": false,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Reviewer",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 70.0,
+    "issues_found": [
+      "بازبین (Reviewer) تعیین نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2024-12-01 11:47:52.890000+00:00",
+    "updated": "2025-05-04 07:06:43.317000+00:00"
+  },
+  {
+    "issue_key": "DS-60",
+    "issue_summary": "FaReBAS labeling",
+    "assignee": "Payam Saemi",
+    "reporter": "Navid Nouri",
+    "status": "Done",
+    "priority": "Very High",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": true,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Acceptance Criteria"
+    ],
+    "quality_score": 90.0,
+    "issues_found": [
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2024-12-15 12:33:15.507000+00:00",
+    "updated": "2025-01-08 11:14:21.277000+00:00"
+  },
+  {
+    "issue_key": "DS-59",
+    "issue_summary": "Meeting to determine the recruitment strategy of the data employee",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "Done",
+    "priority": "Very High",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": false,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Reviewer",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 70.0,
+    "issues_found": [
+      "بازبین (Reviewer) تعیین نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2024-12-15 10:25:03.150000+00:00",
+    "updated": "2024-12-29 10:15:22.497000+00:00"
+  },
+  {
+    "issue_key": "DS-58",
+    "issue_summary": "interview with data employee Sprint 22",
+    "assignee": "Payam Saemi",
+    "reporter": "Payam Saemi",
+    "status": "Done",
+    "priority": "Highest",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": false,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Reviewer",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 70.0,
+    "issues_found": [
+      "بازبین (Reviewer) تعیین نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2024-11-04 11:39:25.423000+00:00",
+    "updated": "2024-12-29 11:04:33.557000+00:00"
+  },
+  {
+    "issue_key": "DS-6",
+    "issue_summary": "Data: ETL pipeline development for Vision Image Data",
+    "assignee": "Payam Saemi",
+    "reporter": "Navid Nouri",
+    "status": "Won't Do",
+    "priority": "Medium",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": false,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Reviewer",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 70.0,
+    "issues_found": [
+      "بازبین (Reviewer) تعیین نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2024-12-25 09:36:03.177000+00:00",
+    "updated": "2025-10-25 09:21:34.173000+00:00"
+  },
+  {
+    "issue_key": "DS-5",
+    "issue_summary": "Data: License Plate Recognition Data",
+    "assignee": "Payam Saemi",
+    "reporter": "Navid Nouri",
+    "status": "Won't Do",
+    "priority": "Medium",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": false,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Reviewer",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 70.0,
+    "issues_found": [
+      "بازبین (Reviewer) تعیین نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2024-12-25 09:36:02.550000+00:00",
+    "updated": "2025-10-25 08:18:46.223000+00:00"
+  },
+  {
+    "issue_key": "DS-4",
+    "issue_summary": "Data: Face Character Feature Recognition by Face image",
+    "assignee": "Payam Saemi",
+    "reporter": "Navid Nouri",
+    "status": "Won't Do",
+    "priority": "Medium",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": false,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Reviewer",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 70.0,
+    "issues_found": [
+      "بازبین (Reviewer) تعیین نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2024-12-25 09:36:01.883000+00:00",
+    "updated": "2025-10-25 08:18:57.307000+00:00"
+  },
+  {
+    "issue_key": "DS-3",
+    "issue_summary": "Data: Car Model Recognition",
+    "assignee": "Payam Saemi",
+    "reporter": "Navid Nouri",
+    "status": "Won't Do",
+    "priority": "Medium",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": false,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Reviewer",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 70.0,
+    "issues_found": [
+      "بازبین (Reviewer) تعیین نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2024-12-25 09:36:01.280000+00:00",
+    "updated": "2025-10-25 08:19:08.420000+00:00"
+  },
+  {
+    "issue_key": "DS-2",
+    "issue_summary": "Data: Lexicon Data",
+    "assignee": "Payam Saemi",
+    "reporter": "Navid Nouri",
+    "status": "Done",
+    "priority": "Medium",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": false,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Reviewer",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 70.0,
+    "issues_found": [
+      "بازبین (Reviewer) تعیین نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2024-12-25 09:36:00.557000+00:00",
+    "updated": "2025-05-24 07:09:50.307000+00:00"
+  },
+  {
+    "issue_key": "DS-1",
+    "issue_summary": "Data: Voice Telephony Detection",
+    "assignee": "Payam Saemi",
+    "reporter": "Navid Nouri",
+    "status": "Done",
+    "priority": "Medium",
+    "has_description": true,
+    "has_dod": true,
+    "has_reviewer": false,
+    "has_acceptance_criteria": false,
+    "missing_fields": [
+      "Reviewer",
+      "Acceptance Criteria"
+    ],
+    "quality_score": 70.0,
+    "issues_found": [
+      "بازبین (Reviewer) تعیین نشده است",
+      "معیارهای پذیرش (Acceptance Criteria) مشخص نشده است"
+    ],
+    "created": "2024-12-25 09:35:59.793000+00:00",
+    "updated": "2025-03-01 07:53:05.653000+00:00"
+  }
+]

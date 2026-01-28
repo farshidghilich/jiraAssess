@@ -1,0 +1,1589 @@
+{
+  "metadata": {
+    "timestamp": "20260128_070837",
+    "project": "APP",
+    "sprint": "50291",
+    "user": "Farshid GhelichKhani",
+    "total_issues": 20,
+    "issues_with_problems": 17
+  },
+  "user_reports": [
+    {
+      "username": "Farshid GhelichKhani",
+      "email": null,
+      "total_issues": 20,
+      "issues_with_problems": 17,
+      "quality_issues": [
+        {
+          "issue_key": "APP-207",
+          "issue_summary": "افزودن لینتر biome به پروژه",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "mohsen khorasani",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-26 12:41:58.457000+00:00",
+          "updated": "2026-01-27 10:54:46.913000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-206",
+          "issue_summary": "برگزاری جلسه Grooming (Refinement) بک‌لاگ در روز شنبه",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": false,
+          "has_acceptance_criteria": true,
+          "missing_fields": [
+            "Reviewer"
+          ],
+          "quality_score": 80.0,
+          "issues_found": [
+            "Reviewer is not assigned"
+          ],
+          "created": "2026-01-26 12:40:08.233000+00:00",
+          "updated": "2026-01-26 12:40:08.637000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-205",
+          "issue_summary": "حضور مستمر در Dailyها به عنوان Scrum Associate و تهیه گزارش وضعیت برای نوید",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-26 12:33:31.093000+00:00",
+          "updated": "2026-01-27 05:45:22.203000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-204",
+          "issue_summary": "بررسی قابلیت‌های Jira Automation و تهیه پیشنهاد اتومیشن‌های قابل استفاده برای تیم",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "To Do",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-26 12:30:43.367000+00:00",
+          "updated": "2026-01-26 13:25:29.077000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-200",
+          "issue_summary": "upgrate react to version 19",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "mohsen khorasani",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-26 09:14:45.627000+00:00",
+          "updated": "2026-01-27 11:18:05.863000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-191",
+          "issue_summary": "بازنویسی و یک دست کردن سیستم استایل دهی و کامپوننت پرتال",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "mohsen khorasani",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-26 06:11:44.637000+00:00",
+          "updated": "2026-01-27 05:49:02.400000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-187",
+          "issue_summary": "ابدیت jira quality checker",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-25 16:53:44.647000+00:00",
+          "updated": "2026-01-26 13:26:15.190000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "3h 30m",
+              "time_spent_seconds": 12600,
+              "started": "2026-01-24 16:53:00+00:00",
+              "comment": "<p dir=\"auto\">تمامی مشکلات توکن برطرف شده و داکرایز شد قدم بعدی باید بتوان اپ را روی یک ماشین سرو کرد&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2026-01-25 16:55:00+00:00",
+              "comment": "<p dir=\"auto\">درگیری با ساخت ایمیج و پوش کردن ان روی نکسوس دلیلشم مشکل در درک&nbsp;اپلود سورس روی ماشین 5443 و 5444 بود که نمیدنستم اینا هر کدوم چیکار میکنند&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">تمامی مشکلات توکن برطرف شده و داکرایز شد قدم بعدی باید بتوان اپ را روی یک ماشین سرو کرد&nbsp;</p>\r\n",
+              "created": "2026-01-25 16:54:56.087000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">درگیری با ساخت ایمیج و پوش کردن ان روی نکسوس دلیلشم مشکل در درک&nbsp;اپلود سورس روی ماشین 5443 و 5444 بود که نمیدنستم اینا هر کدوم چیکار میکنند&nbsp;</p>\r\n",
+              "created": "2026-01-25 16:57:00.380000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 23400,
+          "total_time_spent_formatted": "6h 30m"
+        },
+        {
+          "issue_key": "APP-186",
+          "issue_summary": " ابدیت MattermostReport",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "In Progress",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-25 16:47:33.370000+00:00",
+          "updated": "2026-01-26 13:26:12.840000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2026-01-24 16:49:00+00:00",
+              "comment": "<p dir=\"auto\">تمامی موارد خواسته شده از طرف دکر اضافه شد الان تمامی شناوری ها مرخصی ها و اضافه کار هارو به ازای هر شخص حساب میکند&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2026-01-25 16:50:00+00:00",
+              "comment": "<p dir=\"auto\">داکرایز کردن اپ و اپلود ان روی سرور دریافتی از اقای افراد تایم زیادی با اقای افراد pair بودم برای اینکه درست بتوان اپ رو داکرایز کرد&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">تمامی موارد خواسته شده از طرف دکر اضافه شد الان تمامی شناوری ها مرخصی ها و اضافه کار هارو به ازای هر شخص حساب میکند&nbsp;</p>\r\n",
+              "created": "2026-01-25 16:50:00.967000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">داکرایز کردن اپ و اپلود ان روی سرور دریافتی از اقای افراد تایم زیادی با اقای افراد pair بودم برای اینکه درست بتوان اپ رو داکرایز کرد&nbsp;</p>\r\n",
+              "created": "2026-01-25 16:51:16.600000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 28800,
+          "total_time_spent_formatted": "8h"
+        },
+        {
+          "issue_key": "APP-166",
+          "issue_summary": "بهبود صفحه لیست سرویس ها (responsive)",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-06 06:40:01.223000+00:00",
+          "updated": "2026-01-26 05:34:45.873000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2026-01-19 08:23:00+00:00",
+              "comment": "<p dir=\"auto\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/233\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/233</a>&nbsp;<br>\r\nتغیرات صورت گرفته :</p>\r\n\r\n<ol dir=\"rtl\">\r\n\t<li>کارت ها در سایز موبایل به صورت افقی اسکرول میشوند</li>\r\n\t<li>&nbsp;کارت ها به صورت نوع سرویس ها دسته بندی شدند</li>\r\n\t<li>سایزینگ کارت ها با توجه به اندازه دستگاه ریسپانسیو هستند</li>\r\n\t<li>هدر و لوگو در سایز موبایل</li>\r\n</ol>\r\n\r\n<div aria-expanded=\"false\" class=\"notranslate\" id=\"mttContainer\" style=\"transform:translate(384px, 199px)\">&nbsp;</div>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Farshid GhelichKhani",
+              "body": "<p dir=\"auto\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/233\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/233</a>&nbsp;</p>\r\n",
+              "created": "2026-01-19 08:22:58.193000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/233\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/233</a>&nbsp;<br>\r\nتغیرات صورت گرفته :</p>\r\n\r\n<ol dir=\"rtl\">\r\n\t<li>کارت ها در سایز موبایل به صورت افقی اسکرول میشوند</li>\r\n\t<li>&nbsp;کارت ها به صورت نوع سرویس ها دسته بندی شدند</li>\r\n\t<li>سایزینگ کارت ها با توجه به اندازه دستگاه ریسپانسیو هستند</li>\r\n\t<li>هدر و لوگو در سایز موبایل</li>\r\n</ol>\r\n\r\n<div aria-expanded=\"false\" class=\"notranslate\" id=\"mttContainer\" style=\"transform:translate(384px, 199px)\">&nbsp;</div>\r\n",
+              "created": "2026-01-19 08:24:04.817000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohsen khorasani",
+              "body": "<p dir=\"auto\">بررسی شد&nbsp;<br>\r\nعملکرد صفحه اصلی صحیح بود برای موبایل ریسپانسیو شده بود&nbsp;و کد بهتر شده بود</p>\r\n",
+              "created": "2026-01-26 05:34:45.870000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 10800,
+          "total_time_spent_formatted": "3h"
+        },
+        {
+          "issue_key": "APP-150",
+          "issue_summary": "ریسپانسیو کردن نمایش خروجی سرویس و اکشن‌ها در موبایل",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "mohsen khorasani",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-05 08:35:34.613000+00:00",
+          "updated": "2026-01-26 13:25:14.850000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h 40m",
+              "time_spent_seconds": 9600,
+              "started": "2026-01-21 16:58:00+00:00",
+              "comment": "<p dir=\"auto\">دکمه ها و اندازه فونت ها باکس&nbsp; ها طبق با سایز موبایل SYNC شدند&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">دکمه ها و اندازه فونت ها باکس&nbsp; ها طبق با سایز موبایل SYNC شدند&nbsp;</p>\r\n",
+              "created": "2026-01-25 16:59:28.090000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">دکمه ها و اندازه فونت ها باکس&nbsp; ها طبق با سایز موبایل SYNC شدند&nbsp;</p>\r\n",
+              "created": "2026-01-25 17:02:59.370000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 9600,
+          "total_time_spent_formatted": "2h 40m"
+        },
+        {
+          "issue_key": "APP-146",
+          "issue_summary": "ریسپانسیو کردن Layout صفحه لاگین در موبایل",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "mohsen khorasani",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-05 08:24:29.027000+00:00",
+          "updated": "2026-01-26 13:25:44.330000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "3h 30m",
+              "time_spent_seconds": 12600,
+              "started": "2026-01-21 16:57:00+00:00",
+              "comment": "<p dir=\"auto\">موارد صفحه اصلی و صفحه استفاده از سرویس طبق DOD ریسپانسیو شده است الان تنها مشکل PIPLINE هست بشه کر ریویو کرد و مرج کرد&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n",
+              "created": "2026-01-05 12:37:12.280000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n",
+              "created": "2026-01-05 12:39:16.887000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">موارد صفحه اصلی و صفحه استفاده از سرویس طبق DOD ریسپانسیو شده است الان تنها مشکل PIPLINE هست بشه کر ریویو کرد و مرج کرد&nbsp;</p>\r\n",
+              "created": "2026-01-25 16:58:21.610000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">موارد صفحه اصلی و صفحه استفاده از سرویس طبق DOD ریسپانسیو شده است الان تنها مشکل PIPLINE هست بشه کر ریویو کرد و مرج کرد&nbsp;</p>\r\n",
+              "created": "2026-01-25 17:02:38.010000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 12600,
+          "total_time_spent_formatted": "3h 30m"
+        },
+        {
+          "issue_key": "APP-123",
+          "issue_summary": "بررسی و مطالعه راجب keycloak ",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "To Do",
+          "priority": "Low",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 70.0,
+          "issues_found": [
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-28 12:10:00.280000+00:00",
+          "updated": "2026-01-26 13:28:51.423000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2026-01-02 12:41:00+00:00",
+              "comment": "<p dir=\"auto\"><a href=\"https://www.youtube.com/watch?v=fvxQ8bW0vO8\">https://www.youtube.com/watch?v=fvxQ8bW0vO8</a>&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\"><a href=\"https://www.youtube.com/watch?v=fvxQ8bW0vO8\">https://www.youtube.com/watch?v=fvxQ8bW0vO8</a>&nbsp;</p>\r\n",
+              "created": "2026-01-02 12:41:56.923000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 3600,
+          "total_time_spent_formatted": "1h"
+        },
+        {
+          "issue_key": "APP-117",
+          "issue_summary": "برسی و رفع مشکلات پرفورمنسی ATS",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "Done",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-27 11:07:37.477000+00:00",
+          "updated": "2026-01-05 06:20:34.427000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-27 12:00:00+00:00",
+              "comment": "<div class=\"md\">\r\n<p data-sourcepos=\"1:1-3:544\" dir=\"auto\">&nbsp; مشکل برطرف شده : اگر در داخل فایل word عکسی بود یا ویدیویی مشکل برای فرانت پیش می امد حالا کاری که من برای رفع این مشکل انجام دادم اینه که فایل اپلودی هر بار باز میشه و یک حلقه روی کاراکتر های اون زده میشه که اگر فایلی با پسوند png یا jpeg یا ویدیو یا هر پسوند عکس دیگه ای داشته باشه به کاربر خطا میده که فایل شما حاوی عکس میباشد<br>\r\n<br>\r\nلینک مرج رکوعست&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/227\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/227</a>&nbsp;</p>\r\n</div>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<div class=\"md\">\r\n<p data-sourcepos=\"1:1-3:544\" dir=\"auto\">&nbsp; مشکل برطرف شده : اگر در داخل فایل word عکسی بود یا ویدیویی مشکل برای فرانت پیش می امد حالا کاری که من برای رفع این مشکل انجام دادم اینه که فایل اپلودی هر بار باز میشه و یک حلقه روی کاراکتر های اون زده میشه که اگر فایلی با پسوند png یا jpeg یا ویدیو یا هر پسوند عکس دیگه ای داشته باشه به کاربر خطا میده که فایل شما حاوی عکس میباشد<br>\r\n<br>\r\nلینک مرج رکوعست&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/227\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/227</a>&nbsp;</p>\r\n</div>\r\n",
+              "created": "2025-12-27 12:01:21.793000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohsen khorasani",
+              "body": "<p dir=\"auto\">بررسی شد و مشکل رفع شده بود</p>\r\n",
+              "created": "2026-01-05 06:18:21.967000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohsen khorasani",
+              "body": "<p dir=\"auto\">بررسی شد و مشکل رفع شده بود</p>\r\n",
+              "created": "2026-01-05 06:20:34.423000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 7200,
+          "total_time_spent_formatted": "2h"
+        },
+        {
+          "issue_key": "APP-89",
+          "issue_summary": "تهیه لیست کارهای موردنیاز برای ریسپانسیو کردن اپلیکیشن",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "In Review",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-22 11:51:44.080000+00:00",
+          "updated": "2026-01-26 11:55:57.397000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-12-30 14:34:00+00:00",
+              "comment": "<p dir=\"auto\">بعد از بررسی و کمک گرفتن از llm برای ریفکتور ریسپانسیو کردن پرتال این لیست نهایی شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">بعد از بررسی و کمک گرفتن از llm برای ریفکتور ریسپانسیو کردن پرتال این لیست نهایی شد</p>\r\n",
+              "created": "2026-01-04 14:37:22.287000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohsen khorasani",
+              "body": "<p dir=\"auto\">این تسک به همراه اقای قلیچ خانی انجام شد<br>\r\nلیست نهایی بررسی شد</p>\r\n",
+              "created": "2026-01-05 06:22:16.147000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Navid Nouri",
+              "body": "<p dir=\"auto\">task seems complete,</p>\r\n\r\n<p dir=\"auto\">remaining work:</p>\r\n\r\n<ul dir=\"auto\">\r\n\t<li>break down to smaller tasks</li>\r\n\t<li>prioritization.</li>\r\n</ul>\r\n\r\n<p dir=\"auto\">tasks is awaiting f inal review by <a class=\"user-hover\" data-context=\"\" data-issue=\"20319\" data-mention=\"8A7SoHmZ\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=samiei\" rel=\"samiei\" data-wiki=\"[~samiei]\">Saeed Samiei</a>&nbsp;</p>\r\n",
+              "created": "2026-01-12 21:12:15.803000+00:00",
+              "updated": "2026-01-12 21:13:18.760000+00:00"
+            }
+          ],
+          "total_time_spent": 10800,
+          "total_time_spent_formatted": "3h"
+        },
+        {
+          "issue_key": "APP-81",
+          "issue_summary": "رفع باگ نمایش درصد اشتباه خلاصه شده در ATS",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "mohsen khorasani",
+          "status": "In Review",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-14 06:21:03.830000+00:00",
+          "updated": "2026-01-26 04:11:13.843000+00:00",
+          "worklogs": [
+            {
+              "author": "mohsen khorasani",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-12-14 09:34:00+00:00",
+              "comment": "<p dir=\"auto\">در صورتی که تعداد کلمات متن خلاصه شده برابر یا بیشتر از متن ورودی بود درصد محاسبه نمیشود و به جای آن پیام خطا چاپ می شود</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">در صورتی که تعداد کلمات متن خلاصه شده برابر یا بیشتر از متن ورودی بود درصد محاسبه نمیشود و به جای آن پیام خطا چاپ می شود</p>\r\n",
+              "created": "2025-12-14 09:43:33.270000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohsen khorasani",
+              "body": "<p dir=\"auto\">merge request link:<br>\r\n<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/195\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/195</a></p>\r\n",
+              "created": "2025-12-14 09:47:36.293000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohammad baybordi",
+              "body": "<p dir=\"auto\">با توجه به کامنت خانم صمدی به to do برگشت</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-12-21 05:52:09.700000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohammad baybordi",
+              "body": "<p dir=\"auto\">این ایشو مربوط به خانم صمدی است و ایشون باید ریویور این تسک باشد&nbsp;</p>\r\n",
+              "created": "2026-01-24 09:58:53.567000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "body": "<p dir=\"auto\">اصلاح صورت نگرفته و درصد خلاصه سازی حذف شده است.</p>\r\n\r\n<p dir=\"auto\">اگر این مطلب مورد تایید است، تسک Done است، در غیر اینصورت، نیاز به اصلاح وجود دارد</p>\r\n",
+              "created": "2026-01-26 04:11:13.843000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 1800,
+          "total_time_spent_formatted": "30m"
+        },
+        {
+          "issue_key": "APP-73",
+          "issue_summary": "رفع باگ قبول نکردن فایل doc در CTS",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "mohsen khorasani",
+          "status": "Done",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-13 04:47:03.750000+00:00",
+          "updated": "2025-12-22 10:55:21.267000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-17 15:19:00+00:00",
+              "comment": "<p dir=\"auto\">در cts طبق توضیحات فایل های word ظاهرا برخی پشتیبانی نمیشد که من اکسپشن utaf8 رو برداشتم و مشکل حل شد&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">در cts طبق توضیحات فایل های word ظاهرا برخی پشتیبانی نمیشد که من اکسپشن utaf8 رو برداشتم و مشکل حل شد&nbsp;</p>\r\n",
+              "created": "2025-12-20 15:20:50.397000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 3600,
+          "total_time_spent_formatted": "1h"
+        },
+        {
+          "issue_key": "APP-71",
+          "issue_summary": "بررسی و رفع باگ های دیاریزیشن در پرتال",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "mohsen khorasani",
+          "status": "Done",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-09 11:32:26.727000+00:00",
+          "updated": "2025-12-22 10:55:20.857000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h 40m",
+              "time_spent_seconds": 9600,
+              "started": "2025-12-10 09:25:00+00:00",
+              "comment": "<p dir=\"auto\">workdone :</p>\r\n\r\n<p dir=\"auto\">مواردی در ایشو های این تسک گفته شده بود همگی برسی شدند و بعد از تست رفع شدند و مجدد تست شدند&nbsp; همگی برطرف شده اند&nbsp;</p>\r\n\r\n<p dir=\"auto\">nextstep:</p>\r\n\r\n<p dir=\"auto\">الان این سرویس مشکلی نداره فقط نیاز دارد مانند بقیه مثل asr امکانات ان هارا داشته باشند&nbsp;</p>\r\n\r\n<p dir=\"auto\">block:</p>\r\n\r\n<p dir=\"auto\">❌</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-12-12 17:01:00+00:00",
+              "comment": "<p dir=\"auto\">کد های ner ریفکتور شدند مشکل در عدم تطبیق فایل نمایشی&nbsp; وپاسخ بود که الان کلا داره هرچی از سرویس میگیره نمایش میده ui هم مشکلاتی مثل اسکرول داشت که برطرف شد&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-12 17:03:00+00:00",
+              "comment": "<p dir=\"auto\">برای ner تست&nbsp; نوشته شد که مشکلی جدید براش پیش نیاد&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-16 15:18:00+00:00",
+              "comment": "<p dir=\"auto\">یک سری باگ های ظاهری داشت که در ابشوی گیت لب توضحش وجود داره اونا کامل برطرف شده&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">workdone :</p>\r\n\r\n<p dir=\"auto\">مواردی در ایشو های این تسک گفته شده بود همگی برسی شدند و بعد از تست رفع شدند و مجدد تست شدند&nbsp; همگی برطرف شده اند&nbsp;</p>\r\n\r\n<p dir=\"auto\">nextstep:</p>\r\n\r\n<p dir=\"auto\">الان این سرویس مشکلی نداره فقط نیاز دارد مانند بقیه مثل asr امکانات ان هارا داشته باشند&nbsp;</p>\r\n\r\n<p dir=\"auto\">block:</p>\r\n\r\n<p dir=\"auto\">❌</p>\r\n",
+              "created": "2025-12-11 09:27:16.467000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">workdone :</p>\r\n\r\n<p dir=\"auto\">مواردی در ایشو های این تسک گفته شده بود همگی برسی شدند و بعد از تست رفع شدند و مجدد تست شدند&nbsp; همگی برطرف شده اند&nbsp;</p>\r\n\r\n<p dir=\"auto\">nextstep:</p>\r\n\r\n<p dir=\"auto\">الان این سرویس مشکلی نداره فقط نیاز دارد مانند بقیه مثل asr امکانات ان هارا داشته باشند&nbsp;</p>\r\n\r\n<p dir=\"auto\">block:</p>\r\n\r\n<p dir=\"auto\">❌</p>\r\n",
+              "created": "2025-12-11 09:31:42.153000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">کد های ner ریفکتور شدند مشکل در عدم تطبیق فایل نمایشی&nbsp; وپاسخ بود که الان کلا داره هرچی از سرویس میگیره نمایش میده ui هم مشکلاتی مثل اسکرول داشت که برطرف شد&nbsp;</p>\r\n",
+              "created": "2025-12-12 17:03:05.953000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">برای ner تست&nbsp; نوشته شد که مشکلی جدید براش پیش نیاد&nbsp;</p>\r\n",
+              "created": "2025-12-12 17:03:49.133000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">یک سری باگ های ظاهری داشت که در ابشوی گیت لب توضحش وجود داره اونا کامل برطرف شده&nbsp;</p>\r\n",
+              "created": "2025-12-20 15:19:31.113000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 34800,
+          "total_time_spent_formatted": "9h 40m"
+        }
+      ],
+      "all_issues": [
+        {
+          "issue_key": "APP-207",
+          "issue_summary": "افزودن لینتر biome به پروژه",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "mohsen khorasani",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-26T12:41:58.457000+00:00",
+          "updated": "2026-01-27T10:54:46.913000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-206",
+          "issue_summary": "برگزاری جلسه Grooming (Refinement) بک‌لاگ در روز شنبه",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": false,
+          "has_acceptance_criteria": true,
+          "missing_fields": [
+            "Reviewer"
+          ],
+          "quality_score": 80.0,
+          "issues_found": [
+            "Reviewer is not assigned"
+          ],
+          "created": "2026-01-26T12:40:08.233000+00:00",
+          "updated": "2026-01-26T12:40:08.637000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-205",
+          "issue_summary": "حضور مستمر در Dailyها به عنوان Scrum Associate و تهیه گزارش وضعیت برای نوید",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-26T12:33:31.093000+00:00",
+          "updated": "2026-01-27T05:45:22.203000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-204",
+          "issue_summary": "بررسی قابلیت‌های Jira Automation و تهیه پیشنهاد اتومیشن‌های قابل استفاده برای تیم",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "To Do",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-26T12:30:43.367000+00:00",
+          "updated": "2026-01-26T13:25:29.077000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-200",
+          "issue_summary": "upgrate react to version 19",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "mohsen khorasani",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-26T09:14:45.627000+00:00",
+          "updated": "2026-01-27T11:18:05.863000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-191",
+          "issue_summary": "بازنویسی و یک دست کردن سیستم استایل دهی و کامپوننت پرتال",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "mohsen khorasani",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-26T06:11:44.637000+00:00",
+          "updated": "2026-01-27T05:49:02.400000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-187",
+          "issue_summary": "ابدیت jira quality checker",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-25T16:53:44.647000+00:00",
+          "updated": "2026-01-26T13:26:15.190000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "3h 30m",
+              "time_spent_seconds": 12600,
+              "started": "2026-01-24T16:53:00+00:00",
+              "comment": "<p dir=\"auto\">تمامی مشکلات توکن برطرف شده و داکرایز شد قدم بعدی باید بتوان اپ را روی یک ماشین سرو کرد&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2026-01-25T16:55:00+00:00",
+              "comment": "<p dir=\"auto\">درگیری با ساخت ایمیج و پوش کردن ان روی نکسوس دلیلشم مشکل در درک&nbsp;اپلود سورس روی ماشین 5443 و 5444 بود که نمیدنستم اینا هر کدوم چیکار میکنند&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">تمامی مشکلات توکن برطرف شده و داکرایز شد قدم بعدی باید بتوان اپ را روی یک ماشین سرو کرد&nbsp;</p>\r\n",
+              "created": "2026-01-25T16:54:56.087000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">درگیری با ساخت ایمیج و پوش کردن ان روی نکسوس دلیلشم مشکل در درک&nbsp;اپلود سورس روی ماشین 5443 و 5444 بود که نمیدنستم اینا هر کدوم چیکار میکنند&nbsp;</p>\r\n",
+              "created": "2026-01-25T16:57:00.380000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 23400,
+          "total_time_spent_formatted": "6h 30m"
+        },
+        {
+          "issue_key": "APP-186",
+          "issue_summary": " ابدیت MattermostReport",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "In Progress",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-25T16:47:33.370000+00:00",
+          "updated": "2026-01-26T13:26:12.840000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2026-01-24T16:49:00+00:00",
+              "comment": "<p dir=\"auto\">تمامی موارد خواسته شده از طرف دکر اضافه شد الان تمامی شناوری ها مرخصی ها و اضافه کار هارو به ازای هر شخص حساب میکند&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2026-01-25T16:50:00+00:00",
+              "comment": "<p dir=\"auto\">داکرایز کردن اپ و اپلود ان روی سرور دریافتی از اقای افراد تایم زیادی با اقای افراد pair بودم برای اینکه درست بتوان اپ رو داکرایز کرد&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">تمامی موارد خواسته شده از طرف دکر اضافه شد الان تمامی شناوری ها مرخصی ها و اضافه کار هارو به ازای هر شخص حساب میکند&nbsp;</p>\r\n",
+              "created": "2026-01-25T16:50:00.967000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">داکرایز کردن اپ و اپلود ان روی سرور دریافتی از اقای افراد تایم زیادی با اقای افراد pair بودم برای اینکه درست بتوان اپ رو داکرایز کرد&nbsp;</p>\r\n",
+              "created": "2026-01-25T16:51:16.600000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 28800,
+          "total_time_spent_formatted": "8h"
+        },
+        {
+          "issue_key": "APP-166",
+          "issue_summary": "بهبود صفحه لیست سرویس ها (responsive)",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-06T06:40:01.223000+00:00",
+          "updated": "2026-01-26T05:34:45.873000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2026-01-19T08:23:00+00:00",
+              "comment": "<p dir=\"auto\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/233\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/233</a>&nbsp;<br>\r\nتغیرات صورت گرفته :</p>\r\n\r\n<ol dir=\"rtl\">\r\n\t<li>کارت ها در سایز موبایل به صورت افقی اسکرول میشوند</li>\r\n\t<li>&nbsp;کارت ها به صورت نوع سرویس ها دسته بندی شدند</li>\r\n\t<li>سایزینگ کارت ها با توجه به اندازه دستگاه ریسپانسیو هستند</li>\r\n\t<li>هدر و لوگو در سایز موبایل</li>\r\n</ol>\r\n\r\n<div aria-expanded=\"false\" class=\"notranslate\" id=\"mttContainer\" style=\"transform:translate(384px, 199px)\">&nbsp;</div>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Farshid GhelichKhani",
+              "body": "<p dir=\"auto\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/233\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/233</a>&nbsp;</p>\r\n",
+              "created": "2026-01-19T08:22:58.193000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/233\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/233</a>&nbsp;<br>\r\nتغیرات صورت گرفته :</p>\r\n\r\n<ol dir=\"rtl\">\r\n\t<li>کارت ها در سایز موبایل به صورت افقی اسکرول میشوند</li>\r\n\t<li>&nbsp;کارت ها به صورت نوع سرویس ها دسته بندی شدند</li>\r\n\t<li>سایزینگ کارت ها با توجه به اندازه دستگاه ریسپانسیو هستند</li>\r\n\t<li>هدر و لوگو در سایز موبایل</li>\r\n</ol>\r\n\r\n<div aria-expanded=\"false\" class=\"notranslate\" id=\"mttContainer\" style=\"transform:translate(384px, 199px)\">&nbsp;</div>\r\n",
+              "created": "2026-01-19T08:24:04.817000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohsen khorasani",
+              "body": "<p dir=\"auto\">بررسی شد&nbsp;<br>\r\nعملکرد صفحه اصلی صحیح بود برای موبایل ریسپانسیو شده بود&nbsp;و کد بهتر شده بود</p>\r\n",
+              "created": "2026-01-26T05:34:45.870000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 10800,
+          "total_time_spent_formatted": "3h"
+        },
+        {
+          "issue_key": "APP-150",
+          "issue_summary": "ریسپانسیو کردن نمایش خروجی سرویس و اکشن‌ها در موبایل",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "mohsen khorasani",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-05T08:35:34.613000+00:00",
+          "updated": "2026-01-26T13:25:14.850000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h 40m",
+              "time_spent_seconds": 9600,
+              "started": "2026-01-21T16:58:00+00:00",
+              "comment": "<p dir=\"auto\">دکمه ها و اندازه فونت ها باکس&nbsp; ها طبق با سایز موبایل SYNC شدند&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">دکمه ها و اندازه فونت ها باکس&nbsp; ها طبق با سایز موبایل SYNC شدند&nbsp;</p>\r\n",
+              "created": "2026-01-25T16:59:28.090000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">دکمه ها و اندازه فونت ها باکس&nbsp; ها طبق با سایز موبایل SYNC شدند&nbsp;</p>\r\n",
+              "created": "2026-01-25T17:02:59.370000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 9600,
+          "total_time_spent_formatted": "2h 40m"
+        },
+        {
+          "issue_key": "APP-146",
+          "issue_summary": "ریسپانسیو کردن Layout صفحه لاگین در موبایل",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "mohsen khorasani",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-05T08:24:29.027000+00:00",
+          "updated": "2026-01-26T13:25:44.330000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "3h 30m",
+              "time_spent_seconds": 12600,
+              "started": "2026-01-21T16:57:00+00:00",
+              "comment": "<p dir=\"auto\">موارد صفحه اصلی و صفحه استفاده از سرویس طبق DOD ریسپانسیو شده است الان تنها مشکل PIPLINE هست بشه کر ریویو کرد و مرج کرد&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n",
+              "created": "2026-01-05T12:37:12.280000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n",
+              "created": "2026-01-05T12:39:16.887000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">موارد صفحه اصلی و صفحه استفاده از سرویس طبق DOD ریسپانسیو شده است الان تنها مشکل PIPLINE هست بشه کر ریویو کرد و مرج کرد&nbsp;</p>\r\n",
+              "created": "2026-01-25T16:58:21.610000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">موارد صفحه اصلی و صفحه استفاده از سرویس طبق DOD ریسپانسیو شده است الان تنها مشکل PIPLINE هست بشه کر ریویو کرد و مرج کرد&nbsp;</p>\r\n",
+              "created": "2026-01-25T17:02:38.010000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 12600,
+          "total_time_spent_formatted": "3h 30m"
+        },
+        {
+          "issue_key": "APP-145",
+          "issue_summary": "بهبود استفاده از سرویس در موبایل",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "To Do",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": true,
+          "missing_fields": [],
+          "quality_score": 100.0,
+          "issues_found": [],
+          "created": "2026-01-05T08:22:35.927000+00:00",
+          "updated": "2026-01-26T13:28:41.083000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-144",
+          "issue_summary": "بهبود مشاهده و انتخاب سرویس‌ها در موبایل",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": true,
+          "missing_fields": [],
+          "quality_score": 100.0,
+          "issues_found": [],
+          "created": "2026-01-05T08:16:31.093000+00:00",
+          "updated": "2026-01-26T13:24:56.683000+00:00",
+          "worklogs": [],
+          "comments": [
+            {
+              "author": "mohsen khorasani",
+              "body": "<p dir=\"auto\">بررسی شد&nbsp;<br>\r\nعملکرد صفحه اصلی صحیح بود برای موبایل ریسپانسیو شده بود&nbsp;و کد بهتر شده بود</p>\r\n",
+              "created": "2026-01-26T05:32:13.210000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-142",
+          "issue_summary": "بهینه‌سازی لاگین و ورود به پرتال در موبایل",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "To Do",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": true,
+          "missing_fields": [],
+          "quality_score": 100.0,
+          "issues_found": [],
+          "created": "2026-01-05T08:11:10.403000+00:00",
+          "updated": "2026-01-26T13:28:37.093000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-123",
+          "issue_summary": "بررسی و مطالعه راجب keycloak ",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "To Do",
+          "priority": "Low",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 70.0,
+          "issues_found": [
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-28T12:10:00.280000+00:00",
+          "updated": "2026-01-26T13:28:51.423000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2026-01-02T12:41:00+00:00",
+              "comment": "<p dir=\"auto\"><a href=\"https://www.youtube.com/watch?v=fvxQ8bW0vO8\">https://www.youtube.com/watch?v=fvxQ8bW0vO8</a>&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\"><a href=\"https://www.youtube.com/watch?v=fvxQ8bW0vO8\">https://www.youtube.com/watch?v=fvxQ8bW0vO8</a>&nbsp;</p>\r\n",
+              "created": "2026-01-02T12:41:56.923000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 3600,
+          "total_time_spent_formatted": "1h"
+        },
+        {
+          "issue_key": "APP-117",
+          "issue_summary": "برسی و رفع مشکلات پرفورمنسی ATS",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "Done",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-27T11:07:37.477000+00:00",
+          "updated": "2026-01-05T06:20:34.427000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-27T12:00:00+00:00",
+              "comment": "<div class=\"md\">\r\n<p data-sourcepos=\"1:1-3:544\" dir=\"auto\">&nbsp; مشکل برطرف شده : اگر در داخل فایل word عکسی بود یا ویدیویی مشکل برای فرانت پیش می امد حالا کاری که من برای رفع این مشکل انجام دادم اینه که فایل اپلودی هر بار باز میشه و یک حلقه روی کاراکتر های اون زده میشه که اگر فایلی با پسوند png یا jpeg یا ویدیو یا هر پسوند عکس دیگه ای داشته باشه به کاربر خطا میده که فایل شما حاوی عکس میباشد<br>\r\n<br>\r\nلینک مرج رکوعست&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/227\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/227</a>&nbsp;</p>\r\n</div>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<div class=\"md\">\r\n<p data-sourcepos=\"1:1-3:544\" dir=\"auto\">&nbsp; مشکل برطرف شده : اگر در داخل فایل word عکسی بود یا ویدیویی مشکل برای فرانت پیش می امد حالا کاری که من برای رفع این مشکل انجام دادم اینه که فایل اپلودی هر بار باز میشه و یک حلقه روی کاراکتر های اون زده میشه که اگر فایلی با پسوند png یا jpeg یا ویدیو یا هر پسوند عکس دیگه ای داشته باشه به کاربر خطا میده که فایل شما حاوی عکس میباشد<br>\r\n<br>\r\nلینک مرج رکوعست&nbsp;<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/227\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/227</a>&nbsp;</p>\r\n</div>\r\n",
+              "created": "2025-12-27T12:01:21.793000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohsen khorasani",
+              "body": "<p dir=\"auto\">بررسی شد و مشکل رفع شده بود</p>\r\n",
+              "created": "2026-01-05T06:18:21.967000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohsen khorasani",
+              "body": "<p dir=\"auto\">بررسی شد و مشکل رفع شده بود</p>\r\n",
+              "created": "2026-01-05T06:20:34.423000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 7200,
+          "total_time_spent_formatted": "2h"
+        },
+        {
+          "issue_key": "APP-89",
+          "issue_summary": "تهیه لیست کارهای موردنیاز برای ریسپانسیو کردن اپلیکیشن",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "In Review",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-22T11:51:44.080000+00:00",
+          "updated": "2026-01-26T11:55:57.397000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-12-30T14:34:00+00:00",
+              "comment": "<p dir=\"auto\">بعد از بررسی و کمک گرفتن از llm برای ریفکتور ریسپانسیو کردن پرتال این لیست نهایی شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">بعد از بررسی و کمک گرفتن از llm برای ریفکتور ریسپانسیو کردن پرتال این لیست نهایی شد</p>\r\n",
+              "created": "2026-01-04T14:37:22.287000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohsen khorasani",
+              "body": "<p dir=\"auto\">این تسک به همراه اقای قلیچ خانی انجام شد<br>\r\nلیست نهایی بررسی شد</p>\r\n",
+              "created": "2026-01-05T06:22:16.147000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Navid Nouri",
+              "body": "<p dir=\"auto\">task seems complete,</p>\r\n\r\n<p dir=\"auto\">remaining work:</p>\r\n\r\n<ul dir=\"auto\">\r\n\t<li>break down to smaller tasks</li>\r\n\t<li>prioritization.</li>\r\n</ul>\r\n\r\n<p dir=\"auto\">tasks is awaiting f inal review by <a class=\"user-hover\" data-context=\"\" data-issue=\"20319\" data-mention=\"8A7SoHmZ\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=samiei\" rel=\"samiei\" data-wiki=\"[~samiei]\">Saeed Samiei</a>&nbsp;</p>\r\n",
+              "created": "2026-01-12T21:12:15.803000+00:00",
+              "updated": "2026-01-12T21:13:18.760000+00:00"
+            }
+          ],
+          "total_time_spent": 10800,
+          "total_time_spent_formatted": "3h"
+        },
+        {
+          "issue_key": "APP-81",
+          "issue_summary": "رفع باگ نمایش درصد اشتباه خلاصه شده در ATS",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "mohsen khorasani",
+          "status": "In Review",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-14T06:21:03.830000+00:00",
+          "updated": "2026-01-26T04:11:13.843000+00:00",
+          "worklogs": [
+            {
+              "author": "mohsen khorasani",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-12-14T09:34:00+00:00",
+              "comment": "<p dir=\"auto\">در صورتی که تعداد کلمات متن خلاصه شده برابر یا بیشتر از متن ورودی بود درصد محاسبه نمیشود و به جای آن پیام خطا چاپ می شود</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">در صورتی که تعداد کلمات متن خلاصه شده برابر یا بیشتر از متن ورودی بود درصد محاسبه نمیشود و به جای آن پیام خطا چاپ می شود</p>\r\n",
+              "created": "2025-12-14T09:43:33.270000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohsen khorasani",
+              "body": "<p dir=\"auto\">merge request link:<br>\r\n<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/195\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/195</a></p>\r\n",
+              "created": "2025-12-14T09:47:36.293000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohammad baybordi",
+              "body": "<p dir=\"auto\">با توجه به کامنت خانم صمدی به to do برگشت</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-12-21T05:52:09.700000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohammad baybordi",
+              "body": "<p dir=\"auto\">این ایشو مربوط به خانم صمدی است و ایشون باید ریویور این تسک باشد&nbsp;</p>\r\n",
+              "created": "2026-01-24T09:58:53.567000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "body": "<p dir=\"auto\">اصلاح صورت نگرفته و درصد خلاصه سازی حذف شده است.</p>\r\n\r\n<p dir=\"auto\">اگر این مطلب مورد تایید است، تسک Done است، در غیر اینصورت، نیاز به اصلاح وجود دارد</p>\r\n",
+              "created": "2026-01-26T04:11:13.843000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 1800,
+          "total_time_spent_formatted": "30m"
+        },
+        {
+          "issue_key": "APP-73",
+          "issue_summary": "رفع باگ قبول نکردن فایل doc در CTS",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "mohsen khorasani",
+          "status": "Done",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-13T04:47:03.750000+00:00",
+          "updated": "2025-12-22T10:55:21.267000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-17T15:19:00+00:00",
+              "comment": "<p dir=\"auto\">در cts طبق توضیحات فایل های word ظاهرا برخی پشتیبانی نمیشد که من اکسپشن utaf8 رو برداشتم و مشکل حل شد&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">در cts طبق توضیحات فایل های word ظاهرا برخی پشتیبانی نمیشد که من اکسپشن utaf8 رو برداشتم و مشکل حل شد&nbsp;</p>\r\n",
+              "created": "2025-12-20T15:20:50.397000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 3600,
+          "total_time_spent_formatted": "1h"
+        },
+        {
+          "issue_key": "APP-71",
+          "issue_summary": "بررسی و رفع باگ های دیاریزیشن در پرتال",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "mohsen khorasani",
+          "status": "Done",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-09T11:32:26.727000+00:00",
+          "updated": "2025-12-22T10:55:20.857000+00:00",
+          "worklogs": [
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h 40m",
+              "time_spent_seconds": 9600,
+              "started": "2025-12-10T09:25:00+00:00",
+              "comment": "<p dir=\"auto\">workdone :</p>\r\n\r\n<p dir=\"auto\">مواردی در ایشو های این تسک گفته شده بود همگی برسی شدند و بعد از تست رفع شدند و مجدد تست شدند&nbsp; همگی برطرف شده اند&nbsp;</p>\r\n\r\n<p dir=\"auto\">nextstep:</p>\r\n\r\n<p dir=\"auto\">الان این سرویس مشکلی نداره فقط نیاز دارد مانند بقیه مثل asr امکانات ان هارا داشته باشند&nbsp;</p>\r\n\r\n<p dir=\"auto\">block:</p>\r\n\r\n<p dir=\"auto\">❌</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-12-12T17:01:00+00:00",
+              "comment": "<p dir=\"auto\">کد های ner ریفکتور شدند مشکل در عدم تطبیق فایل نمایشی&nbsp; وپاسخ بود که الان کلا داره هرچی از سرویس میگیره نمایش میده ui هم مشکلاتی مثل اسکرول داشت که برطرف شد&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-12T17:03:00+00:00",
+              "comment": "<p dir=\"auto\">برای ner تست&nbsp; نوشته شد که مشکلی جدید براش پیش نیاد&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-16T15:18:00+00:00",
+              "comment": "<p dir=\"auto\">یک سری باگ های ظاهری داشت که در ابشوی گیت لب توضحش وجود داره اونا کامل برطرف شده&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">workdone :</p>\r\n\r\n<p dir=\"auto\">مواردی در ایشو های این تسک گفته شده بود همگی برسی شدند و بعد از تست رفع شدند و مجدد تست شدند&nbsp; همگی برطرف شده اند&nbsp;</p>\r\n\r\n<p dir=\"auto\">nextstep:</p>\r\n\r\n<p dir=\"auto\">الان این سرویس مشکلی نداره فقط نیاز دارد مانند بقیه مثل asr امکانات ان هارا داشته باشند&nbsp;</p>\r\n\r\n<p dir=\"auto\">block:</p>\r\n\r\n<p dir=\"auto\">❌</p>\r\n",
+              "created": "2025-12-11T09:27:16.467000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">workdone :</p>\r\n\r\n<p dir=\"auto\">مواردی در ایشو های این تسک گفته شده بود همگی برسی شدند و بعد از تست رفع شدند و مجدد تست شدند&nbsp; همگی برطرف شده اند&nbsp;</p>\r\n\r\n<p dir=\"auto\">nextstep:</p>\r\n\r\n<p dir=\"auto\">الان این سرویس مشکلی نداره فقط نیاز دارد مانند بقیه مثل asr امکانات ان هارا داشته باشند&nbsp;</p>\r\n\r\n<p dir=\"auto\">block:</p>\r\n\r\n<p dir=\"auto\">❌</p>\r\n",
+              "created": "2025-12-11T09:31:42.153000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">کد های ner ریفکتور شدند مشکل در عدم تطبیق فایل نمایشی&nbsp; وپاسخ بود که الان کلا داره هرچی از سرویس میگیره نمایش میده ui هم مشکلاتی مثل اسکرول داشت که برطرف شد&nbsp;</p>\r\n",
+              "created": "2025-12-12T17:03:05.953000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">برای ner تست&nbsp; نوشته شد که مشکلی جدید براش پیش نیاد&nbsp;</p>\r\n",
+              "created": "2025-12-12T17:03:49.133000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Farshid GhelichKhani:\n<p dir=\"auto\">یک سری باگ های ظاهری داشت که در ابشوی گیت لب توضحش وجود داره اونا کامل برطرف شده&nbsp;</p>\r\n",
+              "created": "2025-12-20T15:19:31.113000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 34800,
+          "total_time_spent_formatted": "9h 40m"
+        }
+      ],
+      "overall_quality_score": 90.0,
+      "total_time_spent": 147000,
+      "total_time_spent_formatted": "40h 50m"
+    }
+  ]
+}

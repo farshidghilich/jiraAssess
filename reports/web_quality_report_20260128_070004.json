@@ -1,0 +1,1187 @@
+{
+  "metadata": {
+    "timestamp": "20260128_070004",
+    "project": "APP",
+    "sprint": "50291",
+    "user": null,
+    "total_issues": 20,
+    "issues_with_problems": 19
+  },
+  "user_reports": [
+    {
+      "username": "Fatemeh Samadi",
+      "email": null,
+      "total_issues": 1,
+      "issues_with_problems": 1,
+      "quality_issues": [
+        {
+          "issue_key": "APP-211",
+          "issue_summary": "تست عملکردی سرویسهای تحویل به ناظر-صمدی",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "In Review",
+          "priority": "Highest",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-27 17:07:51.567000+00:00",
+          "updated": "2026-01-27 17:30:36.010000+00:00",
+          "worklogs": [
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2026-01-27 17:27:00+00:00",
+              "comment": "<p dir=\"auto\">تمام سرویس های مصوب سجاد با استفاده از داکیومنت تحویل به ناظر تست شدند وفیدبک آن به مسئول مربوطه تحویل داده شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">تمام سرویس های مصوب سجاد با استفاده از داکیومنت تحویل به ناظر تست شدند وفیدبک آن به مسئول مربوطه تحویل داده شد</p>\r\n",
+              "created": "2026-01-27 17:28:56.797000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 14400,
+          "total_time_spent_formatted": "4h"
+        }
+      ],
+      "all_issues": [
+        {
+          "issue_key": "APP-211",
+          "issue_summary": "تست عملکردی سرویسهای تحویل به ناظر-صمدی",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "In Review",
+          "priority": "Highest",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-27T17:07:51.567000+00:00",
+          "updated": "2026-01-27T17:30:36.010000+00:00",
+          "worklogs": [
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2026-01-27T17:27:00+00:00",
+              "comment": "<p dir=\"auto\">تمام سرویس های مصوب سجاد با استفاده از داکیومنت تحویل به ناظر تست شدند وفیدبک آن به مسئول مربوطه تحویل داده شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">تمام سرویس های مصوب سجاد با استفاده از داکیومنت تحویل به ناظر تست شدند وفیدبک آن به مسئول مربوطه تحویل داده شد</p>\r\n",
+              "created": "2026-01-27T17:28:56.797000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 14400,
+          "total_time_spent_formatted": "4h"
+        }
+      ],
+      "overall_quality_score": 90.0,
+      "total_time_spent": 14400,
+      "total_time_spent_formatted": "4h"
+    },
+    {
+      "username": "mohsen khorasani",
+      "email": null,
+      "total_issues": 3,
+      "issues_with_problems": 3,
+      "quality_issues": [
+        {
+          "issue_key": "APP-210",
+          "issue_summary": "تغییر سمپل های ALSR در NIMORA و ساخت Image",
+          "assignee": "mohsen khorasani",
+          "reporter": "mohsen khorasani",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-27 11:10:21.383000+00:00",
+          "updated": "2026-01-27 11:50:04.027000+00:00",
+          "worklogs": [
+            {
+              "author": "mohsen khorasani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2026-01-27 11:10:00+00:00",
+              "comment": "<p dir=\"auto\">سمپل های سرویس ALSR تغییر کرد</p>\r\n"
+            },
+            {
+              "author": "mohsen khorasani",
+              "time_spent": "5h",
+              "time_spent_seconds": 18000,
+              "started": "2026-01-27 11:43:00+00:00",
+              "comment": "<p dir=\"auto\">ایمیج بعد از ساعت ها تلاش ساخته شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">سمپل های سرویس ALSR تغییر کرد</p>\r\n",
+              "created": "2026-01-27 11:12:05.423000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">ایمیج بعد از ساعت ها تلاش ساخته شد</p>\r\n",
+              "created": "2026-01-27 11:49:59.127000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 21600,
+          "total_time_spent_formatted": "6h"
+        },
+        {
+          "issue_key": "APP-192",
+          "issue_summary": "باز نویسی سیستم route پروژه با TanStack",
+          "assignee": "mohsen khorasani",
+          "reporter": "mohsen khorasani",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-26 06:14:49.453000+00:00",
+          "updated": "2026-01-28 06:57:17.567000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-190",
+          "issue_summary": "بهبود تست نویسی (Unit Test, Integration)",
+          "assignee": "mohsen khorasani",
+          "reporter": "mohsen khorasani",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-26 06:02:11.607000+00:00",
+          "updated": "2026-01-26 11:58:47.083000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        }
+      ],
+      "all_issues": [
+        {
+          "issue_key": "APP-210",
+          "issue_summary": "تغییر سمپل های ALSR در NIMORA و ساخت Image",
+          "assignee": "mohsen khorasani",
+          "reporter": "mohsen khorasani",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-27T11:10:21.383000+00:00",
+          "updated": "2026-01-27T11:50:04.027000+00:00",
+          "worklogs": [
+            {
+              "author": "mohsen khorasani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2026-01-27T11:10:00+00:00",
+              "comment": "<p dir=\"auto\">سمپل های سرویس ALSR تغییر کرد</p>\r\n"
+            },
+            {
+              "author": "mohsen khorasani",
+              "time_spent": "5h",
+              "time_spent_seconds": 18000,
+              "started": "2026-01-27T11:43:00+00:00",
+              "comment": "<p dir=\"auto\">ایمیج بعد از ساعت ها تلاش ساخته شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">سمپل های سرویس ALSR تغییر کرد</p>\r\n",
+              "created": "2026-01-27T11:12:05.423000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">ایمیج بعد از ساعت ها تلاش ساخته شد</p>\r\n",
+              "created": "2026-01-27T11:49:59.127000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 21600,
+          "total_time_spent_formatted": "6h"
+        },
+        {
+          "issue_key": "APP-192",
+          "issue_summary": "باز نویسی سیستم route پروژه با TanStack",
+          "assignee": "mohsen khorasani",
+          "reporter": "mohsen khorasani",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-26T06:14:49.453000+00:00",
+          "updated": "2026-01-28T06:57:17.567000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-190",
+          "issue_summary": "بهبود تست نویسی (Unit Test, Integration)",
+          "assignee": "mohsen khorasani",
+          "reporter": "mohsen khorasani",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-26T06:02:11.607000+00:00",
+          "updated": "2026-01-26T11:58:47.083000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        }
+      ],
+      "overall_quality_score": 90.0,
+      "total_time_spent": 21600,
+      "total_time_spent_formatted": "6h"
+    },
+    {
+      "username": "mohammad baybordi",
+      "email": null,
+      "total_issues": 7,
+      "issues_with_problems": 6,
+      "quality_issues": [
+        {
+          "issue_key": "APP-209",
+          "issue_summary": "برگزاری جلسه Grooming (Refinement) بک‌لاگ در روز شنبه",
+          "assignee": "mohammad baybordi",
+          "reporter": "Mamad",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-26 13:30:31.703000+00:00",
+          "updated": "2026-01-26 13:30:42.053000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-201",
+          "issue_summary": "تست عملکردی سرویسهای تحویل به ناظر",
+          "assignee": "mohammad baybordi",
+          "reporter": "Fatemeh Samadi",
+          "status": "To Do",
+          "priority": "Highest",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 70.0,
+          "issues_found": [
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-26 10:01:02.190000+00:00",
+          "updated": "2026-01-26 13:42:34.327000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-198",
+          "issue_summary": "تست جامع drz",
+          "assignee": "mohammad baybordi",
+          "reporter": "mohammad baybordi",
+          "status": "To Do",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-26 06:52:04.727000+00:00",
+          "updated": "2026-01-26 13:44:45+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-196",
+          "issue_summary": "تست جامع Speech emotion classifiar",
+          "assignee": "mohammad baybordi",
+          "reporter": "mohammad baybordi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-26 06:46:20.857000+00:00",
+          "updated": "2026-01-26 06:46:20.857000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-195",
+          "issue_summary": "تست جامع Speech Enhancement",
+          "assignee": "mohammad baybordi",
+          "reporter": "mohammad baybordi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 70.0,
+          "issues_found": [
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-26 06:42:40.430000+00:00",
+          "updated": "2026-01-26 06:42:40.430000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-193",
+          "issue_summary": "تست جامع NER",
+          "assignee": "mohammad baybordi",
+          "reporter": "mohammad baybordi",
+          "status": "To Do",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-26 06:40:08.647000+00:00",
+          "updated": "2026-01-26 13:44:33.330000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        }
+      ],
+      "all_issues": [
+        {
+          "issue_key": "APP-209",
+          "issue_summary": "برگزاری جلسه Grooming (Refinement) بک‌لاگ در روز شنبه",
+          "assignee": "mohammad baybordi",
+          "reporter": "Mamad",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-26T13:30:31.703000+00:00",
+          "updated": "2026-01-26T13:30:42.053000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-201",
+          "issue_summary": "تست عملکردی سرویسهای تحویل به ناظر",
+          "assignee": "mohammad baybordi",
+          "reporter": "Fatemeh Samadi",
+          "status": "To Do",
+          "priority": "Highest",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 70.0,
+          "issues_found": [
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-26T10:01:02.190000+00:00",
+          "updated": "2026-01-26T13:42:34.327000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-199",
+          "issue_summary": "NER OSOD SEN SEC ATC طراحی سناریو تست",
+          "assignee": "mohammad baybordi",
+          "reporter": "mohammad baybordi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": true,
+          "missing_fields": [],
+          "quality_score": 100.0,
+          "issues_found": [],
+          "created": "2026-01-26T06:54:42.200000+00:00",
+          "updated": "2026-01-26T06:54:42.200000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-198",
+          "issue_summary": "تست جامع drz",
+          "assignee": "mohammad baybordi",
+          "reporter": "mohammad baybordi",
+          "status": "To Do",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-26T06:52:04.727000+00:00",
+          "updated": "2026-01-26T13:44:45+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-196",
+          "issue_summary": "تست جامع Speech emotion classifiar",
+          "assignee": "mohammad baybordi",
+          "reporter": "mohammad baybordi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-26T06:46:20.857000+00:00",
+          "updated": "2026-01-26T06:46:20.857000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-195",
+          "issue_summary": "تست جامع Speech Enhancement",
+          "assignee": "mohammad baybordi",
+          "reporter": "mohammad baybordi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 70.0,
+          "issues_found": [
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-26T06:42:40.430000+00:00",
+          "updated": "2026-01-26T06:42:40.430000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-193",
+          "issue_summary": "تست جامع NER",
+          "assignee": "mohammad baybordi",
+          "reporter": "mohammad baybordi",
+          "status": "To Do",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-26T06:40:08.647000+00:00",
+          "updated": "2026-01-26T13:44:33.330000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        }
+      ],
+      "overall_quality_score": 72.85714285714286,
+      "total_time_spent": 0,
+      "total_time_spent_formatted": "0m"
+    },
+    {
+      "username": "Mamad",
+      "email": null,
+      "total_issues": 1,
+      "issues_with_problems": 1,
+      "quality_issues": [
+        {
+          "issue_key": "APP-208",
+          "issue_summary": "برگزاری جلسه Grooming (Refinement) بک‌لاگ در روز شنبه",
+          "assignee": "Mamad",
+          "reporter": "Mamad",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-26 13:30:14.490000+00:00",
+          "updated": "2026-01-26 13:30:31.907000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        }
+      ],
+      "all_issues": [
+        {
+          "issue_key": "APP-208",
+          "issue_summary": "برگزاری جلسه Grooming (Refinement) بک‌لاگ در روز شنبه",
+          "assignee": "Mamad",
+          "reporter": "Mamad",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-26T13:30:14.490000+00:00",
+          "updated": "2026-01-26T13:30:31.907000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        }
+      ],
+      "overall_quality_score": 0.0,
+      "total_time_spent": 0,
+      "total_time_spent_formatted": "0m"
+    },
+    {
+      "username": "Farshid GhelichKhani",
+      "email": null,
+      "total_issues": 6,
+      "issues_with_problems": 6,
+      "quality_issues": [
+        {
+          "issue_key": "APP-207",
+          "issue_summary": "افزودن لینتر biome به پروژه",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "mohsen khorasani",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-26 12:41:58.457000+00:00",
+          "updated": "2026-01-27 10:54:46.913000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-206",
+          "issue_summary": "برگزاری جلسه Grooming (Refinement) بک‌لاگ در روز شنبه",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": false,
+          "has_acceptance_criteria": true,
+          "missing_fields": [
+            "Reviewer"
+          ],
+          "quality_score": 80.0,
+          "issues_found": [
+            "Reviewer is not assigned"
+          ],
+          "created": "2026-01-26 12:40:08.233000+00:00",
+          "updated": "2026-01-26 12:40:08.637000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-205",
+          "issue_summary": "حضور مستمر در Dailyها به عنوان Scrum Associate و تهیه گزارش وضعیت برای نوید",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-26 12:33:31.093000+00:00",
+          "updated": "2026-01-27 05:45:22.203000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-204",
+          "issue_summary": "بررسی قابلیت‌های Jira Automation و تهیه پیشنهاد اتومیشن‌های قابل استفاده برای تیم",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "To Do",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-26 12:30:43.367000+00:00",
+          "updated": "2026-01-26 13:25:29.077000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-200",
+          "issue_summary": "upgrate react to version 19",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "mohsen khorasani",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-26 09:14:45.627000+00:00",
+          "updated": "2026-01-27 11:18:05.863000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-191",
+          "issue_summary": "بازنویسی و یک دست کردن سیستم استایل دهی و کامپوننت پرتال",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "mohsen khorasani",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-26 06:11:44.637000+00:00",
+          "updated": "2026-01-27 05:49:02.400000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        }
+      ],
+      "all_issues": [
+        {
+          "issue_key": "APP-207",
+          "issue_summary": "افزودن لینتر biome به پروژه",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "mohsen khorasani",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-26T12:41:58.457000+00:00",
+          "updated": "2026-01-27T10:54:46.913000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-206",
+          "issue_summary": "برگزاری جلسه Grooming (Refinement) بک‌لاگ در روز شنبه",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": false,
+          "has_acceptance_criteria": true,
+          "missing_fields": [
+            "Reviewer"
+          ],
+          "quality_score": 80.0,
+          "issues_found": [
+            "Reviewer is not assigned"
+          ],
+          "created": "2026-01-26T12:40:08.233000+00:00",
+          "updated": "2026-01-26T12:40:08.637000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-205",
+          "issue_summary": "حضور مستمر در Dailyها به عنوان Scrum Associate و تهیه گزارش وضعیت برای نوید",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-26T12:33:31.093000+00:00",
+          "updated": "2026-01-27T05:45:22.203000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-204",
+          "issue_summary": "بررسی قابلیت‌های Jira Automation و تهیه پیشنهاد اتومیشن‌های قابل استفاده برای تیم",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "To Do",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-26T12:30:43.367000+00:00",
+          "updated": "2026-01-26T13:25:29.077000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-200",
+          "issue_summary": "upgrate react to version 19",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "mohsen khorasani",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-26T09:14:45.627000+00:00",
+          "updated": "2026-01-27T11:18:05.863000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-191",
+          "issue_summary": "بازنویسی و یک دست کردن سیستم استایل دهی و کامپوننت پرتال",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "mohsen khorasani",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-26T06:11:44.637000+00:00",
+          "updated": "2026-01-27T05:49:02.400000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        }
+      ],
+      "overall_quality_score": 88.33333333333333,
+      "total_time_spent": 0,
+      "total_time_spent_formatted": "0m"
+    },
+    {
+      "username": "Mohammad Hossein Afrad",
+      "email": null,
+      "total_issues": 2,
+      "issues_with_problems": 2,
+      "quality_issues": [
+        {
+          "issue_key": "APP-203",
+          "issue_summary": "Block By Gitlab runner Pipelines",
+          "assignee": "Mohammad Hossein Afrad",
+          "reporter": "mohsen khorasani",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 60.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-26 11:38:05.133000+00:00",
+          "updated": "2026-01-26 11:57:18.767000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-202",
+          "issue_summary": "Blocked By Internet",
+          "assignee": "Mohammad Hossein Afrad",
+          "reporter": "mohsen khorasani",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 60.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-26 11:24:36.687000+00:00",
+          "updated": "2026-01-26 11:40:58.700000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        }
+      ],
+      "all_issues": [
+        {
+          "issue_key": "APP-203",
+          "issue_summary": "Block By Gitlab runner Pipelines",
+          "assignee": "Mohammad Hossein Afrad",
+          "reporter": "mohsen khorasani",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 60.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-26T11:38:05.133000+00:00",
+          "updated": "2026-01-26T11:57:18.767000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-202",
+          "issue_summary": "Blocked By Internet",
+          "assignee": "Mohammad Hossein Afrad",
+          "reporter": "mohsen khorasani",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 60.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-26T11:24:36.687000+00:00",
+          "updated": "2026-01-26T11:40:58.700000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        }
+      ],
+      "overall_quality_score": 60.0,
+      "total_time_spent": 0,
+      "total_time_spent_formatted": "0m"
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "metadata": {
+    "timestamp": "20251027_141104",
+    "project": "PLT",
+    "sprint": "50272",
+    "user": "mohammad baybordi",
+    "total_issues": 3,
+    "issues_with_problems": 2
+  },
+  "user_reports": [
+    {
+      "username": "mohammad baybordi",
+      "email": null,
+      "total_issues": 3,
+      "issues_with_problems": 2,
+      "quality_issues": [
+        {
+          "issue_key": "PLT-994",
+          "issue_summary": "Comprehensive Testing for SSE, SEE Services",
+          "assignee": "mohammad baybordi",
+          "reporter": "mohammad baybordi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18 08:08:03.633000+00:00",
+          "updated": "2025-10-27 10:41:52.087000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-951",
+          "issue_summary": "R&D for Test Automation",
+          "assignee": "mohammad baybordi",
+          "reporter": "mohammad baybordi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14 04:49:35.450000+00:00",
+          "updated": "2025-10-27 10:06:20.247000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        }
+      ],
+      "all_issues": [
+        {
+          "issue_key": "PLT-1008",
+          "issue_summary": "Design and document reusable test scenarios for SSE, SEE, ATS services",
+          "assignee": "mohammad baybordi",
+          "reporter": "mohammad baybordi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": true,
+          "missing_fields": [],
+          "quality_score": 100.0,
+          "issues_found": [],
+          "created": "2025-10-18T08:35:30.477000+00:00",
+          "updated": "2025-10-27T10:41:01.927000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-994",
+          "issue_summary": "Comprehensive Testing for SSE, SEE Services",
+          "assignee": "mohammad baybordi",
+          "reporter": "mohammad baybordi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18T08:08:03.633000+00:00",
+          "updated": "2025-10-27T10:41:52.087000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-951",
+          "issue_summary": "R&D for Test Automation",
+          "assignee": "mohammad baybordi",
+          "reporter": "mohammad baybordi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14T04:49:35.450000+00:00",
+          "updated": "2025-10-27T10:06:20.247000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        }
+      ],
+      "overall_quality_score": 93.33333333333333,
+      "total_time_spent": 0,
+      "total_time_spent_formatted": "0m"
+    }
+  ]
+}

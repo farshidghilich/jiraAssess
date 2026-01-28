@@ -1,0 +1,13 @@
+﻿کاربر,کلید تسک,عنوان تسک,وضعیت,اولویت,امتیاز کیفیت,توضیحات دارد,DoD دارد,Reviewer دارد,Acceptance Criteria دارد,فیلدهای گمشده,مشکلات
+Sina AllahKaram,PLT-1047,Document Addressed Threats,To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Sina AllahKaram,PLT-1046,Prepare Security Gaps Document,To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Sina AllahKaram,PLT-1045,Review Backend Services,To Do,Medium,60.0,بله,خیر,بله,خیر,"Definition of Done, Acceptance Criteria",Definition of Done (DoD) is not specified | Acceptance Criteria is not specified
+Sina AllahKaram,PLT-1044,Review Gateway Implementation,To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Sina AllahKaram,PLT-1043,Study Security Threat Documents,To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Sina AllahKaram,PLT-1019,Research On how we can expose services securely in the kubernetes,In Review,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Sina AllahKaram,PLT-965,Design a Solution for Managing Large Sample Files in Python Packages,In Review,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Sina AllahKaram,PLT-963,Onboarding Mohammad Hossein on stress test requirements and outcomes,Done,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Sina AllahKaram,PLT-861,Implement Refactor,To Do,Very High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Sina AllahKaram,PLT-860,Design Refactor Plan,In Review,Very High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Sina AllahKaram,PLT-859,Refactor the AI Module,To Do,Very High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Sina AllahKaram,PLT-753,Review the Design Infrastructure and service layer of K8s Document,Done,High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified

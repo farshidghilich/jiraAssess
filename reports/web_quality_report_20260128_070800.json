@@ -1,0 +1,2097 @@
+{
+  "metadata": {
+    "timestamp": "20260128_070800",
+    "project": "APP",
+    "sprint": "50291",
+    "user": "mohsen khorasani",
+    "total_issues": 20,
+    "issues_with_problems": 20
+  },
+  "user_reports": [
+    {
+      "username": "mohsen khorasani",
+      "email": null,
+      "total_issues": 20,
+      "issues_with_problems": 20,
+      "quality_issues": [
+        {
+          "issue_key": "APP-210",
+          "issue_summary": "تغییر سمپل های ALSR در NIMORA و ساخت Image",
+          "assignee": "mohsen khorasani",
+          "reporter": "mohsen khorasani",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-27 11:10:21.383000+00:00",
+          "updated": "2026-01-27 11:50:04.027000+00:00",
+          "worklogs": [
+            {
+              "author": "mohsen khorasani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2026-01-27 11:10:00+00:00",
+              "comment": "<p dir=\"auto\">سمپل های سرویس ALSR تغییر کرد</p>\r\n"
+            },
+            {
+              "author": "mohsen khorasani",
+              "time_spent": "5h",
+              "time_spent_seconds": 18000,
+              "started": "2026-01-27 11:43:00+00:00",
+              "comment": "<p dir=\"auto\">ایمیج بعد از ساعت ها تلاش ساخته شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">سمپل های سرویس ALSR تغییر کرد</p>\r\n",
+              "created": "2026-01-27 11:12:05.423000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">ایمیج بعد از ساعت ها تلاش ساخته شد</p>\r\n",
+              "created": "2026-01-27 11:49:59.127000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 21600,
+          "total_time_spent_formatted": "6h"
+        },
+        {
+          "issue_key": "APP-192",
+          "issue_summary": "باز نویسی سیستم route پروژه با TanStack",
+          "assignee": "mohsen khorasani",
+          "reporter": "mohsen khorasani",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-26 06:14:49.453000+00:00",
+          "updated": "2026-01-28 06:57:17.567000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-190",
+          "issue_summary": "بهبود تست نویسی (Unit Test, Integration)",
+          "assignee": "mohsen khorasani",
+          "reporter": "mohsen khorasani",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-26 06:02:11.607000+00:00",
+          "updated": "2026-01-26 11:58:47.083000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-189",
+          "issue_summary": "مطالعه مستندات CodeMod",
+          "assignee": "mohsen khorasani",
+          "reporter": "mohsen khorasani",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-26 05:45:45.373000+00:00",
+          "updated": "2026-01-27 11:52:27.697000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-152",
+          "issue_summary": "جلسه گرومینگ",
+          "assignee": "mohsen khorasani",
+          "reporter": "mohsen khorasani",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 40.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-05 10:30:54.337000+00:00",
+          "updated": "2026-01-26 11:58:18.977000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-149",
+          "issue_summary": "پیاده‌سازی قابلیت لغو پردازش (Cancel) در موبایل",
+          "assignee": "mohsen khorasani",
+          "reporter": "mohsen khorasani",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-05 08:34:40.560000+00:00",
+          "updated": "2026-01-26 11:56:46.243000+00:00",
+          "worklogs": [
+            {
+              "author": "mohsen khorasani",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2026-01-24 05:19:00+00:00",
+              "comment": "<p dir=\"auto\">یک دکمه به مودال پردازش اضافه شد که قابلیت لغو پردازش را دارد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">یک دکمه به مودال پردازش اضافه شد که قابلیت لغو پردازش را دارد</p>\r\n",
+              "created": "2026-01-25 05:21:12.340000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohsen khorasani",
+              "body": "<p dir=\"auto\">merge request link:&nbsp;<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/234/diffs\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/234/diffs</a>&nbsp;</p>\r\n",
+              "created": "2026-01-26 05:27:50.387000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 10800,
+          "total_time_spent_formatted": "3h"
+        },
+        {
+          "issue_key": "APP-134",
+          "issue_summary": "بازنویسی سرویس های SSR, SLI,TFP,SEC با کامپوننت جامع",
+          "assignee": "mohsen khorasani",
+          "reporter": "mohsen khorasani",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-05 06:14:15.987000+00:00",
+          "updated": "2026-01-26 11:56:53.693000+00:00",
+          "worklogs": [
+            {
+              "author": "mohsen khorasani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2026-01-19 05:21:00+00:00",
+              "comment": "<p dir=\"auto\">سرویس های&nbsp;<span style=\"background-color:#f1f2f4\">SSR, SLI,TFP,SEC ریفاکتور شد</span></p>\r\n"
+            },
+            {
+              "author": "mohsen khorasani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2026-01-24 07:43:00+00:00",
+              "comment": "<p dir=\"auto\">تغییر سرویس ها بر طبق مدل جدید کامپوننت layout</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">سرویس های&nbsp;<span style=\"background-color:#f1f2f4\">SSR, SLI,TFP,SEC ریفاکتور شد</span></p>\r\n",
+              "created": "2026-01-19 05:21:58.147000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohsen khorasani",
+              "body": "<p dir=\"auto\">merge request link:&nbsp;<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/234\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/234</a>&nbsp;</p>\r\n",
+              "created": "2026-01-19 09:46:00.507000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">تغییر سرویس ها بر طبق مدل جدید کامپوننت layout</p>\r\n",
+              "created": "2026-01-24 07:44:39+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 14400,
+          "total_time_spent_formatted": "4h"
+        },
+        {
+          "issue_key": "APP-132",
+          "issue_summary": "بازنویسی سرویس های SSE, SEN,SRE,VAD با کامپوننت جامع",
+          "assignee": "mohsen khorasani",
+          "reporter": "mohsen khorasani",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-05 06:09:01.467000+00:00",
+          "updated": "2026-01-26 11:55:58.153000+00:00",
+          "worklogs": [
+            {
+              "author": "mohsen khorasani",
+              "time_spent": "7h",
+              "time_spent_seconds": 25200,
+              "started": "2026-01-06 13:20:00+00:00",
+              "comment": "<p dir=\"auto\">سرویس های SCT و VAD,SSE,SEN,SEE ریفاکتور شدن<br>\r\nو با کامپوننت جدید نوشته شدن</p>\r\n"
+            },
+            {
+              "author": "mohsen khorasani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2026-01-21 07:45:00+00:00",
+              "comment": "<p dir=\"auto\">تغییر سرویس ها بر طبق مدل جدید کامپوننت layout</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">سرویس های SCT و VAD,SSE,SEN,SEE ریفاکتور شدن<br>\r\nو با کامپوننت جدید نوشته شدن</p>\r\n",
+              "created": "2026-01-06 13:21:12.737000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohsen khorasani",
+              "body": "<p dir=\"auto\">merge request link:&nbsp;<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/234\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/234</a>&nbsp;</p>\r\n",
+              "created": "2026-01-19 09:46:12.903000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">تغییر سرویس ها بر طبق مدل جدید کامپوننت layout</p>\r\n",
+              "created": "2026-01-24 07:45:13.223000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 32400,
+          "total_time_spent_formatted": "9h"
+        },
+        {
+          "issue_key": "APP-131",
+          "issue_summary": "بازنویسی سرویس های OSOD, OCR,SCC,SEN با کامپوننت جامع",
+          "assignee": "mohsen khorasani",
+          "reporter": "mohsen khorasani",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-05 06:07:49.957000+00:00",
+          "updated": "2026-01-26 11:56:49.373000+00:00",
+          "worklogs": [
+            {
+              "author": "mohsen khorasani",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2026-01-18 12:16:00+00:00",
+              "comment": "<p dir=\"auto\">سرویس های&nbsp;<span style=\"background-color:#f1f2f4\">OSOD, OCR,SCC,SEN ریفاکتور شدند</span></p>\r\n"
+            },
+            {
+              "author": "mohsen khorasani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2026-01-21 07:44:00+00:00",
+              "comment": "<p dir=\"auto\">تغییر سرویس ها بر طبق مدل جدید کامپوننت layout</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">سرویس های&nbsp;<span style=\"background-color:#f1f2f4\">OSOD, OCR,SCC,SEN ریفاکتور شدند</span></p>\r\n",
+              "created": "2026-01-18 12:17:23.337000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohsen khorasani",
+              "body": "<p dir=\"auto\">merge request link:&nbsp;<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/234\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/234</a>&nbsp;</p>\r\n",
+              "created": "2026-01-19 09:46:03.957000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">تغییر سرویس ها بر طبق مدل جدید کامپوننت layout</p>\r\n",
+              "created": "2026-01-24 07:44:47.843000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">تغییر سرویس ها بر طبق مدل جدید کامپوننت layout</p>\r\n",
+              "created": "2026-01-24 07:46:00.840000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 18000,
+          "total_time_spent_formatted": "5h"
+        },
+        {
+          "issue_key": "APP-130",
+          "issue_summary": "بازنویسی سرویس های MCE, NER,NSFW,ODE با کامپوننت جامع",
+          "assignee": "mohsen khorasani",
+          "reporter": "mohsen khorasani",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-05 06:05:53.837000+00:00",
+          "updated": "2026-01-26 11:55:58.083000+00:00",
+          "worklogs": [
+            {
+              "author": "mohsen khorasani",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2026-01-18 08:24:00+00:00",
+              "comment": "<p dir=\"auto\">سرویس های MCE NER NSFW ODE ریفاکتور شد</p>\r\n"
+            },
+            {
+              "author": "mohsen khorasani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2026-01-21 07:44:00+00:00",
+              "comment": "<p dir=\"auto\">تغییر سرویس ها بر طبق مدل جدید کامپوننت layout</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">سرویس های MCE NER NSFW ODE ریفاکتور شد</p>\r\n",
+              "created": "2026-01-18 08:24:59.753000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohsen khorasani",
+              "body": "<p dir=\"auto\">merge request link:&nbsp;<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/234\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/234</a>&nbsp;</p>\r\n",
+              "created": "2026-01-19 09:46:08.477000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">تغییر سرویس ها بر طبق مدل جدید کامپوننت layout</p>\r\n",
+              "created": "2026-01-24 07:45:00.827000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">تغییر سرویس ها بر طبق مدل جدید کامپوننت layout</p>\r\n",
+              "created": "2026-01-24 07:45:35.113000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">تغییر سرویس ها بر طبق مدل جدید کامپوننت layout</p>\r\n",
+              "created": "2026-01-24 07:45:42.860000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 12600,
+          "total_time_spent_formatted": "3h 30m"
+        },
+        {
+          "issue_key": "APP-129",
+          "issue_summary": "بازنویسی سرویس های FSR, FAR,GRE,LPR با کامپوننت جامع",
+          "assignee": "mohsen khorasani",
+          "reporter": "mohsen khorasani",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-05 06:04:37.747000+00:00",
+          "updated": "2026-01-26 11:57:02.183000+00:00",
+          "worklogs": [
+            {
+              "author": "mohsen khorasani",
+              "time_spent": "7h",
+              "time_spent_seconds": 25200,
+              "started": "2026-01-14 06:21:00+00:00",
+              "comment": "<p dir=\"auto\">&nbsp;سرویس های lpr fre fsr far gre mor ریفاکتور شد</p>\r\n\r\n<div aria-expanded=\"true\" class=\"notranslate\" id=\"mttContainer\" style=\"transform:translate(388px, 24px)\">\r\n<div data-tippy-root=\"\" id=\"tippy-1\" style=\"inset:0px auto auto 0px; margin-bottom:0px; margin-left:0px; margin-right:0px; margin-top:0px; position:absolute; transform:translate(423px, 20px); visibility:visible; z-index:100000200\">\r\n<div class=\"tippy-box\" data-animation=\"fade\" data-placement=\"bottom\" data-state=\"visible\" data-theme=\"custom\" role=\"mtttooltip\" style=\"max-width:350px; transition-duration:300ms\" tabindex=\"-1\">\r\n<div class=\"tippy-content\" data-state=\"visible\" style=\"transition-duration:300ms\"><span dir=\"rtl\">google is broken</span></div>\r\n\r\n<div class=\"tippy-arrow\" style=\"left:0px; position:absolute; transform:translate(68px, 0px)\">&nbsp;</div>\r\n</div>\r\n</div>\r\n</div>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">&nbsp;سرویس های lpr fre fsr far gre mor ریفاکتور شد</p>\r\n\r\n<div aria-expanded=\"true\" class=\"notranslate\" id=\"mttContainer\" style=\"transform:translate(388px, 24px)\">\r\n<div data-tippy-root=\"\" id=\"tippy-1\" style=\"inset:0px auto auto 0px; margin-bottom:0px; margin-left:0px; margin-right:0px; margin-top:0px; position:absolute; transform:translate(423px, 20px); visibility:visible; z-index:100000200\">\r\n<div class=\"tippy-box\" data-animation=\"fade\" data-placement=\"bottom\" data-state=\"visible\" data-theme=\"custom\" role=\"mtttooltip\" style=\"max-width:350px; transition-duration:300ms\" tabindex=\"-1\">\r\n<div class=\"tippy-content\" data-state=\"visible\" style=\"transition-duration:300ms\"><span dir=\"rtl\">google is broken</span></div>\r\n\r\n<div class=\"tippy-arrow\" style=\"left:0px; position:absolute; transform:translate(68px, 0px)\">&nbsp;</div>\r\n</div>\r\n</div>\r\n</div>\r\n",
+              "created": "2026-01-18 06:21:44.967000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">&nbsp;سرویس های lpr fre fsr far gre mor ریفاکتور شد</p>\r\n\r\n<div aria-expanded=\"true\" class=\"notranslate\" id=\"mttContainer\" style=\"transform:translate(388px, 24px)\">\r\n<div data-tippy-root=\"\" id=\"tippy-1\" style=\"inset:0px auto auto 0px; margin-bottom:0px; margin-left:0px; margin-right:0px; margin-top:0px; position:absolute; transform:translate(423px, 20px); visibility:visible; z-index:100000200\">\r\n<div class=\"tippy-box\" data-animation=\"fade\" data-placement=\"bottom\" data-state=\"visible\" data-theme=\"custom\" role=\"mtttooltip\" style=\"max-width:350px; transition-duration:300ms\" tabindex=\"-1\">\r\n<div class=\"tippy-content\" data-state=\"visible\" style=\"transition-duration:300ms\"><span dir=\"rtl\">google is broken</span></div>\r\n\r\n<div class=\"tippy-arrow\" style=\"left:0px; position:absolute; transform:translate(68px, 0px)\">&nbsp;</div>\r\n</div>\r\n</div>\r\n</div>\r\n",
+              "created": "2026-01-18 07:39:10.467000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "body": "<p dir=\"auto\">GRE و DRZ مشکل سینتکسی دارد و BUILD نمیشود&nbsp;</p>\r\n",
+              "created": "2026-01-18 07:56:25.440000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "body": "<p dir=\"auto\">مشکل حل شد&nbsp;</p>\r\n",
+              "created": "2026-01-18 07:56:57.913000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 25200,
+          "total_time_spent_formatted": "7h"
+        },
+        {
+          "issue_key": "APP-128",
+          "issue_summary": "بازنویسی سرویس های DRZ, FDE,FRE,ATT با کامپوننت جامع",
+          "assignee": "mohsen khorasani",
+          "reporter": "mohsen khorasani",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-05 06:02:40.430000+00:00",
+          "updated": "2026-01-26 11:55:58.303000+00:00",
+          "worklogs": [
+            {
+              "author": "mohsen khorasani",
+              "time_spent": "7h",
+              "time_spent_seconds": 25200,
+              "started": "2026-01-07 15:50:00+00:00",
+              "comment": "<p dir=\"auto\">سرویس های&nbsp;<span style=\"background-color:#f1f2f4\">DRZ, FDE,FRE,ATT ریفاکتور شد<br>\r\nحدود نیم ساعت از این تسک به صورت ریموت انجام شد</span></p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">سرویس های&nbsp;<span style=\"background-color:#f1f2f4\">DRZ, FDE,FRE,ATT ریفاکتور شد<br>\r\nحدود نیم ساعت از این تسک به صورت ریموت انجام شد</span></p>\r\n",
+              "created": "2026-01-07 15:52:21.793000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohsen khorasani",
+              "body": "<p dir=\"auto\">merge request link:&nbsp;<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/234\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/234</a>&nbsp;</p>\r\n",
+              "created": "2026-01-19 09:46:26.150000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 25200,
+          "total_time_spent_formatted": "7h"
+        },
+        {
+          "issue_key": "APP-127",
+          "issue_summary": "بازنویسی سرویس های ATC, ATS,CTS,SCT با کامپوننت جامع",
+          "assignee": "mohsen khorasani",
+          "reporter": "mohsen khorasani",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-05 06:01:30.937000+00:00",
+          "updated": "2026-01-26 11:55:58.237000+00:00",
+          "worklogs": [
+            {
+              "author": "mohsen khorasani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2026-01-18 07:44:00+00:00",
+              "comment": "<p dir=\"auto\">سرویس های ATC ATS CTS SCT ریفاکتور شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">سرویس های ATC ATS CTS SCT ریفاکتور شد</p>\r\n",
+              "created": "2026-01-18 07:44:56.500000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohsen khorasani",
+              "body": "<p dir=\"auto\">merge request link:&nbsp;<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/234\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/234</a>&nbsp;</p>\r\n",
+              "created": "2026-01-19 09:46:20.287000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 7200,
+          "total_time_spent_formatted": "2h"
+        },
+        {
+          "issue_key": "APP-124",
+          "issue_summary": "بررسی ریسپانسیو تر کردن صفحه لیست سرویس ها برای ابعاد موبایل",
+          "assignee": "mohsen khorasani",
+          "reporter": "mohsen khorasani",
+          "status": "In Review",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-29 05:55:02.513000+00:00",
+          "updated": "2026-01-26 11:57:59.997000+00:00",
+          "worklogs": [
+            {
+              "author": "mohsen khorasani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-30 13:16:00+00:00",
+              "comment": "<p dir=\"auto\">بررسی تغییرات مورد نیاز برای صفحه لیست سرویس ها به همراه فرشید قلیچ</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">بررسی تغییرات مورد نیاز برای صفحه لیست سرویس ها به همراه فرشید قلیچ</p>\r\n",
+              "created": "2026-01-05 05:20:43.587000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 3600,
+          "total_time_spent_formatted": "1h"
+        },
+        {
+          "issue_key": "APP-119",
+          "issue_summary": "بررسی صفحات لاگین و صفحه اصلی ",
+          "assignee": "mohsen khorasani",
+          "reporter": "mohsen khorasani",
+          "status": "Done",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-28 06:44:39.797000+00:00",
+          "updated": "2026-01-18 07:55:44.103000+00:00",
+          "worklogs": [
+            {
+              "author": "mohsen khorasani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-28 11:21:00+00:00",
+              "comment": "<p dir=\"auto\">پیشنهادهای ریسپانسیو کردن صفحه لیست سرویس ها:<br>\r\n۱.کوچک کردن هدر طبق استاندارد material design<br>\r\n۲. کم کردن سایز متون طبق&nbsp;استاندارد material design</p>\r\n\r\n<p dir=\"auto\">۳.کوچک کردن لوگو و نمایش روی هدر<br>\r\n۴.انتقال آمار سرویس ها به زیر کادر جست و جو<br>\r\n۵. فیلتر میتونه تبدیل به دکمه بشه و با کلیک بر روی اون bottom sheet&nbsp;باز بشه<br>\r\n۶.سوالات متداول میتونه به منوی کشویی انتقال پیدا کنه<br>\r\n۷. تغییر یوای ایتم سرویس ها&nbsp;در موبایل<br>\r\n<br>\r\n&nbsp;</p>\r\n\r\n<p dir=\"auto\">پیشنهادهای ریسپانسیو کردن صفحه لاگین:<br>\r\n۱. کم کردن سایز متون طبق&nbsp;استاندارد material design</p>\r\n\r\n<p dir=\"auto\">۲.کوچک کردن لوگو<br>\r\n۳. کم کردن فاصله ها padding , margin طبق استاندارد material design</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">پیشنهادهای ریسپانسیو کردن صفحه لیست سرویس ها:<br>\r\n۱.کوچک کردن هدر طبق استاندارد material design<br>\r\n۲. کم کردن سایز متون طبق&nbsp;استاندارد material design</p>\r\n\r\n<p dir=\"auto\">۳.کوچک کردن لوگو و نمایش روی هدر<br>\r\n۴.انتقال آمار سرویس ها به زیر کادر جست و جو<br>\r\n۵. فیلتر میتونه تبدیل به دکمه بشه و با کلیک بر روی اون bottom sheet&nbsp;باز بشه<br>\r\n۶.سوالات متداول میتونه به منوی کشویی انتقال پیدا کنه<br>\r\n۷. تغییر یوای ایتم سرویس ها&nbsp;در موبایل<br>\r\n<br>\r\n&nbsp;</p>\r\n\r\n<p dir=\"auto\">پیشنهادهای ریسپانسیو کردن صفحه لاگین:<br>\r\n۱. کم کردن سایز متون طبق&nbsp;استاندارد material design</p>\r\n\r\n<p dir=\"auto\">۲.کوچک کردن لوگو<br>\r\n۳. کم کردن فاصله ها padding , margin طبق استاندارد material design</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-12-28 11:26:29.477000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "body": "<p dir=\"auto\">بررسی ها با محسن انجام شد لیست اماده اس در حال انجام هستیم&nbsp;</p>\r\n",
+              "created": "2026-01-18 07:55:44.100000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 3600,
+          "total_time_spent_formatted": "1h"
+        },
+        {
+          "issue_key": "APP-118",
+          "issue_summary": "اضافه کردن i18nبه سرویس ats",
+          "assignee": "mohsen khorasani",
+          "reporter": "mohsen khorasani",
+          "status": "In Review",
+          "priority": "Low",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-27 13:06:44.090000+00:00",
+          "updated": "2026-01-19 08:58:22.330000+00:00",
+          "worklogs": [
+            {
+              "author": "mohsen khorasani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-27 13:06:00+00:00",
+              "comment": "<p dir=\"auto\">تمام متن های فارسی به یک فایل json منتقل شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">تمام متن های فارسی به یک فایل json منتقل شد</p>\r\n",
+              "created": "2025-12-27 13:07:10.337000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohsen khorasani",
+              "body": "<p dir=\"auto\">merge request link&nbsp;<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/225\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/225</a>&nbsp;</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2026-01-19 08:58:22.330000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 7200,
+          "total_time_spent_formatted": "2h"
+        },
+        {
+          "issue_key": "APP-116",
+          "issue_summary": "تغییر سمپل ها در stage",
+          "assignee": "mohsen khorasani",
+          "reporter": "mohsen khorasani",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-24 13:21:54.103000+00:00",
+          "updated": "2026-01-26 11:57:34.330000+00:00",
+          "worklogs": [
+            {
+              "author": "mohsen khorasani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-24 13:21:00+00:00",
+              "comment": "<p dir=\"auto\">سمپل های ارسالی به پروژه اضافه شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">سمپل های ارسالی به پروژه اضافه شد</p>\r\n",
+              "created": "2025-12-24 13:22:20.733000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohsen khorasani",
+              "body": "<p dir=\"auto\">merge request link:&nbsp;<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/224\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/224</a>&nbsp;</p>\r\n",
+              "created": "2026-01-19 08:59:53.967000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 3600,
+          "total_time_spent_formatted": "1h"
+        },
+        {
+          "issue_key": "APP-91",
+          "issue_summary": "افزودن دپندنسی های مورد نیاز پروژه",
+          "assignee": "mohsen khorasani",
+          "reporter": "mohsen khorasani",
+          "status": "In Review",
+          "priority": "Low",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-23 12:35:38.190000+00:00",
+          "updated": "2026-01-19 08:59:12.563000+00:00",
+          "worklogs": [
+            {
+              "author": "mohsen khorasani",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-12-23 12:35:00+00:00",
+              "comment": "<p dir=\"auto\">کتابخانه های مورد نیاز اضافه شد<br>\r\nو کانفیگ های اولیه این کتابخانه ها به پروژه اضافه شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">کتابخانه های مورد نیاز اضافه شد<br>\r\nو کانفیگ های اولیه این کتابخانه ها به پروژه اضافه شد</p>\r\n",
+              "created": "2025-12-23 12:36:23.687000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "body": "<p dir=\"auto\">نصب بودن دیپندسی ها برسی شد و تست شد&nbsp;</p>\r\n",
+              "created": "2026-01-19 08:09:29.870000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohsen khorasani",
+              "body": "<p dir=\"auto\">merge request link:&nbsp;<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/220\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/220</a>&nbsp;</p>\r\n",
+              "created": "2026-01-19 08:59:12.563000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 1800,
+          "total_time_spent_formatted": "30m"
+        },
+        {
+          "issue_key": "APP-88",
+          "issue_summary": "اضافه کردن ورژن پورتال به dropdown پروفایل",
+          "assignee": "mohsen khorasani",
+          "reporter": "Navid Nouri",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 20.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-22 11:29:41.013000+00:00",
+          "updated": "2026-01-26 11:57:27.537000+00:00",
+          "worklogs": [
+            {
+              "author": "mohsen khorasani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-23 05:50:00+00:00",
+              "comment": "<p dir=\"auto\">شماره ورژن پرتال از فایل package.json خوانده می شود<br>\r\nو بر روی هدر صفحه اصلی برنامه و همچنین داخل دراپ داون خروج از برنامه قرار داده شد<br>\r\nبهترین راه افزایش شماره ورژن، افزایش به ازای هر مرج ریکوئست و توسط ci و طبق کامیت های آن مرج ریکویست انجام شود ولی فعلا به صورت دستی انجام خواهد شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">شماره ورژن پرتال از فایل package.json خوانده می شود<br>\r\nو بر روی هدر صفحه اصلی برنامه و همچنین داخل دراپ داون خروج از برنامه قرار داده شد<br>\r\nبهترین راه افزایش شماره ورژن، افزایش به ازای هر مرج ریکوئست و توسط ci و طبق کامیت های آن مرج ریکویست انجام شود ولی فعلا به صورت دستی انجام خواهد شد</p>\r\n",
+              "created": "2025-12-23 05:54:56.490000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Navid Nouri",
+              "body": "<p dir=\"auto\">Reviewer Filed Updated<br>\r\nMerge request reviewed<br>\r\nas described the index.tsx is updated to reflect version in&nbsp;the header near \"پیش نمایش سجاد\" and also in the profile dropdown<br>\r\n<br>\r\nplan to add version bump in CI/CD is advised</p>\r\n",
+              "created": "2025-12-24 08:03:16.893000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 3600,
+          "total_time_spent_formatted": "1h"
+        },
+        {
+          "issue_key": "APP-87",
+          "issue_summary": "رفع باگ های Minor گروه دوم ",
+          "assignee": "mohsen khorasani",
+          "reporter": "mohsen khorasani",
+          "status": "To Do",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-20 13:05:09.457000+00:00",
+          "updated": "2026-01-26 11:42:36.620000+00:00",
+          "worklogs": [
+            {
+              "author": "mohsen khorasani",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-12-21 05:56:00+00:00",
+              "comment": "<p dir=\"auto\">تا زمانی که سیستم فایل های سمپل را لود کند،پرتال عدد های صفر نمایش میداد که الان یک لودر به جای آن اضافه شد<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/103\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/103</a>&nbsp;</p>\r\n"
+            },
+            {
+              "author": "mohsen khorasani",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-12-21 09:17:00+00:00",
+              "comment": "<p dir=\"auto\">نام فایل در بخش نتیجه نمایش داده می شود و همچنین برخی اصلاحات یوایی و برخی اصلاحات بهینه سازی کد انجام شد<br>\r\nلینک مرج ریکوئست:<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/217\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/217</a>&nbsp;</p>\r\n"
+            },
+            {
+              "author": "mohsen khorasani",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-12-21 12:17:00+00:00",
+              "comment": "<p dir=\"auto\">یک مودال داینامیک برای مودال های سمپل ساخته شد که از این به بعد میتوان فقط از این مودال استفاده ککرد&nbsp;<br>\r\nباید در فایل های دیگر جایگذاری گردد و به جای کامپوننت های سمپل دیگر استفاده شود</p>\r\n"
+            },
+            {
+              "author": "mohsen khorasani",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-12-24 09:08:00+00:00",
+              "comment": "<p dir=\"auto\">ایشوی زیر با اضافه شدن یک شرط با&nbsp;نمایش یک متن کمکی اصلاح شد<br>\r\n<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/122\" rel=\"noopener\" style=\"text-align: start; text-decoration: rgb(12, 102, 228); color: rgb(12, 102, 228);\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/122</a>&nbsp;</p>\r\n"
+            },
+            {
+              "author": "mohsen khorasani",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-12-24 09:08:00+00:00",
+              "comment": "<p dir=\"auto\">متن ارور اصلاح شد و از ۳۰ ثانیه به ۶۰ دقیقه تغییر یافت</p>\r\n\r\n<p dir=\"auto\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/139\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/139</a>&nbsp;</p>\r\n"
+            },
+            {
+              "author": "mohsen khorasani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-24 12:19:00+00:00",
+              "comment": "<ol dir=\"auto\">\r\n\t<li data-sourcepos=\"9:1-9:82\"><b data-sourcepos=\"9:4-9:81\">متن های فارسی سرویس lpr&nbsp;به فایل LPR منتقل شد</b></li>\r\n\t<li data-sourcepos=\"10:1-10:154\"><b data-sourcepos=\"10:4-10:154\">یک کادر به بالای بخش نمایش نتیجه پردازش جهت نمایش اطلاعات فایل اپلود شده اضافه شد</b></li>\r\n\t<li data-sourcepos=\"11:1-11:150\"><b data-sourcepos=\"11:4-11:150\">برخی از فانکشن های پر کاربرد به یک فایل دیگر منتقل شد تا از تکرار کد جلوگیری شود<br>\r\n\t<br>\r\n\t<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/134\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/134</a>&nbsp;</b></li>\r\n</ol>\r\n"
+            },
+            {
+              "author": "mohsen khorasani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-27 08:11:00+00:00",
+              "comment": "<p dir=\"auto\">کادر اطلاعات فایل اپلود شده به یک کامپوننت تبدیل شد گه از این به بعد میتوان از آن در صفحات دیگر استفاده کرد<br>\r\n<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/74\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/74</a>&nbsp;</p>\r\n"
+            },
+            {
+              "author": "mohsen khorasani",
+              "time_spent": "20m",
+              "time_spent_seconds": 1200,
+              "started": "2025-12-29 09:30:00+00:00",
+              "comment": "<p dir=\"auto\">باگ مربوطه با کم کردن پدینگ ایتم ها رفع شد<br>\r\n<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/123\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/110</a></p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">تا زمانی که سیستم فایل های سمپل را لود کند،پرتال عدد های صفر نمایش میداد که الان یک لودر به جای آن اضافه شد<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/103\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/103</a>&nbsp;</p>\r\n",
+              "created": "2025-12-21 05:57:08.917000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">نام فایل در بخش نتیجه نمایش داده می شود و همچنین برخی اصلاحات یوایی و برخی اصلاحات بهینه سازی کد انجام شد<br>\r\nلینک مرج ریکوئست:<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/217\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/217</a>&nbsp;</p>\r\n",
+              "created": "2025-12-21 09:18:21.853000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">یک مودال داینامیک برای مودال های سمپل ساخته شد که از این به بعد میتوان فقط از این مودال استفاده ککرد&nbsp;<br>\r\nباید در فایل های دیگر جایگذاری گردد و به جای کامپوننت های سمپل دیگر استفاده شود</p>\r\n",
+              "created": "2025-12-21 13:06:52.437000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">ایشوی زیر با اضافه شدن یک شرط با&nbsp;نمایش یک متن کمکی اصلاح شد<br>\r\n<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/122\" rel=\"noopener\" style=\"text-align: start; text-decoration: rgb(12, 102, 228); color: rgb(12, 102, 228);\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/122</a>&nbsp;</p>\r\n",
+              "created": "2025-12-24 09:08:45.260000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">متن ارور اصلاح شد و از ۳۰ ثانیه به ۶۰ دقیقه تغییر یافت</p>\r\n\r\n<p dir=\"auto\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/139\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/139</a>&nbsp;</p>\r\n",
+              "created": "2025-12-24 09:09:15.377000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<ol dir=\"auto\">\r\n\t<li data-sourcepos=\"9:1-9:82\"><b data-sourcepos=\"9:4-9:81\">متن های فارسی سرویس lpr&nbsp;به فایل LPR منتقل شد</b></li>\r\n\t<li data-sourcepos=\"10:1-10:154\"><b data-sourcepos=\"10:4-10:154\">یک کادر به بالای بخش نمایش نتیجه پردازش جهت نمایش اطلاعات فایل اپلود شده اضافه شد</b></li>\r\n\t<li data-sourcepos=\"11:1-11:150\"><b data-sourcepos=\"11:4-11:150\">برخی از فانکشن های پر کاربرد به یک فایل دیگر منتقل شد تا از تکرار کد جلوگیری شود<br>\r\n\t<br>\r\n\t<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/134\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/134</a>&nbsp;</b></li>\r\n</ol>\r\n",
+              "created": "2025-12-24 12:20:02.620000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">کادر اطلاعات فایل اپلود شده به یک کامپوننت تبدیل شد گه از این به بعد میتوان از آن در صفحات دیگر استفاده کرد<br>\r\n<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/74\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/74</a>&nbsp;</p>\r\n",
+              "created": "2025-12-27 08:12:08.803000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">باگ مربوطه با کم کردن پدینگ ایتم ها رفع شد<br>\r\n<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/123\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/110</a></p>\r\n",
+              "created": "2025-12-29 09:31:42.710000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohammad baybordi",
+              "body": "<p dir=\"auto\">اکثر این ایشو ها مربوط به خانم صمدی مباشد پس ایشون رو هم به ریویورها اضافه کنید تا بررسی کنند<br>\r\nاون ایشوهایی که به من مربوط میشد رو بررسی کردم که یا approved شد یا به خاطر اینکه نه بسته شده بود و نه تگ review داشت هنوز انجام نشده بود</p>\r\n",
+              "created": "2026-01-24 09:36:16.573000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohammad baybordi",
+              "body": "<p dir=\"auto\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/127\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/127</a>&nbsp;<br>\r\nمثلا ایشو بالا نه بسته شده نه تگ ریویو خورده است&nbsp;<br>\r\n&nbsp;</p>\r\n",
+              "created": "2026-01-24 09:39:48.287000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohammad baybordi",
+              "body": "<p dir=\"auto\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/110\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/110</a>&nbsp;<br>\r\nفقط در مورد ایشو بالا به علت اینکه مشکل سرویس این مورد بسته نشد تا سرویس مکلش حل بشه&nbsp;</p>\r\n",
+              "created": "2026-01-24 09:39:52.350000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 24600,
+          "total_time_spent_formatted": "6h 50m"
+        }
+      ],
+      "all_issues": [
+        {
+          "issue_key": "APP-210",
+          "issue_summary": "تغییر سمپل های ALSR در NIMORA و ساخت Image",
+          "assignee": "mohsen khorasani",
+          "reporter": "mohsen khorasani",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-27T11:10:21.383000+00:00",
+          "updated": "2026-01-27T11:50:04.027000+00:00",
+          "worklogs": [
+            {
+              "author": "mohsen khorasani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2026-01-27T11:10:00+00:00",
+              "comment": "<p dir=\"auto\">سمپل های سرویس ALSR تغییر کرد</p>\r\n"
+            },
+            {
+              "author": "mohsen khorasani",
+              "time_spent": "5h",
+              "time_spent_seconds": 18000,
+              "started": "2026-01-27T11:43:00+00:00",
+              "comment": "<p dir=\"auto\">ایمیج بعد از ساعت ها تلاش ساخته شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">سمپل های سرویس ALSR تغییر کرد</p>\r\n",
+              "created": "2026-01-27T11:12:05.423000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">ایمیج بعد از ساعت ها تلاش ساخته شد</p>\r\n",
+              "created": "2026-01-27T11:49:59.127000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 21600,
+          "total_time_spent_formatted": "6h"
+        },
+        {
+          "issue_key": "APP-192",
+          "issue_summary": "باز نویسی سیستم route پروژه با TanStack",
+          "assignee": "mohsen khorasani",
+          "reporter": "mohsen khorasani",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-26T06:14:49.453000+00:00",
+          "updated": "2026-01-28T06:57:17.567000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-190",
+          "issue_summary": "بهبود تست نویسی (Unit Test, Integration)",
+          "assignee": "mohsen khorasani",
+          "reporter": "mohsen khorasani",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-26T06:02:11.607000+00:00",
+          "updated": "2026-01-26T11:58:47.083000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-189",
+          "issue_summary": "مطالعه مستندات CodeMod",
+          "assignee": "mohsen khorasani",
+          "reporter": "mohsen khorasani",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-26T05:45:45.373000+00:00",
+          "updated": "2026-01-27T11:52:27.697000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-152",
+          "issue_summary": "جلسه گرومینگ",
+          "assignee": "mohsen khorasani",
+          "reporter": "mohsen khorasani",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 40.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-05T10:30:54.337000+00:00",
+          "updated": "2026-01-26T11:58:18.977000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-149",
+          "issue_summary": "پیاده‌سازی قابلیت لغو پردازش (Cancel) در موبایل",
+          "assignee": "mohsen khorasani",
+          "reporter": "mohsen khorasani",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-05T08:34:40.560000+00:00",
+          "updated": "2026-01-26T11:56:46.243000+00:00",
+          "worklogs": [
+            {
+              "author": "mohsen khorasani",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2026-01-24T05:19:00+00:00",
+              "comment": "<p dir=\"auto\">یک دکمه به مودال پردازش اضافه شد که قابلیت لغو پردازش را دارد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">یک دکمه به مودال پردازش اضافه شد که قابلیت لغو پردازش را دارد</p>\r\n",
+              "created": "2026-01-25T05:21:12.340000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohsen khorasani",
+              "body": "<p dir=\"auto\">merge request link:&nbsp;<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/234/diffs\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/234/diffs</a>&nbsp;</p>\r\n",
+              "created": "2026-01-26T05:27:50.387000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 10800,
+          "total_time_spent_formatted": "3h"
+        },
+        {
+          "issue_key": "APP-134",
+          "issue_summary": "بازنویسی سرویس های SSR, SLI,TFP,SEC با کامپوننت جامع",
+          "assignee": "mohsen khorasani",
+          "reporter": "mohsen khorasani",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-05T06:14:15.987000+00:00",
+          "updated": "2026-01-26T11:56:53.693000+00:00",
+          "worklogs": [
+            {
+              "author": "mohsen khorasani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2026-01-19T05:21:00+00:00",
+              "comment": "<p dir=\"auto\">سرویس های&nbsp;<span style=\"background-color:#f1f2f4\">SSR, SLI,TFP,SEC ریفاکتور شد</span></p>\r\n"
+            },
+            {
+              "author": "mohsen khorasani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2026-01-24T07:43:00+00:00",
+              "comment": "<p dir=\"auto\">تغییر سرویس ها بر طبق مدل جدید کامپوننت layout</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">سرویس های&nbsp;<span style=\"background-color:#f1f2f4\">SSR, SLI,TFP,SEC ریفاکتور شد</span></p>\r\n",
+              "created": "2026-01-19T05:21:58.147000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohsen khorasani",
+              "body": "<p dir=\"auto\">merge request link:&nbsp;<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/234\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/234</a>&nbsp;</p>\r\n",
+              "created": "2026-01-19T09:46:00.507000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">تغییر سرویس ها بر طبق مدل جدید کامپوننت layout</p>\r\n",
+              "created": "2026-01-24T07:44:39+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 14400,
+          "total_time_spent_formatted": "4h"
+        },
+        {
+          "issue_key": "APP-132",
+          "issue_summary": "بازنویسی سرویس های SSE, SEN,SRE,VAD با کامپوننت جامع",
+          "assignee": "mohsen khorasani",
+          "reporter": "mohsen khorasani",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-05T06:09:01.467000+00:00",
+          "updated": "2026-01-26T11:55:58.153000+00:00",
+          "worklogs": [
+            {
+              "author": "mohsen khorasani",
+              "time_spent": "7h",
+              "time_spent_seconds": 25200,
+              "started": "2026-01-06T13:20:00+00:00",
+              "comment": "<p dir=\"auto\">سرویس های SCT و VAD,SSE,SEN,SEE ریفاکتور شدن<br>\r\nو با کامپوننت جدید نوشته شدن</p>\r\n"
+            },
+            {
+              "author": "mohsen khorasani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2026-01-21T07:45:00+00:00",
+              "comment": "<p dir=\"auto\">تغییر سرویس ها بر طبق مدل جدید کامپوننت layout</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">سرویس های SCT و VAD,SSE,SEN,SEE ریفاکتور شدن<br>\r\nو با کامپوننت جدید نوشته شدن</p>\r\n",
+              "created": "2026-01-06T13:21:12.737000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohsen khorasani",
+              "body": "<p dir=\"auto\">merge request link:&nbsp;<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/234\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/234</a>&nbsp;</p>\r\n",
+              "created": "2026-01-19T09:46:12.903000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">تغییر سرویس ها بر طبق مدل جدید کامپوننت layout</p>\r\n",
+              "created": "2026-01-24T07:45:13.223000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 32400,
+          "total_time_spent_formatted": "9h"
+        },
+        {
+          "issue_key": "APP-131",
+          "issue_summary": "بازنویسی سرویس های OSOD, OCR,SCC,SEN با کامپوننت جامع",
+          "assignee": "mohsen khorasani",
+          "reporter": "mohsen khorasani",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-05T06:07:49.957000+00:00",
+          "updated": "2026-01-26T11:56:49.373000+00:00",
+          "worklogs": [
+            {
+              "author": "mohsen khorasani",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2026-01-18T12:16:00+00:00",
+              "comment": "<p dir=\"auto\">سرویس های&nbsp;<span style=\"background-color:#f1f2f4\">OSOD, OCR,SCC,SEN ریفاکتور شدند</span></p>\r\n"
+            },
+            {
+              "author": "mohsen khorasani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2026-01-21T07:44:00+00:00",
+              "comment": "<p dir=\"auto\">تغییر سرویس ها بر طبق مدل جدید کامپوننت layout</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">سرویس های&nbsp;<span style=\"background-color:#f1f2f4\">OSOD, OCR,SCC,SEN ریفاکتور شدند</span></p>\r\n",
+              "created": "2026-01-18T12:17:23.337000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohsen khorasani",
+              "body": "<p dir=\"auto\">merge request link:&nbsp;<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/234\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/234</a>&nbsp;</p>\r\n",
+              "created": "2026-01-19T09:46:03.957000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">تغییر سرویس ها بر طبق مدل جدید کامپوننت layout</p>\r\n",
+              "created": "2026-01-24T07:44:47.843000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">تغییر سرویس ها بر طبق مدل جدید کامپوننت layout</p>\r\n",
+              "created": "2026-01-24T07:46:00.840000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 18000,
+          "total_time_spent_formatted": "5h"
+        },
+        {
+          "issue_key": "APP-130",
+          "issue_summary": "بازنویسی سرویس های MCE, NER,NSFW,ODE با کامپوننت جامع",
+          "assignee": "mohsen khorasani",
+          "reporter": "mohsen khorasani",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-05T06:05:53.837000+00:00",
+          "updated": "2026-01-26T11:55:58.083000+00:00",
+          "worklogs": [
+            {
+              "author": "mohsen khorasani",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2026-01-18T08:24:00+00:00",
+              "comment": "<p dir=\"auto\">سرویس های MCE NER NSFW ODE ریفاکتور شد</p>\r\n"
+            },
+            {
+              "author": "mohsen khorasani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2026-01-21T07:44:00+00:00",
+              "comment": "<p dir=\"auto\">تغییر سرویس ها بر طبق مدل جدید کامپوننت layout</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">سرویس های MCE NER NSFW ODE ریفاکتور شد</p>\r\n",
+              "created": "2026-01-18T08:24:59.753000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohsen khorasani",
+              "body": "<p dir=\"auto\">merge request link:&nbsp;<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/234\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/234</a>&nbsp;</p>\r\n",
+              "created": "2026-01-19T09:46:08.477000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">تغییر سرویس ها بر طبق مدل جدید کامپوننت layout</p>\r\n",
+              "created": "2026-01-24T07:45:00.827000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">تغییر سرویس ها بر طبق مدل جدید کامپوننت layout</p>\r\n",
+              "created": "2026-01-24T07:45:35.113000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">تغییر سرویس ها بر طبق مدل جدید کامپوننت layout</p>\r\n",
+              "created": "2026-01-24T07:45:42.860000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 12600,
+          "total_time_spent_formatted": "3h 30m"
+        },
+        {
+          "issue_key": "APP-129",
+          "issue_summary": "بازنویسی سرویس های FSR, FAR,GRE,LPR با کامپوننت جامع",
+          "assignee": "mohsen khorasani",
+          "reporter": "mohsen khorasani",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-05T06:04:37.747000+00:00",
+          "updated": "2026-01-26T11:57:02.183000+00:00",
+          "worklogs": [
+            {
+              "author": "mohsen khorasani",
+              "time_spent": "7h",
+              "time_spent_seconds": 25200,
+              "started": "2026-01-14T06:21:00+00:00",
+              "comment": "<p dir=\"auto\">&nbsp;سرویس های lpr fre fsr far gre mor ریفاکتور شد</p>\r\n\r\n<div aria-expanded=\"true\" class=\"notranslate\" id=\"mttContainer\" style=\"transform:translate(388px, 24px)\">\r\n<div data-tippy-root=\"\" id=\"tippy-1\" style=\"inset:0px auto auto 0px; margin-bottom:0px; margin-left:0px; margin-right:0px; margin-top:0px; position:absolute; transform:translate(423px, 20px); visibility:visible; z-index:100000200\">\r\n<div class=\"tippy-box\" data-animation=\"fade\" data-placement=\"bottom\" data-state=\"visible\" data-theme=\"custom\" role=\"mtttooltip\" style=\"max-width:350px; transition-duration:300ms\" tabindex=\"-1\">\r\n<div class=\"tippy-content\" data-state=\"visible\" style=\"transition-duration:300ms\"><span dir=\"rtl\">google is broken</span></div>\r\n\r\n<div class=\"tippy-arrow\" style=\"left:0px; position:absolute; transform:translate(68px, 0px)\">&nbsp;</div>\r\n</div>\r\n</div>\r\n</div>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">&nbsp;سرویس های lpr fre fsr far gre mor ریفاکتور شد</p>\r\n\r\n<div aria-expanded=\"true\" class=\"notranslate\" id=\"mttContainer\" style=\"transform:translate(388px, 24px)\">\r\n<div data-tippy-root=\"\" id=\"tippy-1\" style=\"inset:0px auto auto 0px; margin-bottom:0px; margin-left:0px; margin-right:0px; margin-top:0px; position:absolute; transform:translate(423px, 20px); visibility:visible; z-index:100000200\">\r\n<div class=\"tippy-box\" data-animation=\"fade\" data-placement=\"bottom\" data-state=\"visible\" data-theme=\"custom\" role=\"mtttooltip\" style=\"max-width:350px; transition-duration:300ms\" tabindex=\"-1\">\r\n<div class=\"tippy-content\" data-state=\"visible\" style=\"transition-duration:300ms\"><span dir=\"rtl\">google is broken</span></div>\r\n\r\n<div class=\"tippy-arrow\" style=\"left:0px; position:absolute; transform:translate(68px, 0px)\">&nbsp;</div>\r\n</div>\r\n</div>\r\n</div>\r\n",
+              "created": "2026-01-18T06:21:44.967000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">&nbsp;سرویس های lpr fre fsr far gre mor ریفاکتور شد</p>\r\n\r\n<div aria-expanded=\"true\" class=\"notranslate\" id=\"mttContainer\" style=\"transform:translate(388px, 24px)\">\r\n<div data-tippy-root=\"\" id=\"tippy-1\" style=\"inset:0px auto auto 0px; margin-bottom:0px; margin-left:0px; margin-right:0px; margin-top:0px; position:absolute; transform:translate(423px, 20px); visibility:visible; z-index:100000200\">\r\n<div class=\"tippy-box\" data-animation=\"fade\" data-placement=\"bottom\" data-state=\"visible\" data-theme=\"custom\" role=\"mtttooltip\" style=\"max-width:350px; transition-duration:300ms\" tabindex=\"-1\">\r\n<div class=\"tippy-content\" data-state=\"visible\" style=\"transition-duration:300ms\"><span dir=\"rtl\">google is broken</span></div>\r\n\r\n<div class=\"tippy-arrow\" style=\"left:0px; position:absolute; transform:translate(68px, 0px)\">&nbsp;</div>\r\n</div>\r\n</div>\r\n</div>\r\n",
+              "created": "2026-01-18T07:39:10.467000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "body": "<p dir=\"auto\">GRE و DRZ مشکل سینتکسی دارد و BUILD نمیشود&nbsp;</p>\r\n",
+              "created": "2026-01-18T07:56:25.440000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "body": "<p dir=\"auto\">مشکل حل شد&nbsp;</p>\r\n",
+              "created": "2026-01-18T07:56:57.913000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 25200,
+          "total_time_spent_formatted": "7h"
+        },
+        {
+          "issue_key": "APP-128",
+          "issue_summary": "بازنویسی سرویس های DRZ, FDE,FRE,ATT با کامپوننت جامع",
+          "assignee": "mohsen khorasani",
+          "reporter": "mohsen khorasani",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-05T06:02:40.430000+00:00",
+          "updated": "2026-01-26T11:55:58.303000+00:00",
+          "worklogs": [
+            {
+              "author": "mohsen khorasani",
+              "time_spent": "7h",
+              "time_spent_seconds": 25200,
+              "started": "2026-01-07T15:50:00+00:00",
+              "comment": "<p dir=\"auto\">سرویس های&nbsp;<span style=\"background-color:#f1f2f4\">DRZ, FDE,FRE,ATT ریفاکتور شد<br>\r\nحدود نیم ساعت از این تسک به صورت ریموت انجام شد</span></p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">سرویس های&nbsp;<span style=\"background-color:#f1f2f4\">DRZ, FDE,FRE,ATT ریفاکتور شد<br>\r\nحدود نیم ساعت از این تسک به صورت ریموت انجام شد</span></p>\r\n",
+              "created": "2026-01-07T15:52:21.793000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohsen khorasani",
+              "body": "<p dir=\"auto\">merge request link:&nbsp;<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/234\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/234</a>&nbsp;</p>\r\n",
+              "created": "2026-01-19T09:46:26.150000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 25200,
+          "total_time_spent_formatted": "7h"
+        },
+        {
+          "issue_key": "APP-127",
+          "issue_summary": "بازنویسی سرویس های ATC, ATS,CTS,SCT با کامپوننت جامع",
+          "assignee": "mohsen khorasani",
+          "reporter": "mohsen khorasani",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-05T06:01:30.937000+00:00",
+          "updated": "2026-01-26T11:55:58.237000+00:00",
+          "worklogs": [
+            {
+              "author": "mohsen khorasani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2026-01-18T07:44:00+00:00",
+              "comment": "<p dir=\"auto\">سرویس های ATC ATS CTS SCT ریفاکتور شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">سرویس های ATC ATS CTS SCT ریفاکتور شد</p>\r\n",
+              "created": "2026-01-18T07:44:56.500000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohsen khorasani",
+              "body": "<p dir=\"auto\">merge request link:&nbsp;<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/234\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/234</a>&nbsp;</p>\r\n",
+              "created": "2026-01-19T09:46:20.287000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 7200,
+          "total_time_spent_formatted": "2h"
+        },
+        {
+          "issue_key": "APP-124",
+          "issue_summary": "بررسی ریسپانسیو تر کردن صفحه لیست سرویس ها برای ابعاد موبایل",
+          "assignee": "mohsen khorasani",
+          "reporter": "mohsen khorasani",
+          "status": "In Review",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-29T05:55:02.513000+00:00",
+          "updated": "2026-01-26T11:57:59.997000+00:00",
+          "worklogs": [
+            {
+              "author": "mohsen khorasani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-30T13:16:00+00:00",
+              "comment": "<p dir=\"auto\">بررسی تغییرات مورد نیاز برای صفحه لیست سرویس ها به همراه فرشید قلیچ</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">بررسی تغییرات مورد نیاز برای صفحه لیست سرویس ها به همراه فرشید قلیچ</p>\r\n",
+              "created": "2026-01-05T05:20:43.587000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 3600,
+          "total_time_spent_formatted": "1h"
+        },
+        {
+          "issue_key": "APP-119",
+          "issue_summary": "بررسی صفحات لاگین و صفحه اصلی ",
+          "assignee": "mohsen khorasani",
+          "reporter": "mohsen khorasani",
+          "status": "Done",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-28T06:44:39.797000+00:00",
+          "updated": "2026-01-18T07:55:44.103000+00:00",
+          "worklogs": [
+            {
+              "author": "mohsen khorasani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-28T11:21:00+00:00",
+              "comment": "<p dir=\"auto\">پیشنهادهای ریسپانسیو کردن صفحه لیست سرویس ها:<br>\r\n۱.کوچک کردن هدر طبق استاندارد material design<br>\r\n۲. کم کردن سایز متون طبق&nbsp;استاندارد material design</p>\r\n\r\n<p dir=\"auto\">۳.کوچک کردن لوگو و نمایش روی هدر<br>\r\n۴.انتقال آمار سرویس ها به زیر کادر جست و جو<br>\r\n۵. فیلتر میتونه تبدیل به دکمه بشه و با کلیک بر روی اون bottom sheet&nbsp;باز بشه<br>\r\n۶.سوالات متداول میتونه به منوی کشویی انتقال پیدا کنه<br>\r\n۷. تغییر یوای ایتم سرویس ها&nbsp;در موبایل<br>\r\n<br>\r\n&nbsp;</p>\r\n\r\n<p dir=\"auto\">پیشنهادهای ریسپانسیو کردن صفحه لاگین:<br>\r\n۱. کم کردن سایز متون طبق&nbsp;استاندارد material design</p>\r\n\r\n<p dir=\"auto\">۲.کوچک کردن لوگو<br>\r\n۳. کم کردن فاصله ها padding , margin طبق استاندارد material design</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">پیشنهادهای ریسپانسیو کردن صفحه لیست سرویس ها:<br>\r\n۱.کوچک کردن هدر طبق استاندارد material design<br>\r\n۲. کم کردن سایز متون طبق&nbsp;استاندارد material design</p>\r\n\r\n<p dir=\"auto\">۳.کوچک کردن لوگو و نمایش روی هدر<br>\r\n۴.انتقال آمار سرویس ها به زیر کادر جست و جو<br>\r\n۵. فیلتر میتونه تبدیل به دکمه بشه و با کلیک بر روی اون bottom sheet&nbsp;باز بشه<br>\r\n۶.سوالات متداول میتونه به منوی کشویی انتقال پیدا کنه<br>\r\n۷. تغییر یوای ایتم سرویس ها&nbsp;در موبایل<br>\r\n<br>\r\n&nbsp;</p>\r\n\r\n<p dir=\"auto\">پیشنهادهای ریسپانسیو کردن صفحه لاگین:<br>\r\n۱. کم کردن سایز متون طبق&nbsp;استاندارد material design</p>\r\n\r\n<p dir=\"auto\">۲.کوچک کردن لوگو<br>\r\n۳. کم کردن فاصله ها padding , margin طبق استاندارد material design</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-12-28T11:26:29.477000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "body": "<p dir=\"auto\">بررسی ها با محسن انجام شد لیست اماده اس در حال انجام هستیم&nbsp;</p>\r\n",
+              "created": "2026-01-18T07:55:44.100000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 3600,
+          "total_time_spent_formatted": "1h"
+        },
+        {
+          "issue_key": "APP-118",
+          "issue_summary": "اضافه کردن i18nبه سرویس ats",
+          "assignee": "mohsen khorasani",
+          "reporter": "mohsen khorasani",
+          "status": "In Review",
+          "priority": "Low",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-27T13:06:44.090000+00:00",
+          "updated": "2026-01-19T08:58:22.330000+00:00",
+          "worklogs": [
+            {
+              "author": "mohsen khorasani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-27T13:06:00+00:00",
+              "comment": "<p dir=\"auto\">تمام متن های فارسی به یک فایل json منتقل شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">تمام متن های فارسی به یک فایل json منتقل شد</p>\r\n",
+              "created": "2025-12-27T13:07:10.337000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohsen khorasani",
+              "body": "<p dir=\"auto\">merge request link&nbsp;<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/225\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/225</a>&nbsp;</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2026-01-19T08:58:22.330000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 7200,
+          "total_time_spent_formatted": "2h"
+        },
+        {
+          "issue_key": "APP-116",
+          "issue_summary": "تغییر سمپل ها در stage",
+          "assignee": "mohsen khorasani",
+          "reporter": "mohsen khorasani",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-24T13:21:54.103000+00:00",
+          "updated": "2026-01-26T11:57:34.330000+00:00",
+          "worklogs": [
+            {
+              "author": "mohsen khorasani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-24T13:21:00+00:00",
+              "comment": "<p dir=\"auto\">سمپل های ارسالی به پروژه اضافه شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">سمپل های ارسالی به پروژه اضافه شد</p>\r\n",
+              "created": "2025-12-24T13:22:20.733000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohsen khorasani",
+              "body": "<p dir=\"auto\">merge request link:&nbsp;<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/224\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/224</a>&nbsp;</p>\r\n",
+              "created": "2026-01-19T08:59:53.967000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 3600,
+          "total_time_spent_formatted": "1h"
+        },
+        {
+          "issue_key": "APP-91",
+          "issue_summary": "افزودن دپندنسی های مورد نیاز پروژه",
+          "assignee": "mohsen khorasani",
+          "reporter": "mohsen khorasani",
+          "status": "In Review",
+          "priority": "Low",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-23T12:35:38.190000+00:00",
+          "updated": "2026-01-19T08:59:12.563000+00:00",
+          "worklogs": [
+            {
+              "author": "mohsen khorasani",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-12-23T12:35:00+00:00",
+              "comment": "<p dir=\"auto\">کتابخانه های مورد نیاز اضافه شد<br>\r\nو کانفیگ های اولیه این کتابخانه ها به پروژه اضافه شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">کتابخانه های مورد نیاز اضافه شد<br>\r\nو کانفیگ های اولیه این کتابخانه ها به پروژه اضافه شد</p>\r\n",
+              "created": "2025-12-23T12:36:23.687000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Farshid GhelichKhani",
+              "body": "<p dir=\"auto\">نصب بودن دیپندسی ها برسی شد و تست شد&nbsp;</p>\r\n",
+              "created": "2026-01-19T08:09:29.870000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohsen khorasani",
+              "body": "<p dir=\"auto\">merge request link:&nbsp;<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/220\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/220</a>&nbsp;</p>\r\n",
+              "created": "2026-01-19T08:59:12.563000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 1800,
+          "total_time_spent_formatted": "30m"
+        },
+        {
+          "issue_key": "APP-88",
+          "issue_summary": "اضافه کردن ورژن پورتال به dropdown پروفایل",
+          "assignee": "mohsen khorasani",
+          "reporter": "Navid Nouri",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 20.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-22T11:29:41.013000+00:00",
+          "updated": "2026-01-26T11:57:27.537000+00:00",
+          "worklogs": [
+            {
+              "author": "mohsen khorasani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-23T05:50:00+00:00",
+              "comment": "<p dir=\"auto\">شماره ورژن پرتال از فایل package.json خوانده می شود<br>\r\nو بر روی هدر صفحه اصلی برنامه و همچنین داخل دراپ داون خروج از برنامه قرار داده شد<br>\r\nبهترین راه افزایش شماره ورژن، افزایش به ازای هر مرج ریکوئست و توسط ci و طبق کامیت های آن مرج ریکویست انجام شود ولی فعلا به صورت دستی انجام خواهد شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">شماره ورژن پرتال از فایل package.json خوانده می شود<br>\r\nو بر روی هدر صفحه اصلی برنامه و همچنین داخل دراپ داون خروج از برنامه قرار داده شد<br>\r\nبهترین راه افزایش شماره ورژن، افزایش به ازای هر مرج ریکوئست و توسط ci و طبق کامیت های آن مرج ریکویست انجام شود ولی فعلا به صورت دستی انجام خواهد شد</p>\r\n",
+              "created": "2025-12-23T05:54:56.490000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Navid Nouri",
+              "body": "<p dir=\"auto\">Reviewer Filed Updated<br>\r\nMerge request reviewed<br>\r\nas described the index.tsx is updated to reflect version in&nbsp;the header near \"پیش نمایش سجاد\" and also in the profile dropdown<br>\r\n<br>\r\nplan to add version bump in CI/CD is advised</p>\r\n",
+              "created": "2025-12-24T08:03:16.893000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 3600,
+          "total_time_spent_formatted": "1h"
+        },
+        {
+          "issue_key": "APP-87",
+          "issue_summary": "رفع باگ های Minor گروه دوم ",
+          "assignee": "mohsen khorasani",
+          "reporter": "mohsen khorasani",
+          "status": "To Do",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-20T13:05:09.457000+00:00",
+          "updated": "2026-01-26T11:42:36.620000+00:00",
+          "worklogs": [
+            {
+              "author": "mohsen khorasani",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-12-21T05:56:00+00:00",
+              "comment": "<p dir=\"auto\">تا زمانی که سیستم فایل های سمپل را لود کند،پرتال عدد های صفر نمایش میداد که الان یک لودر به جای آن اضافه شد<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/103\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/103</a>&nbsp;</p>\r\n"
+            },
+            {
+              "author": "mohsen khorasani",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-12-21T09:17:00+00:00",
+              "comment": "<p dir=\"auto\">نام فایل در بخش نتیجه نمایش داده می شود و همچنین برخی اصلاحات یوایی و برخی اصلاحات بهینه سازی کد انجام شد<br>\r\nلینک مرج ریکوئست:<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/217\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/217</a>&nbsp;</p>\r\n"
+            },
+            {
+              "author": "mohsen khorasani",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-12-21T12:17:00+00:00",
+              "comment": "<p dir=\"auto\">یک مودال داینامیک برای مودال های سمپل ساخته شد که از این به بعد میتوان فقط از این مودال استفاده ککرد&nbsp;<br>\r\nباید در فایل های دیگر جایگذاری گردد و به جای کامپوننت های سمپل دیگر استفاده شود</p>\r\n"
+            },
+            {
+              "author": "mohsen khorasani",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-12-24T09:08:00+00:00",
+              "comment": "<p dir=\"auto\">ایشوی زیر با اضافه شدن یک شرط با&nbsp;نمایش یک متن کمکی اصلاح شد<br>\r\n<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/122\" rel=\"noopener\" style=\"text-align: start; text-decoration: rgb(12, 102, 228); color: rgb(12, 102, 228);\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/122</a>&nbsp;</p>\r\n"
+            },
+            {
+              "author": "mohsen khorasani",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-12-24T09:08:00+00:00",
+              "comment": "<p dir=\"auto\">متن ارور اصلاح شد و از ۳۰ ثانیه به ۶۰ دقیقه تغییر یافت</p>\r\n\r\n<p dir=\"auto\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/139\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/139</a>&nbsp;</p>\r\n"
+            },
+            {
+              "author": "mohsen khorasani",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-24T12:19:00+00:00",
+              "comment": "<ol dir=\"auto\">\r\n\t<li data-sourcepos=\"9:1-9:82\"><b data-sourcepos=\"9:4-9:81\">متن های فارسی سرویس lpr&nbsp;به فایل LPR منتقل شد</b></li>\r\n\t<li data-sourcepos=\"10:1-10:154\"><b data-sourcepos=\"10:4-10:154\">یک کادر به بالای بخش نمایش نتیجه پردازش جهت نمایش اطلاعات فایل اپلود شده اضافه شد</b></li>\r\n\t<li data-sourcepos=\"11:1-11:150\"><b data-sourcepos=\"11:4-11:150\">برخی از فانکشن های پر کاربرد به یک فایل دیگر منتقل شد تا از تکرار کد جلوگیری شود<br>\r\n\t<br>\r\n\t<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/134\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/134</a>&nbsp;</b></li>\r\n</ol>\r\n"
+            },
+            {
+              "author": "mohsen khorasani",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-27T08:11:00+00:00",
+              "comment": "<p dir=\"auto\">کادر اطلاعات فایل اپلود شده به یک کامپوننت تبدیل شد گه از این به بعد میتوان از آن در صفحات دیگر استفاده کرد<br>\r\n<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/74\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/74</a>&nbsp;</p>\r\n"
+            },
+            {
+              "author": "mohsen khorasani",
+              "time_spent": "20m",
+              "time_spent_seconds": 1200,
+              "started": "2025-12-29T09:30:00+00:00",
+              "comment": "<p dir=\"auto\">باگ مربوطه با کم کردن پدینگ ایتم ها رفع شد<br>\r\n<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/123\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/110</a></p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">تا زمانی که سیستم فایل های سمپل را لود کند،پرتال عدد های صفر نمایش میداد که الان یک لودر به جای آن اضافه شد<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/103\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/103</a>&nbsp;</p>\r\n",
+              "created": "2025-12-21T05:57:08.917000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">نام فایل در بخش نتیجه نمایش داده می شود و همچنین برخی اصلاحات یوایی و برخی اصلاحات بهینه سازی کد انجام شد<br>\r\nلینک مرج ریکوئست:<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/217\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/merge_requests/217</a>&nbsp;</p>\r\n",
+              "created": "2025-12-21T09:18:21.853000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">یک مودال داینامیک برای مودال های سمپل ساخته شد که از این به بعد میتوان فقط از این مودال استفاده ککرد&nbsp;<br>\r\nباید در فایل های دیگر جایگذاری گردد و به جای کامپوننت های سمپل دیگر استفاده شود</p>\r\n",
+              "created": "2025-12-21T13:06:52.437000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">ایشوی زیر با اضافه شدن یک شرط با&nbsp;نمایش یک متن کمکی اصلاح شد<br>\r\n<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/122\" rel=\"noopener\" style=\"text-align: start; text-decoration: rgb(12, 102, 228); color: rgb(12, 102, 228);\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/122</a>&nbsp;</p>\r\n",
+              "created": "2025-12-24T09:08:45.260000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">متن ارور اصلاح شد و از ۳۰ ثانیه به ۶۰ دقیقه تغییر یافت</p>\r\n\r\n<p dir=\"auto\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/139\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/139</a>&nbsp;</p>\r\n",
+              "created": "2025-12-24T09:09:15.377000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<ol dir=\"auto\">\r\n\t<li data-sourcepos=\"9:1-9:82\"><b data-sourcepos=\"9:4-9:81\">متن های فارسی سرویس lpr&nbsp;به فایل LPR منتقل شد</b></li>\r\n\t<li data-sourcepos=\"10:1-10:154\"><b data-sourcepos=\"10:4-10:154\">یک کادر به بالای بخش نمایش نتیجه پردازش جهت نمایش اطلاعات فایل اپلود شده اضافه شد</b></li>\r\n\t<li data-sourcepos=\"11:1-11:150\"><b data-sourcepos=\"11:4-11:150\">برخی از فانکشن های پر کاربرد به یک فایل دیگر منتقل شد تا از تکرار کد جلوگیری شود<br>\r\n\t<br>\r\n\t<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/134\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/134</a>&nbsp;</b></li>\r\n</ol>\r\n",
+              "created": "2025-12-24T12:20:02.620000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">کادر اطلاعات فایل اپلود شده به یک کامپوننت تبدیل شد گه از این به بعد میتوان از آن در صفحات دیگر استفاده کرد<br>\r\n<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/74\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/74</a>&nbsp;</p>\r\n",
+              "created": "2025-12-27T08:12:08.803000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by mohsen khorasani:\n<p dir=\"auto\">باگ مربوطه با کم کردن پدینگ ایتم ها رفع شد<br>\r\n<br>\r\n<a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/123\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/110</a></p>\r\n",
+              "created": "2025-12-29T09:31:42.710000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohammad baybordi",
+              "body": "<p dir=\"auto\">اکثر این ایشو ها مربوط به خانم صمدی مباشد پس ایشون رو هم به ریویورها اضافه کنید تا بررسی کنند<br>\r\nاون ایشوهایی که به من مربوط میشد رو بررسی کردم که یا approved شد یا به خاطر اینکه نه بسته شده بود و نه تگ review داشت هنوز انجام نشده بود</p>\r\n",
+              "created": "2026-01-24T09:36:16.573000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohammad baybordi",
+              "body": "<p dir=\"auto\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/127\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/127</a>&nbsp;<br>\r\nمثلا ایشو بالا نه بسته شده نه تگ ریویو خورده است&nbsp;<br>\r\n&nbsp;</p>\r\n",
+              "created": "2026-01-24T09:39:48.287000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohammad baybordi",
+              "body": "<p dir=\"auto\"><a href=\"https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/110\">https://gitlab.bz91.ir/ai-market/ai-portal-front-end/-/issues/110</a>&nbsp;<br>\r\nفقط در مورد ایشو بالا به علت اینکه مشکل سرویس این مورد بسته نشد تا سرویس مکلش حل بشه&nbsp;</p>\r\n",
+              "created": "2026-01-24T09:39:52.350000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 24600,
+          "total_time_spent_formatted": "6h 50m"
+        }
+      ],
+      "overall_quality_score": 84.0,
+      "total_time_spent": 215400,
+      "total_time_spent_formatted": "59h 50m"
+    }
+  ]
+}

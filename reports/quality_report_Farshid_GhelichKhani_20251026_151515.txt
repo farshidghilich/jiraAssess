@@ -1,0 +1,162 @@
+================================================================================
+گزارش کیفیت تسک‌های جیرا - Farshid GhelichKhani
+تاریخ: 2025-10-26 15:15:15
+================================================================================
+
+امتیاز کلی کیفیت: 67.2%
+تعداد کل تسک‌ها: 18
+تسک‌های دارای مشکل: 18
+
+تسک‌های نیازمند بهبود:
+--------------------------------------------------------------------------------
+
+1. PLT-1014: remove captcha for stage and dev environment
+   امتیاز کیفیت: 70%
+   وضعیت: Done
+   مشکلات:
+     • بازبین (Reviewer) تعیین نشده است
+     • معیارهای پذیرش (Acceptance Criteria) مشخص نشده است
+   فیلدهای گمشده: Reviewer, Acceptance Criteria
+
+2. PLT-1013: sprint retro
+   امتیاز کیفیت: 0%
+   وضعیت: Done
+   مشکلات:
+     • توضیحات (Description) وجود ندارد یا بسیار کوتاه است
+     • تعریف انجام شده (DoD) مشخص نشده است
+     • بازبین (Reviewer) تعیین نشده است
+     • معیارهای پذیرش (Acceptance Criteria) مشخص نشده است
+   فیلدهای گمشده: Description, Definition of Done, Reviewer, Acceptance Criteria
+
+3. PLT-1012: backlog grooming
+   امتیاز کیفیت: 0%
+   وضعیت: Done
+   مشکلات:
+     • توضیحات (Description) وجود ندارد یا بسیار کوتاه است
+     • تعریف انجام شده (DoD) مشخص نشده است
+     • بازبین (Reviewer) تعیین نشده است
+     • معیارهای پذیرش (Acceptance Criteria) مشخص نشده است
+   فیلدهای گمشده: Description, Definition of Done, Reviewer, Acceptance Criteria
+
+4. PLT-980: edit video for drBazaz
+   امتیاز کیفیت: 70%
+   وضعیت: Done
+   مشکلات:
+     • بازبین (Reviewer) تعیین نشده است
+     • معیارهای پذیرش (Acceptance Criteria) مشخص نشده است
+   فیلدهای گمشده: Reviewer, Acceptance Criteria
+
+5. PLT-949: Build a Report: “Team members Blocked Time and why” 
+   امتیاز کیفیت: 70%
+   وضعیت: In Review
+   مشکلات:
+     • بازبین (Reviewer) تعیین نشده است
+     • معیارهای پذیرش (Acceptance Criteria) مشخص نشده است
+   فیلدهای گمشده: Reviewer, Acceptance Criteria
+
+6. PLT-948: portal BugFix
+   امتیاز کیفیت: 70%
+   وضعیت: In Review
+   مشکلات:
+     • بازبین (Reviewer) تعیین نشده است
+     • معیارهای پذیرش (Acceptance Criteria) مشخص نشده است
+   فیلدهای گمشده: Reviewer, Acceptance Criteria
+
+7. PLT-946: Modify SCT service frontend UI
+   امتیاز کیفیت: 70%
+   وضعیت: In Review
+   مشکلات:
+     • بازبین (Reviewer) تعیین نشده است
+     • معیارهای پذیرش (Acceptance Criteria) مشخص نشده است
+   فیلدهای گمشده: Reviewer, Acceptance Criteria
+
+8. PLT-921: Design and Implement JWT Expiration & Refresh Token Mechanism
+   امتیاز کیفیت: 70%
+   وضعیت: In Review
+   مشکلات:
+     • بازبین (Reviewer) تعیین نشده است
+     • معیارهای پذیرش (Acceptance Criteria) مشخص نشده است
+   فیلدهای گمشده: Reviewer, Acceptance Criteria
+
+9. PLT-906: Update API selector options to use clear and understandable names in the portal.
+   امتیاز کیفیت: 70%
+   وضعیت: In Review
+   مشکلات:
+     • بازبین (Reviewer) تعیین نشده است
+     • معیارهای پذیرش (Acceptance Criteria) مشخص نشده است
+   فیلدهای گمشده: Reviewer, Acceptance Criteria
+
+10. PLT-896: implement IFC module backend 
+   امتیاز کیفیت: 90%
+   وضعیت: To Do
+   مشکلات:
+     • معیارهای پذیرش (Acceptance Criteria) مشخص نشده است
+   فیلدهای گمشده: Acceptance Criteria
+
+11. PLT-895: implement IFC module frontend
+   امتیاز کیفیت: 70%
+   وضعیت: To Do
+   مشکلات:
+     • بازبین (Reviewer) تعیین نشده است
+     • معیارهای پذیرش (Acceptance Criteria) مشخص نشده است
+   فیلدهای گمشده: Reviewer, Acceptance Criteria
+
+12. PLT-894: implement ATT module backend
+   امتیاز کیفیت: 90%
+   وضعیت: To Do
+   مشکلات:
+     • معیارهای پذیرش (Acceptance Criteria) مشخص نشده است
+   فیلدهای گمشده: Acceptance Criteria
+
+13. PLT-893: implement ATT module frontend
+   امتیاز کیفیت: 70%
+   وضعیت: To Do
+   مشکلات:
+     • بازبین (Reviewer) تعیین نشده است
+     • معیارهای پذیرش (Acceptance Criteria) مشخص نشده است
+   فیلدهای گمشده: Reviewer, Acceptance Criteria
+
+14. PLT-891: As a potential customer, I want to enter text in a source language and select a target language, so that the system translates my text accurately and fluently into the desired language.(ATT)
+   امتیاز کیفیت: 90%
+   وضعیت: To Do
+   مشکلات:
+     • معیارهای پذیرش (Acceptance Criteria) مشخص نشده است
+   فیلدهای گمشده: Acceptance Criteria
+
+15. PLT-890: As a potential customer, I want to input my informal Persian (colloquial/chat text), so that the system automatically converts it into formal written Persian.(IFC)
+   امتیاز کیفیت: 90%
+   وضعیت: To Do
+   مشکلات:
+     • معیارهای پذیرش (Acceptance Criteria) مشخص نشده است
+   فیلدهای گمشده: Acceptance Criteria
+
+16. PLT-875: create initial design and ui 
+   امتیاز کیفیت: 70%
+   وضعیت: In Progress
+   مشکلات:
+     • بازبین (Reviewer) تعیین نشده است
+     • معیارهای پذیرش (Acceptance Criteria) مشخص نشده است
+   فیلدهای گمشده: Reviewer, Acceptance Criteria
+
+17. PLT-852: Potential customer, upload files to see the chat in text
+   امتیاز کیفیت: 80%
+   وضعیت: In Progress
+   مشکلات:
+     • بازبین (Reviewer) تعیین نشده است
+   فیلدهای گمشده: Reviewer
+
+18. PLT-738: Performing HR tasks
+   امتیاز کیفیت: 70%
+   وضعیت: In Progress
+   مشکلات:
+     • بازبین (Reviewer) تعیین نشده است
+     • معیارهای پذیرش (Acceptance Criteria) مشخص نشده است
+   فیلدهای گمشده: Reviewer, Acceptance Criteria
+
+================================================================================
+توصیه‌ها:
+1. برای هر تسک، توضیحات کامل و واضحی بنویسید
+2. تعریف انجام شده (DoD) را برای هر تسک مشخص کنید
+3. بازبین (Reviewer) را برای تسک‌ها تعیین کنید
+4. معیارهای پذیرش (Acceptance Criteria) را مشخص کنید
+================================================================================

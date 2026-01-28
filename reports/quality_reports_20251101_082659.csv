@@ -1,0 +1,85 @@
+﻿کاربر,کلید تسک,عنوان تسک,وضعیت,اولویت,امتیاز کیفیت,توضیحات دارد,DoD دارد,Reviewer دارد,Acceptance Criteria دارد,فیلدهای گمشده,مشکلات
+Farshid GhelichKhani,PLT-1057,Implement Refresh Token Handling in Frontend ,In Progress,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Farshid GhelichKhani,PLT-1055,"Inference ATS Output for Mr. Sayyadi's Word File at Three Levels (Low, Medium, High)",In Progress,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Farshid GhelichKhani,PLT-949,Build a Report: “Team members Blocked Time and why” ,In Review,High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Farshid GhelichKhani,PLT-948,portal BugFix,In Review,Highest,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Farshid GhelichKhani,PLT-946,Modify SCT service frontend UI in Portal,To Do,High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Farshid GhelichKhani,PLT-921,Design and Implement JWT Expiration & Refresh Token Mechanism(portal backend),In Review,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Farshid GhelichKhani,PLT-896,implement IFC module backend ,To Do,Low,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Farshid GhelichKhani,PLT-895,implement IFC module frontend,To Do,Low,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Farshid GhelichKhani,PLT-894,implement ATT module backend,To Do,High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Farshid GhelichKhani,PLT-893,implement ATT module frontend,To Do,High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Farshid GhelichKhani,PLT-891,"As a potential customer, I want to enter text in a source language and select a target language, so that the system translates my text accurately and fluently into the desired language.(ATT)",To Do,High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Farshid GhelichKhani,PLT-890,"As a potential customer, I want to input my informal Persian (colloquial/chat text), so that the system automatically converts it into formal written Persian.(IFC)",To Do,Low,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Farshid GhelichKhani,PLT-876,sync with backend ,In Progress,Very High,40.0,بله,خیر,خیر,خیر,"Definition of Done, Reviewer, Acceptance Criteria",Definition of Done (DoD) is not specified | Reviewer is not assigned | Acceptance Criteria is not specified
+Farshid GhelichKhani,PLT-875,create initial design and ui ,In Progress,Very High,70.0,بله,بله,خیر,خیر,"Reviewer, Acceptance Criteria",Reviewer is not assigned | Acceptance Criteria is not specified
+Farshid GhelichKhani,PLT-738,Performing HR tasks,In Progress,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Mohammad Farahani,PLT-1056,deploy portal backend and gateway,In Review,Very High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Mohammad Farahani,PLT-1039,Deploying microservices on Amin Server,In Progress,Very High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Mohammad Farahani,PLT-1034,Delivering the portal application to stakeholders in the form of Dockerize,To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Mohammad Farahani,PLT-1031,MLOps maintenance - Sprint 42,To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Mohammad Farahani,PLT-1030,Making a video on how to set up Platform Sajjad services,To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Mohammad Farahani,PLT-1029,Preparing packages to be executable selectively,To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Mohammad Farahani,PLT-1025,Completing documentation related to the delivery of services to stakeholders,In Review,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Mohammad Farahani,PLT-960,"Deploy ATC, ATT and IFC modules on nlp stage",To Do,High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Mohammad Farahani,PLT-900,Service deployment communication & issues report,In Review,Very High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Shervin Saeedi,PLT-1054,Write documentation for AIModule Mock,To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Shervin Saeedi,PLT-961,Meeting for AIModule mock solutions,Done,Very High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Shervin Saeedi,PLT-947,Create diagrams for mock design,Done,Very High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Shervin Saeedi,PLT-932,create a backend project,In Progress,High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Shervin Saeedi,PLT-930,Pair with Farshid to fix JWT issue,Done,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Shervin Saeedi,PLT-844,Design meeting for AIModule mock,Done,Very High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Shervin Saeedi,PLT-782,Write documentation for Office Automation System services and modules,In Review,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Shervin Saeedi,PLT-749,Explain authentication and authorization design,Done,High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Shervin Saeedi,PLT-747,Implement services shared packages,To Do,High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Shervin Saeedi,PLT-341,"Customer Software Engineer, use ai service/module mock",In Review,Very High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Fatemeh Samadi,PLT-1053,"As a data analyst, I want to test the SCT service (version 3)",In Progress,High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Fatemeh Samadi,PLT-1049,Design Test Scenarios for ATS Service — Software &amp; Data Analysis Perspectives,To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Fatemeh Samadi,PLT-1048,"As a data analyst, I want to test the ATS service",To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Fatemeh Samadi,PLT-990,QA Team Sync Meeting – SCT Service,Done,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Fatemeh Samadi,PLT-989,QA Team Sync Meeting,In Review,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Fatemeh Samadi,PLT-987,Design Test Scenarios for ASR Service — Software &Data Analysis Perspectives,To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Fatemeh Samadi,PLT-986,"As a data analyst, I want to test the ASR service (version 3)",To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Fatemeh Samadi,PLT-985,Design Test Scenarios for ALSR Service — Software &Data Analysis Perspectives,In Review,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Fatemeh Samadi,PLT-984,"As a data analyst, I want to test the ALSR service (version 3)",In Review,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Fatemeh Samadi,PLT-979,Design Test Scenarios for SCT Service — Software &Data Analysis Perspectives,In Review,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Fatemeh Samadi,PLT-978,Understanding Data Analyst Responsibilities and Framework within QA Role,To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Fatemeh Samadi,PLT-977,"As a data analyst, I want to test the SCT service (version 2)",In Review,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Sina AllahKaram,PLT-1052,Direct and Coordinate the Production of Product Demo Video,In Progress,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Sina AllahKaram,PLT-1047,Document Addressed Threats,To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Sina AllahKaram,PLT-1046,Prepare Security Gaps Document,To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Sina AllahKaram,PLT-1045,Review Backend portal,To Do,Low,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Sina AllahKaram,PLT-1044,Review Gateway Implementation,To Do,Low,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Sina AllahKaram,PLT-1043,Study Security Threat Documents,To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Sina AllahKaram,PLT-1019,Research On how we can expose services securely in the kubernetes,In Review,Very High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Sina AllahKaram,PLT-965,Design a Solution for Managing Large Sample Files in Python Packages,In Review,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Sina AllahKaram,PLT-963,Onboarding Mohammad Hossein on stress test requirements and outcomes,Done,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Sina AllahKaram,PLT-928,Demo benchmark application,In Review,High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Sina AllahKaram,PLT-861,Implement Refactor,To Do,Very High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Sina AllahKaram,PLT-860,Design Refactor Plan,In Review,Very High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Sina AllahKaram,PLT-859,Refactor the AI Module,To Do,Very High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Sina AllahKaram,PLT-753,Review the Design Infrastructure and service layer of K8s Document,Done,High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Isar Afzali,PLT-1038,"Compare AI service execution across different platforms (Kubernetes, Swarm, Docker)",To Do,Low,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Isar Afzali,PLT-1037,"Write a unified monitoring documentation for multiple platforms (Docker, Kubernetes, etc.)",To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Isar Afzali,PLT-1035,Create documentation on the benefits of using Kubernetes,To Do,Low,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Isar Afzali,PLT-1016,"Shrink K8s to one server, release l40Ss",To Do,Very High,60.0,بله,خیر,بله,خیر,"Definition of Done, Acceptance Criteria",Definition of Done (DoD) is not specified | Acceptance Criteria is not specified
+Isar Afzali,PLT-976,Define evaluation task for new Devops ,To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Isar Afzali,PLT-973,"CLONE - R&D to best practice network, hardware and resources monitoring and deploy",To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Isar Afzali,PLT-972,Write a technical document detailing the hardware specifications and requirements for deploying a Kubernetes cluster.,To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Isar Afzali,PLT-968,implementation 2new vm for revers proxy for new demo platform on Amin DS,In Progress,Highest,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Isar Afzali,PLT-917,write cicd for deploy applications on k8s cluster,In Progress,Very High,60.0,بله,خیر,بله,خیر,"Definition of Done, Acceptance Criteria",Definition of Done (DoD) is not specified | Acceptance Criteria is not specified
+Isar Afzali,PLT-849,"Research on best practice network, infra and resource monitoring",To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Isar Afzali,PLT-590,deploy alsr v3 on k8s,To Do,High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Isar Afzali,PLT-286,Design Infrastructure and service layer of K8s,In Review,High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Isar Afzali,PLT-244,Monitor k8s Performance Metrics,To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+mohammad baybordi,PLT-994,"Comprehensive Testing for SSE, SEE Services",To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+mohammad baybordi,PLT-991,QA Team Sync Meeting – SCT Service,Done,Medium,20.0,خیر,خیر,بله,خیر,"Description, Definition of Done, Acceptance Criteria",Description is missing or too short | Definition of Done (DoD) is not specified | Acceptance Criteria is not specified
+mohammad baybordi,PLT-971,Research and Define Bug Severity Levels,In Review,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+mohammad baybordi,PLT-969,Comprehensive Testing for ALSR and SCT Services,In Progress,Very High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+mohammad baybordi,PLT-962,R&D for Stress Testing AI Service,In Progress,Very High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+mohammad baybordi,PLT-951,R&D for Test Automation,To Do,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Saeed Samiei,PLT-937,Scrum Mastering,In Progress,Medium,0.0,خیر,خیر,خیر,خیر,"Description, Definition of Done, Reviewer, Acceptance Criteria",Description is missing or too short | Definition of Done (DoD) is not specified | Reviewer is not assigned | Acceptance Criteria is not specified
+Saeed Samiei,PLT-936,Prepare presentation - Technical commitee ,Done,Medium,0.0,خیر,خیر,خیر,خیر,"Description, Definition of Done, Reviewer, Acceptance Criteria",Description is missing or too short | Definition of Done (DoD) is not specified | Reviewer is not assigned | Acceptance Criteria is not specified
+Saeed Samiei,PLT-935,Software engineering ,In Progress,Medium,0.0,خیر,خیر,خیر,خیر,"Description, Definition of Done, Reviewer, Acceptance Criteria",Description is missing or too short | Definition of Done (DoD) is not specified | Reviewer is not assigned | Acceptance Criteria is not specified
+Saeed Samiei,PLT-934,Team leading,In Progress,Medium,0.0,خیر,خیر,خیر,خیر,"Description, Definition of Done, Reviewer, Acceptance Criteria",Description is missing or too short | Definition of Done (DoD) is not specified | Reviewer is not assigned | Acceptance Criteria is not specified
+Saeed Samiei,PLT-933,Product Managering,In Progress,Medium,0.0,خیر,خیر,خیر,خیر,"Description, Definition of Done, Reviewer, Acceptance Criteria",Description is missing or too short | Definition of Done (DoD) is not specified | Reviewer is not assigned | Acceptance Criteria is not specified

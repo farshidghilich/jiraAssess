@@ -1,0 +1,48 @@
+{
+  "issue_key": "DS-980",
+  "issue_summary": "Split - As Sajjad data scientist, I want to read the model analysis for SSE model so that I can understand where the model performs well and where it has weaknesses",
+  "assignee": "Payam Saemi",
+  "reporter": "Parisa Absavaran",
+  "status": "In Progress",
+  "priority": "High",
+  "has_description": true,
+  "has_dod": true,
+  "has_reviewer": true,
+  "has_acceptance_criteria": true,
+  "missing_fields": [],
+  "quality_score": 100.0,
+  "issues_found": [],
+  "created": "2025-10-19 11:52:49.137000+00:00",
+  "updated": "2025-10-26 12:36:29.373000+00:00",
+  "worklogs": [
+    {
+      "author": "Payam Saemi",
+      "time_spent": "2h 30m",
+      "time_spent_seconds": 9000,
+      "started": "2025-10-26 12:35:00+00:00",
+      "comment": "<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: گوش دادن به صوت های یوتوبی مشکوک و درست و یادداشت&nbsp; الگوهای تکرار شونده<br>\r\nقدم بعدی: نوشتن داکیومنت آنالیز</p>\r\n"
+    }
+  ],
+  "comments": [
+    {
+      "author": "Payam Saemi",
+      "body": "<p dir=\"auto\">بنظر بنده خروجی تسک قبلی که دی او ار این تسک را تعریف میکند از استاندارد های کافی برای شروع برخوردار نیست&nbsp;<br>\r\nمگر اینکه با خانم آبسواران جلسه ای برگزار بشه که ابهام های پیش آمده شفاف سازی شود</p>\r\n",
+      "created": "2025-10-20 12:25:27.347000+00:00",
+      "updated": null
+    },
+    {
+      "author": "Payam Saemi",
+      "body": "<p dir=\"auto\">DOR به علت لوکال بودن آدرس ها در جیسون قابل پاس نشده است</p>\r\n",
+      "created": "2025-10-25 05:50:26.103000+00:00",
+      "updated": null
+    },
+    {
+      "author": "Commenter",
+      "body": "Worklog added by Payam Saemi:\n<p dir=\"auto\" style=\"text-align:right\">کاری که کردم: گوش دادن به صوت های یوتوبی مشکوک و درست و یادداشت&nbsp; الگوهای تکرار شونده<br>\r\nقدم بعدی: نوشتن داکیومنت آنالیز</p>\r\n",
+      "created": "2025-10-26 12:36:29.373000+00:00",
+      "updated": null
+    }
+  ],
+  "total_time_spent": 9000,
+  "total_time_spent_formatted": "2h 30m"
+}

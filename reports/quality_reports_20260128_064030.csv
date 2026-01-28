@@ -1,0 +1,12 @@
+﻿کاربر,کلید تسک,عنوان تسک,وضعیت,اولویت,امتیاز کیفیت,توضیحات دارد,DoD دارد,Reviewer دارد,Acceptance Criteria دارد,فیلدهای گمشده,مشکلات
+Payam Saemi,DS-1241,جمع آوری نمونه داده مناسب برای تست سرویس ها,In Progress,Very High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Payam Saemi,DS-1172,As Sajad Data Scientist I want to evaluate model using ASR dataset so that prepare ASR model report ,In Review,High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Payam Saemi,DS-1170,ریویو داده های صوتی لیبل خورده لهجه دار,Done,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Payam Saemi,DS-1155,documenting FRE dataset,In Review,Very High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Payam Saemi,DS-1154,documenting LPR dataset,To Do,Very High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Payam Saemi,DS-1143,One on One  - payam,Done,Medium,40.0,بله,خیر,خیر,خیر,"Definition of Done, Reviewer, Acceptance Criteria",Definition of Done (DoD) is not specified | Reviewer is not assigned | Acceptance Criteria is not specified
+Payam Saemi,DS-1080,Stress Testing ALSR AI Service,In Review,Very High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Payam Saemi,DS-1075,Stress Testing SSE AI Service,To Do,Very High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Payam Saemi,DS-1074,Stress Testing DRZ AI Service,To Do,Very High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Payam Saemi,DS-1073,Stress Testing ASR AI Service,In Progress,Very High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Payam Saemi,DS-976,Correction of Persian documents of Sajjad,In Review,Very High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified

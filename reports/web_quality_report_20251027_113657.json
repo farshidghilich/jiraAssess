@@ -1,0 +1,481 @@
+{
+  "metadata": {
+    "timestamp": "20251027_113657",
+    "project": "DS",
+    "sprint": "50279",
+    "user": "Yaser Fathi",
+    "total_issues": 5,
+    "issues_with_problems": 5
+  },
+  "user_reports": [
+    {
+      "username": "Yaser Fathi",
+      "email": null,
+      "total_issues": 5,
+      "issues_with_problems": 5,
+      "quality_issues": [
+        {
+          "issue_key": "DS-994",
+          "issue_summary": "Meeting with Dana Team",
+          "assignee": "Yaser Fathi",
+          "reporter": "Yaser Fathi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-21 04:23:41.860000+00:00",
+          "updated": "2025-10-21 04:23:41.860000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "DS-993",
+          "issue_summary": "Review Docs and Codes",
+          "assignee": "Yaser Fathi",
+          "reporter": "Yaser Fathi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-21 04:22:56.850000+00:00",
+          "updated": "2025-10-21 04:22:56.850000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "DS-992",
+          "issue_summary": "Daily Study - Sprint 42",
+          "assignee": "Yaser Fathi",
+          "reporter": "Yaser Fathi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-21 04:22:05.940000+00:00",
+          "updated": "2025-10-21 04:22:05.940000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "DS-991",
+          "issue_summary": "Backlog Grooming-Sprint 42",
+          "assignee": "Yaser Fathi",
+          "reporter": "Yaser Fathi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-21 04:21:08.667000+00:00",
+          "updated": "2025-10-21 04:21:08.667000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "DS-897",
+          "issue_summary": "As a customer software engineering, I want a chatbot that uses RAG across multiple files, so that I can ask questions and get answers from those documents.",
+          "assignee": "Yaser Fathi",
+          "reporter": "Yaser Fathi",
+          "status": "In Progress",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-09-22 11:40:15.063000+00:00",
+          "updated": "2025-10-20 08:44:49.270000+00:00",
+          "worklogs": [
+            {
+              "author": "Yaser Fathi",
+              "time_spent": "5h",
+              "time_spent_seconds": 18000,
+              "started": "2025-09-23 04:51:00+00:00",
+              "comment": "<pre dir=\"auto\" style=\"-webkit-text-stroke-width:0px; color:#ffffff; font-family:var(--ds-font-family-code); font-size:14px; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; margin-bottom:0px; margin-left:0px; margin-right:0px; margin-top:0px; orphans:2; overflow:auto; padding:calc(var(--ds-md-zoom)*8px)calc(var(--ds-md-zoom)*12px); text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-decoration-thickness:initial; text-indent:0px; text-transform:none; white-space:pre-wrap; widows:2; word-break:break-all; word-spacing:0px\"><span style=\"color:#000000\"><b>Work Done:</b>\r\n<img alt=\"Tick\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick.png\" title=\"Tick\" width=\"24\">&nbsp;تلاش کردم که open webui را به vLLM که سرو شده وصل کنم ولی به مشکل میخوره فعلا نتونستم حل کنم \r\n\r\n<b>Next Steps:</b>\r\n<img alt=\"Star\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/star.png\" title=\"Star\" width=\"24\">&nbsp;تلاش برای رفع مشکل عدم اتصال <span style=\"color:#000000\">open webui به vLLM</span>\r\n<img alt=\"Star\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/star.png\" title=\"Star\" width=\"24\"> \r\n\r\n<b>Blocker:\r\n</b></span><img alt=\"Cross\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick-cross.png\" title=\"Cross\" width=\"24\">&nbsp;<img alt=\"Cross\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick-cross.png\" title=\"Cross\" width=\"24\"><img alt=\"Cross\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick-cross.png\" title=\"Cross\" width=\"24\">\r\n</pre>\r\n"
+            },
+            {
+              "author": "Yaser Fathi",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-09-24 11:22:00+00:00",
+              "comment": "<pre dir=\"auto\" style=\"-webkit-text-stroke-width:0px; color:#ffffff; font-family:var(--ds-font-family-code); font-size:14px; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; margin-bottom:0px; margin-left:0px; margin-right:0px; margin-top:0px; orphans:2; overflow:auto; padding:calc(var(--ds-md-zoom)*8px)calc(var(--ds-md-zoom)*12px); text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-decoration-thickness:initial; text-indent:0px; text-transform:none; white-space:pre-wrap; widows:2; word-break:break-all; word-spacing:0px\"><span style=\"color:#000000\"><b>Work Done:</b>\r\n<img alt=\"Tick\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick.png\" title=\"Tick\" width=\"24\">&nbsp;مشکل عدم اتصال open webui با vLLM حل شد \r\n<img alt=\"Tick\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick.png\" title=\"Tick\" width=\"24\">&nbsp;یک RAG ساده و آزمایشی تست کردم\r\n\r\n<b>Next Steps:</b>\r\n<img alt=\"Star\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/star.png\" title=\"Star\" width=\"24\">&nbsp;پیاده سازی RAG\r\n<img alt=\"Star\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/star.png\" title=\"Star\" width=\"24\"> \r\n\r\n<b>Blocker:\r\n</b></span><img alt=\"Cross\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick-cross.png\" title=\"Cross\" width=\"24\">&nbsp;<img alt=\"Cross\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick-cross.png\" title=\"Cross\" width=\"24\"><img alt=\"Cross\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick-cross.png\" title=\"Cross\" width=\"24\">\r\n</pre>\r\n"
+            },
+            {
+              "author": "Yaser Fathi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-13 05:01:00+00:00",
+              "comment": "<pre dir=\"auto\" style=\"-webkit-text-stroke-width:0px; color:#ffffff; font-family:var(--ds-font-family-code); font-size:14px; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; margin-bottom:0px; margin-left:0px; margin-right:0px; margin-top:0px; orphans:2; overflow:auto; padding:calc(var(--ds-md-zoom)*8px)calc(var(--ds-md-zoom)*12px); text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-decoration-thickness:initial; text-indent:0px; text-transform:none; white-space:pre-wrap; widows:2; word-break:break-all; word-spacing:0px\"><span style=\"color:#000000\"><b>Work Done:</b>\r\n<img alt=\"Tick\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick.png\" title=\"Tick\" width=\"24\"> قرار بود RAG-flow را باید API و بدون استفاده از مدلهای سرو شده توسط شرکت تست کنم تست کردم کار میکنه\r\n<img alt=\"Tick\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick.png\" title=\"Tick\" width=\"24\"> شروع به پیاده‌سازی API مربوط به Document &amp; Index کردم\r\n\r\n<b>Next Steps:</b>\r\n<img alt=\"Star\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/star.png\" title=\"Star\" width=\"24\">&nbsp;ادامه‌ی پیاده‌سازی ...\r\n<img alt=\"Star\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/star.png\" title=\"Star\" width=\"24\"> \r\n\r\n<b>Blocker:\r\n</b></span><img alt=\"Cross\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick-cross.png\" title=\"Cross\" width=\"24\">&nbsp;<img alt=\"Cross\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick-cross.png\" title=\"Cross\" width=\"24\"><img alt=\"Cross\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick-cross.png\" title=\"Cross\" width=\"24\">\r\n</pre>\r\n"
+            },
+            {
+              "author": "Yaser Fathi",
+              "time_spent": "5h",
+              "time_spent_seconds": 18000,
+              "started": "2025-10-14 11:43:00+00:00",
+              "comment": "<pre dir=\"auto\" style=\"-webkit-text-stroke-width:0px; color:#ffffff; font-family:var(--ds-font-family-code); font-size:14px; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; margin-bottom:0px; margin-left:0px; margin-right:0px; margin-top:0px; orphans:2; overflow:auto; padding:calc(var(--ds-md-zoom)*8px)calc(var(--ds-md-zoom)*12px); text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-decoration-thickness:initial; text-indent:0px; text-transform:none; white-space:pre-wrap; widows:2; word-break:break-all; word-spacing:0px\"><span style=\"color:#000000\"><b>Work Done:</b>\r\n<img alt=\"Tick\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick.png\" title=\"Tick\" width=\"24\">&nbsp;در مورد CI/CD این پروژه سرچ کردم و بخشی رو پیاده سازی کردم \r\n\r\n<b>Next Steps:</b>\r\n<img alt=\"Star\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/star.png\" title=\"Star\" width=\"24\">&nbsp;ادامه پیاده سازی\r\n<img alt=\"Star\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/star.png\" title=\"Star\" width=\"24\"> \r\n\r\n<b>Blocker:\r\n</b></span><img alt=\"Cross\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick-cross.png\" title=\"Cross\" width=\"24\">&nbsp;<img alt=\"Cross\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick-cross.png\" title=\"Cross\" width=\"24\"><img alt=\"Cross\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick-cross.png\" title=\"Cross\" width=\"24\">\r\n</pre>\r\n"
+            },
+            {
+              "author": "Yaser Fathi",
+              "time_spent": "5h",
+              "time_spent_seconds": 18000,
+              "started": "2025-10-18 04:50:00+00:00",
+              "comment": "<pre dir=\"auto\" style=\"-webkit-text-stroke-width:0px; color:#ffffff; font-family:var(--ds-font-family-code); font-size:14px; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; margin-bottom:0px; margin-left:0px; margin-right:0px; margin-top:0px; orphans:2; overflow:auto; padding:calc(var(--ds-md-zoom)*8px)calc(var(--ds-md-zoom)*12px); text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-decoration-thickness:initial; text-indent:0px; text-transform:none; white-space:pre-wrap; widows:2; word-break:break-all; word-spacing:0px\"><span style=\"color:#000000\"><b>Work Done:</b>\r\n<img alt=\"Tick\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick.png\" title=\"Tick\" width=\"24\">&nbsp;پیاده‌سازی مربوط به آپلود اسناد و parse کردن آن انجام شد\r\n\r\n<b>Next Steps:</b>\r\n<img alt=\"Star\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/star.png\" title=\"Star\" width=\"24\">&nbsp;ادامه پیاده‌سازی \r\n\r\n<b>Blocker:\r\n</b></span><img alt=\"Cross\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick-cross.png\" title=\"Cross\" width=\"24\">&nbsp;<img alt=\"Cross\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick-cross.png\" title=\"Cross\" width=\"24\"><img alt=\"Cross\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick-cross.png\" title=\"Cross\" width=\"24\">\r\n</pre>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Yaser Fathi:\n<pre dir=\"auto\" style=\"-webkit-text-stroke-width:0px; color:#ffffff; font-family:var(--ds-font-family-code); font-size:14px; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; margin-bottom:0px; margin-left:0px; margin-right:0px; margin-top:0px; orphans:2; overflow:auto; padding:calc(var(--ds-md-zoom)*8px)calc(var(--ds-md-zoom)*12px); text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-decoration-thickness:initial; text-indent:0px; text-transform:none; white-space:pre-wrap; widows:2; word-break:break-all; word-spacing:0px\"><span style=\"color:#000000\"><b>Work Done:</b>\r\n<img alt=\"Tick\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick.png\" title=\"Tick\" width=\"24\">&nbsp;تلاش کردم که open webui را به vLLM که سرو شده وصل کنم ولی به مشکل میخوره فعلا نتونستم حل کنم \r\n\r\n<b>Next Steps:</b>\r\n<img alt=\"Star\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/star.png\" title=\"Star\" width=\"24\">&nbsp;تلاش برای رفع مشکل عدم اتصال <span style=\"color:#000000\">open webui به vLLM</span>\r\n<img alt=\"Star\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/star.png\" title=\"Star\" width=\"24\"> \r\n\r\n<b>Blocker:\r\n</b></span><img alt=\"Cross\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick-cross.png\" title=\"Cross\" width=\"24\">&nbsp;<img alt=\"Cross\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick-cross.png\" title=\"Cross\" width=\"24\"><img alt=\"Cross\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick-cross.png\" title=\"Cross\" width=\"24\">\r\n</pre>\r\n",
+              "created": "2025-09-24 04:53:44.353000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Yaser Fathi:\n<pre dir=\"auto\" style=\"-webkit-text-stroke-width:0px; color:#ffffff; font-family:var(--ds-font-family-code); font-size:14px; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; margin-bottom:0px; margin-left:0px; margin-right:0px; margin-top:0px; orphans:2; overflow:auto; padding:calc(var(--ds-md-zoom)*8px)calc(var(--ds-md-zoom)*12px); text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-decoration-thickness:initial; text-indent:0px; text-transform:none; white-space:pre-wrap; widows:2; word-break:break-all; word-spacing:0px\"><span style=\"color:#000000\"><b>Work Done:</b>\r\n<img alt=\"Tick\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick.png\" title=\"Tick\" width=\"24\">&nbsp;مشکل عدم اتصال open webui با vLLM حل شد \r\n<img alt=\"Tick\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick.png\" title=\"Tick\" width=\"24\">&nbsp;یک RAG ساده و آزمایشی تست کردم\r\n\r\n<b>Next Steps:</b>\r\n<img alt=\"Star\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/star.png\" title=\"Star\" width=\"24\">&nbsp;پیاده سازی RAG\r\n<img alt=\"Star\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/star.png\" title=\"Star\" width=\"24\"> \r\n\r\n<b>Blocker:\r\n</b></span><img alt=\"Cross\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick-cross.png\" title=\"Cross\" width=\"24\">&nbsp;<img alt=\"Cross\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick-cross.png\" title=\"Cross\" width=\"24\"><img alt=\"Cross\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick-cross.png\" title=\"Cross\" width=\"24\">\r\n</pre>\r\n",
+              "created": "2025-09-24 11:24:36.293000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Yaser Fathi:\n<pre dir=\"auto\" style=\"-webkit-text-stroke-width:0px; color:#ffffff; font-family:var(--ds-font-family-code); font-size:14px; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; margin-bottom:0px; margin-left:0px; margin-right:0px; margin-top:0px; orphans:2; overflow:auto; padding:calc(var(--ds-md-zoom)*8px)calc(var(--ds-md-zoom)*12px); text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-decoration-thickness:initial; text-indent:0px; text-transform:none; white-space:pre-wrap; widows:2; word-break:break-all; word-spacing:0px\"><span style=\"color:#000000\"><b>Work Done:</b>\r\n<img alt=\"Tick\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick.png\" title=\"Tick\" width=\"24\"> قرار بود RAG-flow را باید API و بدون استفاده از مدلهای سرو شده توسط شرکت تست کنم تست کردم کار میکنه\r\n<img alt=\"Tick\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick.png\" title=\"Tick\" width=\"24\"> شروع به پیاده‌سازی API مربوط به Document &amp; Index کردم\r\n\r\n<b>Next Steps:</b>\r\n<img alt=\"Star\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/star.png\" title=\"Star\" width=\"24\">&nbsp;ادامه‌ی پیاده‌سازی ...\r\n<img alt=\"Star\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/star.png\" title=\"Star\" width=\"24\"> \r\n\r\n<b>Blocker:\r\n</b></span><img alt=\"Cross\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick-cross.png\" title=\"Cross\" width=\"24\">&nbsp;<img alt=\"Cross\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick-cross.png\" title=\"Cross\" width=\"24\"><img alt=\"Cross\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick-cross.png\" title=\"Cross\" width=\"24\">\r\n</pre>\r\n",
+              "created": "2025-10-14 05:04:54.533000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Yaser Fathi:\n<pre dir=\"auto\" style=\"-webkit-text-stroke-width:0px; color:#ffffff; font-family:var(--ds-font-family-code); font-size:14px; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; margin-bottom:0px; margin-left:0px; margin-right:0px; margin-top:0px; orphans:2; overflow:auto; padding:calc(var(--ds-md-zoom)*8px)calc(var(--ds-md-zoom)*12px); text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-decoration-thickness:initial; text-indent:0px; text-transform:none; white-space:pre-wrap; widows:2; word-break:break-all; word-spacing:0px\"><span style=\"color:#000000\"><b>Work Done:</b>\r\n<img alt=\"Tick\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick.png\" title=\"Tick\" width=\"24\">&nbsp;در مورد CI/CD این پروژه سرچ کردم و بخشی رو پیاده سازی کردم \r\n\r\n<b>Next Steps:</b>\r\n<img alt=\"Star\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/star.png\" title=\"Star\" width=\"24\">&nbsp;ادامه پیاده سازی\r\n<img alt=\"Star\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/star.png\" title=\"Star\" width=\"24\"> \r\n\r\n<b>Blocker:\r\n</b></span><img alt=\"Cross\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick-cross.png\" title=\"Cross\" width=\"24\">&nbsp;<img alt=\"Cross\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick-cross.png\" title=\"Cross\" width=\"24\"><img alt=\"Cross\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick-cross.png\" title=\"Cross\" width=\"24\">\r\n</pre>\r\n",
+              "created": "2025-10-14 11:44:25.243000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Yaser Fathi",
+              "body": "<p dir=\"auto\">به دلیل اضافه شدن چندین تسک خارج از برنامه، این تسک در اسپرینت فعلی کامل نخواهد شد</p>\r\n",
+              "created": "2025-10-15 10:22:54.260000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Yaser Fathi:\n<pre dir=\"auto\" style=\"-webkit-text-stroke-width:0px; color:#ffffff; font-family:var(--ds-font-family-code); font-size:14px; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; margin-bottom:0px; margin-left:0px; margin-right:0px; margin-top:0px; orphans:2; overflow:auto; padding:calc(var(--ds-md-zoom)*8px)calc(var(--ds-md-zoom)*12px); text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-decoration-thickness:initial; text-indent:0px; text-transform:none; white-space:pre-wrap; widows:2; word-break:break-all; word-spacing:0px\"><span style=\"color:#000000\"><b>Work Done:</b>\r\n<img alt=\"Tick\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick.png\" title=\"Tick\" width=\"24\">&nbsp;پیاده‌سازی مربوط به آپلود اسناد و parse کردن آن انجام شد\r\n\r\n<b>Next Steps:</b>\r\n<img alt=\"Star\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/star.png\" title=\"Star\" width=\"24\">&nbsp;ادامه پیاده‌سازی \r\n\r\n<b>Blocker:\r\n</b></span><img alt=\"Cross\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick-cross.png\" title=\"Cross\" width=\"24\">&nbsp;<img alt=\"Cross\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick-cross.png\" title=\"Cross\" width=\"24\"><img alt=\"Cross\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick-cross.png\" title=\"Cross\" width=\"24\">\r\n</pre>\r\n",
+              "created": "2025-10-19 04:56:03.027000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "The linked issue - DS-777 has been resolved",
+              "created": "2025-10-20 06:09:55.690000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 79200,
+          "total_time_spent_formatted": "22h"
+        }
+      ],
+      "all_issues": [
+        {
+          "issue_key": "DS-994",
+          "issue_summary": "Meeting with Dana Team",
+          "assignee": "Yaser Fathi",
+          "reporter": "Yaser Fathi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-21T04:23:41.860000+00:00",
+          "updated": "2025-10-21T04:23:41.860000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "DS-993",
+          "issue_summary": "Review Docs and Codes",
+          "assignee": "Yaser Fathi",
+          "reporter": "Yaser Fathi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-21T04:22:56.850000+00:00",
+          "updated": "2025-10-21T04:22:56.850000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "DS-992",
+          "issue_summary": "Daily Study - Sprint 42",
+          "assignee": "Yaser Fathi",
+          "reporter": "Yaser Fathi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-21T04:22:05.940000+00:00",
+          "updated": "2025-10-21T04:22:05.940000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "DS-991",
+          "issue_summary": "Backlog Grooming-Sprint 42",
+          "assignee": "Yaser Fathi",
+          "reporter": "Yaser Fathi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 0.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-21T04:21:08.667000+00:00",
+          "updated": "2025-10-21T04:21:08.667000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "DS-897",
+          "issue_summary": "As a customer software engineering, I want a chatbot that uses RAG across multiple files, so that I can ask questions and get answers from those documents.",
+          "assignee": "Yaser Fathi",
+          "reporter": "Yaser Fathi",
+          "status": "In Progress",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-09-22T11:40:15.063000+00:00",
+          "updated": "2025-10-20T08:44:49.270000+00:00",
+          "worklogs": [
+            {
+              "author": "Yaser Fathi",
+              "time_spent": "5h",
+              "time_spent_seconds": 18000,
+              "started": "2025-09-23T04:51:00+00:00",
+              "comment": "<pre dir=\"auto\" style=\"-webkit-text-stroke-width:0px; color:#ffffff; font-family:var(--ds-font-family-code); font-size:14px; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; margin-bottom:0px; margin-left:0px; margin-right:0px; margin-top:0px; orphans:2; overflow:auto; padding:calc(var(--ds-md-zoom)*8px)calc(var(--ds-md-zoom)*12px); text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-decoration-thickness:initial; text-indent:0px; text-transform:none; white-space:pre-wrap; widows:2; word-break:break-all; word-spacing:0px\"><span style=\"color:#000000\"><b>Work Done:</b>\r\n<img alt=\"Tick\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick.png\" title=\"Tick\" width=\"24\">&nbsp;تلاش کردم که open webui را به vLLM که سرو شده وصل کنم ولی به مشکل میخوره فعلا نتونستم حل کنم \r\n\r\n<b>Next Steps:</b>\r\n<img alt=\"Star\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/star.png\" title=\"Star\" width=\"24\">&nbsp;تلاش برای رفع مشکل عدم اتصال <span style=\"color:#000000\">open webui به vLLM</span>\r\n<img alt=\"Star\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/star.png\" title=\"Star\" width=\"24\"> \r\n\r\n<b>Blocker:\r\n</b></span><img alt=\"Cross\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick-cross.png\" title=\"Cross\" width=\"24\">&nbsp;<img alt=\"Cross\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick-cross.png\" title=\"Cross\" width=\"24\"><img alt=\"Cross\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick-cross.png\" title=\"Cross\" width=\"24\">\r\n</pre>\r\n"
+            },
+            {
+              "author": "Yaser Fathi",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-09-24T11:22:00+00:00",
+              "comment": "<pre dir=\"auto\" style=\"-webkit-text-stroke-width:0px; color:#ffffff; font-family:var(--ds-font-family-code); font-size:14px; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; margin-bottom:0px; margin-left:0px; margin-right:0px; margin-top:0px; orphans:2; overflow:auto; padding:calc(var(--ds-md-zoom)*8px)calc(var(--ds-md-zoom)*12px); text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-decoration-thickness:initial; text-indent:0px; text-transform:none; white-space:pre-wrap; widows:2; word-break:break-all; word-spacing:0px\"><span style=\"color:#000000\"><b>Work Done:</b>\r\n<img alt=\"Tick\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick.png\" title=\"Tick\" width=\"24\">&nbsp;مشکل عدم اتصال open webui با vLLM حل شد \r\n<img alt=\"Tick\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick.png\" title=\"Tick\" width=\"24\">&nbsp;یک RAG ساده و آزمایشی تست کردم\r\n\r\n<b>Next Steps:</b>\r\n<img alt=\"Star\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/star.png\" title=\"Star\" width=\"24\">&nbsp;پیاده سازی RAG\r\n<img alt=\"Star\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/star.png\" title=\"Star\" width=\"24\"> \r\n\r\n<b>Blocker:\r\n</b></span><img alt=\"Cross\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick-cross.png\" title=\"Cross\" width=\"24\">&nbsp;<img alt=\"Cross\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick-cross.png\" title=\"Cross\" width=\"24\"><img alt=\"Cross\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick-cross.png\" title=\"Cross\" width=\"24\">\r\n</pre>\r\n"
+            },
+            {
+              "author": "Yaser Fathi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-13T05:01:00+00:00",
+              "comment": "<pre dir=\"auto\" style=\"-webkit-text-stroke-width:0px; color:#ffffff; font-family:var(--ds-font-family-code); font-size:14px; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; margin-bottom:0px; margin-left:0px; margin-right:0px; margin-top:0px; orphans:2; overflow:auto; padding:calc(var(--ds-md-zoom)*8px)calc(var(--ds-md-zoom)*12px); text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-decoration-thickness:initial; text-indent:0px; text-transform:none; white-space:pre-wrap; widows:2; word-break:break-all; word-spacing:0px\"><span style=\"color:#000000\"><b>Work Done:</b>\r\n<img alt=\"Tick\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick.png\" title=\"Tick\" width=\"24\"> قرار بود RAG-flow را باید API و بدون استفاده از مدلهای سرو شده توسط شرکت تست کنم تست کردم کار میکنه\r\n<img alt=\"Tick\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick.png\" title=\"Tick\" width=\"24\"> شروع به پیاده‌سازی API مربوط به Document &amp; Index کردم\r\n\r\n<b>Next Steps:</b>\r\n<img alt=\"Star\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/star.png\" title=\"Star\" width=\"24\">&nbsp;ادامه‌ی پیاده‌سازی ...\r\n<img alt=\"Star\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/star.png\" title=\"Star\" width=\"24\"> \r\n\r\n<b>Blocker:\r\n</b></span><img alt=\"Cross\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick-cross.png\" title=\"Cross\" width=\"24\">&nbsp;<img alt=\"Cross\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick-cross.png\" title=\"Cross\" width=\"24\"><img alt=\"Cross\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick-cross.png\" title=\"Cross\" width=\"24\">\r\n</pre>\r\n"
+            },
+            {
+              "author": "Yaser Fathi",
+              "time_spent": "5h",
+              "time_spent_seconds": 18000,
+              "started": "2025-10-14T11:43:00+00:00",
+              "comment": "<pre dir=\"auto\" style=\"-webkit-text-stroke-width:0px; color:#ffffff; font-family:var(--ds-font-family-code); font-size:14px; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; margin-bottom:0px; margin-left:0px; margin-right:0px; margin-top:0px; orphans:2; overflow:auto; padding:calc(var(--ds-md-zoom)*8px)calc(var(--ds-md-zoom)*12px); text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-decoration-thickness:initial; text-indent:0px; text-transform:none; white-space:pre-wrap; widows:2; word-break:break-all; word-spacing:0px\"><span style=\"color:#000000\"><b>Work Done:</b>\r\n<img alt=\"Tick\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick.png\" title=\"Tick\" width=\"24\">&nbsp;در مورد CI/CD این پروژه سرچ کردم و بخشی رو پیاده سازی کردم \r\n\r\n<b>Next Steps:</b>\r\n<img alt=\"Star\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/star.png\" title=\"Star\" width=\"24\">&nbsp;ادامه پیاده سازی\r\n<img alt=\"Star\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/star.png\" title=\"Star\" width=\"24\"> \r\n\r\n<b>Blocker:\r\n</b></span><img alt=\"Cross\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick-cross.png\" title=\"Cross\" width=\"24\">&nbsp;<img alt=\"Cross\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick-cross.png\" title=\"Cross\" width=\"24\"><img alt=\"Cross\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick-cross.png\" title=\"Cross\" width=\"24\">\r\n</pre>\r\n"
+            },
+            {
+              "author": "Yaser Fathi",
+              "time_spent": "5h",
+              "time_spent_seconds": 18000,
+              "started": "2025-10-18T04:50:00+00:00",
+              "comment": "<pre dir=\"auto\" style=\"-webkit-text-stroke-width:0px; color:#ffffff; font-family:var(--ds-font-family-code); font-size:14px; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; margin-bottom:0px; margin-left:0px; margin-right:0px; margin-top:0px; orphans:2; overflow:auto; padding:calc(var(--ds-md-zoom)*8px)calc(var(--ds-md-zoom)*12px); text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-decoration-thickness:initial; text-indent:0px; text-transform:none; white-space:pre-wrap; widows:2; word-break:break-all; word-spacing:0px\"><span style=\"color:#000000\"><b>Work Done:</b>\r\n<img alt=\"Tick\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick.png\" title=\"Tick\" width=\"24\">&nbsp;پیاده‌سازی مربوط به آپلود اسناد و parse کردن آن انجام شد\r\n\r\n<b>Next Steps:</b>\r\n<img alt=\"Star\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/star.png\" title=\"Star\" width=\"24\">&nbsp;ادامه پیاده‌سازی \r\n\r\n<b>Blocker:\r\n</b></span><img alt=\"Cross\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick-cross.png\" title=\"Cross\" width=\"24\">&nbsp;<img alt=\"Cross\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick-cross.png\" title=\"Cross\" width=\"24\"><img alt=\"Cross\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick-cross.png\" title=\"Cross\" width=\"24\">\r\n</pre>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Yaser Fathi:\n<pre dir=\"auto\" style=\"-webkit-text-stroke-width:0px; color:#ffffff; font-family:var(--ds-font-family-code); font-size:14px; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; margin-bottom:0px; margin-left:0px; margin-right:0px; margin-top:0px; orphans:2; overflow:auto; padding:calc(var(--ds-md-zoom)*8px)calc(var(--ds-md-zoom)*12px); text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-decoration-thickness:initial; text-indent:0px; text-transform:none; white-space:pre-wrap; widows:2; word-break:break-all; word-spacing:0px\"><span style=\"color:#000000\"><b>Work Done:</b>\r\n<img alt=\"Tick\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick.png\" title=\"Tick\" width=\"24\">&nbsp;تلاش کردم که open webui را به vLLM که سرو شده وصل کنم ولی به مشکل میخوره فعلا نتونستم حل کنم \r\n\r\n<b>Next Steps:</b>\r\n<img alt=\"Star\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/star.png\" title=\"Star\" width=\"24\">&nbsp;تلاش برای رفع مشکل عدم اتصال <span style=\"color:#000000\">open webui به vLLM</span>\r\n<img alt=\"Star\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/star.png\" title=\"Star\" width=\"24\"> \r\n\r\n<b>Blocker:\r\n</b></span><img alt=\"Cross\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick-cross.png\" title=\"Cross\" width=\"24\">&nbsp;<img alt=\"Cross\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick-cross.png\" title=\"Cross\" width=\"24\"><img alt=\"Cross\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick-cross.png\" title=\"Cross\" width=\"24\">\r\n</pre>\r\n",
+              "created": "2025-09-24T04:53:44.353000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Yaser Fathi:\n<pre dir=\"auto\" style=\"-webkit-text-stroke-width:0px; color:#ffffff; font-family:var(--ds-font-family-code); font-size:14px; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; margin-bottom:0px; margin-left:0px; margin-right:0px; margin-top:0px; orphans:2; overflow:auto; padding:calc(var(--ds-md-zoom)*8px)calc(var(--ds-md-zoom)*12px); text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-decoration-thickness:initial; text-indent:0px; text-transform:none; white-space:pre-wrap; widows:2; word-break:break-all; word-spacing:0px\"><span style=\"color:#000000\"><b>Work Done:</b>\r\n<img alt=\"Tick\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick.png\" title=\"Tick\" width=\"24\">&nbsp;مشکل عدم اتصال open webui با vLLM حل شد \r\n<img alt=\"Tick\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick.png\" title=\"Tick\" width=\"24\">&nbsp;یک RAG ساده و آزمایشی تست کردم\r\n\r\n<b>Next Steps:</b>\r\n<img alt=\"Star\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/star.png\" title=\"Star\" width=\"24\">&nbsp;پیاده سازی RAG\r\n<img alt=\"Star\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/star.png\" title=\"Star\" width=\"24\"> \r\n\r\n<b>Blocker:\r\n</b></span><img alt=\"Cross\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick-cross.png\" title=\"Cross\" width=\"24\">&nbsp;<img alt=\"Cross\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick-cross.png\" title=\"Cross\" width=\"24\"><img alt=\"Cross\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick-cross.png\" title=\"Cross\" width=\"24\">\r\n</pre>\r\n",
+              "created": "2025-09-24T11:24:36.293000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Yaser Fathi:\n<pre dir=\"auto\" style=\"-webkit-text-stroke-width:0px; color:#ffffff; font-family:var(--ds-font-family-code); font-size:14px; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; margin-bottom:0px; margin-left:0px; margin-right:0px; margin-top:0px; orphans:2; overflow:auto; padding:calc(var(--ds-md-zoom)*8px)calc(var(--ds-md-zoom)*12px); text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-decoration-thickness:initial; text-indent:0px; text-transform:none; white-space:pre-wrap; widows:2; word-break:break-all; word-spacing:0px\"><span style=\"color:#000000\"><b>Work Done:</b>\r\n<img alt=\"Tick\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick.png\" title=\"Tick\" width=\"24\"> قرار بود RAG-flow را باید API و بدون استفاده از مدلهای سرو شده توسط شرکت تست کنم تست کردم کار میکنه\r\n<img alt=\"Tick\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick.png\" title=\"Tick\" width=\"24\"> شروع به پیاده‌سازی API مربوط به Document &amp; Index کردم\r\n\r\n<b>Next Steps:</b>\r\n<img alt=\"Star\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/star.png\" title=\"Star\" width=\"24\">&nbsp;ادامه‌ی پیاده‌سازی ...\r\n<img alt=\"Star\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/star.png\" title=\"Star\" width=\"24\"> \r\n\r\n<b>Blocker:\r\n</b></span><img alt=\"Cross\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick-cross.png\" title=\"Cross\" width=\"24\">&nbsp;<img alt=\"Cross\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick-cross.png\" title=\"Cross\" width=\"24\"><img alt=\"Cross\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick-cross.png\" title=\"Cross\" width=\"24\">\r\n</pre>\r\n",
+              "created": "2025-10-14T05:04:54.533000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Yaser Fathi:\n<pre dir=\"auto\" style=\"-webkit-text-stroke-width:0px; color:#ffffff; font-family:var(--ds-font-family-code); font-size:14px; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; margin-bottom:0px; margin-left:0px; margin-right:0px; margin-top:0px; orphans:2; overflow:auto; padding:calc(var(--ds-md-zoom)*8px)calc(var(--ds-md-zoom)*12px); text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-decoration-thickness:initial; text-indent:0px; text-transform:none; white-space:pre-wrap; widows:2; word-break:break-all; word-spacing:0px\"><span style=\"color:#000000\"><b>Work Done:</b>\r\n<img alt=\"Tick\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick.png\" title=\"Tick\" width=\"24\">&nbsp;در مورد CI/CD این پروژه سرچ کردم و بخشی رو پیاده سازی کردم \r\n\r\n<b>Next Steps:</b>\r\n<img alt=\"Star\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/star.png\" title=\"Star\" width=\"24\">&nbsp;ادامه پیاده سازی\r\n<img alt=\"Star\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/star.png\" title=\"Star\" width=\"24\"> \r\n\r\n<b>Blocker:\r\n</b></span><img alt=\"Cross\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick-cross.png\" title=\"Cross\" width=\"24\">&nbsp;<img alt=\"Cross\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick-cross.png\" title=\"Cross\" width=\"24\"><img alt=\"Cross\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick-cross.png\" title=\"Cross\" width=\"24\">\r\n</pre>\r\n",
+              "created": "2025-10-14T11:44:25.243000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Yaser Fathi",
+              "body": "<p dir=\"auto\">به دلیل اضافه شدن چندین تسک خارج از برنامه، این تسک در اسپرینت فعلی کامل نخواهد شد</p>\r\n",
+              "created": "2025-10-15T10:22:54.260000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Yaser Fathi:\n<pre dir=\"auto\" style=\"-webkit-text-stroke-width:0px; color:#ffffff; font-family:var(--ds-font-family-code); font-size:14px; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; margin-bottom:0px; margin-left:0px; margin-right:0px; margin-top:0px; orphans:2; overflow:auto; padding:calc(var(--ds-md-zoom)*8px)calc(var(--ds-md-zoom)*12px); text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-decoration-thickness:initial; text-indent:0px; text-transform:none; white-space:pre-wrap; widows:2; word-break:break-all; word-spacing:0px\"><span style=\"color:#000000\"><b>Work Done:</b>\r\n<img alt=\"Tick\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick.png\" title=\"Tick\" width=\"24\">&nbsp;پیاده‌سازی مربوط به آپلود اسناد و parse کردن آن انجام شد\r\n\r\n<b>Next Steps:</b>\r\n<img alt=\"Star\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/star.png\" title=\"Star\" width=\"24\">&nbsp;ادامه پیاده‌سازی \r\n\r\n<b>Blocker:\r\n</b></span><img alt=\"Cross\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick-cross.png\" title=\"Cross\" width=\"24\">&nbsp;<img alt=\"Cross\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick-cross.png\" title=\"Cross\" width=\"24\"><img alt=\"Cross\" height=\"24\" src=\"https://jira.bz91.ir/plugins/servlet/jeditor_ck_provider.jsp?file=plugins/smiley/images/tick-cross.png\" title=\"Cross\" width=\"24\">\r\n</pre>\r\n",
+              "created": "2025-10-19T04:56:03.027000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "The linked issue - DS-777 has been resolved",
+              "created": "2025-10-20T06:09:55.690000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 79200,
+          "total_time_spent_formatted": "22h"
+        }
+      ],
+      "overall_quality_score": 18.0,
+      "total_time_spent": 79200,
+      "total_time_spent_formatted": "22h"
+    }
+  ]
+}

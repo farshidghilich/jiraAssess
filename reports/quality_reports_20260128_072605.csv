@@ -1,0 +1,5 @@
+﻿کاربر,کلید تسک,عنوان تسک,وضعیت,اولویت,امتیاز کیفیت,توضیحات دارد,DoD دارد,Reviewer دارد,Acceptance Criteria دارد,فیلدهای گمشده,مشکلات
+Saeed Samiei,PLT-937,Scrum whiping,In Progress,Medium,60.0,بله,خیر,بله,خیر,"Definition of Done, Acceptance Criteria",Definition of Done (DoD) is not specified | Acceptance Criteria is not specified
+Saeed Samiei,PLT-935,Software engineering ,In Progress,Medium,40.0,بله,خیر,خیر,خیر,"Definition of Done, Reviewer, Acceptance Criteria",Definition of Done (DoD) is not specified | Reviewer is not assigned | Acceptance Criteria is not specified
+Saeed Samiei,PLT-934,Team leading,In Progress,Medium,40.0,بله,خیر,خیر,خیر,"Definition of Done, Reviewer, Acceptance Criteria",Definition of Done (DoD) is not specified | Reviewer is not assigned | Acceptance Criteria is not specified
+Saeed Samiei,PLT-933,Product Managering,In Progress,Medium,40.0,بله,خیر,خیر,خیر,"Definition of Done, Reviewer, Acceptance Criteria",Definition of Done (DoD) is not specified | Reviewer is not assigned | Acceptance Criteria is not specified

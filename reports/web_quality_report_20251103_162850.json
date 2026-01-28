@@ -1,0 +1,800 @@
+{
+  "metadata": {
+    "timestamp": "20251103_162850",
+    "project": "DS",
+    "sprint": "50280",
+    "user": "Arefeh Khaleghi",
+    "total_issues": 10,
+    "issues_with_problems": 5
+  },
+  "user_reports": [
+    {
+      "username": "Arefeh Khaleghi",
+      "email": null,
+      "total_issues": 10,
+      "issues_with_problems": 5,
+      "quality_issues": [
+        {
+          "issue_key": "DS-1032",
+          "issue_summary": "Meeting with Sajjad's supervisors",
+          "assignee": "Arefeh Khaleghi",
+          "reporter": "Arefeh Khaleghi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 40.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-11-03 12:35:33.597000+00:00",
+          "updated": "2025-11-03 12:35:45.110000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "DS-1016",
+          "issue_summary": "review codes and docs",
+          "assignee": "Arefeh Khaleghi",
+          "reporter": "Arefeh Khaleghi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 40.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-11-03 09:36:38.563000+00:00",
+          "updated": "2025-11-03 12:11:53.690000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "DS-1011",
+          "issue_summary": "Update ASR document",
+          "assignee": "Arefeh Khaleghi",
+          "reporter": "Arefeh Khaleghi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-11-03 07:43:05.350000+00:00",
+          "updated": "2025-11-03 12:07:37.473000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "DS-1009",
+          "issue_summary": "research about Speaker Diarization models",
+          "assignee": "Arefeh Khaleghi",
+          "reporter": "Mohammad Roodbari",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-11-03 05:26:24.513000+00:00",
+          "updated": "2025-11-03 12:46:43.003000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "DS-975",
+          "issue_summary": "review sajad documents - sprint 42",
+          "assignee": "Arefeh Khaleghi",
+          "reporter": "Arefeh Khaleghi",
+          "status": "In Review",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-19 11:20:59.803000+00:00",
+          "updated": "2025-11-03 12:07:37.153000+00:00",
+          "worklogs": [
+            {
+              "author": "Arefeh Khaleghi",
+              "time_spent": "3h 30m",
+              "time_spent_seconds": 12600,
+              "started": "2025-10-28 13:40:00+00:00",
+              "comment": "<p dir=\"auto\">مشغول اپدیت داکیومنت asr بودم&nbsp;</p>\r\n\r\n<p dir=\"auto\">مدتی هم با KB درگیر بودم برای فونت و سایز و راست چین کردن متن</p>\r\n\r\n<p dir=\"auto\">در ادامه باید ادامه ی داکیومنت asr اپدیت شود</p>\r\n"
+            },
+            {
+              "author": "Arefeh Khaleghi",
+              "time_spent": "7h",
+              "time_spent_seconds": 25200,
+              "started": "2025-10-29 14:49:00+00:00",
+              "comment": "<p dir=\"auto\">انتخاب 6 فایل صوتی 30 ثانیه ای با چالش‌های مختلف برای مدل های ASR و مقایسه ی نتایج سرویس شرکت و با سرویس های عصرگویش، آیپا و پارت</p>\r\n\r\n<p dir=\"auto\">مقایسه ی خروجی سرویس هر شرکت با متن اصلی و مشخص کردن تفاوت ها در داکیومنت</p>\r\n\r\n<p dir=\"auto\">اپدیت متن های داکیومنت بر اساس وضعیت فعلی&nbsp;</p>\r\n\r\n<p dir=\"auto\">به روزرسانی ادعا ها بر اساس نتایج مدل نهایی</p>\r\n\r\n<p dir=\"auto\">مواردی که باقی مانده:</p>\r\n\r\n<ul dir=\"auto\">\r\n\t<li>سرویس عامراندیش مشکل داشت. در ادامه باید خروجی های این سرویس به داکیومنت اضافه شود</li>\r\n\t<li>نتایج ارزیابی دقت مدل نسخه 4 روی دیتاست های بنچمارک در دسترس نبود. بعد از گرفتن نتایج از پریسا یا امیرحسین این بخش داکیومنت اپدیت می شود</li>\r\n\t<li>نتایج ارزیابی سرعت مدل نسخه 4 هم باید بعدا اضافه شود</li>\r\n\t<li>بخش نتیجه گیری بر اساس نتایج نسخه 4 به روز رسانی شود</li>\r\n</ul>\r\n"
+            },
+            {
+              "author": "Arefeh Khaleghi",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-11-01 12:23:00+00:00",
+              "comment": "<p dir=\"auto\">نتایج ارزیابی ورژن های اخر asr به داکیومنت اضافه شدند<br>\r\nاز 6 مورد نمونه صوتی مقایسه عملکرد سرویس شرکت های مختلف^ شرکت عامر اندیش از صبح امروز فقط به 3 مورد پاسخ داد و این 3 مورد به جدول اضافه شد.</p>\r\n\r\n<p dir=\"auto\">داکیومنت asr تکمیل شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Arefeh Khaleghi:\n<p dir=\"auto\">مشغول اپدیت داکیومنت asr بودم&nbsp;</p>\r\n\r\n<p dir=\"auto\">مدتی هم با KB درگیر بودم برای فونت و سایز و راست چین کردن متن</p>\r\n",
+              "created": "2025-10-28 13:40:33.720000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Arefeh Khaleghi:\n<p dir=\"auto\">مشغول اپدیت داکیومنت asr بودم&nbsp;</p>\r\n\r\n<p dir=\"auto\">مدتی هم با KB درگیر بودم برای فونت و سایز و راست چین کردن متن</p>\r\n\r\n<p dir=\"auto\">در ادامه باید ادامه ی داکیومنت asr اپدیت شود</p>\r\n",
+              "created": "2025-10-28 13:40:55.823000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Arefeh Khaleghi:\n<p dir=\"auto\">انتخاب 6 فایل صوتی 30 ثانیه ای با چالش‌های مختلف برای مدل های ASR و مقایسه ی نتایج سرویس شرکت و با سرویس های عصرگویش، آیپا و پارت</p>\r\n\r\n<p dir=\"auto\">مقایسه ی خروجی سرویس هر شرکت با متن اصلی و مشخص کردن تفاوت ها در داکیومنت</p>\r\n\r\n<p dir=\"auto\">اپدیت متن های داکیومنت بر اساس وضعیت فعلی&nbsp;</p>\r\n\r\n<p dir=\"auto\">به روزرسانی ادعا ها بر اساس نتایج مدل نهایی</p>\r\n\r\n<p dir=\"auto\">مواردی که باقی مانده:</p>\r\n\r\n<ul dir=\"auto\">\r\n\t<li>سرویس عامراندیش مشکل داشت. در ادامه باید خروجی های این سرویس به داکیومنت اضافه شود</li>\r\n\t<li>نتایج ارزیابی دقت مدل نسخه 4 روی دیتاست های بنچمارک در دسترس نبود. بعد از گرفتن نتایج از پریسا یا امیرحسین این بخش داکیومنت اپدیت می شود</li>\r\n\t<li>نتایج ارزیابی سرعت مدل نسخه 4 هم باید بعدا اضافه شود</li>\r\n\t<li>بخش نتیجه گیری بر اساس نتایج نسخه 4 به روز رسانی شود</li>\r\n</ul>\r\n",
+              "created": "2025-10-29 14:52:41.757000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Arefeh Khaleghi:\n<p dir=\"auto\">نتایج ارزیابی ورژن های اخر asr به داکیومنت اضافه شدند<br>\r\nاز 6 مورد نمونه صوتی مقایسه عملکرد سرویس شرکت های مختلف^ شرکت عامر اندیش از صبح امروز فقط به 3 مورد پاسخ داد و این 3 مورد به جدول اضافه شد.</p>\r\n\r\n<p dir=\"auto\">داکیومنت asr تکمیل شد</p>\r\n",
+              "created": "2025-11-01 12:24:56.380000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 45000,
+          "total_time_spent_formatted": "12h 30m"
+        }
+      ],
+      "all_issues": [
+        {
+          "issue_key": "DS-1032",
+          "issue_summary": "Meeting with Sajjad's supervisors",
+          "assignee": "Arefeh Khaleghi",
+          "reporter": "Arefeh Khaleghi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 40.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-11-03T12:35:33.597000+00:00",
+          "updated": "2025-11-03T12:35:45.110000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "DS-1029",
+          "issue_summary": "As a Sajjad Data scientist i want a new version of ALSR module , so that the ALSR word error rate approaches the ASR word error rate.",
+          "assignee": "Arefeh Khaleghi",
+          "reporter": "Arefeh Khaleghi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": true,
+          "missing_fields": [],
+          "quality_score": 100.0,
+          "issues_found": [],
+          "created": "2025-11-03T12:24:22.187000+00:00",
+          "updated": "2025-11-03T12:26:26.937000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "DS-1026",
+          "issue_summary": "Update DRZ Document",
+          "assignee": "Arefeh Khaleghi",
+          "reporter": "Arefeh Khaleghi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": true,
+          "missing_fields": [],
+          "quality_score": 100.0,
+          "issues_found": [],
+          "created": "2025-11-03T12:07:02.027000+00:00",
+          "updated": "2025-11-03T12:58:43.267000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "DS-1023",
+          "issue_summary": "Tracking output text timing problem in SCT",
+          "assignee": "Arefeh Khaleghi",
+          "reporter": "Arefeh Khaleghi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": true,
+          "missing_fields": [],
+          "quality_score": 100.0,
+          "issues_found": [],
+          "created": "2025-11-03T11:58:28.017000+00:00",
+          "updated": "2025-11-03T12:41:50.393000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "DS-1016",
+          "issue_summary": "review codes and docs",
+          "assignee": "Arefeh Khaleghi",
+          "reporter": "Arefeh Khaleghi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": false,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Reviewer",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 40.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Reviewer is not assigned",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-11-03T09:36:38.563000+00:00",
+          "updated": "2025-11-03T12:11:53.690000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "DS-1011",
+          "issue_summary": "Update ASR document",
+          "assignee": "Arefeh Khaleghi",
+          "reporter": "Arefeh Khaleghi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-11-03T07:43:05.350000+00:00",
+          "updated": "2025-11-03T12:07:37.473000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "DS-1009",
+          "issue_summary": "research about Speaker Diarization models",
+          "assignee": "Arefeh Khaleghi",
+          "reporter": "Mohammad Roodbari",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-11-03T05:26:24.513000+00:00",
+          "updated": "2025-11-03T12:46:43.003000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "DS-975",
+          "issue_summary": "review sajad documents - sprint 42",
+          "assignee": "Arefeh Khaleghi",
+          "reporter": "Arefeh Khaleghi",
+          "status": "In Review",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-19T11:20:59.803000+00:00",
+          "updated": "2025-11-03T12:07:37.153000+00:00",
+          "worklogs": [
+            {
+              "author": "Arefeh Khaleghi",
+              "time_spent": "3h 30m",
+              "time_spent_seconds": 12600,
+              "started": "2025-10-28T13:40:00+00:00",
+              "comment": "<p dir=\"auto\">مشغول اپدیت داکیومنت asr بودم&nbsp;</p>\r\n\r\n<p dir=\"auto\">مدتی هم با KB درگیر بودم برای فونت و سایز و راست چین کردن متن</p>\r\n\r\n<p dir=\"auto\">در ادامه باید ادامه ی داکیومنت asr اپدیت شود</p>\r\n"
+            },
+            {
+              "author": "Arefeh Khaleghi",
+              "time_spent": "7h",
+              "time_spent_seconds": 25200,
+              "started": "2025-10-29T14:49:00+00:00",
+              "comment": "<p dir=\"auto\">انتخاب 6 فایل صوتی 30 ثانیه ای با چالش‌های مختلف برای مدل های ASR و مقایسه ی نتایج سرویس شرکت و با سرویس های عصرگویش، آیپا و پارت</p>\r\n\r\n<p dir=\"auto\">مقایسه ی خروجی سرویس هر شرکت با متن اصلی و مشخص کردن تفاوت ها در داکیومنت</p>\r\n\r\n<p dir=\"auto\">اپدیت متن های داکیومنت بر اساس وضعیت فعلی&nbsp;</p>\r\n\r\n<p dir=\"auto\">به روزرسانی ادعا ها بر اساس نتایج مدل نهایی</p>\r\n\r\n<p dir=\"auto\">مواردی که باقی مانده:</p>\r\n\r\n<ul dir=\"auto\">\r\n\t<li>سرویس عامراندیش مشکل داشت. در ادامه باید خروجی های این سرویس به داکیومنت اضافه شود</li>\r\n\t<li>نتایج ارزیابی دقت مدل نسخه 4 روی دیتاست های بنچمارک در دسترس نبود. بعد از گرفتن نتایج از پریسا یا امیرحسین این بخش داکیومنت اپدیت می شود</li>\r\n\t<li>نتایج ارزیابی سرعت مدل نسخه 4 هم باید بعدا اضافه شود</li>\r\n\t<li>بخش نتیجه گیری بر اساس نتایج نسخه 4 به روز رسانی شود</li>\r\n</ul>\r\n"
+            },
+            {
+              "author": "Arefeh Khaleghi",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-11-01T12:23:00+00:00",
+              "comment": "<p dir=\"auto\">نتایج ارزیابی ورژن های اخر asr به داکیومنت اضافه شدند<br>\r\nاز 6 مورد نمونه صوتی مقایسه عملکرد سرویس شرکت های مختلف^ شرکت عامر اندیش از صبح امروز فقط به 3 مورد پاسخ داد و این 3 مورد به جدول اضافه شد.</p>\r\n\r\n<p dir=\"auto\">داکیومنت asr تکمیل شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Arefeh Khaleghi:\n<p dir=\"auto\">مشغول اپدیت داکیومنت asr بودم&nbsp;</p>\r\n\r\n<p dir=\"auto\">مدتی هم با KB درگیر بودم برای فونت و سایز و راست چین کردن متن</p>\r\n",
+              "created": "2025-10-28T13:40:33.720000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Arefeh Khaleghi:\n<p dir=\"auto\">مشغول اپدیت داکیومنت asr بودم&nbsp;</p>\r\n\r\n<p dir=\"auto\">مدتی هم با KB درگیر بودم برای فونت و سایز و راست چین کردن متن</p>\r\n\r\n<p dir=\"auto\">در ادامه باید ادامه ی داکیومنت asr اپدیت شود</p>\r\n",
+              "created": "2025-10-28T13:40:55.823000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Arefeh Khaleghi:\n<p dir=\"auto\">انتخاب 6 فایل صوتی 30 ثانیه ای با چالش‌های مختلف برای مدل های ASR و مقایسه ی نتایج سرویس شرکت و با سرویس های عصرگویش، آیپا و پارت</p>\r\n\r\n<p dir=\"auto\">مقایسه ی خروجی سرویس هر شرکت با متن اصلی و مشخص کردن تفاوت ها در داکیومنت</p>\r\n\r\n<p dir=\"auto\">اپدیت متن های داکیومنت بر اساس وضعیت فعلی&nbsp;</p>\r\n\r\n<p dir=\"auto\">به روزرسانی ادعا ها بر اساس نتایج مدل نهایی</p>\r\n\r\n<p dir=\"auto\">مواردی که باقی مانده:</p>\r\n\r\n<ul dir=\"auto\">\r\n\t<li>سرویس عامراندیش مشکل داشت. در ادامه باید خروجی های این سرویس به داکیومنت اضافه شود</li>\r\n\t<li>نتایج ارزیابی دقت مدل نسخه 4 روی دیتاست های بنچمارک در دسترس نبود. بعد از گرفتن نتایج از پریسا یا امیرحسین این بخش داکیومنت اپدیت می شود</li>\r\n\t<li>نتایج ارزیابی سرعت مدل نسخه 4 هم باید بعدا اضافه شود</li>\r\n\t<li>بخش نتیجه گیری بر اساس نتایج نسخه 4 به روز رسانی شود</li>\r\n</ul>\r\n",
+              "created": "2025-10-29T14:52:41.757000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Arefeh Khaleghi:\n<p dir=\"auto\">نتایج ارزیابی ورژن های اخر asr به داکیومنت اضافه شدند<br>\r\nاز 6 مورد نمونه صوتی مقایسه عملکرد سرویس شرکت های مختلف^ شرکت عامر اندیش از صبح امروز فقط به 3 مورد پاسخ داد و این 3 مورد به جدول اضافه شد.</p>\r\n\r\n<p dir=\"auto\">داکیومنت asr تکمیل شد</p>\r\n",
+              "created": "2025-11-01T12:24:56.380000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 45000,
+          "total_time_spent_formatted": "12h 30m"
+        },
+        {
+          "issue_key": "DS-972",
+          "issue_summary": "As a Sajjad Data scientist i want a new version of  VAD module , so that speech and non-speech segments are identified more reliably and downstream modules (ASR in SCT) perform better.",
+          "assignee": "Arefeh Khaleghi",
+          "reporter": "Arefeh Khaleghi",
+          "status": "In Review",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": true,
+          "missing_fields": [],
+          "quality_score": 100.0,
+          "issues_found": [],
+          "created": "2025-10-19T11:13:58.220000+00:00",
+          "updated": "2025-11-03T12:07:37.240000+00:00",
+          "worklogs": [
+            {
+              "author": "Arefeh Khaleghi",
+              "time_spent": "6h",
+              "time_spent_seconds": 21600,
+              "started": "2025-10-21T13:09:00+00:00",
+              "comment": "<p dir=\"auto\">نوشتن بخشی از predictor ماژول vad&nbsp;</p>\r\n\r\n<p dir=\"auto\">چالش هایی در پیاده سازی در قالب aimodule وجود داشت که بخشی از انها رفع شد و به پاسخ مشابه با پاسخ ریپو silero-vad رسیدم</p>\r\n\r\n<p dir=\"auto\">در ادامه باید کد predictor را تکمیل کنم و postprocess متناسب با نیازمان را بنویسم</p>\r\n"
+            },
+            {
+              "author": "Arefeh Khaleghi",
+              "time_spent": "7h",
+              "time_spent_seconds": 25200,
+              "started": "2025-10-25T13:57:00+00:00",
+              "comment": "<p dir=\"auto\">کدهای ماژول تکمیل شدند اما توابع پس پردازش بسیار پیچیده بودند</p>\r\n\r\n<p dir=\"auto\">عملکرد توابع بررسی شد و بخش هایی که نیاز داشتیم در ماژول باشند به صورت توابع ساده تر پیاده سازی شد</p>\r\n\r\n<p dir=\"auto\">کد های پس پردازش به یک کلاس مستقل منتقل شدند و&nbsp; کدهای ماژول و پردیکتور ریفکتور شدند</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n\r\n<p dir=\"auto\">در ادامه لازم است یونیت تست ها اپدیت شوند</p>\r\n"
+            },
+            {
+              "author": "Arefeh Khaleghi",
+              "time_spent": "7h",
+              "time_spent_seconds": 25200,
+              "started": "2025-10-26T13:58:00+00:00",
+              "comment": "<p dir=\"auto\">تعدادی unittest برای postprocess نوشته شد&nbsp;</p>\r\n\r\n<p dir=\"auto\">بعضی از یونیت تست ها پاس نمیشدند و مشخص شد هنوز postprocessor مطابق نیازهای ما عمل نمیکرد</p>\r\n\r\n<p dir=\"auto\">کد postprocessor همگام با یونیت تست ها اپدیت شدند</p>\r\n\r\n<p dir=\"auto\">در حال حاضر بخشی از یونیت تست ها نوشته شده اما هنوز تمام کدها پوشش داده نشده اند</p>\r\n\r\n<p dir=\"auto\">در ادامه لازم است یونیت تست ها تکمیل شوند</p>\r\n"
+            },
+            {
+              "author": "Arefeh Khaleghi",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-27T06:54:00+00:00",
+              "comment": "<p dir=\"auto\">اصلاح کد&nbsp; postprocessor بر اساس نتایج تست ها</p>\r\n\r\n<p dir=\"auto\">تکمیل یونیت تست ها</p>\r\n\r\n<p dir=\"auto\">در ادامه لازم است عملکرد ماژول روی تعدادی صوت با ماژول اصلی مقایسه شود و از عملکرد ان اطمینان حاصل شود.</p>\r\n"
+            },
+            {
+              "author": "Arefeh Khaleghi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-27T10:42:00+00:00",
+              "comment": "<p dir=\"auto\">نتیجه یک سمپل بلند بعد از postprocess مشترک ما با silero_vad، با نتیجه silero vad متفاوت بود</p>\r\n\r\n<p dir=\"auto\">علت تفاوت بررسی و رفع شد</p>\r\n"
+            },
+            {
+              "author": "Arefeh Khaleghi",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-27T13:01:00+00:00",
+              "comment": "<p dir=\"auto\">مقایسه ی مجدد کدهای postprocess مشترک با silero vad برای اطمینان از مشترک بودن کدها<br>\r\nتولید تعدادی فایل صوتی با طول های مختلف و سکوت های میانی و اجرای کد silero vad و کد ماژولی که نوشتم تا مرحله ی postprocess مشترک برای اطمینان از اینکه عملکرد یکسان است</p>\r\n\r\n<p dir=\"auto\">7 فایل بلند تست شد</p>\r\n\r\n<p dir=\"auto\">در ادامه لازم است فایل های integration test ساخته شوند</p>\r\n"
+            },
+            {
+              "author": "Arefeh Khaleghi",
+              "time_spent": "2h 30m",
+              "time_spent_seconds": 9000,
+              "started": "2025-10-28T08:02:00+00:00",
+              "comment": "<p dir=\"auto\">نمونه های integration test ساخته شد</p>\r\n\r\n<p dir=\"auto\">در طول ساخت نمونه ها به مشکلی خوردم به که دلیل کافی نبودن لاگ های بخش integration test در aimoduel رفع مشکل زمانبر بود<br>\r\nایشو در aimodule زده شد</p>\r\n\r\n<p dir=\"auto\">در ادامه لازم است مدل به&nbsp; mlflow دیپلوی شود و سپس run id تغییر کند</p>\r\n"
+            },
+            {
+              "author": "Arefeh Khaleghi",
+              "time_spent": "10m",
+              "time_spent_seconds": 600,
+              "started": "2025-10-28T10:01:00+00:00",
+              "comment": "<p dir=\"auto\">ورژن اخر مدل رو mlflow قرار داده شد</p>\r\n\r\n<p dir=\"auto\">ریویوی کد به اقای فتحی اساین شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Arefeh Khaleghi:\n<p dir=\"auto\">نوشتن بخشی از predictor ماژول vad&nbsp;</p>\r\n\r\n<p dir=\"auto\">چالش هایی در پیاده سازی در قالب aimodule وجود داشت که بخشی از انها رفع شد و به پاسخ مشابه با پاسخ ریپو silero-vad رسیدم</p>\r\n\r\n<p dir=\"auto\">در ادامه باید کد predictor را تکمیل کنم و postprocess متناسب با نیازمان را بنویسم</p>\r\n",
+              "created": "2025-10-21T13:13:00.647000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mostafa Bazzaz",
+              "body": "<p dir=\"auto\">Where is the description?</p>\r\n",
+              "created": "2025-10-24T20:27:48.367000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Arefeh Khaleghi:\n<p dir=\"auto\">کدهای ماژول تکمیل شدند اما توابع پس پردازش بسیار پیچیده بودند</p>\r\n\r\n<p dir=\"auto\">عملکرد توابع بررسی شد و بخش هایی که نیاز داشتیم در ماژول باشند به صورت توابع ساده تر پیاده سازی شد</p>\r\n\r\n<p dir=\"auto\">کد های پس پردازش به یک کلاس مستقل منتقل شدند و&nbsp; کدهای ماژول و پردیکتور ریفکتور شدند</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n\r\n<p dir=\"auto\">در ادامه لازم است یونیت تست ها اپدیت شوند</p>\r\n",
+              "created": "2025-10-25T14:00:48.273000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Arefeh Khaleghi:\n<p dir=\"auto\">تعدادی unittest برای postprocess نوشته شد&nbsp;</p>\r\n\r\n<p dir=\"auto\">بعضی از یونیت تست ها پاس نمیشدند و مشخص شد هنوز postprocessor مطابق نیازهای ما عمل نمیکرد</p>\r\n\r\n<p dir=\"auto\">کد postprocessor همگام با یونیت تست ها اپدیت شدند</p>\r\n\r\n<p dir=\"auto\">در حال حاضر بخشی از یونیت تست ها نوشته شده اما هنوز تمام کدها پوشش داده نشده اند</p>\r\n\r\n<p dir=\"auto\">در ادامه لازم است یونیت تست ها تکمیل شوند</p>\r\n",
+              "created": "2025-10-26T14:00:52.347000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Arefeh Khaleghi:\n<p dir=\"auto\">اصلاح کد&nbsp; postprocessor بر اساس نتایج تست ها</p>\r\n\r\n<p dir=\"auto\">تکمیل یونیت تست ها</p>\r\n\r\n<p dir=\"auto\">در ادامه لازم است عملکرد ماژول روی تعدادی صوت با ماژول اصلی مقایسه شود و از عملکرد ان اطمینان حاصل شود.</p>\r\n",
+              "created": "2025-10-27T06:55:55.013000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Arefeh Khaleghi:\n<p dir=\"auto\">نتیجه یک سمپل بلند بعد از postprocess مشترک ما با silero_vad، با نتیجه silero vad متفاوت بود</p>\r\n\r\n<p dir=\"auto\">علت تفاوت بررسی و رفع شد</p>\r\n",
+              "created": "2025-10-27T10:43:42.337000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Arefeh Khaleghi:\n<p dir=\"auto\">مقایسه ی مجدد کدهای postprocess مشترک با silero vad برای اطمینان از مشترک بودن کدها<br>\r\nتولید تعدادی فایل صوتی با طول های مختلف و سکوت های میانی و اجرای کد silero vad و کد ماژولی که نوشتم تا مرحله ی postprocess مشترک برای اطمینان از اینکه عملکرد یکسان است</p>\r\n\r\n<p dir=\"auto\">7 فایل بلند تست شد</p>\r\n\r\n<p dir=\"auto\">در ادامه لازم است فایل های integration test ساخته شوند</p>\r\n",
+              "created": "2025-10-27T13:03:27.477000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Arefeh Khaleghi:\n<p dir=\"auto\">نمونه های integration test ساخته شد</p>\r\n\r\n<p dir=\"auto\">در طول ساخت نمونه ها به مشکلی خوردم به که دلیل کافی نبودن لاگ های بخش integration test در aimoduel رفع مشکل زمانبر بود<br>\r\nایشو در aimodule زده شد<br>\r\nپروژه vad تکمیل شد و به گیت پوش شد</p>\r\n\r\n<p dir=\"auto\">ریویو کد به اقای فتحی اساین شد&nbsp;</p>\r\n",
+              "created": "2025-10-28T08:04:50.023000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Arefeh Khaleghi:\n<p dir=\"auto\">نمونه های integration test ساخته شد</p>\r\n\r\n<p dir=\"auto\">در طول ساخت نمونه ها به مشکلی خوردم به که دلیل کافی نبودن لاگ های بخش integration test در aimoduel رفع مشکل زمانبر بود<br>\r\nایشو در aimodule زده شد</p>\r\n\r\n<p dir=\"auto\">در ادامه لازم است مدل به&nbsp; mlflow دیپلوی شود و سپس run id تغییر کند</p>\r\n",
+              "created": "2025-10-28T08:07:59.700000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Arefeh Khaleghi:\n<p dir=\"auto\">ورژن اخر مدل رو mlflow قرار داده شد</p>\r\n\r\n<p dir=\"auto\">ریویوی کد به اقای فتحی اساین شد</p>\r\n",
+              "created": "2025-10-28T10:01:28.387000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 106800,
+          "total_time_spent_formatted": "29h 40m"
+        },
+        {
+          "issue_key": "DS-933",
+          "issue_summary": "As a Customer  data scientist I want a new version of SCT module, so that i can get the summarization of conversations",
+          "assignee": "Arefeh Khaleghi",
+          "reporter": "Amir Hossein Masoum",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": true,
+          "missing_fields": [],
+          "quality_score": 100.0,
+          "issues_found": [],
+          "created": "2025-10-06T11:39:50.663000+00:00",
+          "updated": "2025-11-03T12:07:37.340000+00:00",
+          "worklogs": [
+            {
+              "author": "Arefeh Khaleghi",
+              "time_spent": "1h 20m",
+              "time_spent_seconds": 4800,
+              "started": "2025-10-11T08:27:00+00:00",
+              "comment": "<p dir=\"auto\">اضافه کردن یک پردیکتور به پایپلاین sct برای استفاده از ماژول cts</p>\r\n\r\n<p dir=\"auto\">نوشتن ensembler جدید و ماژول جدید</p>\r\n\r\n<p dir=\"auto\">در ادامه لازم است پایپلاین کلی تست شود</p>\r\n"
+            },
+            {
+              "author": "Arefeh Khaleghi",
+              "time_spent": "1h 20m",
+              "time_spent_seconds": 4800,
+              "started": "2025-10-11T08:29:00+00:00",
+              "comment": "<p dir=\"auto\">دریافت طریقه کار با ماژول از اقای فتحی</p>\r\n\r\n<p dir=\"auto\">ست کردن env variable متد cts به local منجر به شکست پایپلاین می شود</p>\r\n\r\n<p dir=\"auto\">یک جلسه در میت با اقای فتحی داشتیم که مشخص شد احتمالا ایراد از سمت aimodule است که توقع دارد همه متدها یکسان باشند&nbsp;</p>\r\n\r\n<p dir=\"auto\">لازم است با اقای الله کرم در این خصوص صحبت شود و در صورتی که ایراد از&nbsp; aimodule بود یک ایشو در aimodule ثبت شود</p>\r\n"
+            },
+            {
+              "author": "Arefeh Khaleghi",
+              "time_spent": "4h 30m",
+              "time_spent_seconds": 16200,
+              "started": "2025-10-11T13:35:00+00:00",
+              "comment": "<p dir=\"auto\">ماژول SCT+CTS&nbsp; بدون تشخیص هویت به SCT اضافه شد</p>\r\n\r\n<p dir=\"auto\">یونیت تست ها نوشته شد</p>\r\n\r\n<p dir=\"auto\">نمونه های integration test برای یک فایل صوتی ساخته شد اما integration test به دلیل وجود کانفلکیت در ورژن نیازمندی های علی الخصوص aimodule پاس نمیشود</p>\r\n\r\n<p dir=\"auto\">در ادامه لازم است با اقای فتحی صحبت کنم و در صورت امکان ورژن aimodule ماژول CTS به 1.5 ارتقا یابد</p>\r\n\r\n<p dir=\"auto\">همچنین لازم است سایر نیازمندی ها را با هم سازگار کنیم</p>\r\n"
+            },
+            {
+              "author": "Arefeh Khaleghi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-12T12:11:00+00:00",
+              "comment": "<p dir=\"auto\">تلاش برای رفع conflict هایی که در نصب پکیج های موردنیاز SCT+CTS وجود دارد</p>\r\n\r\n<p dir=\"auto\">ورژن پکیج هایی که موجب conflict میشدند به یک ورژن فیکس شد</p>\r\n\r\n<p dir=\"auto\">در ادامه لازم است بررسی کنیم آیا پکیج با این ورژن ها درست عمل میکند یا خیر</p>\r\n"
+            },
+            {
+              "author": "Arefeh Khaleghi",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-12T14:04:00+00:00",
+              "comment": "<p dir=\"auto\">برای بررسی عملکرد ماژول نیاز به بالا بودن ترایتون سرور بود که ترایتون سرور دچار مشکل شد</p>\r\n\r\n<p dir=\"auto\">جابجایی مدل ها و ساخت مجدد کانتینر و بالا اوردن مدل ها زمان بر بود</p>\r\n\r\n<p dir=\"auto\">عملکرد ماژول بررسی شد&nbsp; و مشخص شد یک conflict در ورژن scipy باقی مانده</p>\r\n\r\n<p dir=\"auto\">ورژن اپدیت شد و مجددا فایل wheel ساخته شد</p>\r\n\r\n<p dir=\"auto\"><br>\r\nبعد از رفع این مشکل ها برای ، مدل LLM دچار مشکل شد و ارتباط وصل نشد</p>\r\n\r\n<p dir=\"auto\">موضوع به اقای فتحی اطلاع داده شد. منتظر پاسخ ایشان هستم</p>\r\n\r\n<p dir=\"auto\">در ادامه لازم است عملکرد ماژول با این ورژن های جدید بعد از رفع conflict بررسی شود<br>\r\n&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Arefeh Khaleghi",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-10-13T12:16:00+00:00",
+              "comment": "<p dir=\"auto\">اعمال تغییرات requirement ها در ماژول SEE , SSE برای اسزگاری با ماژول CTS</p>\r\n\r\n<p dir=\"auto\">ماژول SEE مرج شد منتظر مرج SSE هستم</p>\r\n"
+            },
+            {
+              "author": "Arefeh Khaleghi",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-10-13T12:17:00+00:00",
+              "comment": "<p dir=\"auto\">اجرای ماژول با llm api و ساخت نمونه های integration test برای SCTSModule</p>\r\n"
+            },
+            {
+              "author": "Arefeh Khaleghi",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-10-13T12:54:00+00:00",
+              "comment": "<p dir=\"auto\">ساخت فایل های integration test ماژول با خلاصه ساز و تشخیص هویت</p>\r\n"
+            },
+            {
+              "author": "Arefeh Khaleghi",
+              "time_spent": "2h 40m",
+              "time_spent_seconds": 9600,
+              "started": "2025-10-14T08:32:00+00:00",
+              "comment": "<p dir=\"auto\">اپدیت unittestهای ensembler</p>\r\n\r\n<p dir=\"auto\">اپدیت کانفیگ ماژول</p>\r\n\r\n<p dir=\"auto\">unittest و integration test پاس شدند</p>\r\n\r\n<p dir=\"auto\">فقط منتظر یک ورژن dev از sse هستم که conflict ها رفع شود و requirements اپدیت شود</p>\r\n"
+            },
+            {
+              "author": "Arefeh Khaleghi",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-10-28T09:21:00+00:00",
+              "comment": "<p dir=\"auto\">اعمال تغییرات بر اساس کامنت های ریویور</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Arefeh Khaleghi:\n<p dir=\"auto\">اضافه کردن یک پردیکتور به پایپلاین sct برای استفاده از ماژول cts</p>\r\n\r\n<p dir=\"auto\">نوشتن ensembler جدید و ماژول جدید</p>\r\n\r\n<p dir=\"auto\">در ادامه لازم است پایپلاین کلی تست شود</p>\r\n",
+              "created": "2025-10-11T08:29:06.553000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Arefeh Khaleghi:\n<p dir=\"auto\">دریافت طریقه کار با ماژول از اقای فتحی</p>\r\n\r\n<p dir=\"auto\">ست کردن env variable متد cts به local منجر به شکست پایپلاین می شود</p>\r\n\r\n<p dir=\"auto\">یک جلسه در میت با اقای فتحی داشتیم که مشخص شد احتمالا ایراد از سمت aimodule است که توقع دارد همه متدها یکسان باشند&nbsp;</p>\r\n\r\n<p dir=\"auto\">لازم است با اقای الله کرم در این خصوص صحبت شود و در صورتی که ایراد از&nbsp; aimodule بود یک ایشو در aimodule ثبت شود</p>\r\n",
+              "created": "2025-10-11T08:30:42.357000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Arefeh Khaleghi:\n<p dir=\"auto\">دریافت طریقه کار با ماژول از اقای فتحی</p>\r\n\r\n<p dir=\"auto\">ست کردن env variable متد cts به local منجر به شکست پایپلاین می شود</p>\r\n\r\n<p dir=\"auto\">یک جلسه در میت با اقای فتحی داشتیم که مشخص شد احتمالا ایراد از سمت aimodule است که توقع دارد همه متدها یکسان باشند&nbsp;</p>\r\n\r\n<p dir=\"auto\">لازم است با اقای الله کرم در این خصوص صحبت شود و در صورتی که ایراد از&nbsp; aimodule بود یک ایشو در aimodule ثبت شود</p>\r\n",
+              "created": "2025-10-11T08:34:46.103000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Arefeh Khaleghi:\n<p dir=\"auto\">ماژول SCT+CTS&nbsp; بدون تشخیص هویت به SCT اضافه شد</p>\r\n\r\n<p dir=\"auto\">یونیت تست ها نوشته شد</p>\r\n\r\n<p dir=\"auto\">نمونه های integration test برای یک فایل صوتی ساخته شد اما integration test به دلیل وجود کانفلکیت در ورژن نیازمندی های علی الخصوص aimodule پاس نمیشود</p>\r\n\r\n<p dir=\"auto\">در ادامه لازم است با اقای فتحی صحبت کنم و در صورت امکان ورژن aimodule ماژول CTS به 1.5 ارتقا یابد</p>\r\n\r\n<p dir=\"auto\">همچنین لازم است سایر نیازمندی ها را با هم سازگار کنیم</p>\r\n",
+              "created": "2025-10-11T13:38:26.163000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Arefeh Khaleghi:\n<p dir=\"auto\">تلاش برای رفع conflict هایی که در نصب پکیج های موردنیاز SCT+CTS وجود دارد</p>\r\n\r\n<p dir=\"auto\">ورژن پکیج هایی که موجب conflict میشدند به یک ورژن فیکس شد</p>\r\n\r\n<p dir=\"auto\">در ادامه لازم است بررسی کنیم آیا پکیج با این ورژن ها درست عمل میکند یا خیر</p>\r\n",
+              "created": "2025-10-12T12:13:19.943000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Arefeh Khaleghi:\n<p dir=\"auto\">برای بررسی عملکرد ماژول نیاز به بالا بودن ترایتون سرور بود که ترایتون سرور دچار مشکل شد</p>\r\n\r\n<p dir=\"auto\">جابجایی مدل ها و ساخت مجدد کانتینر و بالا اوردن مدل ها زمان بر بود</p>\r\n\r\n<p dir=\"auto\">عملکرد ماژول بررسی شد&nbsp; و مشخص شد یک conflict در ورژن scipy باقی مانده</p>\r\n\r\n<p dir=\"auto\">ورژن اپدیت شد و مجددا فایل wheel ساخته شد</p>\r\n\r\n<p dir=\"auto\"><br>\r\nبعد از رفع این مشکل ها برای ، مدل LLM دچار مشکل شد و ارتباط وصل نشد</p>\r\n\r\n<p dir=\"auto\">موضوع به اقای فتحی اطلاع داده شد. منتظر پاسخ ایشان هستم</p>\r\n\r\n<p dir=\"auto\">در ادامه لازم است عملکرد ماژول با این ورژن های جدید بعد از رفع conflict بررسی شود<br>\r\n&nbsp;</p>\r\n",
+              "created": "2025-10-12T14:09:00.387000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Arefeh Khaleghi:\n<p dir=\"auto\">اعمال تغییرات requirement ها در ماژول SEE , SSE برای اسزگاری با ماژول CTS</p>\r\n\r\n<p dir=\"auto\">ماژول SEE مرج شد منتظر مرج SSE هستم</p>\r\n",
+              "created": "2025-10-13T12:17:06.993000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Arefeh Khaleghi:\n<p dir=\"auto\">اجرای ماژول با llm api و ساخت نمونه های integration test برای SCTSModule</p>\r\n",
+              "created": "2025-10-13T12:17:40.017000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Arefeh Khaleghi:\n<p dir=\"auto\">ساخت فایل های integration test ماژول با خلاصه ساز و تشخیص هویت</p>\r\n",
+              "created": "2025-10-13T12:54:30.550000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Arefeh Khaleghi:\n<p dir=\"auto\">اپدیت unittestهای ensembler</p>\r\n\r\n<p dir=\"auto\">اپدیت کانفیگ ماژول</p>\r\n\r\n<p dir=\"auto\">unittest و integration test پاس شدند</p>\r\n\r\n<p dir=\"auto\">فقط منتظر یک ورژن dev از sse هستم که conflict ها رفع شود و requirements اپدیت شود</p>\r\n",
+              "created": "2025-10-14T08:35:04.090000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Arefeh Khaleghi",
+              "body": "<p dir=\"auto\">در طول انجام این تسک یک اپدیت روی SEE&nbsp;و یک اپدیت&nbsp;روی SSE انجام&nbsp;شد. ریلیز ورژن SSE زمانبر بود و روز اخر اسپرینت انجام شد. به همین دلیل پایپلاین کد این تسک روز اخر اسپرینت پاس شد و در in review قرار گرفت.</p>\r\n",
+              "created": "2025-10-19T07:16:41.250000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "The linked issue - DS-836 has been resolved",
+              "created": "2025-10-19T15:06:49.363000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Arefeh Khaleghi",
+              "body": "<p dir=\"auto\">MR:<br>\r\n<a class=\"theme markdown__link\" href=\"https://gitlab.bz91.ir/ai/voice-processing/sct/sct-module/-/merge_requests/38\" rel=\"noreferrer\" style=\"white-space: pre-wrap; text-align: left; font-size: 13.5px; font-family: &quot;Open Sans&quot;, sans-serif; word-break: break-word; color: rgb(56, 111, 229); background-color: rgba(63, 67, 80, 0); box-sizing: border-box;\" target=\"_blank\"><span style=\"box-sizing:border-box\">https://gitlab.bz91.ir/ai/voice-processing/sct/sct-module/-/merge_requests/38</span></a>&nbsp;</p>\r\n",
+              "created": "2025-10-20T05:26:54.897000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Arefeh Khaleghi:\n<p dir=\"auto\">یک ارور روی sct از سمت اقای فراهانی گزارش شد</p>\r\n\r\n<p dir=\"auto\">مشغول بررسی ارور و بازسازی شرایط روی سرور 35 بودم</p>\r\n\r\n<p dir=\"auto\">یک بار فرایند بدون ارور بود و یکبار با مدل هایی که از mlflow گرفتم ارور رو دیدم</p>\r\n\r\n<p dir=\"auto\">در ادامه باید یکبار با همه مدل ها که از mlflow گرفتم تست کنم</p>\r\n",
+              "created": "2025-10-22T07:54:26.463000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Arefeh Khaleghi:\n<p dir=\"auto\">یک ارور روی sct از سمت اقای فراهانی گزارش شد</p>\r\n\r\n<p dir=\"auto\">مشغول بررسی ارور و بازسازی شرایط روی سرور 35 بودم</p>\r\n\r\n<p dir=\"auto\">یک بار فرایند بدون ارور بود و یکبار با مدل هایی که از mlflow گرفتم ارور رو دیدم</p>\r\n\r\n<p dir=\"auto\">در ادامه باید یکبار با همه مدل ها که از mlflow گرفتم تست کنم</p>\r\n",
+              "created": "2025-10-22T11:02:47.777000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mostafa Bazzaz",
+              "body": "<p dir=\"auto\">Where is the description?</p>\r\n",
+              "created": "2025-10-24T20:28:27.303000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Saeed Samiei",
+              "body": "<p dir=\"auto\">لینک ها رو لطفا در بخش links تسک اضافه کنید. پیدا کردنش بین کامنت ها در بعضی تسک ها سخت میشه واقعا.</p>\r\n",
+              "created": "2025-10-26T18:23:18.193000+00:00",
+              "updated": null
+            },
+            {
+              "author": "MRM",
+              "body": "<p dir=\"auto\">The code is reviewed and comments are on gitlab.</p>\r\n",
+              "created": "2025-10-27T11:13:53.043000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Arefeh Khaleghi:\n<p dir=\"auto\">اعمال تغییرات بر اساس کامنت های ریویور</p>\r\n",
+              "created": "2025-10-28T09:22:00.230000+00:00",
+              "updated": null
+            },
+            {
+              "author": "MRM",
+              "body": "<p dir=\"auto\">The task is approved.&nbsp;</p>\r\n",
+              "created": "2025-10-29T06:55:21.107000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 69600,
+          "total_time_spent_formatted": "19h 20m"
+        }
+      ],
+      "overall_quality_score": 85.0,
+      "total_time_spent": 221400,
+      "total_time_spent_formatted": "61h 30m"
+    }
+  ]
+}

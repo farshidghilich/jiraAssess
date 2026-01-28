@@ -1,0 +1,18 @@
+﻿کاربر,کلید تسک,عنوان تسک,وضعیت,اولویت,امتیاز کیفیت,توضیحات دارد,DoD دارد,Reviewer دارد,Acceptance Criteria دارد,فیلدهای گمشده,مشکلات
+Farshid GhelichKhani,APP-207,افزودن لینتر biome به پروژه,In Progress,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Farshid GhelichKhani,APP-206,برگزاری جلسه Grooming (Refinement) بک‌لاگ در روز شنبه,To Do,Medium,80.0,بله,بله,خیر,بله,Reviewer,Reviewer is not assigned
+Farshid GhelichKhani,APP-205,حضور مستمر در Dailyها به عنوان Scrum Associate و تهیه گزارش وضعیت برای نوید,In Progress,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Farshid GhelichKhani,APP-204,بررسی قابلیت‌های Jira Automation و تهیه پیشنهاد اتومیشن‌های قابل استفاده برای تیم,To Do,High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Farshid GhelichKhani,APP-200,upgrate react to version 19,In Progress,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Farshid GhelichKhani,APP-191,بازنویسی و یک دست کردن سیستم استایل دهی و کامپوننت پرتال,In Progress,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Farshid GhelichKhani,APP-187,ابدیت jira quality checker,In Progress,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Farshid GhelichKhani,APP-186, ابدیت MattermostReport,In Progress,High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Farshid GhelichKhani,APP-166,بهبود صفحه لیست سرویس ها (responsive),Done,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Farshid GhelichKhani,APP-150,ریسپانسیو کردن نمایش خروجی سرویس و اکشن‌ها در موبایل,In Progress,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Farshid GhelichKhani,APP-146,ریسپانسیو کردن Layout صفحه لاگین در موبایل,In Progress,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Farshid GhelichKhani,APP-123,بررسی و مطالعه راجب keycloak ,To Do,Low,70.0,بله,بله,خیر,خیر,"Reviewer, Acceptance Criteria",Reviewer is not assigned | Acceptance Criteria is not specified
+Farshid GhelichKhani,APP-117,برسی و رفع مشکلات پرفورمنسی ATS,Done,Very High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Farshid GhelichKhani,APP-89,تهیه لیست کارهای موردنیاز برای ریسپانسیو کردن اپلیکیشن,In Review,High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Farshid GhelichKhani,APP-81,رفع باگ نمایش درصد اشتباه خلاصه شده در ATS,In Review,High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Farshid GhelichKhani,APP-73,رفع باگ قبول نکردن فایل doc در CTS,Done,High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Farshid GhelichKhani,APP-71,بررسی و رفع باگ های دیاریزیشن در پرتال,Done,High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified

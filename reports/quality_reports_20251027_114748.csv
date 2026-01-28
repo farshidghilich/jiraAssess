@@ -1,0 +1,14 @@
+﻿کاربر,کلید تسک,عنوان تسک,وضعیت,اولویت,امتیاز کیفیت,توضیحات دارد,DoD دارد,Reviewer دارد,Acceptance Criteria دارد,فیلدهای گمشده,مشکلات
+Sina AllahKaram,PLT-1019,Research On how we can expose services securely in the kubernetes,In Review,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Sina AllahKaram,PLT-1011,Meeting with Shervin,Done,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Sina AllahKaram,PLT-1010,backlog grooming,Done,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Sina AllahKaram,PLT-965,Design a Solution for Managing Large Sample Files in Python Packages,In Review,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Sina AllahKaram,PLT-963,Onboarding Mohammad Hossein on stress test requirements and outcomes,In Review,Medium,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Sina AllahKaram,PLT-959,Evaluate and Implement Different Scaling Strategies for ALSR with Issar,Done,High,60.0,بله,خیر,بله,خیر,"Definition of Done, Acceptance Criteria",Definition of Done (DoD) is not specified | Acceptance Criteria is not specified
+Sina AllahKaram,PLT-954,"Investigate and Fix Celery Task Result Delay After Status Changes to ""SUCCESS""",Done,Highest,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Sina AllahKaram,PLT-928,Demo benchmark application,Done,High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Sina AllahKaram,PLT-861,Implement Refactor,To Do,Very High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Sina AllahKaram,PLT-860,Design Refactor Plan,In Review,Very High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Sina AllahKaram,PLT-859,Refactor the AI Module,To Do,Very High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Sina AllahKaram,PLT-774,Run a Stress test to examine the throughput,Done,Very High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified
+Sina AllahKaram,PLT-753,Review the Design Infrastructure and service layer of K8s Document,Done,High,90.0,بله,بله,بله,خیر,Acceptance Criteria,Acceptance Criteria is not specified

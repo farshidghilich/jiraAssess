@@ -1,0 +1,1061 @@
+{
+  "metadata": {
+    "timestamp": "20251028_155001",
+    "project": "PLT",
+    "sprint": "50272",
+    "user": null,
+    "total_issues": 20,
+    "issues_with_problems": 19
+  },
+  "user_reports": [
+    {
+      "username": "Farshid GhelichKhani",
+      "email": null,
+      "total_issues": 2,
+      "issues_with_problems": 2,
+      "quality_issues": [
+        {
+          "issue_key": "PLT-1057",
+          "issue_summary": "Implement Refresh Token Handling in Frontend ",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-28 12:05:12.180000+00:00",
+          "updated": "2025-10-28 12:05:16.157000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1055",
+          "issue_summary": "Inference ATS Output for Mr. Sayyadi's Word File at Three Levels (Low, Medium, High)",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-28 10:25:39.080000+00:00",
+          "updated": "2025-10-28 12:03:05.223000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        }
+      ],
+      "all_issues": [
+        {
+          "issue_key": "PLT-1057",
+          "issue_summary": "Implement Refresh Token Handling in Frontend ",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-28T12:05:12.180000+00:00",
+          "updated": "2025-10-28T12:05:16.157000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1055",
+          "issue_summary": "Inference ATS Output for Mr. Sayyadi's Word File at Three Levels (Low, Medium, High)",
+          "assignee": "Farshid GhelichKhani",
+          "reporter": "Farshid GhelichKhani",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-28T10:25:39.080000+00:00",
+          "updated": "2025-10-28T12:03:05.223000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        }
+      ],
+      "overall_quality_score": 90.0,
+      "total_time_spent": 0,
+      "total_time_spent_formatted": "0m"
+    },
+    {
+      "username": "Mohammad Farahani",
+      "email": null,
+      "total_issues": 4,
+      "issues_with_problems": 4,
+      "quality_issues": [
+        {
+          "issue_key": "PLT-1056",
+          "issue_summary": "deploy portal backend and gateway",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "In Progress",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-28 11:05:58.687000+00:00",
+          "updated": "2025-10-28 11:06:05.790000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1039",
+          "issue_summary": "Deploying microservices on Amin Server",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "In Progress",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27 11:06:54.587000+00:00",
+          "updated": "2025-10-28 11:03:19.493000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1034",
+          "issue_summary": "Delivering the portal application to stakeholders in the form of Dockerize",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27 10:57:13.507000+00:00",
+          "updated": "2025-10-27 12:10:46.733000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1031",
+          "issue_summary": "MLOps maintenance - Sprint 42",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27 10:38:31.400000+00:00",
+          "updated": "2025-10-27 11:19:42.950000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        }
+      ],
+      "all_issues": [
+        {
+          "issue_key": "PLT-1056",
+          "issue_summary": "deploy portal backend and gateway",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "In Progress",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-28T11:05:58.687000+00:00",
+          "updated": "2025-10-28T11:06:05.790000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1039",
+          "issue_summary": "Deploying microservices on Amin Server",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "In Progress",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27T11:06:54.587000+00:00",
+          "updated": "2025-10-28T11:03:19.493000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1034",
+          "issue_summary": "Delivering the portal application to stakeholders in the form of Dockerize",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27T10:57:13.507000+00:00",
+          "updated": "2025-10-27T12:10:46.733000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1031",
+          "issue_summary": "MLOps maintenance - Sprint 42",
+          "assignee": "Mohammad Farahani",
+          "reporter": "Mohammad Farahani",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27T10:38:31.400000+00:00",
+          "updated": "2025-10-27T11:19:42.950000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        }
+      ],
+      "overall_quality_score": 90.0,
+      "total_time_spent": 0,
+      "total_time_spent_formatted": "0m"
+    },
+    {
+      "username": "Shervin Saeedi",
+      "email": null,
+      "total_issues": 1,
+      "issues_with_problems": 1,
+      "quality_issues": [
+        {
+          "issue_key": "PLT-1054",
+          "issue_summary": "Write documentation for AIModule Mock",
+          "assignee": "Shervin Saeedi",
+          "reporter": "Shervin Saeedi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27 13:13:16.697000+00:00",
+          "updated": "2025-10-27 13:16:15.533000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        }
+      ],
+      "all_issues": [
+        {
+          "issue_key": "PLT-1054",
+          "issue_summary": "Write documentation for AIModule Mock",
+          "assignee": "Shervin Saeedi",
+          "reporter": "Shervin Saeedi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27T13:13:16.697000+00:00",
+          "updated": "2025-10-27T13:16:15.533000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        }
+      ],
+      "overall_quality_score": 90.0,
+      "total_time_spent": 0,
+      "total_time_spent_formatted": "0m"
+    },
+    {
+      "username": "Fatemeh Samadi",
+      "email": null,
+      "total_issues": 3,
+      "issues_with_problems": 3,
+      "quality_issues": [
+        {
+          "issue_key": "PLT-1053",
+          "issue_summary": "As a data analyst, I want to test the SCT service (version 3)",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Saeed Samiei",
+          "status": "To Do",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27 12:28:10.570000+00:00",
+          "updated": "2025-10-27 12:30:38.093000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1049",
+          "issue_summary": "Design Test Scenarios for ATS Service — Software &amp; Data Analysis Perspectives",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27 12:14:01.897000+00:00",
+          "updated": "2025-10-27 12:16:23.027000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1048",
+          "issue_summary": "As a data analyst, I want to test the ATS service",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27 12:12:33.187000+00:00",
+          "updated": "2025-10-27 12:30:42.737000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        }
+      ],
+      "all_issues": [
+        {
+          "issue_key": "PLT-1053",
+          "issue_summary": "As a data analyst, I want to test the SCT service (version 3)",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Saeed Samiei",
+          "status": "To Do",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27T12:28:10.570000+00:00",
+          "updated": "2025-10-27T12:30:38.093000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1049",
+          "issue_summary": "Design Test Scenarios for ATS Service — Software &amp; Data Analysis Perspectives",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27T12:14:01.897000+00:00",
+          "updated": "2025-10-27T12:16:23.027000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1048",
+          "issue_summary": "As a data analyst, I want to test the ATS service",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27T12:12:33.187000+00:00",
+          "updated": "2025-10-27T12:30:42.737000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        }
+      ],
+      "overall_quality_score": 90.0,
+      "total_time_spent": 0,
+      "total_time_spent_formatted": "0m"
+    },
+    {
+      "username": "Sina AllahKaram",
+      "email": null,
+      "total_issues": 7,
+      "issues_with_problems": 6,
+      "quality_issues": [
+        {
+          "issue_key": "PLT-1052",
+          "issue_summary": "Direct and Coordinate the Production of Product Demo Video",
+          "assignee": "Sina AllahKaram",
+          "reporter": "Sina AllahKaram",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27 12:18:52.283000+00:00",
+          "updated": "2025-10-28 05:33:51.113000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1047",
+          "issue_summary": "Document Addressed Threats",
+          "assignee": "Sina AllahKaram",
+          "reporter": "Sina AllahKaram",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27 11:53:19.097000+00:00",
+          "updated": "2025-10-28 05:32:08.493000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1046",
+          "issue_summary": "Prepare Security Gaps Document",
+          "assignee": "Sina AllahKaram",
+          "reporter": "Sina AllahKaram",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27 11:50:53.327000+00:00",
+          "updated": "2025-10-28 05:32:03.197000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1045",
+          "issue_summary": "Review Backend portal",
+          "assignee": "Sina AllahKaram",
+          "reporter": "Sina AllahKaram",
+          "status": "To Do",
+          "priority": "Low",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27 11:49:51.877000+00:00",
+          "updated": "2025-10-28 05:31:24.880000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1044",
+          "issue_summary": "Review Gateway Implementation",
+          "assignee": "Sina AllahKaram",
+          "reporter": "Sina AllahKaram",
+          "status": "To Do",
+          "priority": "Low",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27 11:49:11.310000+00:00",
+          "updated": "2025-10-28 05:32:17.657000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1043",
+          "issue_summary": "Study Security Threat Documents",
+          "assignee": "Sina AllahKaram",
+          "reporter": "Sina AllahKaram",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27 11:46:52.030000+00:00",
+          "updated": "2025-10-28 05:31:54.977000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        }
+      ],
+      "all_issues": [
+        {
+          "issue_key": "PLT-1052",
+          "issue_summary": "Direct and Coordinate the Production of Product Demo Video",
+          "assignee": "Sina AllahKaram",
+          "reporter": "Sina AllahKaram",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27T12:18:52.283000+00:00",
+          "updated": "2025-10-28T05:33:51.113000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1047",
+          "issue_summary": "Document Addressed Threats",
+          "assignee": "Sina AllahKaram",
+          "reporter": "Sina AllahKaram",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27T11:53:19.097000+00:00",
+          "updated": "2025-10-28T05:32:08.493000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1046",
+          "issue_summary": "Prepare Security Gaps Document",
+          "assignee": "Sina AllahKaram",
+          "reporter": "Sina AllahKaram",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27T11:50:53.327000+00:00",
+          "updated": "2025-10-28T05:32:03.197000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1045",
+          "issue_summary": "Review Backend portal",
+          "assignee": "Sina AllahKaram",
+          "reporter": "Sina AllahKaram",
+          "status": "To Do",
+          "priority": "Low",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27T11:49:51.877000+00:00",
+          "updated": "2025-10-28T05:31:24.880000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1044",
+          "issue_summary": "Review Gateway Implementation",
+          "assignee": "Sina AllahKaram",
+          "reporter": "Sina AllahKaram",
+          "status": "To Do",
+          "priority": "Low",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27T11:49:11.310000+00:00",
+          "updated": "2025-10-28T05:32:17.657000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1043",
+          "issue_summary": "Study Security Threat Documents",
+          "assignee": "Sina AllahKaram",
+          "reporter": "Sina AllahKaram",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27T11:46:52.030000+00:00",
+          "updated": "2025-10-28T05:31:54.977000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1036",
+          "issue_summary": "Propose a Design for Synchronous API Instead of Polling",
+          "assignee": "Sina AllahKaram",
+          "reporter": "Sina AllahKaram",
+          "status": "In Progress",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": true,
+          "missing_fields": [],
+          "quality_score": 100.0,
+          "issues_found": [],
+          "created": "2025-10-27T11:05:17.763000+00:00",
+          "updated": "2025-10-28T05:33:40.597000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        }
+      ],
+      "overall_quality_score": 91.42857142857143,
+      "total_time_spent": 0,
+      "total_time_spent_formatted": "0m"
+    },
+    {
+      "username": "Isar Afzali",
+      "email": null,
+      "total_issues": 3,
+      "issues_with_problems": 3,
+      "quality_issues": [
+        {
+          "issue_key": "PLT-1038",
+          "issue_summary": "Compare AI service execution across different platforms (Kubernetes, Swarm, Docker)",
+          "assignee": "Isar Afzali",
+          "reporter": "Isar Afzali",
+          "status": "To Do",
+          "priority": "Low",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27 11:06:43.297000+00:00",
+          "updated": "2025-10-28 12:19:46.837000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1037",
+          "issue_summary": "Write a unified monitoring documentation for multiple platforms (Docker, Kubernetes, etc.)",
+          "assignee": "Isar Afzali",
+          "reporter": "Isar Afzali",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27 11:05:48.883000+00:00",
+          "updated": "2025-10-27 12:51:29.080000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1035",
+          "issue_summary": "Create documentation on the benefits of using Kubernetes",
+          "assignee": "Isar Afzali",
+          "reporter": "Isar Afzali",
+          "status": "To Do",
+          "priority": "Low",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27 11:04:55.907000+00:00",
+          "updated": "2025-10-27 12:50:06.077000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        }
+      ],
+      "all_issues": [
+        {
+          "issue_key": "PLT-1038",
+          "issue_summary": "Compare AI service execution across different platforms (Kubernetes, Swarm, Docker)",
+          "assignee": "Isar Afzali",
+          "reporter": "Isar Afzali",
+          "status": "To Do",
+          "priority": "Low",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27T11:06:43.297000+00:00",
+          "updated": "2025-10-28T12:19:46.837000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1037",
+          "issue_summary": "Write a unified monitoring documentation for multiple platforms (Docker, Kubernetes, etc.)",
+          "assignee": "Isar Afzali",
+          "reporter": "Isar Afzali",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27T11:05:48.883000+00:00",
+          "updated": "2025-10-27T12:51:29.080000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1035",
+          "issue_summary": "Create documentation on the benefits of using Kubernetes",
+          "assignee": "Isar Afzali",
+          "reporter": "Isar Afzali",
+          "status": "To Do",
+          "priority": "Low",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27T11:04:55.907000+00:00",
+          "updated": "2025-10-27T12:50:06.077000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        }
+      ],
+      "overall_quality_score": 90.0,
+      "total_time_spent": 0,
+      "total_time_spent_formatted": "0m"
+    }
+  ]
+}

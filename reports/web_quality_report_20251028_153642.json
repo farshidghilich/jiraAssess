@@ -1,0 +1,989 @@
+{
+  "metadata": {
+    "timestamp": "20251028_153642",
+    "project": "PLT",
+    "sprint": "50272",
+    "user": "Fatemeh Samadi",
+    "total_issues": 12,
+    "issues_with_problems": 12
+  },
+  "user_reports": [
+    {
+      "username": "Fatemeh Samadi",
+      "email": null,
+      "total_issues": 12,
+      "issues_with_problems": 12,
+      "quality_issues": [
+        {
+          "issue_key": "PLT-1053",
+          "issue_summary": "As a data analyst, I want to test the SCT service (version 3)",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Saeed Samiei",
+          "status": "To Do",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27 12:28:10.570000+00:00",
+          "updated": "2025-10-27 12:30:38.093000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1049",
+          "issue_summary": "Design Test Scenarios for ATS Service — Software &amp; Data Analysis Perspectives",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27 12:14:01.897000+00:00",
+          "updated": "2025-10-27 12:16:23.027000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1048",
+          "issue_summary": "As a data analyst, I want to test the ATS service",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27 12:12:33.187000+00:00",
+          "updated": "2025-10-27 12:30:42.737000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-990",
+          "issue_summary": "QA Team Sync Meeting – SCT Service",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18 08:01:22.810000+00:00",
+          "updated": "2025-10-27 10:04:30.573000+00:00",
+          "worklogs": [
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "24m",
+              "time_spent_seconds": 1440,
+              "started": "2025-10-18 09:30:00+00:00",
+              "comment": "<p dir=\"auto\">حضور در جلسه انجام و تقسیم وظایف صورت گرفت</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">حضور در جلسه انجام و تقسیم وظایف صورت گرفت</p>\r\n",
+              "created": "2025-10-18 16:11:15.320000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 1440,
+          "total_time_spent_formatted": "24m"
+        },
+        {
+          "issue_key": "PLT-989",
+          "issue_summary": "QA Team Sync Meeting",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18 07:59:35.157000+00:00",
+          "updated": "2025-10-27 12:22:13.867000+00:00",
+          "worklogs": [],
+          "comments": [
+            {
+              "author": "Mostafa Bazzaz",
+              "body": "<p dir=\"auto\">Where is the description?</p>\r\n",
+              "created": "2025-10-24 20:24:46.513000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohammad baybordi",
+              "body": "<p dir=\"auto\">دو سه جلسه در این اسپرینت&nbsp;برای هماهنگی بیشتر تیم تضمین کیفیت انجام شد</p>\r\n",
+              "created": "2025-10-27 05:05:56.043000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-987",
+          "issue_summary": "Design Test Scenarios for ASR Service — Software &Data Analysis Perspectives",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18 07:54:12.737000+00:00",
+          "updated": "2025-10-28 07:12:43.547000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-986",
+          "issue_summary": "As a data analyst, I want to test the ASR service (version 3)",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18 07:53:27.233000+00:00",
+          "updated": "2025-10-28 07:12:43.553000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-985",
+          "issue_summary": "Design Test Scenarios for ALSR Service — Software &Data Analysis Perspectives",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18 07:46:46.143000+00:00",
+          "updated": "2025-10-28 07:11:42.377000+00:00",
+          "worklogs": [
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-25 08:30:00+00:00",
+              "comment": "<p dir=\"auto\">مقدمه و دامنه و هدف تست بررسی شد و گزارش آن در kb قرار داده شد</p>\r\n"
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-26 17:13:00+00:00",
+              "comment": "<p dir=\"auto\">انواع سناریوهای تست برای تست سرویس ALSR از دید دیتا آنالیز نوشته شد و گزارش آن در kb قرار داده شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">مقدمه و دامنه و هدف تست بررسی شد و گزارش آن در kb قرار داده شد</p>\r\n",
+              "created": "2025-10-26 09:13:38.947000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">انواع سناریوهای تست برای تست سرویس ALSR از دید دیتا آنالیز نوشته شد و گزارش آن در kb قرار داده شد</p>\r\n",
+              "created": "2025-10-26 09:14:44.963000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 21600,
+          "total_time_spent_formatted": "6h"
+        },
+        {
+          "issue_key": "PLT-984",
+          "issue_summary": "As a data analyst, I want to test the ALSR service (version 3)",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18 07:38:13.957000+00:00",
+          "updated": "2025-10-28 10:10:00.667000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-979",
+          "issue_summary": "Design Test Scenarios for SCT Service — Software &Data Analysis Perspectives",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Saeed Samiei",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14 11:43:27.473000+00:00",
+          "updated": "2025-10-28 07:09:42.707000+00:00",
+          "worklogs": [
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-18 10:30:00+00:00",
+              "comment": "<p dir=\"auto\">چند سناریو&nbsp;Functional Test نوشته شد</p>\r\n"
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "5h",
+              "time_spent_seconds": 18000,
+              "started": "2025-10-19 06:35:00+00:00",
+              "comment": "<p dir=\"auto\">انواع تایپ سناریو از دید آنالیزی برای سرویس SCT نوشته شد و در kb قرار داده شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">چند سناریو&nbsp;Functional Test نوشته شد</p>\r\n",
+              "created": "2025-10-18 16:13:05.983000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">انواع تایپ سناریو از دید آنالیزی برای سرویس SCT نوشته شد و در kb قرار داده شد</p>\r\n",
+              "created": "2025-10-19 13:35:32.270000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Saeed Samiei",
+              "body": "<p dir=\"auto\">نوشتید تست های مدل محور&nbsp;<br>\r\nدقیق نیست ممکنه یه سری از نارسایی ها در لایه preprocess و post process ایجاد بشه.<br>\r\nبهتره بگید تست های&nbsp;محور سرویس هوش مصنوعی</p>\r\n",
+              "created": "2025-10-19 15:48:30.123000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Saeed Samiei",
+              "body": "<p dir=\"auto\">همونطوری که میدونید فاکتور مهم در تست ها قابلیت اجرای دوباره آنهاست. پس مهمه که این سناریو ها قابل تکرار باشن.<br>\r\nفایل هایی که باهاشون تست ها انجام شدن کجان؟ چطوری&nbsp; این سناریو ها رو دوباره میتونیم اجرا کنیم؟</p>\r\n",
+              "created": "2025-10-19 15:50:28.027000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mostafa Bazzaz",
+              "body": "<p dir=\"auto\">Where is the description?</p>\r\n",
+              "created": "2025-10-24 20:07:20.650000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "body": "<p dir=\"auto\">مواردی که آقای <a class=\"user-hover\" data-context=\"\" data-issue=\"19735\" data-mention=\"9cyaJmw4\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=samiei\" rel=\"samiei\" data-wiki=\"[~samiei]\">Saeed Samiei</a>&nbsp;در ریویو گفته بودند اصلاح شد</p>\r\n",
+              "created": "2025-10-26 17:27:05.007000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 28800,
+          "total_time_spent_formatted": "8h"
+        },
+        {
+          "issue_key": "PLT-978",
+          "issue_summary": "Understanding Data Analyst Responsibilities and Framework within QA Role",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Saeed Samiei",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14 11:42:21.097000+00:00",
+          "updated": "2025-10-27 12:16:22.743000+00:00",
+          "worklogs": [
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-14 09:24:00+00:00",
+              "comment": "<p dir=\"auto\">مطالعه و بررسی چارچوب ها و وظایف یک تحلیلگر داده در موقعیت شغلی QA انجام شد و گزارش آن در word نوشته و در جیرا آپلود شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">مطالعه و بررسی چارچوب ها و وظایف یک تحلیلگر داده در موقعیت شغلی QA انجام شد و گزارش آن در word نوشته و در جیرا آپلود شد</p>\r\n",
+              "created": "2025-10-15 09:18:28.267000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohammad baybordi",
+              "body": "<p dir=\"auto\">طبق جلسه‌ای که من با آقای سمیعی داشتم&nbsp;خیلی تاکید داشتن که هدفی که ما از تست داریم بررسی خروجی مدل با نیازمندی که از طرف کارفرما به ما داده&nbsp;می‌شود (و هنوز هم به صورت کامل اعلام نشده) بررسی شود نه استفاده‌ی کاربر.<br>\r\n<span style=\"direction:rtl; unicode-bidi:embed\"><span style=\"font-size:12pt\">برای مثال در بخش چهارچوب:&nbsp;</span></span><span style=\"direction:rtl; font-size:11pt; unicode-bidi:embed\"><span style=\"font-size:12pt\">کار کردن به عنوان </span><span dir=\"LTR\" style=\"font-size:12pt\">QA</span> <span style=\"font-size:12pt\">اما با نگاه تحلیلی و خروجی کار، <b>گزارش کیفیت مدل در شرایط واقعی استفاده‌ی کاربر</b></span></span><span style=\"direction:rtl; font-size:12pt; unicode-bidi:embed\">&nbsp;پیشنهاد میگردد با توجه به نیازمندی پروژه بازنویسی شود.</span></p>\r\n\r\n<p dir=\"auto\"><br>\r\nپیشنهاد می‌شود در این مورد با ایشون مشورت بفرمایید.</p>\r\n",
+              "created": "2025-10-27 04:53:22.313000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 10800,
+          "total_time_spent_formatted": "3h"
+        },
+        {
+          "issue_key": "PLT-977",
+          "issue_summary": "As a data analyst, I want to test the SCT service (version 2)",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Saeed Samiei",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14 11:40:04.063000+00:00",
+          "updated": "2025-10-28 10:11:54.633000+00:00",
+          "worklogs": [
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "5h",
+              "time_spent_seconds": 18000,
+              "started": "2025-10-20 06:08:00+00:00",
+              "comment": "<p dir=\"auto\">جمع آوری دیتای مناسب جهت تست سرویس در حالات مختلف</p>\r\n"
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-20 12:09:00+00:00",
+              "comment": "<p dir=\"auto\">تست سرویس روی برخی سناریوها</p>\r\n"
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "6h",
+              "time_spent_seconds": 21600,
+              "started": "2025-10-21 06:04:00+00:00",
+              "comment": "<p dir=\"auto\">انواع سناریوهای تست بر روی سرویس انجام شد و نتیجه ی تست ها به صورت گزارش در kb قرار داده شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">جمع آوری دیتای مناسب جهت تست سرویس در حالات مختلف</p>\r\n",
+              "created": "2025-10-20 14:08:59.707000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">تست سرویس روی برخی سناریوها</p>\r\n",
+              "created": "2025-10-20 14:09:32.760000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">انواع سناریوهای تست بر روی سرویس انجام شد و نتیجه ی تست ها به صورت گزارش در kb قرار داده شد</p>\r\n",
+              "created": "2025-10-22 13:05:34.390000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohammad baybordi",
+              "body": "<p dir=\"auto\">داکیومنت بسیاری خوبی طراحی شده به ویژه گزارشی که در مورد نقاط ضعف و قدرت سرویس SCT تهییه شده.<br>\r\nفقط توصیه می‌شود ریز تست‌هایی که انجام شده هم در داکیومنتی آورده شود تا در صورت نیاز تیم دیتا برای بازتولید این خطا و اثبات این نقاط قوت و ضعف استفاده شود.</p>\r\n",
+              "created": "2025-10-27 05:20:10.627000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "body": "<p dir=\"auto\">موردی که آقای <a class=\"user-hover\" data-context=\"\" data-issue=\"19733\" data-mention=\"AoNBTNXf\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=mohammad-h\" rel=\"mohammad-h\" data-wiki=\"[~mohammad-h]\">mohammad baybordi</a>&nbsp;فرموده بودند با آقای <a class=\"user-hover\" data-context=\"\" data-issue=\"19733\" data-mention=\"XGOog7kr\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=samiei\" rel=\"samiei\" data-wiki=\"[~samiei]\">Saeed Samiei</a>&nbsp;بررسی شد و در تسک های بعدی اعمال می گردد.</p>\r\n",
+              "created": "2025-10-28 10:11:36.167000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 46800,
+          "total_time_spent_formatted": "13h"
+        }
+      ],
+      "all_issues": [
+        {
+          "issue_key": "PLT-1053",
+          "issue_summary": "As a data analyst, I want to test the SCT service (version 3)",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Saeed Samiei",
+          "status": "To Do",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27T12:28:10.570000+00:00",
+          "updated": "2025-10-27T12:30:38.093000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1049",
+          "issue_summary": "Design Test Scenarios for ATS Service — Software &amp; Data Analysis Perspectives",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27T12:14:01.897000+00:00",
+          "updated": "2025-10-27T12:16:23.027000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-1048",
+          "issue_summary": "As a data analyst, I want to test the ATS service",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27T12:12:33.187000+00:00",
+          "updated": "2025-10-27T12:30:42.737000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-990",
+          "issue_summary": "QA Team Sync Meeting – SCT Service",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18T08:01:22.810000+00:00",
+          "updated": "2025-10-27T10:04:30.573000+00:00",
+          "worklogs": [
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "24m",
+              "time_spent_seconds": 1440,
+              "started": "2025-10-18T09:30:00+00:00",
+              "comment": "<p dir=\"auto\">حضور در جلسه انجام و تقسیم وظایف صورت گرفت</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">حضور در جلسه انجام و تقسیم وظایف صورت گرفت</p>\r\n",
+              "created": "2025-10-18T16:11:15.320000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 1440,
+          "total_time_spent_formatted": "24m"
+        },
+        {
+          "issue_key": "PLT-989",
+          "issue_summary": "QA Team Sync Meeting",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18T07:59:35.157000+00:00",
+          "updated": "2025-10-27T12:22:13.867000+00:00",
+          "worklogs": [],
+          "comments": [
+            {
+              "author": "Mostafa Bazzaz",
+              "body": "<p dir=\"auto\">Where is the description?</p>\r\n",
+              "created": "2025-10-24T20:24:46.513000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohammad baybordi",
+              "body": "<p dir=\"auto\">دو سه جلسه در این اسپرینت&nbsp;برای هماهنگی بیشتر تیم تضمین کیفیت انجام شد</p>\r\n",
+              "created": "2025-10-27T05:05:56.043000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-987",
+          "issue_summary": "Design Test Scenarios for ASR Service — Software &Data Analysis Perspectives",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18T07:54:12.737000+00:00",
+          "updated": "2025-10-28T07:12:43.547000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-986",
+          "issue_summary": "As a data analyst, I want to test the ASR service (version 3)",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18T07:53:27.233000+00:00",
+          "updated": "2025-10-28T07:12:43.553000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-985",
+          "issue_summary": "Design Test Scenarios for ALSR Service — Software &Data Analysis Perspectives",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18T07:46:46.143000+00:00",
+          "updated": "2025-10-28T07:11:42.377000+00:00",
+          "worklogs": [
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-25T08:30:00+00:00",
+              "comment": "<p dir=\"auto\">مقدمه و دامنه و هدف تست بررسی شد و گزارش آن در kb قرار داده شد</p>\r\n"
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-26T17:13:00+00:00",
+              "comment": "<p dir=\"auto\">انواع سناریوهای تست برای تست سرویس ALSR از دید دیتا آنالیز نوشته شد و گزارش آن در kb قرار داده شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">مقدمه و دامنه و هدف تست بررسی شد و گزارش آن در kb قرار داده شد</p>\r\n",
+              "created": "2025-10-26T09:13:38.947000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">انواع سناریوهای تست برای تست سرویس ALSR از دید دیتا آنالیز نوشته شد و گزارش آن در kb قرار داده شد</p>\r\n",
+              "created": "2025-10-26T09:14:44.963000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 21600,
+          "total_time_spent_formatted": "6h"
+        },
+        {
+          "issue_key": "PLT-984",
+          "issue_summary": "As a data analyst, I want to test the ALSR service (version 3)",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18T07:38:13.957000+00:00",
+          "updated": "2025-10-28T10:10:00.667000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "PLT-979",
+          "issue_summary": "Design Test Scenarios for SCT Service — Software &Data Analysis Perspectives",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Saeed Samiei",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14T11:43:27.473000+00:00",
+          "updated": "2025-10-28T07:09:42.707000+00:00",
+          "worklogs": [
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-18T10:30:00+00:00",
+              "comment": "<p dir=\"auto\">چند سناریو&nbsp;Functional Test نوشته شد</p>\r\n"
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "5h",
+              "time_spent_seconds": 18000,
+              "started": "2025-10-19T06:35:00+00:00",
+              "comment": "<p dir=\"auto\">انواع تایپ سناریو از دید آنالیزی برای سرویس SCT نوشته شد و در kb قرار داده شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">چند سناریو&nbsp;Functional Test نوشته شد</p>\r\n",
+              "created": "2025-10-18T16:13:05.983000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">انواع تایپ سناریو از دید آنالیزی برای سرویس SCT نوشته شد و در kb قرار داده شد</p>\r\n",
+              "created": "2025-10-19T13:35:32.270000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Saeed Samiei",
+              "body": "<p dir=\"auto\">نوشتید تست های مدل محور&nbsp;<br>\r\nدقیق نیست ممکنه یه سری از نارسایی ها در لایه preprocess و post process ایجاد بشه.<br>\r\nبهتره بگید تست های&nbsp;محور سرویس هوش مصنوعی</p>\r\n",
+              "created": "2025-10-19T15:48:30.123000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Saeed Samiei",
+              "body": "<p dir=\"auto\">همونطوری که میدونید فاکتور مهم در تست ها قابلیت اجرای دوباره آنهاست. پس مهمه که این سناریو ها قابل تکرار باشن.<br>\r\nفایل هایی که باهاشون تست ها انجام شدن کجان؟ چطوری&nbsp; این سناریو ها رو دوباره میتونیم اجرا کنیم؟</p>\r\n",
+              "created": "2025-10-19T15:50:28.027000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mostafa Bazzaz",
+              "body": "<p dir=\"auto\">Where is the description?</p>\r\n",
+              "created": "2025-10-24T20:07:20.650000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "body": "<p dir=\"auto\">مواردی که آقای <a class=\"user-hover\" data-context=\"\" data-issue=\"19735\" data-mention=\"9cyaJmw4\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=samiei\" rel=\"samiei\" data-wiki=\"[~samiei]\">Saeed Samiei</a>&nbsp;در ریویو گفته بودند اصلاح شد</p>\r\n",
+              "created": "2025-10-26T17:27:05.007000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 28800,
+          "total_time_spent_formatted": "8h"
+        },
+        {
+          "issue_key": "PLT-978",
+          "issue_summary": "Understanding Data Analyst Responsibilities and Framework within QA Role",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Saeed Samiei",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14T11:42:21.097000+00:00",
+          "updated": "2025-10-27T12:16:22.743000+00:00",
+          "worklogs": [
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-10-14T09:24:00+00:00",
+              "comment": "<p dir=\"auto\">مطالعه و بررسی چارچوب ها و وظایف یک تحلیلگر داده در موقعیت شغلی QA انجام شد و گزارش آن در word نوشته و در جیرا آپلود شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">مطالعه و بررسی چارچوب ها و وظایف یک تحلیلگر داده در موقعیت شغلی QA انجام شد و گزارش آن در word نوشته و در جیرا آپلود شد</p>\r\n",
+              "created": "2025-10-15T09:18:28.267000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohammad baybordi",
+              "body": "<p dir=\"auto\">طبق جلسه‌ای که من با آقای سمیعی داشتم&nbsp;خیلی تاکید داشتن که هدفی که ما از تست داریم بررسی خروجی مدل با نیازمندی که از طرف کارفرما به ما داده&nbsp;می‌شود (و هنوز هم به صورت کامل اعلام نشده) بررسی شود نه استفاده‌ی کاربر.<br>\r\n<span style=\"direction:rtl; unicode-bidi:embed\"><span style=\"font-size:12pt\">برای مثال در بخش چهارچوب:&nbsp;</span></span><span style=\"direction:rtl; font-size:11pt; unicode-bidi:embed\"><span style=\"font-size:12pt\">کار کردن به عنوان </span><span dir=\"LTR\" style=\"font-size:12pt\">QA</span> <span style=\"font-size:12pt\">اما با نگاه تحلیلی و خروجی کار، <b>گزارش کیفیت مدل در شرایط واقعی استفاده‌ی کاربر</b></span></span><span style=\"direction:rtl; font-size:12pt; unicode-bidi:embed\">&nbsp;پیشنهاد میگردد با توجه به نیازمندی پروژه بازنویسی شود.</span></p>\r\n\r\n<p dir=\"auto\"><br>\r\nپیشنهاد می‌شود در این مورد با ایشون مشورت بفرمایید.</p>\r\n",
+              "created": "2025-10-27T04:53:22.313000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 10800,
+          "total_time_spent_formatted": "3h"
+        },
+        {
+          "issue_key": "PLT-977",
+          "issue_summary": "As a data analyst, I want to test the SCT service (version 2)",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Saeed Samiei",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-14T11:40:04.063000+00:00",
+          "updated": "2025-10-28T10:11:54.633000+00:00",
+          "worklogs": [
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "5h",
+              "time_spent_seconds": 18000,
+              "started": "2025-10-20T06:08:00+00:00",
+              "comment": "<p dir=\"auto\">جمع آوری دیتای مناسب جهت تست سرویس در حالات مختلف</p>\r\n"
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-20T12:09:00+00:00",
+              "comment": "<p dir=\"auto\">تست سرویس روی برخی سناریوها</p>\r\n"
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "6h",
+              "time_spent_seconds": 21600,
+              "started": "2025-10-21T06:04:00+00:00",
+              "comment": "<p dir=\"auto\">انواع سناریوهای تست بر روی سرویس انجام شد و نتیجه ی تست ها به صورت گزارش در kb قرار داده شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">جمع آوری دیتای مناسب جهت تست سرویس در حالات مختلف</p>\r\n",
+              "created": "2025-10-20T14:08:59.707000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">تست سرویس روی برخی سناریوها</p>\r\n",
+              "created": "2025-10-20T14:09:32.760000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">انواع سناریوهای تست بر روی سرویس انجام شد و نتیجه ی تست ها به صورت گزارش در kb قرار داده شد</p>\r\n",
+              "created": "2025-10-22T13:05:34.390000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohammad baybordi",
+              "body": "<p dir=\"auto\">داکیومنت بسیاری خوبی طراحی شده به ویژه گزارشی که در مورد نقاط ضعف و قدرت سرویس SCT تهییه شده.<br>\r\nفقط توصیه می‌شود ریز تست‌هایی که انجام شده هم در داکیومنتی آورده شود تا در صورت نیاز تیم دیتا برای بازتولید این خطا و اثبات این نقاط قوت و ضعف استفاده شود.</p>\r\n",
+              "created": "2025-10-27T05:20:10.627000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "body": "<p dir=\"auto\">موردی که آقای <a class=\"user-hover\" data-context=\"\" data-issue=\"19733\" data-mention=\"AoNBTNXf\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=mohammad-h\" rel=\"mohammad-h\" data-wiki=\"[~mohammad-h]\">mohammad baybordi</a>&nbsp;فرموده بودند با آقای <a class=\"user-hover\" data-context=\"\" data-issue=\"19733\" data-mention=\"XGOog7kr\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=samiei\" rel=\"samiei\" data-wiki=\"[~samiei]\">Saeed Samiei</a>&nbsp;بررسی شد و در تسک های بعدی اعمال می گردد.</p>\r\n",
+              "created": "2025-10-28T10:11:36.167000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 46800,
+          "total_time_spent_formatted": "13h"
+        }
+      ],
+      "overall_quality_score": 90.0,
+      "total_time_spent": 109440,
+      "total_time_spent_formatted": "30h 24m"
+    }
+  ]
+}

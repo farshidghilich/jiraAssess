@@ -1,0 +1,167 @@
+{
+  "metadata": {
+    "timestamp": "20251103_110907",
+    "project": "DS",
+    "sprint": "50280",
+    "user": "Parisa Absavaran",
+    "total_issues": 5,
+    "issues_with_problems": 0
+  },
+  "user_reports": [
+    {
+      "username": "Parisa Absavaran",
+      "email": null,
+      "total_issues": 5,
+      "issues_with_problems": 0,
+      "quality_issues": [],
+      "all_issues": [
+        {
+          "issue_key": "DS-1004",
+          "issue_summary": "Backlog Grooming- Absavaran",
+          "assignee": "Parisa Absavaran",
+          "reporter": "Parisa Absavaran",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": true,
+          "missing_fields": [],
+          "quality_score": 100.0,
+          "issues_found": [],
+          "created": "2025-11-02T10:45:06.087000+00:00",
+          "updated": "2025-11-02T10:45:06.087000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "DS-1003",
+          "issue_summary": "Daily study - Sprint 43",
+          "assignee": "Parisa Absavaran",
+          "reporter": "Parisa Absavaran",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": true,
+          "missing_fields": [],
+          "quality_score": 100.0,
+          "issues_found": [],
+          "created": "2025-11-02T10:42:33.050000+00:00",
+          "updated": "2025-11-02T10:43:16.923000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "DS-985",
+          "issue_summary": "Preparing PowerPoint to present ASR customization capabilities",
+          "assignee": "Parisa Absavaran",
+          "reporter": "Arefeh Khaleghi",
+          "status": "To Do",
+          "priority": "Low",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": true,
+          "missing_fields": [],
+          "quality_score": 100.0,
+          "issues_found": [],
+          "created": "2025-10-20T10:11:31.500000+00:00",
+          "updated": "2025-11-03T07:38:50.037000+00:00",
+          "worklogs": [],
+          "comments": [
+            {
+              "author": "Mostafa Bazzaz",
+              "body": "<p dir=\"auto\">Where is the description?</p>\r\n",
+              "created": "2025-10-24T20:02:04.563000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "DS-979",
+          "issue_summary": "Split - As Sajjad data scientist, I want to read the model analysis for SSE model so that I can understand where the model performs well and where it has weaknesses",
+          "assignee": "Parisa Absavaran",
+          "reporter": "Parisa Absavaran",
+          "status": "To Do",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": true,
+          "missing_fields": [],
+          "quality_score": 100.0,
+          "issues_found": [],
+          "created": "2025-10-19T11:52:15.110000+00:00",
+          "updated": "2025-11-03T04:55:16.743000+00:00",
+          "worklogs": [],
+          "comments": [
+            {
+              "author": "MRM",
+              "body": "<p dir=\"auto\">The story point is given to this task in backlog grooming.</p>\r\n",
+              "created": "2025-10-25T07:14:07.977000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "The linked issue - DS-906 has been resolved",
+              "created": "2025-11-02T11:35:43.353000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "The linked issue - DS-980 has been resolved",
+              "created": "2025-11-02T11:37:54.327000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "The linked issue - DS-980 has been resolved",
+              "created": "2025-11-03T04:50:50.723000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "The linked issue - DS-906 has been resolved",
+              "created": "2025-11-03T04:55:16.743000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "DS-818",
+          "issue_summary": "As Sajjad data scientist, I want to read the model analysis report for ATS model so that I can understand where the model performs well and where it has weaknesses",
+          "assignee": "Parisa Absavaran",
+          "reporter": "Parisa Absavaran",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": true,
+          "missing_fields": [],
+          "quality_score": 100.0,
+          "issues_found": [],
+          "created": "2025-08-30T08:18:23.263000+00:00",
+          "updated": "2025-11-02T11:08:51.097000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        }
+      ],
+      "overall_quality_score": 100.0,
+      "total_time_spent": 0,
+      "total_time_spent_formatted": "0m"
+    }
+  ]
+}

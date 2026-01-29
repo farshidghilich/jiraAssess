@@ -2,6 +2,7 @@ version: "3.8"
 
 services:
   jira-quality-checker:
+    image: jiraassess-jira-quality-checker
     build: .
     ports:
       - "8000:8000"

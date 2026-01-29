@@ -1,0 +1,1296 @@
+{
+  "metadata": {
+    "timestamp": "20260128_082526",
+    "project": "DS",
+    "sprint": "50292",
+    "user": "MRM",
+    "total_issues": 15,
+    "issues_with_problems": 4
+  },
+  "user_reports": [
+    {
+      "username": "MRM",
+      "email": null,
+      "total_issues": 15,
+      "issues_with_problems": 4,
+      "quality_issues": [
+        {
+          "issue_key": "DS-1246",
+          "issue_summary": "Setup local LLM",
+          "assignee": "MRM",
+          "reporter": "MRM",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 60.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-24 05:48:47.500000+00:00",
+          "updated": "2026-01-28 07:43:22.833000+00:00",
+          "worklogs": [
+            {
+              "author": "MRM",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2026-01-20 05:48:00+00:00",
+              "comment": "<p dir=\"auto\">اجرای مدل‌های جدید برروی سرور L40s</p>\r\n"
+            },
+            {
+              "author": "MRM",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2026-01-26 07:43:00+00:00",
+              "comment": "ستاپ مدل gpt-oss:120b"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\n<p dir=\"auto\">اجرای مدل‌های جدید برروی سرور L40s</p>\r\n",
+              "created": "2026-01-24 05:49:31.900000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\nستاپ مدل gpt-oss:120b",
+              "created": "2026-01-28 07:43:22.833000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 21600,
+          "total_time_spent_formatted": "6h"
+        },
+        {
+          "issue_key": "DS-1225",
+          "issue_summary": "Write model report for FRE",
+          "assignee": "MRM",
+          "reporter": "MRM",
+          "status": "In Review",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-29 11:10:34.297000+00:00",
+          "updated": "2026-01-26 10:23:19.073000+00:00",
+          "worklogs": [
+            {
+              "author": "MRM",
+              "time_spent": "5h",
+              "time_spent_seconds": 18000,
+              "started": "2026-01-20 12:09:00+00:00",
+              "comment": "<p dir=\"auto\">متن اولیه گزارش مدل آماده شده است.</p>\r\n\r\n<p dir=\"auto\">در مرحله بعدی به نگارش، افزودن تصویر و جدول ها پرداخته خواهد شد.</p>\r\n"
+            },
+            {
+              "author": "MRM",
+              "time_spent": "5h",
+              "time_spent_seconds": 18000,
+              "started": "2026-01-21 05:44:00+00:00",
+              "comment": "<p dir=\"auto\">تکمیل کلیت گزارش و اضافه کردن جداول.</p>\r\n\r\n<p dir=\"auto\">نمودارها و جدول‌های مربوط به سناریوهای تست مانده است.</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\n<p dir=\"auto\">متن اولیه گزارش مدل آماده شده است.</p>\r\n\r\n<p dir=\"auto\">در مرحله بعدی به نگارش، افزودن تصویر و جدول ها پرداخته خواهد شد.</p>\r\n",
+              "created": "2026-01-20 12:10:55.570000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\n<p dir=\"auto\">تکمیل کلیت گزارش و اضافه کردن جداول.</p>\r\n\r\n<p dir=\"auto\">نمودارها و جدول‌های مربوط به سناریوهای تست مانده است.</p>\r\n",
+              "created": "2026-01-24 05:45:51.917000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Arefeh Khaleghi",
+              "body": "<p dir=\"auto\">داکیومنت ریویو شد و کامنت ها در مترموست ارسال شد</p>\r\n",
+              "created": "2026-01-26 10:23:19.073000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 36000,
+          "total_time_spent_formatted": "10h"
+        },
+        {
+          "issue_key": "DS-1218",
+          "issue_summary": "Update Vision Services Model Reports",
+          "assignee": "MRM",
+          "reporter": "MRM",
+          "status": "In Progress",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-29 10:53:40.983000+00:00",
+          "updated": "2026-01-28 07:42:34.007000+00:00",
+          "worklogs": [
+            {
+              "author": "MRM",
+              "time_spent": "5h",
+              "time_spent_seconds": 18000,
+              "started": "2026-01-26 09:06:00+00:00",
+              "comment": "<p dir=\"auto\">اصلاح برخی از اصلاحات مطرح شده توسط ناظرین.</p>\r\n"
+            },
+            {
+              "author": "MRM",
+              "time_spent": "5h",
+              "time_spent_seconds": 18000,
+              "started": "2026-01-27 07:41:00+00:00",
+              "comment": "آپدیت کلی تمامی ماژول‌ها.\n\nتغییرات مربوط به نمودارها و بهبود مراجع مرحله بعدی کار است"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\n<p dir=\"auto\">آپدیت فایل‌ها با توجه به کامنت‌های گذاشته شده توسط <a class=\"user-hover\" data-context=\"\" data-issue=\"20355\" data-mention=\"zIlAAI5L\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=m.farahani\" rel=\"m.farahani\" data-wiki=\"[~m.farahani]\">Mohammad Farahani</a>&nbsp;</p>\r\n",
+              "created": "2026-01-04 09:38:41.003000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\n<p dir=\"auto\">آپدیت فایل‌ها با توجه به کامنت‌های گذاشته شده توسط <a class=\"user-hover\" data-context=\"\" data-issue=\"20355\" data-mention=\"zIlAAI5L\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=m.farahani\" rel=\"m.farahani\" data-wiki=\"[~m.farahani]\">Mohammad Farahani</a>&nbsp;</p>\r\n",
+              "created": "2026-01-04 10:18:31.593000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\n<p dir=\"auto\">اصلاح برخی از اصلاحات مطرح شده توسط ناظرین.</p>\r\n",
+              "created": "2026-01-27 09:07:35.203000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\nآپدیت کلی تمامی ماژول‌ها.\n\nتغییرات مربوط به نمودارها و بهبود مراجع مرحله بعدی کار است",
+              "created": "2026-01-28 07:42:34.007000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 36000,
+          "total_time_spent_formatted": "10h"
+        },
+        {
+          "issue_key": "DS-1161",
+          "issue_summary": "Updating README.md in AI Modules",
+          "assignee": "MRM",
+          "reporter": "Mohammad Farahani",
+          "status": "In Review",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 60.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-06 07:46:17.880000+00:00",
+          "updated": "2026-01-19 11:41:13.310000+00:00",
+          "worklogs": [
+            {
+              "author": "MRM",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-12-27 20:53:00+00:00",
+              "comment": "<p dir=\"auto\">آپدیت فایل readme مربوط به پروژه‌های زیر:<br>\r\nFDE, FEE, LPR, NSFW</p>\r\n"
+            },
+            {
+              "author": "MRM",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2026-01-04 10:18:00+00:00",
+              "comment": "<p dir=\"auto\">آپدیت فایل‌ها با توجه به کامنت‌های گذاشته شده توسط <a class=\"user-hover\" data-context=\"\" data-issue=\"null\" data-mention=\"C9PK6iDq\" data-wiki=\"[~m.farahani]\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=m.farahani\" rel=\"m.farahani\">Mohammad Farahani</a>&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\n<p dir=\"auto\">آپدیت فایل readme مربوط به پروژه‌های زیر:<br>\r\nFDE, FEE, LPR, NSFW</p>\r\n",
+              "created": "2025-12-28 20:54:47.007000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mohammad Farahani",
+              "body": "<p dir=\"auto\">ماژول FDE بررسی شد و نکاتی در کامنت مطرح شد:</p>\r\n\r\n<div style=\"direction:ltr\"><a href=\"https://gitlab.bz91.ir/ai/CV/fde/FDE_module/-/merge_requests/65#note_26508\" style=\"font-size: 10.5pt; letter-spacing: 0px;\">https://gitlab.bz91.ir/ai/CV/fde/FDE_module/-/merge_requests/65#note_26508</a><span style=\"font-size:10.5pt; letter-spacing:0px\">&nbsp;</span></div>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-12-30 12:39:19.833000+00:00",
+              "updated": "2025-12-30 12:39:34.963000+00:00"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "body": "<p dir=\"auto\">ماژول FEE بررسی شد و نکاتی در کامنت مطرح شد:</p>\r\n\r\n<p dir=\"auto\">&nbsp;\r\n</p><div style=\"direction:ltr\"><a href=\"https://gitlab.bz91.ir/ai/CV/fee/fee_module/-/merge_requests/63#note_26509\" style=\"font-size: 10.5pt; letter-spacing: 0px;\">https://gitlab.bz91.ir/ai/CV/fee/fee_module/-/merge_requests/63#note_26509</a><span style=\"font-size:10.5pt; letter-spacing:0px\">&nbsp;</span></div>\r\n<p></p>\r\n",
+              "created": "2025-12-30 12:44:50.593000+00:00",
+              "updated": "2025-12-30 12:44:55.737000+00:00"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "body": "<p dir=\"auto\">ماژول LPR بررسی شد و نکاتی در کامنت مطرح شد:</p>\r\n\r\n<p dir=\"auto\">&nbsp;\r\n</p><div style=\"direction:ltr\"><a href=\"https://gitlab.bz91.ir/ai/CV/lpr/lpr-module/-/merge_requests/32#note_26512\" style=\"font-size: 10.5pt; letter-spacing: 0px;\">https://gitlab.bz91.ir/ai/CV/lpr/lpr-module/-/merge_requests/32#note_26512</a><span style=\"font-size:10.5pt; letter-spacing:0px\">&nbsp;</span></div>\r\n<p></p>\r\n",
+              "created": "2025-12-30 12:51:26.917000+00:00",
+              "updated": "2025-12-30 12:51:31.767000+00:00"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "body": "<p dir=\"auto\">ماژول NSFW بررسی شد و نکاتی در کامنت مطرح شد:</p>\r\n\r\n<p dir=\"auto\">&nbsp;\r\n</p><div style=\"direction:ltr\"><a href=\"https://gitlab.bz91.ir/ai/CV/nsfw/NSFW-module/-/merge_requests/60#note_26514\" style=\"font-size: 10.5pt; letter-spacing: 0px;\">https://gitlab.bz91.ir/ai/CV/nsfw/NSFW-module/-/merge_requests/60#note_26514</a><span style=\"font-size:10.5pt; letter-spacing:0px\">&nbsp;</span></div>\r\n<p></p>\r\n",
+              "created": "2025-12-30 12:59:53.927000+00:00",
+              "updated": "2025-12-30 12:59:59.127000+00:00"
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\n<p dir=\"auto\">آپدیت فایل‌ها با توجه به کامنت‌های گذاشته شده توسط <a class=\"user-hover\" data-context=\"\" data-issue=\"null\" data-mention=\"C9PK6iDq\" data-wiki=\"[~m.farahani]\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=m.farahani\" rel=\"m.farahani\">Mohammad Farahani</a>&nbsp;</p>\r\n",
+              "created": "2026-01-04 10:18:14.067000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mohammad Farahani",
+              "body": "<p dir=\"auto\">فایل های README مجددا بررسی شدند و تایید شدند</p>\r\n",
+              "created": "2026-01-06 10:01:12.697000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 14400,
+          "total_time_spent_formatted": "4h"
+        }
+      ],
+      "all_issues": [
+        {
+          "issue_key": "DS-1246",
+          "issue_summary": "Setup local LLM",
+          "assignee": "MRM",
+          "reporter": "MRM",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 60.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-24T05:48:47.500000+00:00",
+          "updated": "2026-01-28T07:43:22.833000+00:00",
+          "worklogs": [
+            {
+              "author": "MRM",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2026-01-20T05:48:00+00:00",
+              "comment": "<p dir=\"auto\">اجرای مدل‌های جدید برروی سرور L40s</p>\r\n"
+            },
+            {
+              "author": "MRM",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2026-01-26T07:43:00+00:00",
+              "comment": "ستاپ مدل gpt-oss:120b"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\n<p dir=\"auto\">اجرای مدل‌های جدید برروی سرور L40s</p>\r\n",
+              "created": "2026-01-24T05:49:31.900000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\nستاپ مدل gpt-oss:120b",
+              "created": "2026-01-28T07:43:22.833000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 21600,
+          "total_time_spent_formatted": "6h"
+        },
+        {
+          "issue_key": "DS-1234",
+          "issue_summary": "Review Tasks and Codes - Spring 48",
+          "assignee": "MRM",
+          "reporter": "MRM",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": true,
+          "missing_fields": [],
+          "quality_score": 100.0,
+          "issues_found": [],
+          "created": "2026-01-18T11:03:16.060000+00:00",
+          "updated": "2026-01-24T05:47:14.300000+00:00",
+          "worklogs": [
+            {
+              "author": "MRM",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2026-01-21T05:46:00+00:00",
+              "comment": "<p dir=\"auto\">بررسی کدهای مربوط به تسک&nbsp;DS-1060</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "The linked issue - DS-1221 has been resolved",
+              "created": "2026-01-18T11:03:20.787000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\n<p dir=\"auto\">بررسی کدهای مربوط به تسک&nbsp;DS-1060</p>\r\n",
+              "created": "2026-01-24T05:46:53.760000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\n<p dir=\"auto\">بررسی کدهای مربوط به تسک&nbsp;DS-1060</p>\r\n",
+              "created": "2026-01-24T05:47:14.300000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 3600,
+          "total_time_spent_formatted": "1h"
+        },
+        {
+          "issue_key": "DS-1233",
+          "issue_summary": "Personal Study - Sprint 48",
+          "assignee": "MRM",
+          "reporter": "MRM",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": true,
+          "missing_fields": [],
+          "quality_score": 100.0,
+          "issues_found": [],
+          "created": "2026-01-18T11:01:32.007000+00:00",
+          "updated": "2026-01-19T11:49:48.380000+00:00",
+          "worklogs": [],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "The linked issue - DS-1224 has been resolved",
+              "created": "2026-01-18T11:02:51.497000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "DS-1232",
+          "issue_summary": "Backlog Grooming - Sprint 48",
+          "assignee": "MRM",
+          "reporter": "MRM",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": true,
+          "missing_fields": [],
+          "quality_score": 100.0,
+          "issues_found": [],
+          "created": "2026-01-18T11:01:15.893000+00:00",
+          "updated": "2026-01-19T11:49:48.307000+00:00",
+          "worklogs": [],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "The linked issue - DS-1222 has been resolved",
+              "created": "2026-01-18T11:02:43.127000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "DS-1227",
+          "issue_summary": "Implement a client for SSS",
+          "assignee": "MRM",
+          "reporter": "MRM",
+          "status": "In Review",
+          "priority": "Highest",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": true,
+          "missing_fields": [],
+          "quality_score": 100.0,
+          "issues_found": [],
+          "created": "2026-01-04T08:42:07.360000+00:00",
+          "updated": "2026-01-06T16:11:25.243000+00:00",
+          "worklogs": [
+            {
+              "author": "MRM",
+              "time_spent": "5h",
+              "time_spent_seconds": 18000,
+              "started": "2025-12-31T08:42:00+00:00",
+              "comment": "<p dir=\"auto\">پیاده سازی کلاینت میلواس در SSS</p>\r\n\r\n<p dir=\"auto\">این کلاینت از search و insert پشتیبانی میکند</p>\r\n"
+            },
+            {
+              "author": "MRM",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2026-01-06T16:10:00+00:00",
+              "comment": "<p dir=\"auto\">نوشتن کلاینت برای SSS که با استفاده از API به آن متصل شود.</p>\r\n\r\n<p dir=\"auto\">فایل ریدمی نیز آپدیت شد.</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\n<p dir=\"auto\">پیاده سازی کلاینت میلواس در SSS</p>\r\n\r\n<p dir=\"auto\">این کلاینت از search و insert پشتیبانی میکند</p>\r\n",
+              "created": "2026-01-04T08:43:58.517000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\n<p dir=\"auto\">پیاده سازی کلاینت میلواس در SSS</p>\r\n\r\n<p dir=\"auto\">این کلاینت از search و insert پشتیبانی میکند</p>\r\n",
+              "created": "2026-01-04T17:32:30.087000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\n<p dir=\"auto\">نوشتن کلاینت برای SSS که با استفاده از API به آن متصل شود.</p>\r\n\r\n<p dir=\"auto\">فایل ریدمی نیز آپدیت شد.</p>\r\n",
+              "created": "2026-01-06T16:11:22.887000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 32400,
+          "total_time_spent_formatted": "9h"
+        },
+        {
+          "issue_key": "DS-1225",
+          "issue_summary": "Write model report for FRE",
+          "assignee": "MRM",
+          "reporter": "MRM",
+          "status": "In Review",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-29T11:10:34.297000+00:00",
+          "updated": "2026-01-26T10:23:19.073000+00:00",
+          "worklogs": [
+            {
+              "author": "MRM",
+              "time_spent": "5h",
+              "time_spent_seconds": 18000,
+              "started": "2026-01-20T12:09:00+00:00",
+              "comment": "<p dir=\"auto\">متن اولیه گزارش مدل آماده شده است.</p>\r\n\r\n<p dir=\"auto\">در مرحله بعدی به نگارش، افزودن تصویر و جدول ها پرداخته خواهد شد.</p>\r\n"
+            },
+            {
+              "author": "MRM",
+              "time_spent": "5h",
+              "time_spent_seconds": 18000,
+              "started": "2026-01-21T05:44:00+00:00",
+              "comment": "<p dir=\"auto\">تکمیل کلیت گزارش و اضافه کردن جداول.</p>\r\n\r\n<p dir=\"auto\">نمودارها و جدول‌های مربوط به سناریوهای تست مانده است.</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\n<p dir=\"auto\">متن اولیه گزارش مدل آماده شده است.</p>\r\n\r\n<p dir=\"auto\">در مرحله بعدی به نگارش، افزودن تصویر و جدول ها پرداخته خواهد شد.</p>\r\n",
+              "created": "2026-01-20T12:10:55.570000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\n<p dir=\"auto\">تکمیل کلیت گزارش و اضافه کردن جداول.</p>\r\n\r\n<p dir=\"auto\">نمودارها و جدول‌های مربوط به سناریوهای تست مانده است.</p>\r\n",
+              "created": "2026-01-24T05:45:51.917000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Arefeh Khaleghi",
+              "body": "<p dir=\"auto\">داکیومنت ریویو شد و کامنت ها در مترموست ارسال شد</p>\r\n",
+              "created": "2026-01-26T10:23:19.073000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 36000,
+          "total_time_spent_formatted": "10h"
+        },
+        {
+          "issue_key": "DS-1218",
+          "issue_summary": "Update Vision Services Model Reports",
+          "assignee": "MRM",
+          "reporter": "MRM",
+          "status": "In Progress",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-29T10:53:40.983000+00:00",
+          "updated": "2026-01-28T07:42:34.007000+00:00",
+          "worklogs": [
+            {
+              "author": "MRM",
+              "time_spent": "5h",
+              "time_spent_seconds": 18000,
+              "started": "2026-01-26T09:06:00+00:00",
+              "comment": "<p dir=\"auto\">اصلاح برخی از اصلاحات مطرح شده توسط ناظرین.</p>\r\n"
+            },
+            {
+              "author": "MRM",
+              "time_spent": "5h",
+              "time_spent_seconds": 18000,
+              "started": "2026-01-27T07:41:00+00:00",
+              "comment": "آپدیت کلی تمامی ماژول‌ها.\n\nتغییرات مربوط به نمودارها و بهبود مراجع مرحله بعدی کار است"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\n<p dir=\"auto\">آپدیت فایل‌ها با توجه به کامنت‌های گذاشته شده توسط <a class=\"user-hover\" data-context=\"\" data-issue=\"20355\" data-mention=\"zIlAAI5L\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=m.farahani\" rel=\"m.farahani\" data-wiki=\"[~m.farahani]\">Mohammad Farahani</a>&nbsp;</p>\r\n",
+              "created": "2026-01-04T09:38:41.003000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\n<p dir=\"auto\">آپدیت فایل‌ها با توجه به کامنت‌های گذاشته شده توسط <a class=\"user-hover\" data-context=\"\" data-issue=\"20355\" data-mention=\"zIlAAI5L\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=m.farahani\" rel=\"m.farahani\" data-wiki=\"[~m.farahani]\">Mohammad Farahani</a>&nbsp;</p>\r\n",
+              "created": "2026-01-04T10:18:31.593000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\n<p dir=\"auto\">اصلاح برخی از اصلاحات مطرح شده توسط ناظرین.</p>\r\n",
+              "created": "2026-01-27T09:07:35.203000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\nآپدیت کلی تمامی ماژول‌ها.\n\nتغییرات مربوط به نمودارها و بهبود مراجع مرحله بعدی کار است",
+              "created": "2026-01-28T07:42:34.007000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 36000,
+          "total_time_spent_formatted": "10h"
+        },
+        {
+          "issue_key": "DS-1161",
+          "issue_summary": "Updating README.md in AI Modules",
+          "assignee": "MRM",
+          "reporter": "Mohammad Farahani",
+          "status": "In Review",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": false,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Definition of Done",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 60.0,
+          "issues_found": [
+            "Definition of Done (DoD) is not specified",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-06T07:46:17.880000+00:00",
+          "updated": "2026-01-19T11:41:13.310000+00:00",
+          "worklogs": [
+            {
+              "author": "MRM",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-12-27T20:53:00+00:00",
+              "comment": "<p dir=\"auto\">آپدیت فایل readme مربوط به پروژه‌های زیر:<br>\r\nFDE, FEE, LPR, NSFW</p>\r\n"
+            },
+            {
+              "author": "MRM",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2026-01-04T10:18:00+00:00",
+              "comment": "<p dir=\"auto\">آپدیت فایل‌ها با توجه به کامنت‌های گذاشته شده توسط <a class=\"user-hover\" data-context=\"\" data-issue=\"null\" data-mention=\"C9PK6iDq\" data-wiki=\"[~m.farahani]\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=m.farahani\" rel=\"m.farahani\">Mohammad Farahani</a>&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\n<p dir=\"auto\">آپدیت فایل readme مربوط به پروژه‌های زیر:<br>\r\nFDE, FEE, LPR, NSFW</p>\r\n",
+              "created": "2025-12-28T20:54:47.007000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mohammad Farahani",
+              "body": "<p dir=\"auto\">ماژول FDE بررسی شد و نکاتی در کامنت مطرح شد:</p>\r\n\r\n<div style=\"direction:ltr\"><a href=\"https://gitlab.bz91.ir/ai/CV/fde/FDE_module/-/merge_requests/65#note_26508\" style=\"font-size: 10.5pt; letter-spacing: 0px;\">https://gitlab.bz91.ir/ai/CV/fde/FDE_module/-/merge_requests/65#note_26508</a><span style=\"font-size:10.5pt; letter-spacing:0px\">&nbsp;</span></div>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-12-30T12:39:19.833000+00:00",
+              "updated": "2025-12-30T12:39:34.963000+00:00"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "body": "<p dir=\"auto\">ماژول FEE بررسی شد و نکاتی در کامنت مطرح شد:</p>\r\n\r\n<p dir=\"auto\">&nbsp;\r\n</p><div style=\"direction:ltr\"><a href=\"https://gitlab.bz91.ir/ai/CV/fee/fee_module/-/merge_requests/63#note_26509\" style=\"font-size: 10.5pt; letter-spacing: 0px;\">https://gitlab.bz91.ir/ai/CV/fee/fee_module/-/merge_requests/63#note_26509</a><span style=\"font-size:10.5pt; letter-spacing:0px\">&nbsp;</span></div>\r\n<p></p>\r\n",
+              "created": "2025-12-30T12:44:50.593000+00:00",
+              "updated": "2025-12-30T12:44:55.737000+00:00"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "body": "<p dir=\"auto\">ماژول LPR بررسی شد و نکاتی در کامنت مطرح شد:</p>\r\n\r\n<p dir=\"auto\">&nbsp;\r\n</p><div style=\"direction:ltr\"><a href=\"https://gitlab.bz91.ir/ai/CV/lpr/lpr-module/-/merge_requests/32#note_26512\" style=\"font-size: 10.5pt; letter-spacing: 0px;\">https://gitlab.bz91.ir/ai/CV/lpr/lpr-module/-/merge_requests/32#note_26512</a><span style=\"font-size:10.5pt; letter-spacing:0px\">&nbsp;</span></div>\r\n<p></p>\r\n",
+              "created": "2025-12-30T12:51:26.917000+00:00",
+              "updated": "2025-12-30T12:51:31.767000+00:00"
+            },
+            {
+              "author": "Mohammad Farahani",
+              "body": "<p dir=\"auto\">ماژول NSFW بررسی شد و نکاتی در کامنت مطرح شد:</p>\r\n\r\n<p dir=\"auto\">&nbsp;\r\n</p><div style=\"direction:ltr\"><a href=\"https://gitlab.bz91.ir/ai/CV/nsfw/NSFW-module/-/merge_requests/60#note_26514\" style=\"font-size: 10.5pt; letter-spacing: 0px;\">https://gitlab.bz91.ir/ai/CV/nsfw/NSFW-module/-/merge_requests/60#note_26514</a><span style=\"font-size:10.5pt; letter-spacing:0px\">&nbsp;</span></div>\r\n<p></p>\r\n",
+              "created": "2025-12-30T12:59:53.927000+00:00",
+              "updated": "2025-12-30T12:59:59.127000+00:00"
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\n<p dir=\"auto\">آپدیت فایل‌ها با توجه به کامنت‌های گذاشته شده توسط <a class=\"user-hover\" data-context=\"\" data-issue=\"null\" data-mention=\"C9PK6iDq\" data-wiki=\"[~m.farahani]\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=m.farahani\" rel=\"m.farahani\">Mohammad Farahani</a>&nbsp;</p>\r\n",
+              "created": "2026-01-04T10:18:14.067000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mohammad Farahani",
+              "body": "<p dir=\"auto\">فایل های README مجددا بررسی شدند و تایید شدند</p>\r\n",
+              "created": "2026-01-06T10:01:12.697000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 14400,
+          "total_time_spent_formatted": "4h"
+        },
+        {
+          "issue_key": "DS-1160",
+          "issue_summary": "Attend meeting about LPR dataset document",
+          "assignee": "MRM",
+          "reporter": "MRM",
+          "status": "Done",
+          "priority": "Very High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": true,
+          "missing_fields": [],
+          "quality_score": 100.0,
+          "issues_found": [],
+          "created": "2025-12-06T06:28:35.523000+00:00",
+          "updated": "2026-01-25T05:45:10.303000+00:00",
+          "worklogs": [
+            {
+              "author": "MRM",
+              "time_spent": "30m",
+              "time_spent_seconds": 1800,
+              "started": "2025-12-03T06:29:00+00:00",
+              "comment": "<p dir=\"auto\">برگزاری جلسه درمورد موارد مورد نیاز برای نوشتن گزارش دیتاست LPR</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\n<p dir=\"auto\">برگزاری جلسه درمورد موارد مورد نیاز برای نوشتن گزارش دیتاست LPR</p>\r\n",
+              "created": "2025-12-06T06:29:37.273000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Payam Saemi",
+              "body": "<p dir=\"auto\">جلسه برگزار شد.</p>\r\n",
+              "created": "2026-01-25T05:45:10.303000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 1800,
+          "total_time_spent_formatted": "30m"
+        },
+        {
+          "issue_key": "DS-1138",
+          "issue_summary": "One on One meeting with PM",
+          "assignee": "MRM",
+          "reporter": "MRM",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": true,
+          "missing_fields": [],
+          "quality_score": 100.0,
+          "issues_found": [],
+          "created": "2025-12-01T07:15:58.827000+00:00",
+          "updated": "2026-01-25T09:52:49.227000+00:00",
+          "worklogs": [
+            {
+              "author": "MRM",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-07T12:44:00+00:00",
+              "comment": "<p dir=\"auto\">شرکت در جلسه با دکتر بزاز</p>\r\n"
+            },
+            {
+              "author": "MRM",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2026-01-24T09:52:00+00:00",
+              "comment": "<p dir=\"auto\">شرکت در جلسه با دکتر</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\n<p dir=\"auto\">شرکت در جلسه با دکتر بزاز</p>\r\n",
+              "created": "2025-12-07T12:44:47.087000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mostafa Bazzaz",
+              "body": "<p dir=\"auto\">بسیار مزخرف</p>\r\n",
+              "created": "2025-12-15T06:38:21.773000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\n<p dir=\"auto\">شرکت در جلسه با دکتر</p>\r\n",
+              "created": "2026-01-25T09:52:47.130000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 14400,
+          "total_time_spent_formatted": "4h"
+        },
+        {
+          "issue_key": "DS-1133",
+          "issue_summary": "Implement a code to benchmark AI Modules",
+          "assignee": "MRM",
+          "reporter": "MRM",
+          "status": "In Review",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": true,
+          "missing_fields": [],
+          "quality_score": 100.0,
+          "issues_found": [],
+          "created": "2025-12-01T05:19:47.770000+00:00",
+          "updated": "2026-01-27T06:13:10.593000+00:00",
+          "worklogs": [
+            {
+              "author": "MRM",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-11-30T05:19:00+00:00",
+              "comment": "<p dir=\"auto\">پیاده‌سازی اولیه کد</p>\r\n"
+            },
+            {
+              "author": "MRM",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-02T07:04:00+00:00",
+              "comment": "<p dir=\"auto\">Attend a series of meetings with <a class=\"user-hover\" data-context=\"\" data-issue=\"20089\" data-mention=\"0wUkmwME\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=a.masoum\" rel=\"a.masoum\" data-wiki=\"[~a.masoum]\">Amir Hossein Masoum</a>, result to <a href=\"https://wiki.bz91.ir/spaces/MEET/pages/360586/2025-12-02+Meeting+notes+on+AI+Module+HW+Speed+Benchmark\">the final meeting.</a></p>\r\n"
+            },
+            {
+              "author": "MRM",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-02T07:11:00+00:00",
+              "comment": "<p dir=\"auto\">آپدیت روند تست‌ها با استاندارد تعیین شده و بررسی روی مدل‌های ویژن</p>\r\n"
+            },
+            {
+              "author": "MRM",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-12-03T06:04:00+00:00",
+              "comment": "بررسی کد برروی مسائل طبقه‌بندی (NSFW)\n"
+            },
+            {
+              "author": "MRM",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-07T12:42:00+00:00",
+              "comment": "<p dir=\"auto\">آپدیت کد برای کار با سایزهای مختلف ورودی</p>\r\n\r\n<p dir=\"auto\">آپدیت کد برای کار با مدل‌های تشخیص اشیا</p>\r\n"
+            },
+            {
+              "author": "MRM",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-08T06:25:00+00:00",
+              "comment": "<p dir=\"auto\">آپدیت کد و رفع مشکل محاسبه زمان اجرا در تست با چند ورودی.</p>\r\n"
+            },
+            {
+              "author": "MRM",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-12-09T12:22:00+00:00",
+              "comment": "<p dir=\"auto\">آماده‌سازی نهایی کد برای باز استفاده پذیری در کدهای دیگر.<br>\r\nمرحله بعد افزودن چند مثال برای کد و رفع مشکلات احتمالی.</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\n<p dir=\"auto\">پیاده‌سازی اولیه کد</p>\r\n",
+              "created": "2025-12-01T05:20:52.040000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\n<p dir=\"auto\">Attend a series of meetings with <a class=\"user-hover\" data-context=\"\" data-issue=\"20089\" data-mention=\"0wUkmwME\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=a.masoum\" rel=\"a.masoum\" data-wiki=\"[~a.masoum]\">Amir Hossein Masoum</a>, result to <a href=\"https://wiki.bz91.ir/spaces/MEET/pages/360586/2025-12-02+Meeting+notes+on+AI+Module+HW+Speed+Benchmark\">the final meeting.</a></p>\r\n",
+              "created": "2025-12-03T07:05:45.327000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\n<p dir=\"auto\">Attend a series of meetings with <a class=\"user-hover\" data-context=\"\" data-issue=\"20089\" data-mention=\"0wUkmwME\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=a.masoum\" rel=\"a.masoum\" data-wiki=\"[~a.masoum]\">Amir Hossein Masoum</a>, result to <a href=\"https://wiki.bz91.ir/spaces/MEET/pages/360586/2025-12-02+Meeting+notes+on+AI+Module+HW+Speed+Benchmark\">the final meeting.</a></p>\r\n",
+              "created": "2025-12-03T07:10:07.817000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\n<p dir=\"auto\">آپدیت روند تست‌ها با استاندارد تعیین شده و بررسی روی مدل‌های ویژن</p>\r\n",
+              "created": "2025-12-03T07:12:08.267000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\nبررسی کد برروی مسائل طبقه‌بندی (NSFW)\n",
+              "created": "2025-12-06T06:25:15.907000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\n<p dir=\"auto\">آپدیت کد برای کار با سایزهای مختلف ورودی</p>\r\n\r\n<p dir=\"auto\">آپدیت کد برای کار با مدل‌های تشخیص اشیا</p>\r\n",
+              "created": "2025-12-07T12:43:38.603000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\n<p dir=\"auto\">آپدیت کد و رفع مشکل محاسبه زمان اجرا در تست با چند ورودی.</p>\r\n",
+              "created": "2025-12-09T06:26:30.447000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\n<p dir=\"auto\">آماده‌سازی نهایی کد برای باز استفاده پذیری در کدهای دیگر.<br>\r\nمرحله بعد افزودن چند مثال برای کد و رفع مشکلات احتمالی.</p>\r\n",
+              "created": "2025-12-09T12:24:10.930000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Sina AllahKaram",
+              "body": "<p dir=\"auto\">مرج ریکوئست توضیحات ندارد و از روی هیچ اشوی بازی ساخته نشده است.</p>\r\n",
+              "created": "2026-01-27T06:13:10.593000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 54000,
+          "total_time_spent_formatted": "15h"
+        },
+        {
+          "issue_key": "DS-1052",
+          "issue_summary": "Meeting about Implement AI Module Predictor in framework",
+          "assignee": "MRM",
+          "reporter": "MRM",
+          "status": "In Review",
+          "priority": "Highest",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": true,
+          "missing_fields": [],
+          "quality_score": 100.0,
+          "issues_found": [],
+          "created": "2025-11-17T05:39:37.713000+00:00",
+          "updated": "2026-01-07T05:39:15.090000+00:00",
+          "worklogs": [
+            {
+              "author": "MRM",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2026-01-05T11:36:00+00:00",
+              "comment": "<p dir=\"auto\">شرکت در جلسه با سینا درمورد روند پیاده‌سازی کلاینت sss</p>\r\n\r\n<p dir=\"auto\">در این جلسه پیشنهاداتی مطرح شد که در ادامه پیاده‌سازی خواهند شد.</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\n<p dir=\"auto\">شرکت در جلسه با سینا درمورد روند پیاده‌سازی کلاینت sss</p>\r\n\r\n<p dir=\"auto\">در این جلسه پیشنهاداتی مطرح شد که در ادامه پیاده‌سازی خواهند شد.</p>\r\n",
+              "created": "2026-01-05T11:37:38.213000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 3600,
+          "total_time_spent_formatted": "1h"
+        },
+        {
+          "issue_key": "DS-1051",
+          "issue_summary": "Write a dataloader for vision AIModule using Minio client",
+          "assignee": "MRM",
+          "reporter": "MRM",
+          "status": "In Review",
+          "priority": "Highest",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": true,
+          "missing_fields": [],
+          "quality_score": 100.0,
+          "issues_found": [],
+          "created": "2025-11-17T05:22:16.460000+00:00",
+          "updated": "2026-01-25T09:57:33.057000+00:00",
+          "worklogs": [
+            {
+              "author": "MRM",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2026-01-24T09:51:00+00:00",
+              "comment": "<p dir=\"auto\">شروع به پیاده‌سازی کد دیتالودر تصویری مینایو</p>\r\n"
+            },
+            {
+              "author": "MRM",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2026-01-25T09:53:00+00:00",
+              "comment": "<p dir=\"auto\">بهبود کاوریج تست‌ها و پوش روی گیتلب</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\n<p dir=\"auto\">شروع به پیاده‌سازی کد دیتالودر تصویری مینایو</p>\r\n",
+              "created": "2026-01-25T09:52:07.627000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\n<p dir=\"auto\">بهبود کاوریج تست‌ها و پوش روی گیتلب</p>\r\n",
+              "created": "2026-01-25T09:54:08.527000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 25200,
+          "total_time_spent_formatted": "7h"
+        },
+        {
+          "issue_key": "DS-1039",
+          "issue_summary": "As Sajjad software engineer, I want to recognize faces in images using a face embedding database so that I can identify individuals accurately and efficiently.",
+          "assignee": "MRM",
+          "reporter": "MRM",
+          "status": "In Review",
+          "priority": "Highest",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": true,
+          "missing_fields": [],
+          "quality_score": 100.0,
+          "issues_found": [],
+          "created": "2025-11-11T11:32:14.123000+00:00",
+          "updated": "2026-01-25T09:53:11.967000+00:00",
+          "worklogs": [
+            {
+              "author": "MRM",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-11-11T10:40:00+00:00",
+              "comment": "<p dir=\"auto\">Had a meeting with <a class=\"user-hover\" data-context=\"\" data-issue=\"19941\" data-mention=\"APhs6qri\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=samiei\" rel=\"samiei\" data-wiki=\"[~samiei]\">Saeed Samiei</a>&nbsp;about the design of implementation of this task.</p>\r\n"
+            },
+            {
+              "author": "MRM",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-11-12T10:54:00+00:00",
+              "comment": "<p dir=\"auto\">Implement the first part of FRE Module.<br>\r\nConnecting FDE to FEE.<br>\r\nNext step is to connect the output to SSS.</p>\r\n"
+            },
+            {
+              "author": "MRM",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-11-12T10:55:00+00:00",
+              "comment": "<p dir=\"auto\">Had a meeting with <a class=\"user-hover\" data-context=\"\" data-issue=\"19941\" data-mention=\"CJl0i9fm\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=allahkaram\" rel=\"allahkaram\" data-wiki=\"[~allahkaram]\">Sina AllahKaram</a>&nbsp;about the proposed AIModule Predictor desing and how it may help this project.</p>\r\n"
+            },
+            {
+              "author": "MRM",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-11-16T04:46:00+00:00",
+              "comment": "Start implementing general SSS predictor to use in FRE module."
+            },
+            {
+              "author": "MRM",
+              "time_spent": "1h",
+              "time_spent_seconds": 3600,
+              "started": "2025-12-06T11:43:00+00:00",
+              "comment": "<p dir=\"auto\">انجام تست&nbsp; بنچمارک سرعت و سخت‌افزار&nbsp;برروی ۳ مدل مربوط به پروژه NSFW</p>\r\n"
+            },
+            {
+              "author": "MRM",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-12-10T10:26:00+00:00",
+              "comment": "<p dir=\"auto\">راه‌اندازی سرویس similarity search و بررسی کدهای آماده شده برای FRE و اتصال آن به SSS.</p>\r\n\r\n<p dir=\"auto\">متاسفانه این کار در این مرحله به جواب نرسیده و نیازمند بررسی‌های بیشتر است.</p>\r\n\r\n<p dir=\"auto\">اتصال به سرویس انجام شده اما روند سرچ با خطا مواجه شده است.</p>\r\n"
+            },
+            {
+              "author": "MRM",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-12-13T05:35:00+00:00",
+              "comment": "<p data-pm-slice=\"0 0 []\" dir=\"auto\">برگزاری 2 جلسه:</p>\r\n\r\n<p dir=\"auto\">یک جلسه با <a class=\"user-hover\" data-context=\"\" data-issue=\"19941\" data-mention=\"9b26cRs9\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=m.farahani\" rel=\"m.farahani\" data-wiki=\"[~m.farahani]\">Mohammad Farahani</a>&nbsp;و صحبت درمورد نکات استفاده از سرویس similarity search</p>\r\n\r\n<p dir=\"auto\">یک جلسه با <a class=\"user-hover\" data-context=\"\" data-issue=\"19941\" data-mention=\"Pvjr796I\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=allahkaram\" rel=\"allahkaram\" data-wiki=\"[~allahkaram]\">Sina AllahKaram</a>&nbsp;درمورد روش پیاده‌سازی سرویس similarity search و دلایل عدم پوشش امکان استفاده از مقادیر موجود در رم به طور مستقیم به عنوان ورودی</p>\r\n"
+            },
+            {
+              "author": "MRM",
+              "time_spent": "3h 30m",
+              "time_spent_seconds": 12600,
+              "started": "2025-12-13T05:57:00+00:00",
+              "comment": "<p dir=\"auto\">استفاده از فایل برای ارسال embeddings به سرویس similarity search</p>\r\n\r\n<p dir=\"auto\">همچنان در سرویس خطا وجود دارد و کار به درستی انجام نشده است.</p>\r\n"
+            },
+            {
+              "author": "MRM",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-12-30T06:36:00+00:00",
+              "comment": "<p dir=\"auto\">کدهای sss رو آپدیت کردم که بشه بردار رو به صورت مستقیم به عنوان ورودی داد.</p>\r\n\r\n<p dir=\"auto\">یه جلسه هم با سینا داشتم درمورد اینکه روند تغییرات باید چطوری باشه.</p>\r\n\r\n<p dir=\"auto\">در مرحله بعد باید یه کلاینت برای sss نوشته بشه.</p>\r\n"
+            },
+            {
+              "author": "MRM",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-31T08:47:00+00:00",
+              "comment": "<p dir=\"auto\">پیاده سازی پردیکتور SSS با استفاده از کلاینت نوشته شده</p>\r\n"
+            },
+            {
+              "author": "MRM",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2026-01-06T16:11:00+00:00",
+              "comment": "<p dir=\"auto\">آپدیت کد براساس کلاینت API جدید نوشته شده برای SSS&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\n<p dir=\"auto\">Had a meeting with <a class=\"user-hover\" data-context=\"\" data-issue=\"19941\" data-mention=\"APhs6qri\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=samiei\" rel=\"samiei\" data-wiki=\"[~samiei]\">Saeed Samiei</a>&nbsp;about the design of implementation of this task.</p>\r\n",
+              "created": "2025-11-12T10:54:25.273000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\n<p dir=\"auto\">Implement the first part of FRE Module.<br>\r\nConnecting FDE to FEE.<br>\r\nNext step is to connect the output to SSS.</p>\r\n",
+              "created": "2025-11-12T10:55:14.093000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\n<p dir=\"auto\">Had a meeting with <a class=\"user-hover\" data-context=\"\" data-issue=\"19941\" data-mention=\"CJl0i9fm\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=allahkaram\" rel=\"allahkaram\" data-wiki=\"[~allahkaram]\">Sina AllahKaram</a>&nbsp;about the proposed AIModule Predictor desing and how it may help this project.</p>\r\n",
+              "created": "2025-11-12T10:55:50.337000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\nStart implementing general SSS predictor to use in FRE module.",
+              "created": "2025-11-17T04:47:00.177000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\n<p dir=\"auto\">انجام تست&nbsp; بنچمارک سرعت و سخت‌افزار&nbsp;برروی ۳ مدل مربوط به پروژه NSFW</p>\r\n",
+              "created": "2025-12-06T11:45:37.647000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\n<p dir=\"auto\">راه‌اندازی سرویس similarity search و بررسی کدهای آماده شده برای FRE و اتصال آن به SSS.</p>\r\n\r\n<p dir=\"auto\">متاسفانه این کار در این مرحله به جواب نرسیده و نیازمند بررسی‌های بیشتر است.</p>\r\n\r\n<p dir=\"auto\">اتصال به سرویس انجام شده اما روند سرچ با خطا مواجه شده است.</p>\r\n",
+              "created": "2025-12-12T10:28:14.193000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\n<p data-pm-slice=\"0 0 []\" dir=\"auto\">برگزاری 2 جلسه:</p>\r\n\r\n<p dir=\"auto\">یک جلسه با <a class=\"user-hover\" data-context=\"\" data-issue=\"19941\" data-mention=\"9b26cRs9\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=m.farahani\" rel=\"m.farahani\" data-wiki=\"[~m.farahani]\">Mohammad Farahani</a>&nbsp;و صحبت درمورد نکات استفاده از سرویس similarity search</p>\r\n\r\n<p dir=\"auto\">یک جلسه با <a class=\"user-hover\" data-context=\"\" data-issue=\"19941\" data-mention=\"Pvjr796I\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=allahkaram\" rel=\"allahkaram\" data-wiki=\"[~allahkaram]\">Sina AllahKaram</a>&nbsp;درمورد روش پیاده‌سازی سرویس similarity search و دلایل عدم پوشش امکان استفاده از مقادیر موجود در رم به طور مستقیم به عنوان ورودی</p>\r\n",
+              "created": "2025-12-14T05:39:09.580000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\n<p data-pm-slice=\"0 0 []\" dir=\"auto\">برگزاری 2 جلسه:</p>\r\n\r\n<p dir=\"auto\">یک جلسه با <a class=\"user-hover\" data-context=\"\" data-issue=\"19941\" data-mention=\"9b26cRs9\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=m.farahani\" rel=\"m.farahani\" data-wiki=\"[~m.farahani]\">Mohammad Farahani</a>&nbsp;و صحبت درمورد نکات استفاده از سرویس similarity search</p>\r\n\r\n<p dir=\"auto\">یک جلسه با <a class=\"user-hover\" data-context=\"\" data-issue=\"19941\" data-mention=\"Pvjr796I\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=allahkaram\" rel=\"allahkaram\" data-wiki=\"[~allahkaram]\">Sina AllahKaram</a>&nbsp;درمورد روش پیاده‌سازی سرویس similarity search و دلایل عدم پوشش امکان استفاده از مقادیر موجود در رم به طور مستقیم به عنوان ورودی</p>\r\n",
+              "created": "2025-12-14T05:39:35.767000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\n<p data-pm-slice=\"0 0 []\" dir=\"auto\">برگزاری 2 جلسه:</p>\r\n\r\n<p dir=\"auto\">یک جلسه با <a class=\"user-hover\" data-context=\"\" data-issue=\"19941\" data-mention=\"9b26cRs9\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=m.farahani\" rel=\"m.farahani\" data-wiki=\"[~m.farahani]\">Mohammad Farahani</a>&nbsp;و صحبت درمورد نکات استفاده از سرویس similarity search</p>\r\n\r\n<p dir=\"auto\">یک جلسه با <a class=\"user-hover\" data-context=\"\" data-issue=\"19941\" data-mention=\"Pvjr796I\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=allahkaram\" rel=\"allahkaram\" data-wiki=\"[~allahkaram]\">Sina AllahKaram</a>&nbsp;درمورد روش پیاده‌سازی سرویس similarity search و دلایل عدم پوشش امکان استفاده از مقادیر موجود در رم به طور مستقیم به عنوان ورودی</p>\r\n",
+              "created": "2025-12-14T05:40:19.610000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\n<p dir=\"auto\">استفاده از فایل برای ارسال embeddings به سرویس similarity search</p>\r\n\r\n<p dir=\"auto\">همچنان در سرویس خطا وجود دارد و کار به درستی انجام نشده است.</p>\r\n",
+              "created": "2025-12-14T06:25:31.923000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\n<p dir=\"auto\">کدهای sss رو آپدیت کردم که بشه بردار رو به صورت مستقیم به عنوان ورودی داد.</p>\r\n\r\n<p dir=\"auto\">یه جلسه هم با سینا داشتم درمورد اینکه روند تغییرات باید چطوری باشه.</p>\r\n\r\n<p dir=\"auto\">در مرحله بعد باید یه کلاینت برای sss نوشته بشه.</p>\r\n",
+              "created": "2025-12-31T06:38:36.327000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\n<p dir=\"auto\">پیاده سازی پردیکتور SSS با استفاده از کلاینت نوشته شده</p>\r\n",
+              "created": "2026-01-04T08:48:42.923000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\n<p dir=\"auto\">آپدیت کد براساس کلاینت API جدید نوشته شده برای SSS&nbsp;</p>\r\n",
+              "created": "2026-01-06T16:12:00.257000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Arefeh Khaleghi",
+              "body": "<p dir=\"auto\">کد ریویو شد. مورد تایید است</p>\r\n",
+              "created": "2026-01-14T11:31:25.713000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 93600,
+          "total_time_spent_formatted": "26h"
+        },
+        {
+          "issue_key": "DS-830",
+          "issue_summary": "Research on new features that could be used in Sajjad Platform",
+          "assignee": "MRM",
+          "reporter": "MRM",
+          "status": "Done",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": true,
+          "missing_fields": [],
+          "quality_score": 100.0,
+          "issues_found": [],
+          "created": "2025-09-08T07:47:55.523000+00:00",
+          "updated": "2026-01-26T10:19:57.377000+00:00",
+          "worklogs": [
+            {
+              "author": "MRM",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-09-14T11:17:00+00:00",
+              "comment": "<p dir=\"auto\">Talk to <a class=\"user-hover\" data-context=\"\" data-issue=\"19436\" data-mention=\"TBQByMZD\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=a.masoum\" rel=\"a.masoum\">Amir Hossein Masoum</a>&nbsp;about what we may need and the future features of Sajjad Platform</p>\r\n"
+            },
+            {
+              "author": "MRM",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-09-16T10:43:00+00:00",
+              "comment": "<p dir=\"auto\">Finalize report for Sajjad Feature Proposal</p>\r\n"
+            },
+            {
+              "author": "MRM",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-10-21T08:19:00+00:00",
+              "comment": "<p dir=\"auto\">Update the document according to feedbacks of <a class=\"user-hover\" data-context=\"\" data-issue=\"19436\" data-mention=\"cwnXwOcY\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=samiei\" rel=\"samiei\" data-wiki=\"[~samiei]\">Saeed Samiei</a>&nbsp;</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\n<p dir=\"auto\">Talk to <a class=\"user-hover\" data-context=\"\" data-issue=\"19436\" data-mention=\"TBQByMZD\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=a.masoum\" rel=\"a.masoum\">Amir Hossein Masoum</a>&nbsp;about what we may need and the future features of Sajjad Platform</p>\r\n",
+              "created": "2025-09-14T11:17:52.263000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\n<p dir=\"auto\">Finalize report for Sajjad Feature Proposal</p>\r\n",
+              "created": "2025-09-16T10:43:36.357000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Saeed Samiei",
+              "body": "<p dir=\"auto\">موارد زیر رو هم اضافه کن:<br>\r\n- بخش مدیریت نسخه ماژول ها و سرویس های یادگیری ماشین<br>\r\n- بخش ارتباط بین سامانه های سجاد در سازمان های مختلف (ایجاد درگاه import و export استاندارد)</p>\r\n\r\n<p dir=\"auto\">- پشتیبانی نخ کشی اتوماتیک بین سرویس ها<br>\r\n- طراحی رابط گرافیکی برای نخ کشی&nbsp;</p>\r\n",
+              "created": "2025-10-19T15:21:42.380000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by MRM:\n<p dir=\"auto\">Update the document according to feedbacks of <a class=\"user-hover\" data-context=\"\" data-issue=\"19436\" data-mention=\"cwnXwOcY\" href=\"https://jira.bz91.ir/secure/ViewProfile.jspa?name=samiei\" rel=\"samiei\" data-wiki=\"[~samiei]\">Saeed Samiei</a>&nbsp;</p>\r\n",
+              "created": "2025-10-21T08:19:45.807000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mostafa Bazzaz",
+              "body": "<p dir=\"auto\">Where is the description?</p>\r\n",
+              "created": "2025-10-24T20:30:41.417000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Sina AllahKaram",
+              "body": "<p data-end=\"111\" data-start=\"72\" dir=\"auto\">Hi! I have a few questions and notes:</p>\r\n\r\n<ul data-end=\"393\" data-start=\"112\" dir=\"auto\">\r\n\t<li data-end=\"195\" data-start=\"112\">\r\n\t<p data-end=\"195\" data-start=\"114\" dir=\"auto\">I’m having trouble understanding section <b data-end=\"162\" data-start=\"155\">3.1</b> — could you please clarify it?</p>\r\n\t</li>\r\n\t<li data-end=\"275\" data-start=\"196\">\r\n\t<p data-end=\"275\" data-start=\"198\" dir=\"auto\">In <b data-end=\"208\" data-start=\"201\">4.1</b>, why does the drift detection need to be connected to <b data-end=\"272\" data-start=\"263\">CI/CD</b>?</p>\r\n\t</li>\r\n\t<li data-end=\"393\" data-start=\"276\">\r\n\t<p data-end=\"393\" data-start=\"278\" dir=\"auto\">In <b data-end=\"288\" data-start=\"281\">4.6</b>, the quotation marks around <b data-end=\"327\" data-start=\"317\">Sajjad</b> seem to be misaligned (left/right quotation marks are swapped).</p>\r\n\t</li>\r\n</ul>\r\n\r\n<p data-end=\"407\" data-start=\"395\" dir=\"auto\">Thanks! 😊</p>\r\n",
+              "created": "2025-11-02T11:17:15.517000+00:00",
+              "updated": null
+            },
+            {
+              "author": "MRM",
+              "body": "<p dir=\"auto\">برای بخش 3.1، منظور مخزنی برای ذخیره‌سازی بردار ویژگی است.(مانند خروجی FEE و SEE)<br>\r\nاین مخزن می‌تواند برای ذخیره‌سازی برخی موارد برای تست عملکردی مدل استفاده شود.</p>\r\n\r\n<p dir=\"auto\">در مورد بخش 4.1، درصورتی که بخش تشخیص دریفت، حالتی از دریفت را تشخیص دد که به صورت اتوماتیک قابل حل باشد، می‌توان آن را به CI/CD متصل کرد تا ادامه روند استقرار مدل طی شود.</p>\r\n\r\n<p dir=\"auto\">بخش 6.4 اصلاح شد.</p>\r\n",
+              "created": "2025-11-28T19:46:40.437000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Mostafa Bazzaz",
+              "body": "<p dir=\"auto\">Well done</p>\r\n",
+              "created": "2026-01-26T08:20:25.827000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 21600,
+          "total_time_spent_formatted": "6h"
+        }
+      ],
+      "overall_quality_score": 93.33333333333333,
+      "total_time_spent": 358200,
+      "total_time_spent_formatted": "99h 30m"
+    }
+  ]
+}

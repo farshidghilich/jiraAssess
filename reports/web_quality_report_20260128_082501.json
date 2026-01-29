@@ -1,0 +1,1995 @@
+{
+  "metadata": {
+    "timestamp": "20260128_082501",
+    "project": "APP",
+    "sprint": "50291",
+    "user": "Fatemeh Samadi",
+    "total_issues": 20,
+    "issues_with_problems": 20
+  },
+  "user_reports": [
+    {
+      "username": "Fatemeh Samadi",
+      "email": null,
+      "total_issues": 20,
+      "issues_with_problems": 20,
+      "quality_issues": [
+        {
+          "issue_key": "APP-211",
+          "issue_summary": "تست عملکردی سرویسهای تحویل به ناظر-صمدی",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "In Review",
+          "priority": "Highest",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-27 17:07:51.567000+00:00",
+          "updated": "2026-01-27 17:30:36.010000+00:00",
+          "worklogs": [
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2026-01-27 17:27:00+00:00",
+              "comment": "<p dir=\"auto\">تمام سرویس های مصوب سجاد با استفاده از داکیومنت تحویل به ناظر تست شدند وفیدبک آن به مسئول مربوطه تحویل داده شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">تمام سرویس های مصوب سجاد با استفاده از داکیومنت تحویل به ناظر تست شدند وفیدبک آن به مسئول مربوطه تحویل داده شد</p>\r\n",
+              "created": "2026-01-27 17:28:56.797000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 14400,
+          "total_time_spent_formatted": "4h"
+        },
+        {
+          "issue_key": "APP-141",
+          "issue_summary": " بررسی تسک‌های Jira و Issueهای GitLab در نقش Reviewer",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-05 07:51:19.847000+00:00",
+          "updated": "2026-01-27 07:43:26.233000+00:00",
+          "worklogs": [
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2026-01-21 06:57:00+00:00",
+              "comment": "<p dir=\"auto\">زمان گزارش شده صرف ریویو تسک های آقای بایبردی شد</p>\r\n"
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2026-01-24 06:42:00+00:00",
+              "comment": "<p dir=\"auto\">تسک های آقای خراسانی ریویو شد</p>\r\n"
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2026-01-24 11:36:00+00:00",
+              "comment": "<p dir=\"auto\">تمامی ایشوهای گیت لب بررسی شدند</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">زمان گزارش شده صرف ریویو تسک های آقای بایبردی شد</p>\r\n",
+              "created": "2026-01-24 06:58:18.420000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">تسک های آقای خراسانی ریویو شد</p>\r\n",
+              "created": "2026-01-25 03:42:39.720000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">تمامی ایشوهای گیت لب بررسی شدند</p>\r\n",
+              "created": "2026-01-26 07:37:02.397000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 43200,
+          "total_time_spent_formatted": "12h"
+        },
+        {
+          "issue_key": "APP-140",
+          "issue_summary": "انتقال و یکپارچه‌سازی مستندات KB در Confluence - صمدی",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 20.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-05 07:27:43.767000+00:00",
+          "updated": "2026-01-26 09:40:39.730000+00:00",
+          "worklogs": [
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "5h",
+              "time_spent_seconds": 18000,
+              "started": "2026-01-25 09:39:00+00:00",
+              "comment": "<p dir=\"auto\">تمامی گزارشات به کانف انتقال داده شدند</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">تمامی گزارشات به کانف انتقال داده شدند</p>\r\n",
+              "created": "2026-01-26 09:39:56.793000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 18000,
+          "total_time_spent_formatted": "5h"
+        },
+        {
+          "issue_key": "APP-101",
+          "issue_summary": "طراحی سناریوهای تست برای سرویس SEC- از دیدگاه Software و Data Analysis",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-22 10:13:54.853000+00:00",
+          "updated": "2026-01-26 13:19:37.693000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-100",
+          "issue_summary": "به عنوان دیتا آنالیز می خواهم سرویس SEC را روی پورتال تست کنم",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-22 10:12:49.803000+00:00",
+          "updated": "2026-01-26 13:19:27.440000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-99",
+          "issue_summary": "به عنوان دیتا آنالیز می خواهم سرویس GRE را روی پورتال تست کنم",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-22 10:10:53.303000+00:00",
+          "updated": "2026-01-26 13:19:49.597000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-98",
+          "issue_summary": "طراحی سناریوهای تست برای سرویس GRE- از دیدگاه Software و Data Analysis",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-22 10:09:38.957000+00:00",
+          "updated": "2026-01-26 13:19:43.127000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-51",
+          "issue_summary": "طراحی سناریوهای تست برای سرویس ATT - از دیدگاه Software و Data Analysis",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "In Review",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-11-29 10:30:32.670000+00:00",
+          "updated": "2026-01-26 11:55:56.707000+00:00",
+          "worklogs": [
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "3h 30m",
+              "time_spent_seconds": 12600,
+              "started": "2026-01-07 06:07:00+00:00",
+              "comment": "<p dir=\"auto\">گزارش سناریوهای تست نوشته و در KB قرار داده شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">گزارش سناریوهای تست نوشته و در KB قرار داده شد</p>\r\n",
+              "created": "2026-01-07 16:08:12.693000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 12600,
+          "total_time_spent_formatted": "3h 30m"
+        },
+        {
+          "issue_key": "APP-49",
+          "issue_summary": "به عنوان دیتا آنالیز می خواهم سرویس OSOD را روی پورتال تست کنم",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-09 06:01:07.697000+00:00",
+          "updated": "2026-01-27 18:17:25.410000+00:00",
+          "worklogs": [
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2026-01-27 06:16:00+00:00",
+              "comment": "<p dir=\"auto\">دیتای مورد نیاز برای تست سرویس OSOD جمع آوری شد</p>\r\n"
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2026-01-27 11:16:00+00:00",
+              "comment": "<p dir=\"auto\">سرویس OSOD با برخی سناریوهای عملکردی تست شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">دیتای مورد نیاز برای تست سرویس OSOD جمع آوری شد</p>\r\n",
+              "created": "2026-01-27 18:16:28.203000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">سرویس OSOD با برخی سناریوهای عملکردی تست شدند</p>\r\n",
+              "created": "2026-01-27 18:17:10.733000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">سرویس OSOD با برخی سناریوهای عملکردی تست شد</p>\r\n",
+              "created": "2026-01-27 18:17:25.410000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 21600,
+          "total_time_spent_formatted": "6h"
+        },
+        {
+          "issue_key": "APP-48",
+          "issue_summary": "طراحی سناریوهای تست برای سرویس OSOD- از دیدگاه Software و Data Analysis",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-09 05:59:48.767000+00:00",
+          "updated": "2026-01-27 07:37:46.313000+00:00",
+          "worklogs": [
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-12-31 14:04:00+00:00",
+              "comment": "<p dir=\"auto\">گزارش سناریوهای تست سرویس OSOD نوشته و در KB قرار داده شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">گزارش سناریوهای تست سرویس OSOD نوشته و در KB قرار داده شد</p>\r\n",
+              "created": "2026-01-05 08:06:00.460000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohammad baybordi",
+              "body": "<p dir=\"auto\">سناریو ها مورد تایید هستن&nbsp;</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2026-01-26 06:12:58.777000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 14400,
+          "total_time_spent_formatted": "4h"
+        },
+        {
+          "issue_key": "APP-47",
+          "issue_summary": "به عنوان دیتا آنالیز می خواهم سرویس ODE را روی پورتال تست کنم",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-09 05:57:20.160000+00:00",
+          "updated": "2026-01-26 11:55:54.467000+00:00",
+          "worklogs": [
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-31 07:22:00+00:00",
+              "comment": "<p dir=\"auto\">دیتاهای مورد نیاز برای تست سرویس ODE جمع آوری و ساخته شدند</p>\r\n"
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-12-31 11:23:00+00:00",
+              "comment": "<p dir=\"auto\">سرویس ODE با سناریوهای عملکردی و سرویس محور تست شد</p>\r\n"
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "5h",
+              "time_spent_seconds": 18000,
+              "started": "2026-01-06 07:18:00+00:00",
+              "comment": "<p dir=\"auto\">گزارش تحلیل تست سرویس ODE نوشته و در KB قرار داده شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">دیتاهای مورد نیاز برای تست سرویس ODE جمع آوری و ساخته شدند</p>\r\n",
+              "created": "2025-12-31 16:23:17.407000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">سرویس ODE با سناریوهای عملکردی و سرویس محور تست شد</p>\r\n",
+              "created": "2025-12-31 16:23:57.767000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "body": "<p dir=\"auto\">تست سرویس به دلیل بروز خطای&nbsp;Inference error متوقف شد و خطا به آقای فراهانی ارجاع داده شد</p>\r\n",
+              "created": "2026-01-05 06:15:26.017000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">گزارش تحلیل تست سرویس ODE نوشته و در KB قرار داده شد</p>\r\n",
+              "created": "2026-01-06 18:11:49.043000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohammad baybordi",
+              "body": "<p dir=\"auto\">تسک مورد تایید است&nbsp;</p>\r\n",
+              "created": "2026-01-26 06:12:39.543000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 36000,
+          "total_time_spent_formatted": "10h"
+        },
+        {
+          "issue_key": "APP-46",
+          "issue_summary": "طراحی سناریوهای تست برای سرویس ODE- از دیدگاه Software و Data Analysis",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-09 05:56:07.023000+00:00",
+          "updated": "2026-01-26 11:55:54.377000+00:00",
+          "worklogs": [
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-12-29 06:44:00+00:00",
+              "comment": "<p dir=\"auto\">نوشتن سناریوهای تست ODE&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-31 06:48:00+00:00",
+              "comment": "<p dir=\"auto\">گزارش سناریوهای تست نوشته و در KB قرار داده شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">نوشتن سناریوهای تست ODE&nbsp;</p>\r\n",
+              "created": "2025-12-30 06:45:56.207000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">گزارش سناریوهای تست نوشته و در KB قرار داده شد</p>\r\n",
+              "created": "2025-12-31 07:49:42.553000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohammad baybordi",
+              "body": "<p dir=\"auto\">سناریوها مورد تایید هستن</p>\r\n",
+              "created": "2026-01-26 05:43:15.570000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 18000,
+          "total_time_spent_formatted": "5h"
+        },
+        {
+          "issue_key": "APP-45",
+          "issue_summary": "به عنوان دیتا آنالیز می خواهم سرویس LPR را روی پورتال تست کنم",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18 08:16:49.177000+00:00",
+          "updated": "2026-01-26 11:55:54.767000+00:00",
+          "worklogs": [
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "5h",
+              "time_spent_seconds": 18000,
+              "started": "2025-12-27 06:17:00+00:00",
+              "comment": "<p dir=\"auto\">سرویس LPR با انواع سناریوهای سرویس محور و عملکردی تست شدند</p>\r\n"
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-12-28 06:16:00+00:00",
+              "comment": "<p dir=\"auto\">گزارش تست سرویس LPR به صورت کامل نوشته شد و در KB قرار داده شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">سرویس LPR با انواع سناریوهای سرویس محور و عملکردی تست شدند</p>\r\n",
+              "created": "2025-12-28 05:17:51.097000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">گزارش تست سرویس LPR به صورت کامل نوشته شد و در KB قرار داده شد</p>\r\n",
+              "created": "2025-12-28 11:17:10.610000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 32400,
+          "total_time_spent_formatted": "9h"
+        },
+        {
+          "issue_key": "APP-44",
+          "issue_summary": "طراحی سناریوهای تست برای سرویس LPR- از دیدگاه Software و Data Analysis",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18 08:17:25.397000+00:00",
+          "updated": "2026-01-26 11:55:54.697000+00:00",
+          "worklogs": [
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-12-24 06:45:00+00:00",
+              "comment": "<p dir=\"auto\">سناریوهای مبتنی بر عملکرد سرویس LPR نوشته شد و در KB قرار داده شد</p>\r\n"
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-12-24 11:59:00+00:00",
+              "comment": "<p dir=\"auto\">دیتاهای مورد نیاز برای تست سرویس LPR جمع آوری یا ساخته شدند</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">سناریوهای مبتنی بر عملکرد سرویس LPR نوشته شد و در KB قرار داده شد</p>\r\n",
+              "created": "2025-12-24 18:35:24.167000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">دیتاهای مورد نیاز برای تست سرویس LPR جمع آوری یا ساخته شدند</p>\r\n",
+              "created": "2025-12-27 07:00:09.123000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 25200,
+          "total_time_spent_formatted": "7h"
+        },
+        {
+          "issue_key": "APP-24",
+          "issue_summary": "طراحی سناریوهای تست برای سرویس NER - از دیدگاه Software و Data Analysis",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27 10:15:22.950000+00:00",
+          "updated": "2026-01-27 07:41:13.750000+00:00",
+          "worklogs": [
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "3h 30m",
+              "time_spent_seconds": 12600,
+              "started": "2025-12-10 10:05:00+00:00",
+              "comment": "<p dir=\"auto\">سناریوهای مبتنی بر عملکرد سرویس NER نوشته شد.</p>\r\n"
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-12-13 08:03:00+00:00",
+              "comment": "<p dir=\"auto\">گزارش سناریوهای تست نوشته و در KB قرار داده شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">سناریوهای مبتنی بر عملکرد سرویس NER نوشته شد و گزارش آن در KB قرار داده شد</p>\r\n",
+              "created": "2025-12-13 07:05:51.503000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">سناریوهای مبتنی بر عملکرد سرویس NER نوشته شد.</p>\r\n",
+              "created": "2025-12-13 07:06:57.783000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">گزارش سناریوهای تست نوشته و در KB قرار داده شد</p>\r\n",
+              "created": "2025-12-14 06:04:44.333000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohammad baybordi",
+              "body": "<p dir=\"auto\"><span style=\"color:#444444\">فایل دو زبانه (فارسی و انگلیسی) و&nbsp;متن پزشکی/فنی چون ما&nbsp;داریم مقاومت مدل نسبت به ورودی غیر ایده‌آل را میسنجیم بیستر از استرس تست روباستنس تست هستش<br>\r\nبقیه موارد عالی و مورد پذیرش هستند&nbsp;</span></p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-12-16 10:13:14.307000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 23400,
+          "total_time_spent_formatted": "6h 30m"
+        },
+        {
+          "issue_key": "APP-23",
+          "issue_summary": "به عنوان دیتا آنالیز می خواهم سرویس NER را روی پورتال تست کنم",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27 10:17:23.293000+00:00",
+          "updated": "2026-01-27 18:15:53.580000+00:00",
+          "worklogs": [
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "24m",
+              "time_spent_seconds": 1440,
+              "started": "2025-12-20 11:26:00+00:00",
+              "comment": "<p dir=\"auto\">سرویس NER با یک سناریو متن طولانی تست شد و خروجی مناسب نبود و خطای نمایش بسیار زیاد بود. ایشوی این مسئله در گیت زده شد و تا اصلاح آن، تست صحیح سرویس ممکن نیست</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Fatemeh Samadi",
+              "body": "<p dir=\"auto\">تست سرویس به دلیل تغییرات روی خروجی و برطرف کردن ایشوهای قبلی آن روی نیمورا متوقف شد تا پس از انجام اصلاحات، مجدد از سر گرفته شود.</p>\r\n",
+              "created": "2025-12-16 07:16:37.653000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">سرویس NER با انواع سناریوهای سرویس محور و عملکردی تست شدند</p>\r\n",
+              "created": "2025-12-21 05:27:18.507000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">سرویس NER با انواع سناریوهای سرویس محور و عملکردی تست شدند</p>\r\n",
+              "created": "2025-12-21 05:44:14.757000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">سرویس NER با یک سناریو متن طولانی تست شد و خروجی مناسب نبود و خطای نمایش بسیار زیاد بود. ایشوی این مسئله در گیت زده شد و تا اصلاح آن، تست صحیح سرویس ممکن نیست</p>\r\n",
+              "created": "2025-12-21 05:45:23.967000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 1440,
+          "total_time_spent_formatted": "24m"
+        },
+        {
+          "issue_key": "APP-22",
+          "issue_summary": "به عنوان دیتا آنالیز می خواهم سرویس FDE را روی پورتال تست کنم",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18 08:18:46.990000+00:00",
+          "updated": "2026-01-27 07:42:11.647000+00:00",
+          "worklogs": [
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-21 07:32:00+00:00",
+              "comment": "<p dir=\"auto\">دیتاهای مورد نیاز برای تست سرویس FDE جمع آوری و ساخته شد</p>\r\n"
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-12-21 10:53:00+00:00",
+              "comment": "<p dir=\"auto\">سرویس FDE با انواع سناریوهای سرویس محور و عملکردی تست شدند</p>\r\n"
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "6h",
+              "time_spent_seconds": 21600,
+              "started": "2025-12-23 06:18:00+00:00",
+              "comment": "<p dir=\"auto\">گزارش تست سرویس FDE به صورت کامل نوشته شد و در KB قرار داده شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">دیتاهای مورد نیاز برای تست سرویس FDE جمع آوری و ساخته شد</p>\r\n",
+              "created": "2025-12-21 13:53:26.467000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">سرویس FDE با انواع سناریوهای سرویس محور و عملکردی تست شدند</p>\r\n",
+              "created": "2025-12-21 13:53:49.930000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">گزارش تست سرویس FDE به صورت کامل نوشته شد و در KB قرار داده شد</p>\r\n",
+              "created": "2025-12-24 06:19:09.673000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 43200,
+          "total_time_spent_formatted": "12h"
+        },
+        {
+          "issue_key": "APP-21",
+          "issue_summary": "طراحی سناریوهای تست برای سرویس FDE - از دیدگاه Software  و  Data Analysis",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18 08:20:18.637000+00:00",
+          "updated": "2026-01-27 07:42:00.803000+00:00",
+          "worklogs": [
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-12-13 11:51:00+00:00",
+              "comment": "<p dir=\"auto\">سناریوهای مبتنی بر عملکرد سرویس FDE نوشته شد و گزارش آن در KB قرار داده شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">سناریوهای مبتنی بر عملکرد سرویس FDE نوشته شد و گزارش آن در KB قرار داده شد</p>\r\n",
+              "created": "2025-12-14 06:51:30.777000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 14400,
+          "total_time_spent_formatted": "4h"
+        },
+        {
+          "issue_key": "APP-20",
+          "issue_summary": "طراحی سناریوهای تست برای سرویس DRZ- از دیدگاه Software و Data Analysis",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "In Review",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18 08:22:17.267000+00:00",
+          "updated": "2026-01-27 07:41:48.383000+00:00",
+          "worklogs": [
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "3h 30m",
+              "time_spent_seconds": 12600,
+              "started": "2025-12-09 09:42:00+00:00",
+              "comment": "<p dir=\"auto\">سناریوهای مبتنی بر عملکرد سرویس DRZ نوشته شد و گزارش آن در KB قرار داده شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">سناریوهای مبتنی بر عملکرد سرویس DRZ نوشته شد و گزارش آن در KB قرار داده شد</p>\r\n",
+              "created": "2025-12-10 05:43:34.747000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 12600,
+          "total_time_spent_formatted": "3h 30m"
+        },
+        {
+          "issue_key": "APP-19",
+          "issue_summary": "به عنوان دیتا آنالیز می خواهم سرویس DRZ را روی پورتال تست کنم",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "In Review",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18 08:21:28.843000+00:00",
+          "updated": "2026-01-27 07:42:53.013000+00:00",
+          "worklogs": [
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-12-10 05:10:00+00:00",
+              "comment": "<p dir=\"auto\">مقدمه و هدف ارزیابی و scope های ارزیابی نوشته شد و در kb قرار داده شد</p>\r\n"
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "6h",
+              "time_spent_seconds": 21600,
+              "started": "2025-12-17 05:46:00+00:00",
+              "comment": "<p dir=\"auto\">سرویس DRZ با انواع سناریوهای سرویس محور و عملکردی تست شدند</p>\r\n"
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "3h 30m",
+              "time_spent_seconds": 12600,
+              "started": "2025-12-20 07:19:00+00:00",
+              "comment": "<p dir=\"auto\">گزارش تحلیلی نتیجه ی تست ها روی سرویس DRZ نوشته و در KB قرار داده شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Fatemeh Samadi",
+              "body": "<p dir=\"auto\">تست سرویس به دلیل خروجی ضعیف و عملکرد غیرقابل قبول آن روی نیمورا متوقف شد تا پس از انجام اصلاحات، مجدد از سر گرفته شود.</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-12-10 11:18:53.853000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">مقدمه و هدف ارزیابی و scope های ارزیابی نوشته شد و در kb قرار داده شد</p>\r\n",
+              "created": "2025-12-13 07:12:12.557000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">سرویس DRZ با انواع سناریوهای سرویس محور و عملکردی تست شدند</p>\r\n",
+              "created": "2025-12-17 10:47:14.930000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">گزارش تحلیلی نتیجه ی تست ها روی سرویس DRZ نوشته و در KB قرار داده شد</p>\r\n",
+              "created": "2025-12-20 19:00:58.967000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohammad baybordi",
+              "body": "<p dir=\"auto\">گزارش خوب و کاملی میباشد<br>\r\nتسک مورد تایید میباشد</p>\r\n",
+              "created": "2026-01-26 05:30:44.277000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 39600,
+          "total_time_spent_formatted": "11h"
+        }
+      ],
+      "all_issues": [
+        {
+          "issue_key": "APP-211",
+          "issue_summary": "تست عملکردی سرویسهای تحویل به ناظر-صمدی",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "In Review",
+          "priority": "Highest",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-27T17:07:51.567000+00:00",
+          "updated": "2026-01-27T17:30:36.010000+00:00",
+          "worklogs": [
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2026-01-27T17:27:00+00:00",
+              "comment": "<p dir=\"auto\">تمام سرویس های مصوب سجاد با استفاده از داکیومنت تحویل به ناظر تست شدند وفیدبک آن به مسئول مربوطه تحویل داده شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">تمام سرویس های مصوب سجاد با استفاده از داکیومنت تحویل به ناظر تست شدند وفیدبک آن به مسئول مربوطه تحویل داده شد</p>\r\n",
+              "created": "2026-01-27T17:28:56.797000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 14400,
+          "total_time_spent_formatted": "4h"
+        },
+        {
+          "issue_key": "APP-141",
+          "issue_summary": " بررسی تسک‌های Jira و Issueهای GitLab در نقش Reviewer",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "Done",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-05T07:51:19.847000+00:00",
+          "updated": "2026-01-27T07:43:26.233000+00:00",
+          "worklogs": [
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2026-01-21T06:57:00+00:00",
+              "comment": "<p dir=\"auto\">زمان گزارش شده صرف ریویو تسک های آقای بایبردی شد</p>\r\n"
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2026-01-24T06:42:00+00:00",
+              "comment": "<p dir=\"auto\">تسک های آقای خراسانی ریویو شد</p>\r\n"
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2026-01-24T11:36:00+00:00",
+              "comment": "<p dir=\"auto\">تمامی ایشوهای گیت لب بررسی شدند</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">زمان گزارش شده صرف ریویو تسک های آقای بایبردی شد</p>\r\n",
+              "created": "2026-01-24T06:58:18.420000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">تسک های آقای خراسانی ریویو شد</p>\r\n",
+              "created": "2026-01-25T03:42:39.720000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">تمامی ایشوهای گیت لب بررسی شدند</p>\r\n",
+              "created": "2026-01-26T07:37:02.397000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 43200,
+          "total_time_spent_formatted": "12h"
+        },
+        {
+          "issue_key": "APP-140",
+          "issue_summary": "انتقال و یکپارچه‌سازی مستندات KB در Confluence - صمدی",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": false,
+          "has_dod": false,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Description",
+            "Definition of Done",
+            "Acceptance Criteria"
+          ],
+          "quality_score": 20.0,
+          "issues_found": [
+            "Description is missing or too short",
+            "Definition of Done (DoD) is not specified",
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2026-01-05T07:27:43.767000+00:00",
+          "updated": "2026-01-26T09:40:39.730000+00:00",
+          "worklogs": [
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "5h",
+              "time_spent_seconds": 18000,
+              "started": "2026-01-25T09:39:00+00:00",
+              "comment": "<p dir=\"auto\">تمامی گزارشات به کانف انتقال داده شدند</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">تمامی گزارشات به کانف انتقال داده شدند</p>\r\n",
+              "created": "2026-01-26T09:39:56.793000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 18000,
+          "total_time_spent_formatted": "5h"
+        },
+        {
+          "issue_key": "APP-101",
+          "issue_summary": "طراحی سناریوهای تست برای سرویس SEC- از دیدگاه Software و Data Analysis",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-22T10:13:54.853000+00:00",
+          "updated": "2026-01-26T13:19:37.693000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-100",
+          "issue_summary": "به عنوان دیتا آنالیز می خواهم سرویس SEC را روی پورتال تست کنم",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-22T10:12:49.803000+00:00",
+          "updated": "2026-01-26T13:19:27.440000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-99",
+          "issue_summary": "به عنوان دیتا آنالیز می خواهم سرویس GRE را روی پورتال تست کنم",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-22T10:10:53.303000+00:00",
+          "updated": "2026-01-26T13:19:49.597000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-98",
+          "issue_summary": "طراحی سناریوهای تست برای سرویس GRE- از دیدگاه Software و Data Analysis",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-22T10:09:38.957000+00:00",
+          "updated": "2026-01-26T13:19:43.127000+00:00",
+          "worklogs": [],
+          "comments": [],
+          "total_time_spent": 0,
+          "total_time_spent_formatted": "0m"
+        },
+        {
+          "issue_key": "APP-51",
+          "issue_summary": "طراحی سناریوهای تست برای سرویس ATT - از دیدگاه Software و Data Analysis",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "In Review",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-11-29T10:30:32.670000+00:00",
+          "updated": "2026-01-26T11:55:56.707000+00:00",
+          "worklogs": [
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "3h 30m",
+              "time_spent_seconds": 12600,
+              "started": "2026-01-07T06:07:00+00:00",
+              "comment": "<p dir=\"auto\">گزارش سناریوهای تست نوشته و در KB قرار داده شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">گزارش سناریوهای تست نوشته و در KB قرار داده شد</p>\r\n",
+              "created": "2026-01-07T16:08:12.693000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 12600,
+          "total_time_spent_formatted": "3h 30m"
+        },
+        {
+          "issue_key": "APP-49",
+          "issue_summary": "به عنوان دیتا آنالیز می خواهم سرویس OSOD را روی پورتال تست کنم",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "In Progress",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-09T06:01:07.697000+00:00",
+          "updated": "2026-01-27T18:17:25.410000+00:00",
+          "worklogs": [
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2026-01-27T06:16:00+00:00",
+              "comment": "<p dir=\"auto\">دیتای مورد نیاز برای تست سرویس OSOD جمع آوری شد</p>\r\n"
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2026-01-27T11:16:00+00:00",
+              "comment": "<p dir=\"auto\">سرویس OSOD با برخی سناریوهای عملکردی تست شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">دیتای مورد نیاز برای تست سرویس OSOD جمع آوری شد</p>\r\n",
+              "created": "2026-01-27T18:16:28.203000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">سرویس OSOD با برخی سناریوهای عملکردی تست شدند</p>\r\n",
+              "created": "2026-01-27T18:17:10.733000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">سرویس OSOD با برخی سناریوهای عملکردی تست شد</p>\r\n",
+              "created": "2026-01-27T18:17:25.410000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 21600,
+          "total_time_spent_formatted": "6h"
+        },
+        {
+          "issue_key": "APP-48",
+          "issue_summary": "طراحی سناریوهای تست برای سرویس OSOD- از دیدگاه Software و Data Analysis",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-09T05:59:48.767000+00:00",
+          "updated": "2026-01-27T07:37:46.313000+00:00",
+          "worklogs": [
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-12-31T14:04:00+00:00",
+              "comment": "<p dir=\"auto\">گزارش سناریوهای تست سرویس OSOD نوشته و در KB قرار داده شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">گزارش سناریوهای تست سرویس OSOD نوشته و در KB قرار داده شد</p>\r\n",
+              "created": "2026-01-05T08:06:00.460000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohammad baybordi",
+              "body": "<p dir=\"auto\">سناریو ها مورد تایید هستن&nbsp;</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2026-01-26T06:12:58.777000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 14400,
+          "total_time_spent_formatted": "4h"
+        },
+        {
+          "issue_key": "APP-47",
+          "issue_summary": "به عنوان دیتا آنالیز می خواهم سرویس ODE را روی پورتال تست کنم",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-09T05:57:20.160000+00:00",
+          "updated": "2026-01-26T11:55:54.467000+00:00",
+          "worklogs": [
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-31T07:22:00+00:00",
+              "comment": "<p dir=\"auto\">دیتاهای مورد نیاز برای تست سرویس ODE جمع آوری و ساخته شدند</p>\r\n"
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-12-31T11:23:00+00:00",
+              "comment": "<p dir=\"auto\">سرویس ODE با سناریوهای عملکردی و سرویس محور تست شد</p>\r\n"
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "5h",
+              "time_spent_seconds": 18000,
+              "started": "2026-01-06T07:18:00+00:00",
+              "comment": "<p dir=\"auto\">گزارش تحلیل تست سرویس ODE نوشته و در KB قرار داده شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">دیتاهای مورد نیاز برای تست سرویس ODE جمع آوری و ساخته شدند</p>\r\n",
+              "created": "2025-12-31T16:23:17.407000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">سرویس ODE با سناریوهای عملکردی و سرویس محور تست شد</p>\r\n",
+              "created": "2025-12-31T16:23:57.767000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "body": "<p dir=\"auto\">تست سرویس به دلیل بروز خطای&nbsp;Inference error متوقف شد و خطا به آقای فراهانی ارجاع داده شد</p>\r\n",
+              "created": "2026-01-05T06:15:26.017000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">گزارش تحلیل تست سرویس ODE نوشته و در KB قرار داده شد</p>\r\n",
+              "created": "2026-01-06T18:11:49.043000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohammad baybordi",
+              "body": "<p dir=\"auto\">تسک مورد تایید است&nbsp;</p>\r\n",
+              "created": "2026-01-26T06:12:39.543000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 36000,
+          "total_time_spent_formatted": "10h"
+        },
+        {
+          "issue_key": "APP-46",
+          "issue_summary": "طراحی سناریوهای تست برای سرویس ODE- از دیدگاه Software و Data Analysis",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-12-09T05:56:07.023000+00:00",
+          "updated": "2026-01-26T11:55:54.377000+00:00",
+          "worklogs": [
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-12-29T06:44:00+00:00",
+              "comment": "<p dir=\"auto\">نوشتن سناریوهای تست ODE&nbsp;</p>\r\n"
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-31T06:48:00+00:00",
+              "comment": "<p dir=\"auto\">گزارش سناریوهای تست نوشته و در KB قرار داده شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">نوشتن سناریوهای تست ODE&nbsp;</p>\r\n",
+              "created": "2025-12-30T06:45:56.207000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">گزارش سناریوهای تست نوشته و در KB قرار داده شد</p>\r\n",
+              "created": "2025-12-31T07:49:42.553000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohammad baybordi",
+              "body": "<p dir=\"auto\">سناریوها مورد تایید هستن</p>\r\n",
+              "created": "2026-01-26T05:43:15.570000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 18000,
+          "total_time_spent_formatted": "5h"
+        },
+        {
+          "issue_key": "APP-45",
+          "issue_summary": "به عنوان دیتا آنالیز می خواهم سرویس LPR را روی پورتال تست کنم",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18T08:16:49.177000+00:00",
+          "updated": "2026-01-26T11:55:54.767000+00:00",
+          "worklogs": [
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "5h",
+              "time_spent_seconds": 18000,
+              "started": "2025-12-27T06:17:00+00:00",
+              "comment": "<p dir=\"auto\">سرویس LPR با انواع سناریوهای سرویس محور و عملکردی تست شدند</p>\r\n"
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-12-28T06:16:00+00:00",
+              "comment": "<p dir=\"auto\">گزارش تست سرویس LPR به صورت کامل نوشته شد و در KB قرار داده شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">سرویس LPR با انواع سناریوهای سرویس محور و عملکردی تست شدند</p>\r\n",
+              "created": "2025-12-28T05:17:51.097000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">گزارش تست سرویس LPR به صورت کامل نوشته شد و در KB قرار داده شد</p>\r\n",
+              "created": "2025-12-28T11:17:10.610000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 32400,
+          "total_time_spent_formatted": "9h"
+        },
+        {
+          "issue_key": "APP-44",
+          "issue_summary": "طراحی سناریوهای تست برای سرویس LPR- از دیدگاه Software و Data Analysis",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18T08:17:25.397000+00:00",
+          "updated": "2026-01-26T11:55:54.697000+00:00",
+          "worklogs": [
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-12-24T06:45:00+00:00",
+              "comment": "<p dir=\"auto\">سناریوهای مبتنی بر عملکرد سرویس LPR نوشته شد و در KB قرار داده شد</p>\r\n"
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-12-24T11:59:00+00:00",
+              "comment": "<p dir=\"auto\">دیتاهای مورد نیاز برای تست سرویس LPR جمع آوری یا ساخته شدند</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">سناریوهای مبتنی بر عملکرد سرویس LPR نوشته شد و در KB قرار داده شد</p>\r\n",
+              "created": "2025-12-24T18:35:24.167000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">دیتاهای مورد نیاز برای تست سرویس LPR جمع آوری یا ساخته شدند</p>\r\n",
+              "created": "2025-12-27T07:00:09.123000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 25200,
+          "total_time_spent_formatted": "7h"
+        },
+        {
+          "issue_key": "APP-24",
+          "issue_summary": "طراحی سناریوهای تست برای سرویس NER - از دیدگاه Software و Data Analysis",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27T10:15:22.950000+00:00",
+          "updated": "2026-01-27T07:41:13.750000+00:00",
+          "worklogs": [
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "3h 30m",
+              "time_spent_seconds": 12600,
+              "started": "2025-12-10T10:05:00+00:00",
+              "comment": "<p dir=\"auto\">سناریوهای مبتنی بر عملکرد سرویس NER نوشته شد.</p>\r\n"
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "3h",
+              "time_spent_seconds": 10800,
+              "started": "2025-12-13T08:03:00+00:00",
+              "comment": "<p dir=\"auto\">گزارش سناریوهای تست نوشته و در KB قرار داده شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">سناریوهای مبتنی بر عملکرد سرویس NER نوشته شد و گزارش آن در KB قرار داده شد</p>\r\n",
+              "created": "2025-12-13T07:05:51.503000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">سناریوهای مبتنی بر عملکرد سرویس NER نوشته شد.</p>\r\n",
+              "created": "2025-12-13T07:06:57.783000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">گزارش سناریوهای تست نوشته و در KB قرار داده شد</p>\r\n",
+              "created": "2025-12-14T06:04:44.333000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohammad baybordi",
+              "body": "<p dir=\"auto\"><span style=\"color:#444444\">فایل دو زبانه (فارسی و انگلیسی) و&nbsp;متن پزشکی/فنی چون ما&nbsp;داریم مقاومت مدل نسبت به ورودی غیر ایده‌آل را میسنجیم بیستر از استرس تست روباستنس تست هستش<br>\r\nبقیه موارد عالی و مورد پذیرش هستند&nbsp;</span></p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-12-16T10:13:14.307000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 23400,
+          "total_time_spent_formatted": "6h 30m"
+        },
+        {
+          "issue_key": "APP-23",
+          "issue_summary": "به عنوان دیتا آنالیز می خواهم سرویس NER را روی پورتال تست کنم",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "To Do",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-27T10:17:23.293000+00:00",
+          "updated": "2026-01-27T18:15:53.580000+00:00",
+          "worklogs": [
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "24m",
+              "time_spent_seconds": 1440,
+              "started": "2025-12-20T11:26:00+00:00",
+              "comment": "<p dir=\"auto\">سرویس NER با یک سناریو متن طولانی تست شد و خروجی مناسب نبود و خطای نمایش بسیار زیاد بود. ایشوی این مسئله در گیت زده شد و تا اصلاح آن، تست صحیح سرویس ممکن نیست</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Fatemeh Samadi",
+              "body": "<p dir=\"auto\">تست سرویس به دلیل تغییرات روی خروجی و برطرف کردن ایشوهای قبلی آن روی نیمورا متوقف شد تا پس از انجام اصلاحات، مجدد از سر گرفته شود.</p>\r\n",
+              "created": "2025-12-16T07:16:37.653000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">سرویس NER با انواع سناریوهای سرویس محور و عملکردی تست شدند</p>\r\n",
+              "created": "2025-12-21T05:27:18.507000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">سرویس NER با انواع سناریوهای سرویس محور و عملکردی تست شدند</p>\r\n",
+              "created": "2025-12-21T05:44:14.757000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">سرویس NER با یک سناریو متن طولانی تست شد و خروجی مناسب نبود و خطای نمایش بسیار زیاد بود. ایشوی این مسئله در گیت زده شد و تا اصلاح آن، تست صحیح سرویس ممکن نیست</p>\r\n",
+              "created": "2025-12-21T05:45:23.967000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 1440,
+          "total_time_spent_formatted": "24m"
+        },
+        {
+          "issue_key": "APP-22",
+          "issue_summary": "به عنوان دیتا آنالیز می خواهم سرویس FDE را روی پورتال تست کنم",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18T08:18:46.990000+00:00",
+          "updated": "2026-01-27T07:42:11.647000+00:00",
+          "worklogs": [
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "2h",
+              "time_spent_seconds": 7200,
+              "started": "2025-12-21T07:32:00+00:00",
+              "comment": "<p dir=\"auto\">دیتاهای مورد نیاز برای تست سرویس FDE جمع آوری و ساخته شد</p>\r\n"
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-12-21T10:53:00+00:00",
+              "comment": "<p dir=\"auto\">سرویس FDE با انواع سناریوهای سرویس محور و عملکردی تست شدند</p>\r\n"
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "6h",
+              "time_spent_seconds": 21600,
+              "started": "2025-12-23T06:18:00+00:00",
+              "comment": "<p dir=\"auto\">گزارش تست سرویس FDE به صورت کامل نوشته شد و در KB قرار داده شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">دیتاهای مورد نیاز برای تست سرویس FDE جمع آوری و ساخته شد</p>\r\n",
+              "created": "2025-12-21T13:53:26.467000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">سرویس FDE با انواع سناریوهای سرویس محور و عملکردی تست شدند</p>\r\n",
+              "created": "2025-12-21T13:53:49.930000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">گزارش تست سرویس FDE به صورت کامل نوشته شد و در KB قرار داده شد</p>\r\n",
+              "created": "2025-12-24T06:19:09.673000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 43200,
+          "total_time_spent_formatted": "12h"
+        },
+        {
+          "issue_key": "APP-21",
+          "issue_summary": "طراحی سناریوهای تست برای سرویس FDE - از دیدگاه Software  و  Data Analysis",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "In Review",
+          "priority": "Medium",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18T08:20:18.637000+00:00",
+          "updated": "2026-01-27T07:42:00.803000+00:00",
+          "worklogs": [
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "4h",
+              "time_spent_seconds": 14400,
+              "started": "2025-12-13T11:51:00+00:00",
+              "comment": "<p dir=\"auto\">سناریوهای مبتنی بر عملکرد سرویس FDE نوشته شد و گزارش آن در KB قرار داده شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">سناریوهای مبتنی بر عملکرد سرویس FDE نوشته شد و گزارش آن در KB قرار داده شد</p>\r\n",
+              "created": "2025-12-14T06:51:30.777000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 14400,
+          "total_time_spent_formatted": "4h"
+        },
+        {
+          "issue_key": "APP-20",
+          "issue_summary": "طراحی سناریوهای تست برای سرویس DRZ- از دیدگاه Software و Data Analysis",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "In Review",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18T08:22:17.267000+00:00",
+          "updated": "2026-01-27T07:41:48.383000+00:00",
+          "worklogs": [
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "3h 30m",
+              "time_spent_seconds": 12600,
+              "started": "2025-12-09T09:42:00+00:00",
+              "comment": "<p dir=\"auto\">سناریوهای مبتنی بر عملکرد سرویس DRZ نوشته شد و گزارش آن در KB قرار داده شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">سناریوهای مبتنی بر عملکرد سرویس DRZ نوشته شد و گزارش آن در KB قرار داده شد</p>\r\n",
+              "created": "2025-12-10T05:43:34.747000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 12600,
+          "total_time_spent_formatted": "3h 30m"
+        },
+        {
+          "issue_key": "APP-19",
+          "issue_summary": "به عنوان دیتا آنالیز می خواهم سرویس DRZ را روی پورتال تست کنم",
+          "assignee": "Fatemeh Samadi",
+          "reporter": "Fatemeh Samadi",
+          "status": "In Review",
+          "priority": "High",
+          "has_description": true,
+          "has_dod": true,
+          "has_reviewer": true,
+          "has_acceptance_criteria": false,
+          "missing_fields": [
+            "Acceptance Criteria"
+          ],
+          "quality_score": 90.0,
+          "issues_found": [
+            "Acceptance Criteria is not specified"
+          ],
+          "created": "2025-10-18T08:21:28.843000+00:00",
+          "updated": "2026-01-27T07:42:53.013000+00:00",
+          "worklogs": [
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "1h 30m",
+              "time_spent_seconds": 5400,
+              "started": "2025-12-10T05:10:00+00:00",
+              "comment": "<p dir=\"auto\">مقدمه و هدف ارزیابی و scope های ارزیابی نوشته شد و در kb قرار داده شد</p>\r\n"
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "6h",
+              "time_spent_seconds": 21600,
+              "started": "2025-12-17T05:46:00+00:00",
+              "comment": "<p dir=\"auto\">سرویس DRZ با انواع سناریوهای سرویس محور و عملکردی تست شدند</p>\r\n"
+            },
+            {
+              "author": "Fatemeh Samadi",
+              "time_spent": "3h 30m",
+              "time_spent_seconds": 12600,
+              "started": "2025-12-20T07:19:00+00:00",
+              "comment": "<p dir=\"auto\">گزارش تحلیلی نتیجه ی تست ها روی سرویس DRZ نوشته و در KB قرار داده شد</p>\r\n"
+            }
+          ],
+          "comments": [
+            {
+              "author": "Fatemeh Samadi",
+              "body": "<p dir=\"auto\">تست سرویس به دلیل خروجی ضعیف و عملکرد غیرقابل قبول آن روی نیمورا متوقف شد تا پس از انجام اصلاحات، مجدد از سر گرفته شود.</p>\r\n\r\n<p dir=\"auto\">&nbsp;</p>\r\n",
+              "created": "2025-12-10T11:18:53.853000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">مقدمه و هدف ارزیابی و scope های ارزیابی نوشته شد و در kb قرار داده شد</p>\r\n",
+              "created": "2025-12-13T07:12:12.557000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">سرویس DRZ با انواع سناریوهای سرویس محور و عملکردی تست شدند</p>\r\n",
+              "created": "2025-12-17T10:47:14.930000+00:00",
+              "updated": null
+            },
+            {
+              "author": "Commenter",
+              "body": "Worklog added by Fatemeh Samadi:\n<p dir=\"auto\">گزارش تحلیلی نتیجه ی تست ها روی سرویس DRZ نوشته و در KB قرار داده شد</p>\r\n",
+              "created": "2025-12-20T19:00:58.967000+00:00",
+              "updated": null
+            },
+            {
+              "author": "mohammad baybordi",
+              "body": "<p dir=\"auto\">گزارش خوب و کاملی میباشد<br>\r\nتسک مورد تایید میباشد</p>\r\n",
+              "created": "2026-01-26T05:30:44.277000+00:00",
+              "updated": null
+            }
+          ],
+          "total_time_spent": 39600,
+          "total_time_spent_formatted": "11h"
+        }
+      ],
+      "overall_quality_score": 86.5,
+      "total_time_spent": 370440,
+      "total_time_spent_formatted": "102h 54m"
+    }
+  ]
+}

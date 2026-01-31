@@ -67,3 +67,7 @@ docker-compose.yml
 .env.local
 .env.docker
 env.docker.template
+
+# Exclude exported Docker images and large archives
+*.tar
+jiraqualitychecker-*.tar

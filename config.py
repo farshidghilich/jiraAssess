@@ -38,9 +38,14 @@ class Config:
         has_basic_auth = bool(cls.JIRA_USERNAME and cls.JIRA_PASSWORD)
         
         if not has_pat and not has_basic_auth:
-            required_vars.extend(['JIRA_PERSONAL_ACCESS_TOKEN or JIRA_USERNAME+JIRA_PASSWORD'])
+            # No authentication configured — raise a clear error message instead of
+            # adding a composite string as a variable name which causes AttributeError
+            raise ValueError(
+                "Missing JIRA credentials: set JIRA_PERSONAL_ACCESS_TOKEN or JIRA_USERNAME and JIRA_PASSWORD"
+            )
         
-        missing_vars = [var for var in required_vars if not getattr(cls, var)]
+        # Safely check required variables (use getattr default to None)
+        missing_vars = [var for var in required_vars if not getattr(cls, var, None)]
         
         if missing_vars:
             raise ValueError(f"Missing required environment variables: {', '.join(missing_vars)}")

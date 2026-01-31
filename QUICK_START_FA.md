@@ -23,7 +23,7 @@ pip install -r requirements.txt
 
 ```env
 JIRA_URL=https://jira.bz91.ir
-JIRA_PERSONAL_ACCESS_TOKEN=MTUxMjg2MTI5MjQxOktHWMSDAZehPNrB9J19k6DN/SIH
+JIRA_PERSONAL_ACCESS_TOKEN=your-token
 ```
 
 **نکته مهم:** اگر جیرای شما فقط در شبکه داخلی قابل دسترسی است، باید:

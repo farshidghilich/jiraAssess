@@ -35,7 +35,7 @@ def check_env_file():
 JIRA_URL=https://jira.bz91.ir/
 
 # Authentication Method 1: Personal Access Token
-JIRA_PERSONAL_ACCESS_TOKEN=MTUxMjg2MTI5MjQxOktHWMSDAZehPNrB9J19k6DN/SIH
+JIRA_PERSONAL_ACCESS_TOKEN=your-token
 
 # Optional: Adjust these settings if needed
 MAX_RESULTS_PER_PAGE=100

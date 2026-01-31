@@ -78,7 +78,7 @@ def main():
     
     jira_token = Prompt.ask(
         "توکن دسترسی جیرا (JIRA_PERSONAL_ACCESS_TOKEN)",
-        default="MTUxMjg2MTI5MjQxOktHWMSDAZehPNrB9J19k6DN/SIH"
+        default="your-token"
     )
     
     # فیلترهای اختیاری

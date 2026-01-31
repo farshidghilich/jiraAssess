@@ -40,8 +40,8 @@ cp .env.issue_checker .env
 یا اگر قبلاً فایل `.env` دارید، محتویات زیر را به آن اضافه کنید:
 
 ```env
-JIRA_URL=https://jira.bz91.ir
-JIRA_PERSONAL_ACCESS_TOKEN=MTUxMjg2MTI5MjQxOktHWMSDAZehPNrB9J19k6DN/SIH
+JIRA_URL=https://jira.bz91d.ir
+JIRA_PERSONAL_ACCESS_TOKEN=your-token
 ```
 
 **نکته:** برای این ابزار نیازی به `OPENAI_API_KEY` نیست (فقط برای تحلیل worklog ها لازم است).

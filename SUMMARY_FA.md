@@ -103,7 +103,7 @@ pip install -r requirements.txt
 # 2. ایجاد فایل .env
 # محتوای زیر را در فایل .env قرار دهید:
 JIRA_URL=https://jira.bz91.ir
-JIRA_PERSONAL_ACCESS_TOKEN=MTUxMjg2MTI5MjQxOktHWMSDAZehPNrB9J19k6DN/SIH
+JIRA_PERSONAL_ACCESS_TOKEN=your-token
 ```
 
 ### اجرای ابزار:

@@ -111,21 +111,94 @@ body {
 }
 
 .table th {
-  background-color: var(--light-bg);
+  background-color: #e8f0f7;
   border-top: none;
-  font-weight: 600;
+  border-bottom: 2px solid var(--primary-color);
+  font-weight: 700;
   color: var(--text-color);
-  padding: 1rem;
+  padding: 0.9rem 0.75rem;
+  font-size: 0.95rem;
+  white-space: nowrap;
 }
 
 .table td {
-  vertical-align: middle;
-  padding: 0.75rem 1rem;
+  vertical-align: top;
+  padding: 0.8rem 0.75rem;
   border-color: var(--border-color);
+  word-break: break-word;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+.table tbody tr {
+  border-bottom: 1px solid var(--border-color);
+  transition: background-color 0.15s ease;
 }
 
 .table-hover tbody tr:hover {
-  background-color: rgba(0, 102, 204, 0.05);
+  background-color: rgba(0, 102, 204, 0.08);
+  cursor: pointer;
+}
+
+/* Comment cell with ellipsis */
+.comment-cell {
+  max-width: 250px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  cursor: pointer;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.comment-cell:hover {
+  text-decoration: underline;
+  color: var(--primary-color);
+}
+
+/* Ensure proper table wrapper styling */
+.table-responsive {
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+}
+
+/* RTL Support for Persian text */
+[dir="rtl"] table td,
+[dir="rtl"] table th {
+  text-align: right;
+}
+
+[dir="rtl"] .comment-cell {
+  direction: rtl;
+}
+
+/* Table responsive */
+@media (max-width: 1024px) {
+  .table th,
+  .table td {
+    padding: 0.6rem 0.5rem;
+    font-size: 0.85rem;
+  }
+
+  .comment-cell {
+    max-width: 120px;
+  }
+}
+
+@media (max-width: 768px) {
+  .table th,
+  .table td {
+    padding: 0.5rem 0.4rem;
+    font-size: 0.8rem;
+  }
+
+  .comment-cell {
+    max-width: 80px;
+  }
+
+  .table-hover tbody tr:hover {
+    background-color: rgba(0, 102, 204, 0.12);
+  }
 }
 
 /* Status Icons */

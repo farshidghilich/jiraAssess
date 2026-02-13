@@ -2,6 +2,7 @@ from datetime import datetime
 from typing import Optional, List
 from pydantic import BaseModel
 
+
 class WorklogEntry(BaseModel):
     """Represents a worklog entry from Jira."""
     worklog_id: str
@@ -14,6 +15,7 @@ class WorklogEntry(BaseModel):
     updated: datetime
     started: datetime
 
+
 class CommentEntry(BaseModel):
     """Represents a comment from Jira."""
     comment_id: str
@@ -23,6 +25,7 @@ class CommentEntry(BaseModel):
     created: datetime
     updated: datetime
 
+
 class TimesheetEntry(BaseModel):
     """Represents a timesheet entry from Excel."""
     user: str
@@ -31,6 +34,7 @@ class TimesheetEntry(BaseModel):
     project: Optional[str] = None
     description: Optional[str] = None
 
+
 class AnalysisResult(BaseModel):
     """Result of OpenAI analysis for a comment."""
     quality_score: float  # 0-10 scale
@@ -38,6 +42,7 @@ class AnalysisResult(BaseModel):
     is_vague: bool
     time_appropriateness: str  # "appropriate", "inflated", "deflated"
     reasoning: str
+
 
 class ComparisonResult(BaseModel):
     """Result of comparing Jira worklog with timesheet entry."""
@@ -52,6 +57,7 @@ class ComparisonResult(BaseModel):
     analysis_reasoning: str
     date: datetime
 
+
 class WorklogEntry(BaseModel):
     """Worklog entry for an issue."""
     author: str
@@ -60,12 +66,14 @@ class WorklogEntry(BaseModel):
     started: datetime
     comment: Optional[str] = None
 
+
 class CommentEntry(BaseModel):
     """Comment entry for an issue."""
     author: str
     body: str
     created: datetime
     updated: Optional[datetime] = None
+
 
 class IssueQualityCheck(BaseModel):
     """Result of quality check for a Jira issue."""
@@ -89,6 +97,8 @@ class IssueQualityCheck(BaseModel):
     comments: List[CommentEntry] = []
     total_time_spent: int = 0  # Total seconds
     total_time_spent_formatted: str = ""  # e.g., "8h 30m"
+    reviewers: List[str] = []  # list of reviewer display names (if found)
+
 
 class UserIssueReport(BaseModel):
     """Report of issue quality problems for a specific user."""
@@ -97,7 +107,8 @@ class UserIssueReport(BaseModel):
     total_issues: int
     issues_with_problems: int
     quality_issues: List[IssueQualityCheck]  # Issues with problems
-    all_issues: List[IssueQualityCheck] = []  # All issues (with and without problems)
+    # All issues (with and without problems)
+    all_issues: List[IssueQualityCheck] = []
     overall_quality_score: float
     total_time_spent: int = 0  # Total seconds across all issues
     total_time_spent_formatted: str = ""  # e.g., "40h 15m"

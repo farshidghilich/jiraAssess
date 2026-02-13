@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en" dir="ltr">
   <head>
     <meta charset="UTF-8" />
@@ -80,6 +80,43 @@
                   <select class="form-select" id="userSelect" disabled>
                     <option value="">Select a project first</option>
                   </select>
+                </div>
+
+                <!-- Date range -->
+                <div class="row">
+                  <div class="col-md-6 mb-3">
+                    <label for="startDateInput" class="form-label">
+                      <i class="fas fa-calendar-alt me-1"></i>
+                      Start date
+                    </label>
+                    <input
+                      type="date"
+                      id="startDateInput"
+                      class="form-control"
+                    />
+                  </div>
+                  <div class="col-md-6 mb-3">
+                    <label for="endDateInput" class="form-label">
+                      <i class="fas fa-calendar-check me-1"></i>
+                      End date
+                    </label>
+                    <input type="date" id="endDateInput" class="form-control" />
+                  </div>
+                </div>
+
+                <!-- Show Review Tasks Toggle -->
+                <div class="mb-3">
+                  <div class="form-check form-switch">
+                    <input
+                      class="form-check-input"
+                      type="checkbox"
+                      id="reviewTasksToggle"
+                    />
+                    <label class="form-check-label" for="reviewTasksToggle">
+                      <i class="fas fa-user-check me-1"></i>
+                      Show only my review tasks
+                    </label>
+                  </div>
                 </div>
 
                 <!-- Limit -->

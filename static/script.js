@@ -132,6 +132,10 @@ class JiraQualityChecker {
     const sprintId = document.getElementById("sprintSelect").value;
     const username = document.getElementById("userSelect").value;
     const limit = document.getElementById("limitInput").value;
+    const startDate = document.getElementById("startDateInput").value;
+    const endDate = document.getElementById("endDateInput").value;
+    const reviewToggle = document.getElementById("reviewTasksToggle");
+    const showReviewTasks = reviewToggle ? reviewToggle.checked : false;
 
     // Show loading
     this.showLoading();
@@ -142,6 +146,9 @@ class JiraQualityChecker {
       if (sprintId) params.append("sprint", sprintId);
       if (username) params.append("username", username);
       if (limit) params.append("limit", limit);
+      if (startDate) params.append("start_date", startDate);
+      if (endDate) params.append("end_date", endDate);
+      if (showReviewTasks) params.append("review_mode", "true");
 
       const response = await fetch(`/api/check-quality?${params}`);
       const data = await response.json();
@@ -180,6 +187,19 @@ class JiraQualityChecker {
     const container = document.getElementById("userReports");
     container.innerHTML = "";
 
+    // Create a summary section showing all logs in date range
+    const allLogs = [];
+    reports.forEach((report) => {
+      if (report.all_logs && Array.isArray(report.all_logs)) {
+        allLogs.push(...report.all_logs);
+      }
+    });
+
+    if (allLogs.length > 0) {
+      const logsCard = this.createLogsCard(allLogs);
+      container.appendChild(logsCard);
+    }
+
     reports.forEach((report) => {
       const userCard = this.createUserCard(report);
       container.appendChild(userCard);
@@ -190,6 +210,53 @@ class JiraQualityChecker {
     document.getElementById("loadingDiv").style.display = "none";
     document.getElementById("errorDiv").style.display = "none";
     document.getElementById("resultsDiv").style.display = "block";
+  }
+
+  createLogsCard(logs) {
+    const card = document.createElement("div");
+    card.className = "card mb-3";
+    card.innerHTML = `
+      <div class="card-header">
+        <h5 class="mb-0">
+          <i class="fas fa-list me-2"></i>
+          All Logs in Date Range
+        </h5>
+      </div>
+      <div class="card-body">
+        <div class="table-responsive">
+          <table class="table table-sm">
+            <thead>
+              <tr>
+                <th>Issue</th>
+                <th>Author</th>
+                <th>Time Spent</th>
+                <th>Date</th>
+                <th>Comment</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${logs
+                .map(
+                  (log) => `
+                <tr>
+                  <td><strong>${log.issue_key || "N/A"}</strong></td>
+                  <td>${log.author || "Unknown"}</td>
+                  <td><span class="badge bg-info">${log.time_spent || "0m"}</span></td>
+                  <td>${log.started ? new Date(log.started).toLocaleDateString() : "N/A"}</td>
+                  <td><small>${log.comment ? log.comment.substring(0, 50) + (log.comment.length > 50 ? "..." : "") : "<em>No comment</em>"}</small></td>
+                </tr>
+              `,
+                )
+                .join("")}
+            </tbody>
+          </table>
+        </div>
+        <div class="mt-2">
+          <strong>Total logs in range:</strong> <span class="badge bg-primary">${logs.length}</span>
+        </div>
+      </div>
+    `;
+    return card;
   }
 
   createUserCard(report) {
@@ -207,8 +274,8 @@ class JiraQualityChecker {
           ${report.username}
         </h5>
         <span class="badge ${qualityClass} fs-6">${report.overall_quality_score.toFixed(
-      1
-    )}%</span>
+          1,
+        )}%</span>
       </div>
       <div class="card-body">
         <div class="row mb-3">
@@ -244,6 +311,41 @@ class JiraQualityChecker {
           </div>
         </div>
         
+        <!-- Backlog completion for selected date range (if available) -->
+        ${
+          report.backlog_completed && report.backlog_completed.length
+            ? `
+          <div class="mt-2 mb-2">
+            <strong>Backlog completed in range:</strong>
+            <span class="badge bg-success ms-2">${report.backlog_completed.length}</span>
+            <small class="text-muted ms-2">(${report.backlog_completed.join(", ")})</small>
+          </div>
+        `
+            : ""
+        }
+        
+        <!-- Backlog completion percentage -->
+        ${
+          report.backlog_completion_percentage !== undefined
+            ? `
+          <div class="mb-3">
+            <strong>Completion Rate:</strong>
+            <div class="progress mt-2" style="height: 25px;">
+              <div class="progress-bar ${report.backlog_completion_percentage >= 70 ? "bg-success" : report.backlog_completion_percentage >= 40 ? "bg-warning" : "bg-danger"}"
+                   role="progressbar"
+                   style="width: ${report.backlog_completion_percentage}%"
+                   aria-valuenow="${report.backlog_completion_percentage}"
+                   aria-valuemin="0"
+                   aria-valuemax="100">
+                <strong>${report.backlog_completion_percentage.toFixed(1)}%</strong>
+              </div>
+            </div>
+            <small class="text-muted">${report.backlog_completed ? report.backlog_completed.length : 0} / ${report.total_issues} tasks completed</small>
+          </div>
+        `
+            : ""
+        }
+
         ${this.createIssuesTable(report.all_issues)}
       </div>
     `;
@@ -312,8 +414,8 @@ class JiraQualityChecker {
           </td>
           <td>
             <span class="badge ${qualityClass}">${issue.quality_score.toFixed(
-        0
-      )}%</span>
+              0,
+            )}%</span>
           </td>
           <td>
             <span class="time-badge">${issue.total_time_spent_formatted}</span>
@@ -322,10 +424,13 @@ class JiraQualityChecker {
             <div class="small">${problemsText}</div>
           </td>
           <td>
-            <button class="btn btn-sm btn-outline-primary" onclick="app.showIssueDetails('${
+            <button class="btn btn-sm btn-outline-primary me-1" onclick="app.showIssueDetails('${
               issue.issue_key
             }')">
               <i class="fas fa-eye"></i>
+            </button>
+            <button class="btn btn-sm btn-outline-secondary" onclick="app.showReviewers('${issue.issue_key}')" title="Show reviewers">
+              <i class="fas fa-user-check"></i>
             </button>
           </td>
         </tr>
@@ -374,7 +479,7 @@ class JiraQualityChecker {
     const totalIssues = reports.reduce((sum, r) => sum + r.total_issues, 0);
     const problemIssues = reports.reduce(
       (sum, r) => sum + r.issues_with_problems,
-      0
+      0,
     );
     const avgQuality =
       reports.length > 0
@@ -412,14 +517,32 @@ class JiraQualityChecker {
     }
 
     const modal = new bootstrap.Modal(document.getElementById("issueModal"));
-    document.getElementById(
-      "issueModalTitle"
-    ).textContent = `${issueKey}: ${issue.issue_summary}`;
+    document.getElementById("issueModalTitle").textContent =
+      `${issueKey}: ${issue.issue_summary}`;
 
     // Build detailed issue information
     const modalContent = this.buildIssueModalContent(issue);
     document.getElementById("issueModalBody").innerHTML = modalContent;
 
+    modal.show();
+  }
+
+  showReviewers(issueKey) {
+    const issue = this.allIssuesData.get(issueKey);
+    if (!issue) {
+      alert("Issue data not available");
+      return;
+    }
+
+    const reviewers = issue.reviewers || [];
+    const content = reviewers.length
+      ? `<p><strong>Reviewers:</strong> ${reviewers.join(", ")}</p>`
+      : "<p><em>No reviewers assigned for this issue.</em></p>";
+
+    const modal = new bootstrap.Modal(document.getElementById("issueModal"));
+    document.getElementById("issueModalTitle").textContent =
+      `${issueKey} — Reviewers`;
+    document.getElementById("issueModalBody").innerHTML = content;
     modal.show();
   }
 
@@ -433,7 +556,7 @@ class JiraQualityChecker {
       problemsList = issue.issues_found
         .map(
           (problem) =>
-            `<li class="text-danger"><i class="fas fa-exclamation-triangle me-2"></i>${problem}</li>`
+            `<li class="text-danger"><i class="fas fa-exclamation-triangle me-2"></i>${problem}</li>`,
         )
         .join("");
     } else {
@@ -467,7 +590,7 @@ class JiraQualityChecker {
                   <td>${new Date(worklog.started).toLocaleDateString()}</td>
                   <td>${worklog.comment || "<em>No comment</em>"}</td>
                 </tr>
-              `
+              `,
                 )
                 .join("")}
             </tbody>
@@ -491,13 +614,13 @@ class JiraQualityChecker {
                 <div class="d-flex justify-content-between align-items-start mb-2">
                   <strong>${comment.author}</strong>
                   <small class="text-muted">${new Date(
-                    comment.created
+                    comment.created,
                   ).toLocaleString()}</small>
                 </div>
                 <p class="mb-0">${comment.body}</p>
               </div>
             </div>
-          `
+          `,
             )
             .join("")}
         </div>
@@ -515,12 +638,16 @@ class JiraQualityChecker {
         <div class="col-md-3">
           <strong>Quality Score:</strong><br>
           <span class="badge ${qualityClass} fs-6">${issue.quality_score.toFixed(
-      1
-    )}%</span>
+            1,
+          )}%</span>
         </div>
         <div class="col-md-3">
           <strong>Assignee:</strong><br>
           ${issue.assignee || "<em>Unassigned</em>"}
+        </div>
+        <div class="col-md-3">
+          <strong>Reviewers:</strong><br>
+          ${issue.reviewers && issue.reviewers.length ? issue.reviewers.join(", ") : "<em>Not assigned</em>"}
         </div>
         <div class="col-md-3">
           <strong>Total Time:</strong><br>
@@ -562,7 +689,7 @@ class JiraQualityChecker {
     // Get the latest file names from the last API response
     if (!this.lastApiResponse || !this.lastApiResponse.files) {
       alert(
-        "No files available for download. Please run a quality check first."
+        "No files available for download. Please run a quality check first.",
       );
       return;
     }
